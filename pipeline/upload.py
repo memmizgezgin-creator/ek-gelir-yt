@@ -124,6 +124,14 @@ def main() -> None:
         mp4 = next(OUT.glob(f"{args.vid}-*.mp4"))
     vid_id = resumable_upload(token, mp4, meta)
     log(f"uploaded {vid_id} as {privacy}")
+    try:  # topic group playlist (config/playlists.json, made by channel_setup.py)
+        from channel_setup import add_to_playlist
+        grp = next((t.get("group") for t in load_json(ROOT / "topics.json")["topics"] if t["id"] == args.vid), None)
+        pl = load_json(ROOT / "config" / "playlists.json", {}).get(grp)
+        if pl:
+            add_to_playlist({"Authorization": f"Bearer {token}"}, pl, vid_id)
+    except Exception as e:
+        log(f"playlist add skipped: {e}")
     auth = {"Authorization": f"Bearer {token}"}
     thumb = OUT / args.vid / "thumbnail.jpg"
     if thumb.exists():

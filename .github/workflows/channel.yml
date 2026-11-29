@@ -1,0 +1,53 @@
+name: channel
+
+# Channel settings through the API: description and keywords (localized), banner, watermark,
+# trailer, playlists. Safe to rerun.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  channel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Prompt
+        id: p
+        run: |
+          { echo 'text<<EOP'; cat prompts/channel-localize.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+          [ -f config/channel-localizations.json ] && echo "have=yes" >> "$GITHUB_OUTPUT" || echo "have=no" >> "$GITHUB_OUTPUT"
+      - name: Translate (Claude, Max subscription)
+        if: steps.p.outputs.have == 'no'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.p.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 20
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+      - name: Apply
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd pipeline && python channel_setup.py
+      - name: Commit
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/channel-localizations.json config/playlists.json
+          git commit -m "channel: settings applied" || true
+          git pull --rebase --autostash -q origin main
+          git push
