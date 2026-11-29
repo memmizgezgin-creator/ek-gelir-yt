@@ -1,5 +1,5 @@
 {
-  "rules": "Pick the next todo in order. First 10 videos come from group A.",
+  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday.",
   "topics": [
     {
       "id": "001",

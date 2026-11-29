@@ -16,9 +16,16 @@ def main() -> None:
     if cmd == "pick":
         forced = os.environ.get("FORCE_ID", "").strip()
         # "rendered" = produced but never uploaded (YouTube not connected yet): redo it first
+        todo = [t for t in data["topics"] if t["status"] == "todo"]
+        # Alternate: a radar-proven topic (group R, demand seen on other channels) every other episode,
+        # the core series (group A) in between. Within a group, the list order counts.
+        done = sorted((t for t in data["topics"] if t["status"] == "done"), key=lambda t: t.get("date", ""))
+        last_r = bool(done) and done[-1].get("group") == "R"
+        radar = [t for t in todo if t.get("group") == "R"]
+        core = [t for t in todo if t.get("group") != "R"]
+        todo = (core + radar) if last_r or not radar else (radar + core)
         pool = [t for t in data["topics"] if t["id"] == forced] if forced else (
-            [t for t in data["topics"] if t["status"] == "rendered"]
-            + [t for t in data["topics"] if t["status"] == "todo"])
+            [t for t in data["topics"] if t["status"] == "rendered"] + todo)
         if not pool:
             fail("no todo topic left in topics.json")
         t = pool[0]
