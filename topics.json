@@ -379,6 +379,30 @@
       "title": "Why Cannon Makers Built the Machine That Saved the Steam Engine",
       "status": "todo",
       "why": "Odd-process-with-a-surprising-reason pattern like Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (11.8x)."
+    },
+    {
+      "id": "054",
+      "slug": "yamato-gun-lathe",
+      "group": "R",
+      "title": "The Giant Lathe That Machined the Guns of the Yamato",
+      "status": "todo",
+      "why": "Gap topic: Japanese video on the Yamato main gun lathe has 249,432 views (ja) while the top English lathe-history result is 3,045,886 for a general overview; giant-machine-with-a-war-purpose angle like Dustrialize 'The Floating Machines That Ate Entire Valleys' (7.1x)."
+    },
+    {
+      "id": "055",
+      "slug": "gun-drilling-machines",
+      "group": "R",
+      "title": "The Drill That Could Bore a Straight Hole Down a Rifle Barrel",
+      "status": "todo",
+      "why": "Gap topic: 'What Happened to Gun Drilling Machines?' has 174,279 views (fr) with few English equivalents; odd-process-with-a-surprising-reason pattern like Dustrialize shot towers (11.8x)."
+    },
+    {
+      "id": "056",
+      "slug": "bridgeport-mill",
+      "group": "R",
+      "title": "The Mill That Put a Machine Shop in Every Garage",
+      "status": "todo",
+      "why": "Gap topic: 'Inside the Bridgeport Factory' has 88,209 views (fr) vs 1,846,412 top English for tool history; rise-and-fade of one machine pattern like Dustrialize 'The Invention That Turned Iron Into an Empire' (18.1x)."
     }
   ]
 }
