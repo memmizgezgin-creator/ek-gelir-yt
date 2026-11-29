@@ -2,7 +2,7 @@
 
 Needs repo secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 (one-time OAuth consent, see docs/setup.md). Privacy comes from the repo
-variable YT_PRIVACY: "private" until the API audit is approved, then "public".
+variable YT_PRIVACY: default "public" (Murat, 2026-11-29); set repo variable YT_PRIVACY=private to hold uploads.
 Uploads the video, the thumbnail and the SRT captions.
 Writes out/<id>/upload.json with the video id.
 """
