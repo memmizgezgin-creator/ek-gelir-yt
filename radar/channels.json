@@ -1,8 +1,79 @@
 {
   "note": "Reference channels for the weekly topic radar. Handles that are not found are skipped and logged.",
-  "handles": ["@Dustrialize", "@PrimalSpace", "@RealEngineering", "@Asianometry", "@CuriousDroid",
-              "@PracticalEngineeringChannel", "@LostMotionArchive", "@TheHistoryGuyChannel", "@Machinethinking"],
-  "searches": ["history of machine tools documentary", "forgotten industrial invention", "history of steel making"],
+  "handles": [
+    "@Dustrialize",
+    "@PrimalSpace",
+    "@RealEngineering",
+    "@Asianometry",
+    "@CuriousDroid",
+    "@PracticalEngineeringChannel",
+    "@LostMotionArchive",
+    "@TheHistoryGuyChannel",
+    "@Machinethinking"
+  ],
+  "searches": [
+    "history of machine tools documentary",
+    "forgotten industrial invention",
+    "history of steel making"
+  ],
   "outlier_ratio": 5,
-  "min_age_days": 10
+  "min_age_days": 10,
+  "foreign": [
+    {
+      "lang": "de",
+      "queries": [
+        "Geschichte der Werkzeugmaschinen Doku",
+        "Geschichte Hartmetall Drehmeißel"
+      ],
+      "en": "history of machine tools"
+    },
+    {
+      "lang": "ru",
+      "queries": [
+        "история станков документальный",
+        "история твердого сплава резцы"
+      ],
+      "en": "history of metal cutting tools"
+    },
+    {
+      "lang": "ja",
+      "queries": [
+        "工作機械 歴史 ドキュメンタリー",
+        "旋盤 歴史"
+      ],
+      "en": "history of the lathe"
+    },
+    {
+      "lang": "es",
+      "queries": [
+        "historia de las máquinas herramienta documental",
+        "historia del torno"
+      ],
+      "en": "history of the lathe documentary"
+    },
+    {
+      "lang": "fr",
+      "queries": [
+        "histoire des machines-outils documentaire",
+        "histoire de l'acier rapide outil"
+      ],
+      "en": "history of high speed steel"
+    },
+    {
+      "lang": "pt",
+      "queries": [
+        "história das máquinas ferramentas documentário",
+        "história do torno mecânico"
+      ],
+      "en": "history of machining documentary"
+    },
+    {
+      "lang": "tr",
+      "queries": [
+        "takım tezgahları tarihi belgesel",
+        "torna tezgahı tarihi"
+      ],
+      "en": "history of machine tools documentary"
+    }
+  ]
 }

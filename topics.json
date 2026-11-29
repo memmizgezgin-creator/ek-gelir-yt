@@ -361,7 +361,7 @@
       "slug": "widia-carbide",
       "group": "R",
       "title": "The Carbide That Cost More Than Gold and Cut Steel Five Times Faster",
-      "status": "proposed",
+      "status": "todo",
       "why": "Consequence-first material story like Dustrialize 'The Invention That Turned Iron Into an Empire' (18.3x), applied to Krupp's Widia tungsten carbide."
     },
     {
@@ -369,7 +369,7 @@
       "slug": "maudslay-screw-cutting-lathe",
       "group": "R",
       "title": "The Lathe That Made Every Other Machine Possible",
-      "status": "proposed",
+      "status": "todo",
       "why": "Machine tool as root of everything, like Machine Thinking 'The 1751 Machine that Made Everything' (9.7x) and 'Origins of Precision' (3M search views)."
     },
     {
@@ -377,7 +377,7 @@
       "slug": "wilkinson-boring-machine",
       "group": "R",
       "title": "Why Cannon Makers Built the Machine That Saved the Steam Engine",
-      "status": "proposed",
+      "status": "todo",
       "why": "Odd-process-with-a-surprising-reason pattern like Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (11.8x)."
     }
   ]

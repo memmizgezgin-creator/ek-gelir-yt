@@ -4,7 +4,9 @@ Read docs/topic-radar.md (this week's outlier videos from similar channels), top
 
 Find the patterns that pull viewers (topic type, conflict, title pattern) and adapt them to our niche: cutting tool materials, machine tools, machining processes, tool makers, factories. Never copy a video; take only the pattern.
 
-Add 3 new entries at the end of topics.json "topics" with "status": "proposed", the next free ids, a slug, "group": "R", a consequence-first title in our style (e.g. "The Steel That Made Machine Guns Possible"), and "why": one line naming the outlier(s) that inspired it with their ratio. Skip any topic already in topics.json. Do not change existing entries.
+Also read the "Popular in other languages" table: a topic with many views abroad and a much smaller top English result is a gap we can fill with an original English episode (our own research and script, never a translation of their video).
+
+Add 3 new entries (at least 1 from the other-languages gap when one exists) at the end of topics.json "topics" with "status": "todo" (they join the production queue automatically), the next free ids, a slug, "group": "R", a consequence-first title in our style (e.g. "The Steel That Made Machine Guns Possible"), and "why": one line naming the outlier(s) that inspired it with their ratio. Skip any topic already in topics.json. Do not change existing entries.
 
 Then add a short "## Suggestions" section at the end of docs/topic-radar.md listing the 3 proposals with one line each.
 

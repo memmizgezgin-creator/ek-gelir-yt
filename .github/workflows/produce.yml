@@ -288,13 +288,43 @@ jobs:
           python pipeline/upload.py ${{ steps.topic.outputs.id }}
           echo "url=$(python -c "import json;print(json.load(open('out/${{ steps.topic.outputs.id }}/upload.json'))['url'])")" >> "$GITHUB_OUTPUT"
 
+      - name: Localize prompt
+        id: lp
+        if: steps.upload.outcome == 'success'
+        run: |
+          { echo 'text<<EOP'; sed -e "s/{{ID}}/${{ steps.topic.outputs.id }}/g" prompts/localize.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+
+      - name: Localized titles (Claude, Max subscription)
+        if: steps.upload.outcome == 'success'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.lp.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 20
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+
+      - name: Localized titles on YouTube
+        if: steps.upload.outcome == 'success'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          cd pipeline && python localize.py ${{ steps.topic.outputs.id }}
+
       - name: Record and commit
         run: |
           python pipeline/next.py done ${{ steps.topic.outputs.id }} "${{ steps.upload.outputs.url }}"
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           d=out/${{ steps.topic.outputs.id }}
-          for f in topics.json scripts docs/learnings.md $d/music.json $d/shots-report.json $d/shots-preview.jpg $d/qa.json $d/credits.txt $d/credits.json $d/gate.json $d/*.srt $d/timeline.json $d/preview.jpg $d/thumbnail.jpg $d/thumb-variants $d/costs.json $d/upload.json; do
+          for f in topics.json scripts docs/learnings.md $d/music.json $d/shots-report.json $d/shots-preview.jpg $d/qa.json $d/credits.txt $d/credits.json $d/gate.json $d/*.srt $d/timeline.json $d/preview.jpg $d/thumbnail.jpg $d/thumb-variants $d/costs.json $d/upload.json $d/localizations.json; do
             [ -e "$f" ] && git add "$f"
           done
           git commit -m "video ${{ steps.topic.outputs.id }} ${{ steps.topic.outputs.slug }}: produced" || echo "nothing to commit"

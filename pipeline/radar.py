@@ -67,14 +67,37 @@ def main() -> None:
             rows.append({"channel": v["snippet"]["channelTitle"], "title": v["snippet"]["title"],
                          "views": int(v["statistics"].get("viewCount", 0)), "ratio": None, "age_days": None,
                          "url": f"https://youtu.be/{v['id']}", "search": q})
+    abroad = []
+    for f in cfg.get("foreign", []):
+        found = []
+        for q in f["queries"]:
+            r = requests.get(f"{API}/search", params={"part": "snippet", "q": q, "type": "video", "order": "viewCount",
+                             "relevanceLanguage": f["lang"], "videoDuration": "long", "maxResults": 5},
+                             headers=h, timeout=30).json()
+            found += [x["id"]["videoId"] for x in r.get("items", [])]
+        r = requests.get(f"{API}/search", params={"part": "snippet", "q": f["en"], "type": "video", "order": "viewCount",
+                         "relevanceLanguage": "en", "videoDuration": "long", "maxResults": 5}, headers=h, timeout=30).json()
+        en = videos(h, [x["id"]["videoId"] for x in r.get("items", [])])
+        en_top = max([int(v["statistics"].get("viewCount", 0)) for v in en] or [0])
+        for v in videos(h, list(dict.fromkeys(found))):
+            abroad.append({"lang": f["lang"], "channel": v["snippet"]["channelTitle"], "title": v["snippet"]["title"],
+                           "views": int(v["statistics"].get("viewCount", 0)), "url": f"https://youtu.be/{v['id']}",
+                           "en_query": f["en"], "en_top_views": en_top})
+    abroad.sort(key=lambda x: -x["views"])
     rows.sort(key=lambda x: (x["ratio"] is None, -(x["ratio"] or 0), -x["views"]))
-    save_json(ROOT / "radar" / "latest.json", {"date": str(now.date()), "channels": seen_ch, "rows": rows})
+    save_json(ROOT / "radar" / "latest.json", {"date": str(now.date()), "channels": seen_ch, "rows": rows, "abroad": abroad})
     md = [f"# Topic radar, {now.date()}", "", "Outliers: long videos at {0}x or more of their channel's median views. "
           "Copy the topic type and title pattern, never the content.".format(cfg["outlier_ratio"]), "",
           "Channels checked: " + "; ".join(seen_ch), "", "| Ratio | Views | Channel | Title |", "|---|---|---|---|"]
     md += [f"| {r['ratio']}x | {r['views']:,} | {r['channel']} | [{r['title']}]({r['url']}) |" for r in rows if r["ratio"]]
     md += ["", "## Top search results (by views)", "", "| Views | Channel | Title | Search |", "|---|---|---|---|"]
     md += [f"| {r['views']:,} | {r['channel']} | [{r['title']}]({r['url']}) | {r['search']} |" for r in rows if not r["ratio"]]
+    md += ["", "## Popular in other languages", "",
+           "Long videos in our niche by views per language, next to the most viewed English video for a similar search. "
+           "A big gap means the topic pulls viewers abroad and English has little on it.", "",
+           "| Lang | Views | Channel | Title | Top English views for \"query\" |", "|---|---|---|---|---|"]
+    md += [f"| {a['lang']} | {a['views']:,} | {a['channel']} | [{a['title']}]({a['url']}) | {a['en_top_views']:,} \"{a['en_query']}\" |"
+           for a in abroad[:40]]
     (ROOT / "docs" / "topic-radar.md").write_text("\n".join(md) + "\n")
     log(f"radar: {sum(1 for r in rows if r['ratio'])} outliers from {len(seen_ch)} channels")
 

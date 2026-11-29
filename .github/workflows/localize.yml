@@ -1,0 +1,58 @@
+name: localize
+
+# Localized titles and descriptions for already uploaded videos (produce.yml does this for new ones).
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Video ids, space separated"
+        required: true
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Prompts
+        id: p
+        run: |
+          {
+            echo 'text<<EOP'
+            echo "Do the following for each of these episodes: ${{ github.event.inputs.ids }}. Skip an episode whose out/<id>/localizations.json already exists."
+            sed -e "s/{{ID}}/<id>/g" prompts/localize.md
+            echo 'EOP'
+          } >> "$GITHUB_OUTPUT"
+      - name: Translate (Claude, Max subscription)
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.p.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 40
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+      - name: Set on YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd pipeline && for i in ${{ github.event.inputs.ids }}; do python localize.py $i; done
+      - name: Commit
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/*/localizations.json
+          git commit -m "localize: ${{ github.event.inputs.ids }}" || true
+          git pull --rebase --autostash -q origin main
+          git push
