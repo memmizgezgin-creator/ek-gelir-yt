@@ -14,6 +14,8 @@ thumb_text_2: THE WAR|METAL
 thumb_prompt_2: A 1916 munitions factory floor with long rows of belt-driven lathes. A foreman in a waistcoat and flat cap stares open-mouthed at a towering pile of freshly turned brass and steel artillery shells beside one lathe, whose small cutting tool glows orange-red as a curling chip flies off. Warm factory light through high windows, the shell pile and the glowing tool are the focal point.
 thumb_text_3: THEN CAME|CARBIDE
 thumb_prompt_3: A 1920s machinist in overalls holds up a tiny dark grey cemented carbide tool tip between two fingers, eyes wide with disbelief. On the workbench in front of him an older long cobalt alloy tool bit lies forgotten in the shadow. Behind him a metal lathe spits out a bright blue chip. The tiny carbide tip is the focal point, large in the frame.
+comment_question: Stellite cut faster than high-speed steel, yet carbide took over anyway. If you ran a machine shop in the 1930s, would you have stayed with Stellite or bet on the new carbide?
+comment_options: Stellite | Carbide
 skeleton: cold-open-crisis
 tags: stellite, cutting tools, machining history, cobalt alloy, elwood haynes, carbide, high speed steel, metallurgy, industrial history
 ---

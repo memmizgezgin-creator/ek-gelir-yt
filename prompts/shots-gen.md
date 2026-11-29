@@ -30,3 +30,5 @@ Rules:
 6. Keep the style line in the spirit of: detailed graphic novel illustration, cinematic lighting, muted warm palette, fine ink linework, period accurate, 16:9, no text.
 
 Write only scripts/{{ID}}.shots.json. Do not touch any other file.
+
+Final question: the last narration sentences ask the viewer a two-sided question (see comment_options in the script front matter). Make the shot under that question a "compare" card with the two sides from comment_options, so viewers see the choice while they hear it.

@@ -10,6 +10,8 @@ thumb_text_2: UP TO|90% FASTER
 thumb_prompt_2: An 1890s American machinist in shirt sleeves and suspenders holds a big brass stopwatch up to his face in total shock, eyes huge, while beside him a heavy belt-driven lathe throws a long fast stream of blue steel chips from a small dark tool bit. Sparks and motion lines. The stopwatch and the flying chips are the focal point.
 thumb_text_3: NO FORTUNE|FOR HIM
 thumb_prompt_3: A thin Victorian inventor with grey mutton chop sideburns stands in a cold stone workshop holding a plain steel tool bar, looking sadly through a window at a crowded busy steelworks with tall smoking chimneys and wagons full of steel bars rolling away. His empty open coin purse hangs from his belt. His face and the window view are the focal point.
+comment_question: Robert Mushet never patented his steel and kept the recipe secret. Was that the smart move, or should he have patented it?
+comment_options: Keep it secret | Patent it
 skeleton: cold-open-crisis
 tags: Mushet steel, Robert Forester Mushet, self-hardening steel, air hardening steel, tool steel history, high speed steel, Frederick Winslow Taylor, Taylor White, Samuel Osborn, Sheffield steel, machining history, cutting tools, lathe, metallurgy, Bessemer process
 thumb_key: lathe

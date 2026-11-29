@@ -17,6 +17,7 @@ Produce the same three files for this episode:
      - Open a question early and keep at least one open loop alive every 2 to 3 minutes (about every 350 to 450 words): tease something you pay off later, and pay off every loop you open.
      - There is a clear villain or constraint: a rival material, a patent fight, a war deadline, physics itself. Name it and let it push the story.
      - One section near the end, "## Where you see it today", in the voice of a machining specialist: where this tool or idea still works on the shop floor today, with concrete applications, cutting speeds or materials. This is the channel's own perspective; make it specific, not generic.
+     - Comments: about halfway, ask the viewer one quick question in a single sentence (a guess or a prediction about what happens next). The last 40 to 60 words of the episode end on an open question with two clear sides tied to the story (for example "Would you have bet on Stellite or on early carbide?" or "Was keeping it secret smart or a mistake?"), ask viewers to answer in the comments, and end with one short line inviting them to subscribe for the next story. Put the same final question in the front matter as comment_question: (one or two sentences) and the two sides as comment_options: <side A> | <side B> (each under 22 characters).
      - AI illustrations are reconstructions, not footage; never describe them as photos.
    - Each section has an "images:" line with 2 or 3 keys from the images file.
    - Plain spoken English, short sentences, numbers written so a voice can read them.

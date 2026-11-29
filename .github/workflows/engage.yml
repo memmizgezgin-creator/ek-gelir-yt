@@ -1,0 +1,40 @@
+name: engage
+
+# For already uploaded videos: refresh the description (question at the top) and post the question as a comment.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Video ids, space separated"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  engage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          cd pipeline
+          for i in ${{ github.event.inputs.ids }}; do
+            python set_title.py $i
+            [ -f ../out/$i/localizations.json ] && python localize.py $i
+            python engage.py $i
+          done
+      - run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/*/upload.json
+          git commit -m "engage: ${{ github.event.inputs.ids }}" || true
+          git pull --rebase --autostash -q origin main
+          git push

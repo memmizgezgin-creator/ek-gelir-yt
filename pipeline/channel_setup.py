@@ -96,14 +96,15 @@ def main() -> None:
         bs["channel"]["unsubscribedTrailer"] = trailer
     if banner_url:
         bs.setdefault("image", {})["bannerExternalUrl"] = banner_url
-    body = {"id": cid, "brandingSettings": bs}
-    parts = "brandingSettings"
+    r = requests.put(f"{API}/channels", params={"part": "brandingSettings"}, json={"id": cid, "brandingSettings": bs},
+                     headers=h, timeout=30)
+    log(f"channel branding: HTTP {r.status_code} {'' if r.ok else r.text[:300]}")
     if locs:
-        body["localizations"] = {k: {"title": ch["snippet"]["title"], "description": v["description"][:1000]}
-                                 for k, v in locs.items() if v.get("description")}
-        parts += ",localizations"
-    r = requests.put(f"{API}/channels", params={"part": parts}, json=body, headers=h, timeout=30)
-    log(f"channel branding{'+localizations' if locs else ''}: HTTP {r.status_code} {'' if r.ok else r.text[:300]}")
+        loc = {k: {"title": ch["snippet"]["title"], "description": v["description"][:1000]}
+               for k, v in locs.items() if v.get("description")}
+        r = requests.put(f"{API}/channels", params={"part": "localizations"}, json={"id": cid, "localizations": loc},
+                         headers=h, timeout=30)
+        log(f"channel localizations ({len(loc)}): HTTP {r.status_code} {'' if r.ok else r.text[:300]}")
 
     # watermark
     boundary = "ltaboundary"

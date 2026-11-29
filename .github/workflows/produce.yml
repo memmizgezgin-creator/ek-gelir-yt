@@ -318,6 +318,15 @@ jobs:
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           cd pipeline && python localize.py ${{ steps.topic.outputs.id }}
 
+      - name: Question as first comment
+        if: steps.upload.outcome == 'success'
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd pipeline && python engage.py ${{ steps.topic.outputs.id }}
+
       - name: Record and commit
         run: |
           python pipeline/next.py done ${{ steps.topic.outputs.id }} "${{ steps.upload.outputs.url }}"

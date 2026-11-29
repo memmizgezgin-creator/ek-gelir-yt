@@ -57,6 +57,8 @@ def resources(script) -> list[str]:
 def description(script, credits: list[dict]) -> str:
     srcs = [s.strip() for s in script.meta.get("sources", "").split("|") if s.strip()]
     lines = [script.meta.get("summary", "")]
+    if script.meta.get("comment_question"):
+        lines += ["", f"Question for you: {script.meta['comment_question']} Tell us in the comments."]
     lines += resources(script)
     tl = load_json(OUT / script.vid / "timeline.json", {"sections": []})
     if tl["sections"]:
