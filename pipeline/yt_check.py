@@ -22,7 +22,7 @@ def main():
         if not up:
             log(f"{vid}: no upload.json")
             continue
-        r = requests.get(f"{API}/videos", params={"part": "snippet,status,contentDetails",
+        r = requests.get(f"{API}/videos", params={"part": "snippet,status,contentDetails,statistics",
                                                    "id": up["video_id"]}, headers=h, timeout=30).json()
         if not r.get("items"):
             log(f"{vid}: {up['video_id']} NOT FOUND on YouTube: {str(r)[:300]}")
@@ -34,7 +34,7 @@ def main():
         log(f"{vid}: {up['url']} title='{v['snippet']['title'][:60]}' privacy={v['status']['privacyStatus']} "
             f"upload={v['status']['uploadStatus']} duration={v['contentDetails']['duration']} "
             f"processing={v.get('processingDetails', {}).get('processingStatus')} "
-            f"thumb={'maxres' in thumbs and 'custom-ish' or 'auto'} captions={len(caps)}")
+            f"thumb={'maxres' in thumbs and 'custom-ish' or 'auto'} captions={len(caps)} views={v.get('statistics', {}).get('viewCount')} likes={v.get('statistics', {}).get('likeCount')}")
 
 
 if __name__ == "__main__":
