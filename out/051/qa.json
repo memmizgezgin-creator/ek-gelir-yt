@@ -1,1 +1,15 @@
-{"score": 7, "fixed": [15, 25, 48, 61, 62, 106, 107], "notes": "Mostly consistent graphic-novel look with relevant photos. Fixed: electric bulb in a 19th-century shop (25), garbled gold-bar stamp (61), a Sheffield scan with white border standing in for Krupp (48), drill-press photo on a lathe line (106), a melted thin-bar lathe illustration (107), and two near-identical illustrations (14/15, 62/68 scales). Remaining weaknesses: several repeated glowing-tool close-ups (21-24, 31, 49), some generic gates/factory scenes, and a few photos shown as small framed images on blur (17, 20, 86, 87). The new wire-drawing and insert photos were chosen by file name and not seen.", "lessons": ["Nineteenth-century shop prompts still get electric bulbs; write oil lamps only.", "Check that a photo shows the machine named in the line (drill press vs lathe).", "Gold bar prompts print stamped text; require blank polished surfaces.", "Scans with white borders do not stand in for a named company; illustrate instead."]}
+{
+ "score": 7,
+ "fixed": [
+  2,
+  80,
+  85,
+  107
+ ],
+ "notes": "Report was stale (136 shots, 80 illus at cap, card share 0.199). Cards #2 and #85 carried facts not in the narration (almost platinum; 90/10 cobalt) and were reworded to narration facts. #80 magazine risked garbled print; rewritten with a closed blank cover. #107 near-duplicate of #105 changed to a chip close-up. Remaining weaknesses: many similar machinist illustrations, a few generic shop photos (#62, #102, #103), the Haas CNC brand visible in #101.",
+ "lessons": [
+  "Check shots-report.json shot count against the shot list; it can be stale.",
+  "Cards must only repeat facts spoken in that very sentence.",
+  "Neighbouring illustrations of a lathe turning a bar look identical; vary the framing (chip close-up vs machine)."
+ ]
+}

@@ -58,3 +58,9 @@
 - A photo of the wrong machine (drill press on a lathe line) misleads; check the machine type in each photo set.
 - Gold bar prompts print stamped text even with "no stamps"; add "completely blank polished surfaces" and check.
 - Scan with white border (Sheffield etc.) is not a stand-in for a named company's works; illustrate it.
+- Check photos for website watermarks across the frame before use.
+- Microscope images repeat easily; use a card once and never as a stand-in for a spread idea.
+- Packaged product photos show brand names; skip them for historic lines.
+- Check shots-report.json against the current shot list; it can be stale.
+- Cards must only repeat facts spoken in that very sentence (no "almost platinum" extras).
+- Neighbouring lathe-turning illustrations look identical; vary framing (chip close-up vs whole machine).

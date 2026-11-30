@@ -12,7 +12,7 @@
       "type": "words",
       "lines": [
         "$500 A POUND",
-        "ALMOST PLATINUM"
+        "A NEW CUTTING MATERIAL"
       ]
     },
     {
@@ -95,10 +95,10 @@
       "move": "out"
     },
     {
-      "s": 19,
-      "type": "photo",
-      "file": "wiredie-3.jpg",
-      "move": "right"
+      "type": "illus",
+      "prompt": "A thin bright wire being drawn through a tiny hole in a hard steel die on a 1910s wire-drawing bench, close view of hands guiding the wire onto a spool, oil lamp and window light, no writing anywhere",
+      "move": "right",
+      "s": 19
     },
     {
       "s": 21,
@@ -107,10 +107,12 @@
       "move": "in"
     },
     {
-      "s": 22,
-      "type": "photo",
-      "file": "carbide-5.jpg",
-      "move": "left"
+      "type": "words",
+      "lines": [
+        "TUNGSTEN",
+        "PLUS CARBON"
+      ],
+      "s": 22
     },
     {
       "s": 23,
@@ -406,10 +408,10 @@
       "move": "out"
     },
     {
-      "s": 99,
       "type": "photo",
-      "file": "insert-3.jpg",
-      "move": "right"
+      "file": "cnc-6.jpg",
+      "move": "right",
+      "s": 99
     },
     {
       "s": 101,
@@ -499,7 +501,8 @@
       "s": 127,
       "type": "illus",
       "prompt": "A split scene: on the left a German steelworks with tall chimneys, on the right a large American electrical works with brick halls, a faint sea between them, 1920s, muted warm light",
-      "move": "left"
+      "move": "left",
+      "seed": 7751
     },
     {
       "s": 128,
@@ -535,8 +538,9 @@
     {
       "s": 135,
       "type": "illus",
-      "prompt": "A 1929 man in shirt sleeves reading a weekly news magazine at a desk, a puzzled expression, a lathe tool and a small grey tip on the desk, evening lamp light, pages show only photographs",
-      "move": "left"
+      "prompt": "A 1929 man in shirt sleeves at a desk, hands flat on a closed weekly news magazine with a blank plain cover, a puzzled expression, a lathe tool and a small grey tip beside it, evening lamp light, no readable print anywhere",
+      "move": "left",
+      "seed": 7
     },
     {
       "s": 136,
@@ -567,21 +571,21 @@
       "type": "words",
       "lines": [
         "POBEDIT",
-        "90% TUNGSTEN CARBIDE",
-        "10% COBALT"
+        "SOVIET CEMENTED CARBIDE",
+        "1929"
       ]
     },
     {
-      "s": 143,
       "type": "photo",
-      "file": "insert-1.jpg",
-      "move": "left"
+      "file": "carbide-4.jpg",
+      "move": "left",
+      "s": 143
     },
     {
-      "s": 145,
       "type": "photo",
-      "file": "carbide-5.jpg",
-      "move": "out"
+      "file": "insert-7.jpg",
+      "move": "in",
+      "s": 145
     },
     {
       "s": 147,
@@ -707,16 +711,18 @@
       "move": "left"
     },
     {
-      "s": 173,
-      "type": "photo",
-      "file": "cnc-1.jpg",
-      "move": "out"
+      "type": "words",
+      "lines": [
+        "CARBIDE AT 400",
+        "ABOUT 800"
+      ],
+      "s": 173
     },
     {
       "s": 174,
       "type": "illus",
-      "prompt": "A modern lathe turning a thick steel bar held in a chuck, a carbide insert tool cutting it and a long steady ribbon chip curling off, clean bright shop, no hands, no text",
-      "seed": 21,
+      "prompt": "Close view of a long steady metal ribbon chip curling off a steel bar as a carbide insert cuts, bright clean shop light, no hands, no text",
+      "seed": 22,
       "move": "right"
     },
     {
