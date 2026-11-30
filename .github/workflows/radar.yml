@@ -3,7 +3,7 @@ name: radar
 # Weekly topic radar: outlier videos of reference channels, plus 3 proposed topics (status "proposed").
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "37 1 * * 1"
   workflow_dispatch:
 
 permissions:

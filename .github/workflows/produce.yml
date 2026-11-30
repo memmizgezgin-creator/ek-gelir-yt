@@ -2,7 +2,7 @@ name: produce
 
 on:
   schedule:
-    - cron: "0 5 * * 1,3,5"   # Mon, Wed, Fri 05:00 UTC (06:00 Amsterdam in winter)
+    - cron: "47 2 * * 1,3,5"   # Mon, Wed, Fri 02:47 UTC; GitHub often starts schedules hours late, odd minute and early hour leave room
   workflow_dispatch:
     inputs:
       id:
