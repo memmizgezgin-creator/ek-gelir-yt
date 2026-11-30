@@ -178,6 +178,20 @@ def reframe(src: Path, j: int, dst: Path) -> None:
     img.crop((x, y, x + cw, y + ch)).resize((W, H), Image.LANCZOS).save(dst, quality=92)
 
 
+def card_variant(src: Path, j: int, dst: Path) -> None:
+    """A gentle new view of a text card (pull back or slight push in) that keeps every word readable."""
+    img = Image.open(src)
+    if j % 2:
+        bg = card_bg()
+        small = img.resize((int(W * 0.88), int(H * 0.88)), Image.LANCZOS)
+        bg.paste(small, ((W - small.width) // 2, (H - small.height) // 2))
+        bg.save(dst, quality=92)
+    else:
+        cw, ch = int(W / 1.05), int(H / 1.05)
+        x, y = (W - cw) // 2, (H - ch) // 2
+        img.crop((x, y, x + cw, y + ch)).resize((W, H), Image.LANCZOS).save(dst, quality=92)
+
+
 MOVES = {
     "in": ("1+0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
     "out": ("1.12-0.12*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
@@ -346,6 +360,17 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                     p = work / f"f{i + 1:03d}-r{j}.jpg"
                     reframe(paths[0], j, p)
                 expanded.append((s, a + j * step, a + (j + 1) * step, [p]))
+        elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
+            # long cards change view (pull back / push in) so the screen never holds still past the limit
+            k = math.ceil((b - a) / 8.0)
+            step = (b - a) / k
+            for j in range(k):
+                ps = paths
+                if j:
+                    p = work / f"f{i + 1:03d}-c{j}.jpg"
+                    card_variant(paths[-1], j, p)
+                    ps = [p]
+                expanded.append((s, a + j * step, a + (j + 1) * step, ps))
         else:
             expanded.append((s, a, b, paths))
     plan = expanded
