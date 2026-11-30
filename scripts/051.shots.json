@@ -73,7 +73,7 @@
     {
       "s": 15,
       "type": "photo",
-      "file": "filament-7.jpg",
+      "file": "filament-8.jpg",
       "move": "right"
     },
     {
@@ -96,8 +96,8 @@
     },
     {
       "s": 19,
-      "type": "illus",
-      "prompt": "A 1910s wire drawing bench, a long thin bright wire passing through a small hard die in a steel plate and winding onto a drum, several finer wire coils beside it, a worn die held up in tweezers, oil lamp light, no text",
+      "type": "photo",
+      "file": "wiredie-3.jpg",
       "move": "right"
     },
     {
@@ -158,8 +158,9 @@
     },
     {
       "s": 35,
-      "type": "photo",
-      "file": "lathe-1.jpg",
+      "type": "illus",
+      "prompt": "A nineteenth-century machine shop interior lit only by oil lamps and window light, a heavy belt-driven iron lathe with a plain dark steel cutting tool in its tool post, overhead line shaft with leather belts, rough forged tool blanks and files on a wooden bench, dusty light, no electric bulbs",
+      "seed": 7,
       "move": "in"
     },
     {
@@ -213,12 +214,13 @@
       "s": 48,
       "type": "illus",
       "prompt": "A 1900 machinist standing at a lathe with a glowing high-speed steel tool, looking thoughtfully at it and then at a block of grey tungsten carbide in his other hand, oil lamp light",
-      "move": "in"
+      "move": "in",
+      "seed": 41
     },
     {
       "s": 50,
-      "type": "photo",
-      "file": "carbide-6.jpg",
+      "type": "illus",
+      "prompt": "A 1920s machinist's hand holding a small dull grey pressed tungsten carbide tool tip up to a window, hopeful expression seen in profile, lathe blurred behind, warm light, no jewelry",
       "move": "left"
     },
     {
@@ -302,9 +304,7 @@
       "s": 72,
       "type": "words",
       "lines": [
-        "WHY SELL?",
-        "REASON NOT GIVEN",
-        "IN THE SOURCES"
+        "WHY SELL?"
       ]
     },
     {
@@ -315,14 +315,15 @@
     },
     {
       "s": 75,
-      "type": "photo",
-      "file": "mushet-2.jpg",
+      "type": "illus",
+      "prompt": "A 1925 German steelworks yard seen from a distance, a steelmaker in a long coat and cap beside a rolling mill with machinists carrying rough steel bars to a lathe hall, smoke and warm furnace glow, period accurate, no signs",
+      "seed": 2,
       "move": "in"
     },
     {
       "s": 76,
-      "type": "photo",
-      "file": "insert-7.jpg",
+      "type": "illus",
+      "prompt": "A lathe spinning fast in a 1920s workshop, a bright continuous curl of metal peeling off a steel bar under a small grey tip, motion blur on the chuck, warm lamp light",
       "move": "left"
     },
     {
@@ -355,32 +356,28 @@
     {
       "s": 87,
       "type": "illus",
-      "prompt": "A crowd of men in 1920s suits and hats leaning in around a lathe at a trade fair hall in Leipzig, a demonstrator at the controls, hands behind backs, iron and glass roof, warm light",
+      "prompt": "A crowd of men in 1920s suits and hats seen from the side, leaning in around a lathe at a trade fair hall in Leipzig, a demonstrator at the controls, iron and glass roof, warm light, hands out of view",
       "move": "in"
     },
     {
       "s": 88,
-      "type": "compare",
-      "title": "LEIPZIG, 1927",
-      "left": [
-        "CARBIDE",
-        "UP TO 150 M/MIN"
-      ],
-      "right": [
-        "HIGH-SPEED STEEL",
-        "ALMOST 4X SLOWER"
+      "type": "words",
+      "lines": [
+        "LEIPZIG, 1927",
+        "UP TO 150 M/MIN",
+        "STEEL CUT AT SPEED"
       ]
     },
     {
       "s": 90,
       "type": "illus",
-      "prompt": "A 1920s machinist finishing a heavy steel part at the end of a short work shift, a wall clock showing a quarter of the shift gone, other lathes still running, warm light",
+      "prompt": "A 1920s machinist in a flat cap finishing a heavy steel part at a lathe, bright steel chips curling away fast, other lathes still running behind him, warm light, plain bare wall",
       "move": "left"
     },
     {
       "s": 92,
-      "type": "photo",
-      "file": "lathe-5.jpg",
+      "type": "illus",
+      "prompt": "A wide 1920s machine shop interior with a large heavy lathe standing idle and ready, its tool post empty, belts hanging overhead, sunbeams through tall windows, a waiting machinist beside it",
       "move": "out"
     },
     {
@@ -404,14 +401,14 @@
     {
       "s": 97,
       "type": "illus",
-      "prompt": "A single plain smooth gold bar with no stamps or engraving on a dark teal velvet cloth, beside it a tiny dark grey carbide tool tip, warm side light, blank surfaces, no text or markings",
-      "move": "out",
-      "seed": 7
+      "prompt": "A single smooth gold bar with completely blank polished surfaces on a dark teal velvet cloth, beside it a tiny dark grey carbide tool tip, warm side light, no engraving, no markings",
+      "seed": 44,
+      "move": "out"
     },
     {
       "s": 99,
-      "type": "illus",
-      "prompt": "A brass balance scale with a pound weight on one side and a tiny grey tool tip on the other pan, a lathe tool and steel shank beside it, workshop bench, warm light",
+      "type": "photo",
+      "file": "insert-3.jpg",
       "move": "right"
     },
     {
@@ -544,13 +541,13 @@
     {
       "s": 136,
       "type": "illus",
-      "prompt": "A 1930s lawyer's office, two stacks of unlabeled legal papers on a desk facing each other with a closed leather folder between them, no writing visible, lamp light",
+      "prompt": "A 1930s lawyer's office at night, two tall stacks of sealed blank envelopes on a desk facing each other with a closed leather folder between them, a lamp, shadows, no writing",
       "move": "in"
     },
     {
       "s": 138,
       "type": "illus",
-      "prompt": "Several machinists in different 1920s workshops, each holding a small grey carbide tool tip, shown as a triptych of three connected scenes, the idea passing from hand to hand, warm light",
+      "prompt": "A 1920s machinist handing a small grey carbide tool tip to another machinist across a workbench in a busy shop, one clear scene, warm light, other lathes behind",
       "move": "out"
     },
     {
@@ -712,15 +709,15 @@
     {
       "s": 173,
       "type": "photo",
-      "file": "cnc-8.jpg",
+      "file": "cnc-1.jpg",
       "move": "out"
     },
     {
       "s": 174,
       "type": "illus",
-      "prompt": "A modern lathe cutting a thick mild steel bar with a carbide insert tool, a long steady ribbon chip curling off, machinist's hand near the controls, clean bright shop, no text",
-      "move": "right",
-      "seed": 5
+      "prompt": "A modern lathe turning a thick steel bar held in a chuck, a carbide insert tool cutting it and a long steady ribbon chip curling off, clean bright shop, no hands, no text",
+      "seed": 21,
+      "move": "right"
     },
     {
       "s": 175,
@@ -822,7 +819,7 @@
     {
       "s": 195,
       "type": "illus",
-      "prompt": "A small Pennsylvania machine works in 1938 near a rail line, a brick shed with a few lathes visible through doors, a man in a suit and hat with rolled plans standing outside, seen from behind, hills in the distance",
+      "prompt": "A 1938 man in a hat and suit with rolled drawings under his arm walking toward a plain red brick workshop beside a railway siding in Pennsylvania hills, no signs or lettering, warm light",
       "move": "out"
     },
     {
@@ -844,10 +841,9 @@
       "s": 198,
       "type": "words",
       "lines": [
-        "2009: WIDIA",
-        "REVIVED AS A BRAND",
-        "2026: 100 YEARS",
-        "SINCE 1926"
+        "2009",
+        "WIDIA REVIVED",
+        "AS A BRAND"
       ]
     },
     {
@@ -858,9 +854,12 @@
     },
     {
       "s": 201,
-      "type": "photo",
-      "file": "insert-3.jpg",
-      "move": "left"
+      "type": "words",
+      "lines": [
+        "WIDIA",
+        "NOW A GENERIC WORD",
+        "FOR CARBIDE"
+      ]
     },
     {
       "s": 202,
@@ -911,7 +910,7 @@
     {
       "s": 213,
       "type": "illus",
-      "prompt": "A shop owner in a vest and shirt sleeves in a cramped 1929 office, staring at a ledger and thinking, a lathe visible through the glass door behind him, warm light",
+      "prompt": "A shop owner in a vest and shirt sleeves in a cramped 1929 office, hand on chin, thinking, a lathe visible through the glass door behind him, plain bare walls, warm light",
       "move": "in"
     },
     {

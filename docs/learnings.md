@@ -50,3 +50,11 @@
 - Sales-catalogue machine photos carry website watermarks; check before use.
 - Image models print fake text on gold bars and magazines; show blank surfaces or the back cover.
 - Do not use a HAER scan with a white frame and plate number as a stand-in for a different subject.
+- Count illustrations against the cap (80) before swapping photos for illustrations; keep photo swaps for unused asset files.
+- Avoid clocks, ledger pages and shop signs in illustration prompts; they print garbled text.
+- Do not use modern jewelry (carbide rings) or retail packaging photos for historic lines.
+- Cards must not add claims like "not given in the sources"; keep them to what the sentence says.
+- Nineteenth-century shop prompts still get electric bulbs; write "oil lamps only, no electric bulbs".
+- A photo of the wrong machine (drill press on a lathe line) misleads; check the machine type in each photo set.
+- Gold bar prompts print stamped text even with "no stamps"; add "completely blank polished surfaces" and check.
+- Scan with white border (Sheffield etc.) is not a stand-in for a named company's works; illustrate it.
