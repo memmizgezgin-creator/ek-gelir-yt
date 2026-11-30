@@ -1,0 +1,1217 @@
+1
+00:00:01,000 --> 00:00:08,701
+In January of 1929, Time magazine reported
+a price that sounded like a misprint.
+
+2
+00:00:09,051 --> 00:00:14,406
+A new material for cutting tools was
+selling for five hundred dollars a pound.
+
+3
+00:00:14,756 --> 00:00:17,060
+Almost the price of platinum.
+
+4
+00:00:17,410 --> 00:00:19,906
+Almost twice the price of gold.
+
+5
+00:00:21,056 --> 00:00:23,637
+And it was on sale to machine shops.
+
+6
+00:00:24,787 --> 00:00:26,195
+What was this stuff?
+
+7
+00:00:26,545 --> 00:00:31,969
+Why would a factory pay more than the
+price of gold for a lump of grey metal
+
+8
+00:00:31,969 --> 00:00:34,609
+that goes on the end of a lathe tool?
+
+9
+00:00:34,959 --> 00:00:39,973
+The material was called Widia, and in
+Germany it came from the Krupp works.
+
+10
+00:00:40,323 --> 00:00:43,416
+Its American cousin was called Carboloy.
+
+11
+00:00:44,566 --> 00:00:50,070
+The answer starts in a place nobody would
+expect, inside a light bulb factory.
+
+12
+00:00:50,420 --> 00:00:56,112
+It runs through a rival that was already
+very good, and a hard powder that no one
+
+13
+00:00:56,112 --> 00:00:57,588
+could use on its own.
+
+14
+00:00:57,938 --> 00:01:03,229
+Later we will meet a country that ran
+short of its main ingredient in a war.
+
+15
+00:01:03,579 --> 00:01:10,061
+And at the end, I will show you one
+machinist's number that tells you how far
+
+16
+00:01:10,061 --> 00:01:12,923
+this material has come since 1929.
+
+17
+00:01:14,873 --> 00:01:17,795
+The story does not begin with a lathe.
+
+18
+00:01:18,145 --> 00:01:20,193
+It begins with a lamp.
+
+19
+00:01:21,343 --> 00:01:27,061
+Early in the twentieth century, the best
+light bulbs used a thin wire of tungsten.
+
+20
+00:01:27,411 --> 00:01:33,030
+Tungsten has the highest melting point of
+any element, three thousand four hundred
+
+21
+00:01:33,030 --> 00:01:35,155
+and twenty two degrees Celsius.
+
+22
+00:01:35,505 --> 00:01:39,963
+That is why it can glow white hot inside a
+bulb and not melt.
+
+23
+00:01:41,113 --> 00:01:46,804
+Wire like that is made by pulling it
+through a tiny hole in a hard block called
+
+24
+00:01:46,804 --> 00:01:47,812
+a drawing die.
+
+25
+00:01:48,162 --> 00:01:52,279
+Each pass makes the wire thinner, and the
+die slowly wears.
+
+26
+00:01:53,429 --> 00:01:57,120
+So the lamp industry needed very hard
+dies.
+
+27
+00:01:57,470 --> 00:02:02,505
+In Germany, a research group tied to the
+lamp maker Osram went looking.
+
+28
+00:02:02,855 --> 00:02:07,655
+They worked with tungsten carbide, a
+compound of tungsten and carbon.
+
+29
+00:02:08,005 --> 00:02:13,462
+Their stated aim was a sintered material
+that could replace diamonds for working
+
+30
+00:02:13,462 --> 00:02:13,871
+metal.
+
+31
+00:02:15,021 --> 00:02:17,709
+Tungsten carbide was not new.
+
+32
+00:02:18,059 --> 00:02:24,438
+The French chemist Henri Moissan had first
+made it in 1893.
+
+33
+00:02:24,788 --> 00:02:26,665
+It was extremely hard.
+
+34
+00:02:27,015 --> 00:02:28,679
+It was also a problem.
+
+35
+00:02:30,629 --> 00:02:35,280
+Before we get to that problem, we need to
+meet the real villain of this story.
+
+36
+00:02:35,630 --> 00:02:37,913
+It is not a rival company.
+
+37
+00:02:38,263 --> 00:02:39,500
+It is heat.
+
+38
+00:02:40,650 --> 00:02:44,021
+When a lathe tool cuts steel, it does not
+slice.
+
+39
+00:02:44,371 --> 00:02:49,000
+It shoves into the metal and forces a
+layer to shear off as a chip.
+
+40
+00:02:49,350 --> 00:02:53,702
+That chip slides across the face of the
+tool under huge pressure.
+
+41
+00:02:54,052 --> 00:02:59,200
+Much of that effort turns into heat, and
+it gathers in a tiny spot right at the
+
+42
+00:02:59,200 --> 00:03:00,047
+cutting edge.
+
+43
+00:03:01,197 --> 00:03:05,250
+For most of the nineteenth century, tools
+were carbon steel.
+
+44
+00:03:05,600 --> 00:03:07,392
+Hot steel goes soft.
+
+45
+00:03:07,742 --> 00:03:12,030
+So the machinist's rule was simple: go
+slow and keep it cool.
+
+46
+00:03:13,180 --> 00:03:15,548
+Then steel makers fought back.
+
+47
+00:03:15,898 --> 00:03:22,753
+In 1868 an English metallurgist named
+Robert Forester Mushet made a steel that
+
+48
+00:03:22,753 --> 00:03:27,674
+is considered the forerunner of modern
+high-speed steel.
+
+49
+00:03:28,024 --> 00:03:35,303
+In 1899 and 1900, Frederick Winslow Taylor
+and Maunsel White at Bethlehem Steel
+
+50
+00:03:35,303 --> 00:03:41,016
+heated tool steels far hotter than the
+trade thought sensible.
+
+51
+00:03:41,366 --> 00:03:46,465
+Cutting speed roughly tripled, from thirty
+to ninety surface feet per minute.
+
+52
+00:03:46,815 --> 00:03:52,468
+The new tools caused a sensation at the
+Paris Exhibition of 1900.
+
+53
+00:03:53,618 --> 00:03:55,559
+That was high-speed steel.
+
+54
+00:03:55,909 --> 00:03:57,061
+It was good.
+
+55
+00:03:57,411 --> 00:03:58,883
+It was cheap enough.
+
+56
+00:03:59,233 --> 00:04:00,812
+And it was the wall.
+
+57
+00:04:01,162 --> 00:04:05,194
+A steel tool can only run so hot before it
+gives up.
+
+58
+00:04:06,344 --> 00:04:08,435
+So the question was this.
+
+59
+00:04:08,785 --> 00:04:10,833
+Could anything push past it?
+
+60
+00:04:12,783 --> 00:04:15,641
+Tungsten carbide looked like the answer.
+
+61
+00:04:15,991 --> 00:04:21,512
+Its Mohs hardness is somewhere between
+nine and nine and a half, right below
+
+62
+00:04:21,512 --> 00:04:22,093
+diamond.
+
+63
+00:04:22,443 --> 00:04:23,851
+And it is heavy.
+
+64
+00:04:24,201 --> 00:04:27,145
+It is about twice as dense as steel.
+
+65
+00:04:28,295 --> 00:04:32,284
+But a pure carbide body was not a
+practical cutting tool.
+
+66
+00:04:32,634 --> 00:04:35,642
+Something had to bind the grains together.
+
+67
+00:04:36,792 --> 00:04:38,883
+The fix came from a patent.
+
+68
+00:04:39,233 --> 00:04:45,331
+On the thirtieth of March, 1923, Karl
+Schröter, then head of research and
+
+69
+00:04:45,331 --> 00:04:51,512
+development at Osram, filed what is
+regarded as the first cemented carbide
+
+70
+00:04:51,512 --> 00:04:52,097
+patent.
+
+71
+00:04:52,447 --> 00:04:56,756
+It was German patent number four two zero
+six eight nine.
+
+72
+00:04:57,106 --> 00:05:02,226
+The material was first meant for drawing
+dies in the light bulb industry.
+
+73
+00:05:03,376 --> 00:05:06,043
+The idea was simple, and clever.
+
+74
+00:05:06,393 --> 00:05:09,827
+Mix fine tungsten carbide powder with
+cobalt.
+
+75
+00:05:10,177 --> 00:05:11,692
+Press it into shape.
+
+76
+00:05:12,042 --> 00:05:17,703
+Then bake it, a process called sintering,
+at between fourteen hundred and sixteen
+
+77
+00:05:17,703 --> 00:05:19,381
+hundred degrees Celsius.
+
+78
+00:05:19,731 --> 00:05:24,787
+At that heat the cobalt melts and partly
+dissolves the carbide grains.
+
+79
+00:05:25,137 --> 00:05:30,513
+When it cools, the cobalt locks everything
+together, like cement around gravel.
+
+80
+00:05:31,663 --> 00:05:34,543
+Hard grains, held by a tough metal.
+
+81
+00:05:34,893 --> 00:05:40,823
+That one idea is still behind every
+carbide insert in a modern machine shop.
+
+82
+00:05:41,973 --> 00:05:44,384
+But a patent is not a product.
+
+83
+00:05:44,734 --> 00:05:46,419
+Osram made lamps.
+
+84
+00:05:46,769 --> 00:05:49,372
+So who would turn this into a tool?
+
+85
+00:05:51,322 --> 00:05:59,087
+At the end of 1925, Osram sold the license
+to Friedrich Krupp, the great steel maker
+
+86
+00:05:59,087 --> 00:05:59,919
+in Essen.
+
+87
+00:06:01,069 --> 00:06:02,179
+Why sell?
+
+88
+00:06:02,529 --> 00:06:06,561
+The sources I found do not give Osram's
+own reason.
+
+89
+00:06:06,911 --> 00:06:12,345
+One notes that Krupp did not yet have the
+equipment to use the material on an
+
+90
+00:06:12,345 --> 00:06:13,545
+industrial scale.
+
+91
+00:06:13,895 --> 00:06:19,041
+Even so, Krupp was a steel maker, and it
+knew the customers who needed to cut
+
+92
+00:06:19,041 --> 00:06:19,442
+steel.
+
+93
+00:06:20,592 --> 00:06:22,043
+It moved fast.
+
+94
+00:06:22,393 --> 00:06:29,475
+In 1926 the company put the sintered
+carbide on the market under a brand name.
+
+95
+00:06:29,825 --> 00:06:31,169
+It was Widia.
+
+96
+00:06:31,519 --> 00:06:36,810
+The name is short for the German words wie
+Diamant, which means like diamond.
+
+97
+00:06:37,960 --> 00:06:39,603
+It was a bold name.
+
+98
+00:06:39,953 --> 00:06:45,711
+Even a modern writer calls the marketing a
+little hyperbolic, since carbide is not
+
+99
+00:06:45,711 --> 00:06:46,694
+quite diamond.
+
+100
+00:06:47,044 --> 00:06:50,543
+But as a promise to a machinist, it was
+close enough.
+
+101
+00:06:51,693 --> 00:06:57,538
+So by 1926 the material existed, and it
+had a brand.
+
+102
+00:06:57,888 --> 00:07:00,171
+But no one had seen it cut.
+
+103
+00:07:00,521 --> 00:07:03,059
+That would happen in front of a crowd.
+
+104
+00:07:05,009 --> 00:07:10,578
+Quick guess before I answer: how many
+times faster than high-speed steel do you
+
+105
+00:07:10,578 --> 00:07:11,495
+think it cut?
+
+106
+00:07:12,645 --> 00:07:19,450
+In 1927 carbide cutting tools were shown
+at an exhibition in Leipzig.
+
+107
+00:07:19,800 --> 00:07:24,965
+What they saw was steel being cut at
+speeds of up to one hundred and fifty
+
+108
+00:07:24,965 --> 00:07:26,221
+meters per minute.
+
+109
+00:07:26,571 --> 00:07:30,475
+That is almost four times faster than
+high-speed steel.
+
+110
+00:07:31,625 --> 00:07:34,633
+Think about what that means on the shop
+floor.
+
+111
+00:07:34,983 --> 00:07:39,719
+A job that took a whole shift might now
+take a quarter of the time.
+
+112
+00:07:40,069 --> 00:07:45,168
+A machine that sat waiting for the tool
+could finally be pushed to its limit.
+
+113
+00:07:46,318 --> 00:07:53,801
+One handbook, Machinery's Handbook, gives
+1927 as the year carbide tools reached the
+
+114
+00:07:53,801 --> 00:07:54,425
+market.
+
+115
+00:07:54,775 --> 00:08:00,065
+One reference gives 1928 for the United
+States.
+
+116
+00:08:00,415 --> 00:08:04,319
+The dates differ by source, but the
+picture is the same.
+
+117
+00:08:04,669 --> 00:08:13,059
+Between 1926 and 1928, a new class of
+cutting tool left the lab and walked into
+
+118
+00:08:13,059 --> 00:08:14,333
+the factory.
+
+119
+00:08:15,483 --> 00:08:19,067
+And it still cost almost twice as much as
+gold.
+
+120
+00:08:19,417 --> 00:08:21,764
+So why did anyone buy it?
+
+121
+00:08:23,714 --> 00:08:28,706
+Here is the logic, and it is the same
+logic a shop would use today.
+
+122
+00:08:29,856 --> 00:08:33,632
+The price in the magazine was per pound of
+the material.
+
+123
+00:08:33,982 --> 00:08:37,459
+But no lathe tool is made of a pound of
+carbide.
+
+124
+00:08:37,809 --> 00:08:42,631
+A small tip, brazed onto a cheap steel
+shank, uses only a sliver.
+
+125
+00:08:42,981 --> 00:08:45,477
+The steel does the structural work.
+
+126
+00:08:45,827 --> 00:08:48,643
+The carbide sits where the cutting
+happens.
+
+127
+00:08:49,793 --> 00:08:52,950
+So the cost of the tip itself was small.
+
+128
+00:08:53,300 --> 00:08:56,244
+What counted was the cost of the hour.
+
+129
+00:08:56,594 --> 00:09:02,397
+A lathe, an operator, a floor, a boss and
+a power bill all run by the hour.
+
+130
+00:09:02,747 --> 00:09:07,899
+If a tool lets you make parts in a quarter
+of the time, you have a lathe that is
+
+131
+00:09:07,899 --> 00:09:09,509
+worth almost four lathes.
+
+132
+00:09:10,659 --> 00:09:15,267
+That is why the price per pound did not
+matter as much as it sounds.
+
+133
+00:09:15,617 --> 00:09:17,665
+A shop did not buy pounds.
+
+134
+00:09:18,015 --> 00:09:20,042
+It bought finished parts per hour.
+
+135
+00:09:21,192 --> 00:09:26,845
+And that is also why carbide spread so
+fast to jobs where speed had been a dream.
+
+136
+00:09:27,195 --> 00:09:32,401
+In January 1929, Time reported what it
+could cut.
+
+137
+00:09:32,751 --> 00:09:33,967
+Cast iron.
+
+138
+00:09:34,317 --> 00:09:35,234
+Steel.
+
+139
+00:09:35,584 --> 00:09:36,715
+Copper.
+
+140
+00:09:37,065 --> 00:09:37,918
+Glass.
+
+141
+00:09:38,268 --> 00:09:39,313
+Porcelain.
+
+142
+00:09:39,663 --> 00:09:40,730
+Bakelite.
+
+143
+00:09:41,080 --> 00:09:41,997
+Mica.
+
+144
+00:09:42,347 --> 00:09:43,158
+Rubber.
+
+145
+00:09:43,508 --> 00:09:49,134
+The article said carbide did everything
+the finest, hardest tool steel could do,
+
+146
+00:09:49,134 --> 00:09:51,103
+and many other jobs besides.
+
+147
+00:09:52,253 --> 00:09:58,252
+But the hardest material in the shop was
+about to find a rival of a different kind,
+
+148
+00:09:58,252 --> 00:09:59,698
+a rival with a flag.
+
+149
+00:10:01,648 --> 00:10:05,787
+That Time article was not really about one
+company.
+
+150
+00:10:06,137 --> 00:10:07,609
+It was about two.
+
+151
+00:10:07,959 --> 00:10:10,455
+Krupp called its material Widia.
+
+152
+00:10:10,805 --> 00:10:16,984
+General Electric called its own Carboloy,
+sold by a GE subsidiary, the Carboloy
+
+153
+00:10:16,984 --> 00:10:17,610
+Company.
+
+154
+00:10:18,760 --> 00:10:24,178
+In the United States, Krupp's selling
+agent was an old firm, Thomas Prosser and
+
+155
+00:10:24,178 --> 00:10:28,019
+Son, which had represented Krupp for
+seventy five years.
+
+156
+00:10:28,369 --> 00:10:31,313
+So the rivalry on the page was simple.
+
+157
+00:10:31,663 --> 00:10:38,034
+German Widia against American Carboloy,
+one agent against one subsidiary, the same
+
+158
+00:10:38,034 --> 00:10:40,132
+grey metal under two names.
+
+159
+00:10:41,282 --> 00:10:46,293
+Here the story gets harder to tell,
+because the record I could confirm is
+
+160
+00:10:46,293 --> 00:10:46,637
+thin.
+
+161
+00:10:46,987 --> 00:10:49,888
+I can tell you what Time reported.
+
+162
+00:10:50,238 --> 00:10:54,590
+Both materials were a mix of tungsten,
+carbon and cobalt.
+
+163
+00:10:54,940 --> 00:10:58,183
+Both sold at the same eye watering price.
+
+164
+00:10:58,533 --> 00:11:05,183
+And both were new enough in 1929 that a
+magazine had to explain them to its
+
+165
+00:11:05,183 --> 00:11:05,893
+readers.
+
+166
+00:11:07,043 --> 00:11:11,992
+What I cannot tell you is who won the
+patent arguments behind the scenes.
+
+167
+00:11:12,342 --> 00:11:16,289
+I did not find a source that settles it,
+so I will not guess.
+
+168
+00:11:17,439 --> 00:11:22,774
+What I can tell you is that the idea was
+spreading faster than any one company
+
+169
+00:11:22,774 --> 00:11:23,732
+could hold it.
+
+170
+00:11:24,082 --> 00:11:28,690
+And it was also spreading across a border
+that Krupp did not control.
+
+171
+00:11:30,640 --> 00:11:37,603
+In 1929, the same year as the Time
+article, the Soviet Union developed its
+
+172
+00:11:37,603 --> 00:11:39,579
+own cemented carbide.
+
+173
+00:11:39,929 --> 00:11:41,763
+It was called Pobedit.
+
+174
+00:11:42,913 --> 00:11:48,375
+Pobedit was about ninety percent tungsten
+carbide and ten percent cobalt.
+
+175
+00:11:48,725 --> 00:11:52,031
+It was the same basic recipe as Widia.
+
+176
+00:11:52,381 --> 00:11:55,261
+Different flag, same cement and gravel.
+
+177
+00:11:56,411 --> 00:11:58,993
+So the basic idea was spreading.
+
+178
+00:11:59,343 --> 00:12:03,780
+The craft was in the details, and the
+details were in the grains.
+
+179
+00:12:04,130 --> 00:12:11,038
+By 1929, workers at Krupp and Osram had
+identified the benefits of making the
+
+180
+00:12:11,038 --> 00:12:13,730
+tungsten carbide grains finer.
+
+181
+00:12:14,080 --> 00:12:20,309
+Early on, a grain size of about half a
+micron to three microns counted as fine.
+
+182
+00:12:20,659 --> 00:12:27,191
+By 1939 the same group found that a small
+amount of vanadium and tantalum carbide
+
+183
+00:12:27,191 --> 00:12:32,030
+stopped some grains from growing too large
+during sintering.
+
+184
+00:12:33,180 --> 00:12:38,829
+These sound like small steps, but they
+show a material still being tuned a decade
+
+185
+00:12:38,829 --> 00:12:40,433
+after the first patent.
+
+186
+00:12:40,783 --> 00:12:43,215
+And then Germany went to war.
+
+187
+00:12:45,165 --> 00:12:49,283
+Now we come back to the country that had
+to ration carbide.
+
+188
+00:12:50,433 --> 00:12:55,275
+During the Second World War, Germany had
+almost no tungsten of its own.
+
+189
+00:12:55,625 --> 00:13:01,405
+It had no native source, and Portugal, the
+main European source, came under pressure
+
+190
+00:13:01,405 --> 00:13:03,263
+from both sides of the war.
+
+191
+00:13:03,613 --> 00:13:09,778
+Tungsten was an important raw material for
+weapons, equipment and the tools that made
+
+192
+00:13:09,778 --> 00:13:10,141
+them.
+
+193
+00:13:11,291 --> 00:13:16,027
+Tungsten went into high-speed steel, and
+tungsten went into carbide.
+
+194
+00:13:16,377 --> 00:13:18,211
+Which use was better?
+
+195
+00:13:19,361 --> 00:13:22,945
+The answer, according to the sources, was
+carbide.
+
+196
+00:13:23,295 --> 00:13:28,751
+Tungsten cuts metal more efficiently when
+it is locked in a carbide tool than when
+
+197
+00:13:28,751 --> 00:13:31,146
+it is alloyed into high-speed steel.
+
+198
+00:13:31,496 --> 00:13:35,997
+So Germany used carbide for metal cutting
+as much as it could.
+
+199
+00:13:37,147 --> 00:13:39,089
+Let me say that plainly.
+
+200
+00:13:39,439 --> 00:13:44,665
+A country short of tungsten used carbide
+for metal cutting wherever it could.
+
+201
+00:13:45,015 --> 00:13:47,746
+That is a verdict on the material.
+
+202
+00:13:48,896 --> 00:13:54,544
+Tungsten semicarbide was also used for a
+small number of projectiles, but with
+
+203
+00:13:54,544 --> 00:13:58,453
+limited reserves it was mainly kept for
+machine tools.
+
+204
+00:13:59,603 --> 00:14:03,145
+Which brings us to the question I promised
+to answer.
+
+205
+00:14:03,495 --> 00:14:07,079
+What does all this look like on a real
+shop floor today?
+
+206
+00:14:09,029 --> 00:14:11,653
+Here is what a machinist sees today.
+
+207
+00:14:12,003 --> 00:14:14,051
+Start with the plain numbers.
+
+208
+00:14:14,401 --> 00:14:20,361
+A common rule of thumb says that carbide
+can start at about four times the surface
+
+209
+00:14:20,361 --> 00:14:22,251
+speed of high-speed steel.
+
+210
+00:14:22,601 --> 00:14:28,105
+On low carbon, mild steel, that works out
+to about one hundred surface feet per
+
+211
+00:14:28,105 --> 00:14:32,564
+minute for high-speed steel, and about
+four hundred for carbide.
+
+212
+00:14:33,714 --> 00:14:35,527
+Take a two inch bar.
+
+213
+00:14:35,877 --> 00:14:41,083
+At one hundred feet per minute, that is
+about two hundred revolutions per minute.
+
+214
+00:14:41,433 --> 00:14:46,190
+With carbide at four hundred, the same bar
+turns at about eight hundred.
+
+215
+00:14:46,540 --> 00:14:51,916
+Four hundred feet per minute is about one
+hundred and twenty two meters per minute.
+
+216
+00:14:53,066 --> 00:14:57,930
+Now compare that with Leipzig in 1927.
+
+217
+00:14:58,280 --> 00:15:03,229
+The headline figure then was up to one
+hundred and fifty meters per minute.
+
+218
+00:15:03,579 --> 00:15:09,645
+Today, one hundred and twenty two is the
+starting number for a careful machinist on
+
+219
+00:15:09,645 --> 00:15:10,449
+mild steel.
+
+220
+00:15:10,799 --> 00:15:12,463
+It is not the limit.
+
+221
+00:15:12,813 --> 00:15:14,775
+It is where you begin.
+
+222
+00:15:15,125 --> 00:15:19,072
+That is my answer to the number I promised
+at the start.
+
+223
+00:15:19,422 --> 00:15:25,886
+The record of 1927 is now the first guess
+on a Monday morning.
+
+224
+00:15:27,036 --> 00:15:29,212
+The tool has changed too.
+
+225
+00:15:29,562 --> 00:15:35,212
+Today the cutting edge is often a separate
+piece, brazed, welded or clamped to a
+
+226
+00:15:35,212 --> 00:15:35,706
+holder.
+
+227
+00:15:36,056 --> 00:15:41,368
+A clamped indexable insert lets you turn
+to a fresh edge when one wears.
+
+228
+00:15:41,718 --> 00:15:48,467
+Sandvik Coromant in 1969 was the first in
+the world to offer ceramic coated carbide
+
+229
+00:15:48,467 --> 00:15:54,891
+inserts, and it said its coating raised
+cutting performance by as much as fifty
+
+230
+00:15:54,891 --> 00:15:55,542
+percent.
+
+231
+00:15:56,692 --> 00:15:59,252
+You can still read the cut by the chip.
+
+232
+00:15:59,602 --> 00:16:04,402
+On a high-speed steel tool, a good chip
+comes off straw to golden yellow.
+
+233
+00:16:04,752 --> 00:16:08,144
+On carbide, a good chip runs purple to
+blue.
+
+234
+00:16:08,494 --> 00:16:11,950
+It is the same old rule, written in
+colour.
+
+235
+00:16:12,300 --> 00:16:14,775
+The carbide tool runs hotter.
+
+236
+00:16:15,925 --> 00:16:18,506
+And not everything is carbide.
+
+237
+00:16:18,856 --> 00:16:23,741
+Drill bits, taps and reamers are often
+still made of high-speed steel.
+
+238
+00:16:24,091 --> 00:16:25,926
+A good shop keeps both.
+
+239
+00:16:27,876 --> 00:16:31,289
+The story of the name has a quiet last
+chapter.
+
+240
+00:16:32,439 --> 00:16:39,287
+In 1938, Philip McKenna founded Kennametal
+near Latrobe, Pennsylvania.
+
+241
+00:16:39,637 --> 00:16:45,350
+He had developed and patented a tungsten
+titanium carbide while working at a steel
+
+242
+00:16:45,350 --> 00:16:48,555
+company, and he started Kennametal to sell
+it.
+
+243
+00:16:49,705 --> 00:16:56,151
+In 2002, Kennametal bought the Widia group
+for one hundred and eighty eight million
+
+244
+00:16:56,151 --> 00:16:56,617
+euros.
+
+245
+00:16:56,967 --> 00:17:01,148
+In 2009 it revived Widia as a brand.
+
+246
+00:17:01,498 --> 00:17:08,773
+In 2026 the brand marked one hundred years
+since 1926.
+
+247
+00:17:09,923 --> 00:17:15,969
+So the name that began as a Krupp promise
+to look like diamond now sits on the shelf
+
+248
+00:17:15,969 --> 00:17:20,504
+in a company that grew from the American
+side of the same idea.
+
+249
+00:17:21,654 --> 00:17:26,582
+Widia has also become a generic word for
+carbide in several countries.
+
+250
+00:17:28,532 --> 00:17:32,564
+So why did a shop pay more than the price
+of gold for carbide?
+
+251
+00:17:33,714 --> 00:17:36,658
+Because the thing they bought was not
+metal.
+
+252
+00:17:37,008 --> 00:17:38,288
+It was time.
+
+253
+00:17:38,638 --> 00:17:42,649
+High-speed steel was a wall, and carbide
+was a door in it.
+
+254
+00:17:42,999 --> 00:17:48,717
+A machine that could cut almost four times
+faster paid for the price very quickly,
+
+255
+00:17:48,717 --> 00:17:51,297
+even at five hundred dollars a pound.
+
+256
+00:17:52,447 --> 00:17:55,711
+And the odd thing is how plain the idea
+is.
+
+257
+00:17:56,061 --> 00:17:59,283
+A diamond substitute for a light bulb die.
+
+258
+00:17:59,633 --> 00:18:02,683
+A powder, a bit of cobalt and an oven.
+
+259
+00:18:03,033 --> 00:18:06,404
+Hard grains, held together by something
+tough.
+
+260
+00:18:07,554 --> 00:18:11,735
+It cost more than gold in 1929.
+
+261
+00:18:12,085 --> 00:18:17,877
+Today the same idea sits in machine shops
+everywhere, in a tip small enough to lose
+
+262
+00:18:17,877 --> 00:18:18,784
+on the floor.
+
+263
+00:18:19,934 --> 00:18:24,286
+Imagine you run a shop in 1929.
+
+264
+00:18:24,636 --> 00:18:30,417
+A salesman offers you carbide at five
+hundred dollars a pound, almost twice the
+
+265
+00:18:30,417 --> 00:18:31,441
+price of gold.
+
+266
+00:18:31,791 --> 00:18:35,738
+Would you have paid for carbide, or stayed
+with high-speed steel?
+
+267
+00:18:36,088 --> 00:18:37,859
+Tell us in the comments.
+
+268
+00:18:39,009 --> 00:18:41,121
+Subscribe for the next story.
+
