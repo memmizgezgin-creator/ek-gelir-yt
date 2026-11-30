@@ -277,7 +277,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          YT_PRIVACY: public   # Murat chose automatic public; an old repo variable said private, so it is not read
           REPLACE_OLD: ${{ github.event.inputs.replace == 'true' && '1' || '' }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ]; then
