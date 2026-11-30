@@ -44,3 +44,9 @@
 - Tall portrait scans on blurred backgrounds look cheap; prefer illustrations unless the person is named.
 - Avoid paper with printed headings in illustration prompts (garbled text); describe sealed papers with no writing.
 - Wide thin tool photos (taps, drills) turn into small strips; avoid them or use illustrations.
+- Gold-bar photos often carry stamped serial numbers; use an illustration without markings.
+- Clocks, magazines and book pages in illustration prompts produce garbled numerals and text; describe photographs only.
+- Credit labels on photos clip at the left edge; leave labels off.
+- Sales-catalogue machine photos carry website watermarks; check before use.
+- Image models print fake text on gold bars and magazines; show blank surfaces or the back cover.
+- Do not use a HAER scan with a white frame and plate number as a stand-in for a different subject.

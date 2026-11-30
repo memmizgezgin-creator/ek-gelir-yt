@@ -1,947 +1,937 @@
 {
- "style": "Detailed graphic novel illustration, cinematic lighting, muted warm palette of rust, brass and deep teal, fine ink linework, painterly texture, period accurate, 16:9 wide shot. No text, letters, numbers or logos.",
- "shots": [
-  {
-   "s": 0,
-   "type": "illus",
-   "prompt": "A 1929 American office, a man in shirt sleeves and a vest at a wooden desk staring in disbelief at an open weekly news magazine, a green banker's lamp, a window with city rooftops, warm light",
-   "move": "in"
-  },
-  {
-   "s": 1,
-   "type": "words",
-   "lines": [
-    "$500 A POUND",
-    "ALMOST PLATINUM"
-   ]
-  },
-  {
-   "s": 3,
-   "type": "photo",
-   "file": "gold-6.jpg",
-   "move": "left"
-  },
-  {
-   "s": 5,
-   "type": "illus",
-   "prompt": "A machine shop foreman in a flat cap and apron, close view over his shoulder, holding a small lump of grey metal up to the light beside a metal lathe with a long bed, chuck and tool post, puzzled, dusty sunbeams",
-   "move": "out"
-  },
-  {
-   "s": 7,
-   "type": "compare",
-   "title": "TWO NAMES, ONE IDEA",
-   "left": [
-    "WIDIA",
-    "KRUPP, GERMANY"
-   ],
-   "right": [
-    "CARBOLOY",
-    "THE AMERICAN COUSIN"
-   ]
-  },
-  {
-   "s": 9,
-   "type": "photo",
-   "file": "filament-6.jpg",
-   "move": "right"
-  },
-  {
-   "s": 10,
-   "type": "illus",
-   "prompt": "A laboratory bench in the 1920s, a glass dish heaped with fine dark grey powder, a brass scale and a small steel mould beside it, a lamp factory visible through a window, warm light",
-   "move": "in"
-  },
-  {
-   "s": 11,
-   "type": "photo",
-   "file": "munitions-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 12,
-   "type": "title",
-   "text": "WHAT HAPPENED TO WIDIA?",
-   "prompt": "A close view of a tiny dark grey carbide tool tip held on a lathe tool beside a gold bar, dramatic cinematic light, dark workshop background, no text"
-  },
-  {
-   "s": 13,
-   "type": "photo",
-   "file": "filament-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 15,
-   "type": "photo",
-   "file": "filament-7.jpg",
-   "move": "right"
-  },
-  {
-   "s": 16,
-   "type": "photo",
-   "file": "tungsten-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 17,
-   "type": "photo",
-   "file": "filament-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 18,
-   "type": "illus",
-   "prompt": "A wire drawing bench in a 1910s factory, a thin bright wire being pulled through a small hard die set in a steel plate, a worker's hands guiding the wire onto a spool, warm light",
-   "move": "out"
-  },
-  {
-   "s": 19,
-   "type": "photo",
-   "file": "wiredie-4.jpg",
-   "move": "right"
-  },
-  {
-   "s": 21,
-   "type": "illus",
-   "prompt": "A 1920s German research laboratory, men in white coats around a small tube furnace glowing orange, glass jars of grey powders, brass instruments, tall windows",
-   "move": "in"
-  },
-  {
-   "s": 22,
-   "type": "photo",
-   "file": "carbide-5.jpg",
-   "move": "left"
-  },
-  {
-   "s": 23,
-   "type": "illus",
-   "prompt": "A researcher in a lab coat seen from behind at a workbench, holding a small grey pressed tool tip beside a rough diamond on a velvet cloth, 1920s laboratory, warm lamplight",
-   "move": "out"
-  },
-  {
-   "s": 24,
-   "type": "illus",
-   "prompt": "An 1890s French chemist's laboratory seen from behind, a man in a long coat beside a roaring electric arc furnace, bright white glare, carbon rods, brass fittings, stone walls",
-   "move": "right"
-  },
-  {
-   "s": 26,
-   "type": "photo",
-   "file": "tungsten-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 28,
-   "type": "illus",
-   "prompt": "A glowing red-hot edge of a steel cutting tool in extreme close-up, shimmering heat haze, a dark workshop around it, menacing orange light",
-   "move": "left"
-  },
-  {
-   "s": 30,
-   "type": "words",
-   "lines": [
-    "THE VILLAIN",
-    "IS HEAT"
-   ]
-  },
-  {
-   "s": 32,
-   "type": "illus",
-   "prompt": "Extreme close-up at the cutting edge of a lathe tool: a curl of steel shearing off a spinning steel bar as a chip sliding across the tool face, sparks, orange glow at the tip, fine ink linework",
-   "move": "out"
-  },
-  {
-   "s": 34,
-   "type": "illus",
-   "prompt": "A tiny glowing hot spot right at the cutting edge of a lathe tool, heat gathering in the steel, cross-section view, deep shadows, orange glow",
-   "move": "right"
-  },
-  {
-   "s": 35,
-   "type": "photo",
-   "file": "lathe-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 36,
-   "type": "photo",
-   "file": "lathe-4.jpg",
-   "move": "left"
-  },
-  {
-   "s": 39,
-   "type": "words",
-   "lines": [
-    "1868",
-    "MUSHET'S STEEL",
-    "FORERUNNER OF",
-    "HIGH-SPEED STEEL"
-   ]
-  },
-  {
-   "s": 40,
-   "type": "photo",
-   "file": "taylor-5.jpg",
-   "label": "Frederick Winslow Taylor",
-   "move": "out"
-  },
-  {
-   "s": 41,
-   "type": "compare",
-   "title": "CUTTING SPEED",
-   "left": [
-    "BEFORE",
-    "30 FT/MIN"
-   ],
-   "right": [
-    "AFTER",
-    "90 FT/MIN"
-   ]
-  },
-  {
-   "s": 42,
-   "type": "photo",
-   "file": "paris-7.jpg",
-   "move": "right"
-  },
-  {
-   "s": 44,
-   "type": "illus",
-   "prompt": "A steel lathe tool tip glowing dull red and sagging soft while cutting a spinning steel bar, sparks, a machinist's gloved hand on the handwheel seen from behind, dark workshop",
-   "move": "in"
-  },
-  {
-   "s": 48,
-   "type": "words",
-   "lines": [
-    "COULD ANYTHING",
-    "PUSH PAST IT?"
-   ]
-  },
-  {
-   "s": 50,
-   "type": "photo",
-   "file": "tungsten-3.jpg",
-   "move": "left"
-  },
-  {
-   "s": 52,
-   "type": "illus",
-   "prompt": "A brittle block of grey carbide, very heavy, being clamped in a vise and cracking along a line under a hammer blow, 1920s workshop, steel filings on the bench",
-   "move": "out"
-  },
-  {
-   "s": 55,
-   "type": "words",
-   "lines": [
-    "THE FIX CAME",
-    "FROM A PATENT"
-   ]
-  },
-  {
-   "s": 57,
-   "type": "illus",
-   "prompt": "A 1923 German research office, a man in a dark suit and round glasses seen from behind at a large desk, signing a sealed document under a green lamp, shelves of lab samples, a big window with factory chimneys",
-   "move": "right"
-  },
-  {
-   "s": 58,
-   "type": "words",
-   "lines": [
-    "GERMAN PATENT",
-    "NUMBER 420689"
-   ]
-  },
-  {
-   "s": 59,
-   "type": "photo",
-   "file": "filament-8.jpg",
-   "move": "in"
-  },
-  {
-   "s": 60,
-   "type": "illus",
-   "prompt": "Hands in a lab mixing fine dark grey tungsten carbide powder with a pale blue-grey cobalt powder in a dish, then a small steel press squeezing the powder into a tiny block, 1920s laboratory",
-   "move": "left"
-  },
-  {
-   "s": 63,
-   "type": "words",
-   "lines": [
-    "BAKED AT",
-    "1400 TO 1600",
-    "DEGREES C"
-   ]
-  },
-  {
-   "s": 64,
-   "type": "illus",
-   "prompt": "Cross-section style close-up: tiny hard angular grey grains surrounded by glowing molten cobalt flowing between them, inside a white-hot furnace, fine ink linework",
-   "move": "out"
-  },
-  {
-   "s": 65,
-   "type": "illus",
-   "prompt": "Coarse gravel held together by grey cement in a cutaway block, a hand tapping it, a metaphor for hard grains in tough metal, fine ink linework, muted palette",
-   "move": "right"
-  },
-  {
-   "s": 67,
-   "type": "photo",
-   "file": "insert-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 68,
-   "type": "illus",
-   "prompt": "A 1920s lamp factory floor in Germany, rows of women and men in aprons assembling glass light bulbs at long benches under glass roof, warm haze",
-   "move": "left"
-  },
-  {
-   "s": 71,
-   "type": "illus",
-   "prompt": "The Krupp steelworks at Essen in 1925, tall smoking chimneys, blast furnaces and rail yards at dusk, workers on a road in the foreground seen from behind, brooding sky",
-   "move": "out"
-  },
-  {
-   "s": 72,
-   "type": "words",
-   "lines": [
-    "WHY SELL?",
-    "REASON NOT GIVEN",
-    "IN THE SOURCES"
-   ]
-  },
-  {
-   "s": 74,
-   "type": "photo",
-   "file": "shop-5.jpg",
-   "move": "right"
-  },
-  {
-   "s": 75,
-   "type": "photo",
-   "file": "lathe-3.jpg",
-   "move": "in"
-  },
-  {
-   "s": 76,
-   "type": "photo",
-   "file": "insert-7.jpg",
-   "move": "left"
-  },
-  {
-   "s": 78,
-   "type": "words",
-   "lines": [
-    "WIDIA",
-    "WIE DIAMANT",
-    "LIKE DIAMOND"
-   ]
-  },
-  {
-   "s": 80,
-   "type": "photo",
-   "file": "tungsten-2.jpg",
-   "move": "out"
-  },
-  {
-   "s": 82,
-   "type": "illus",
-   "prompt": "A machinist in an apron holding up a small grey carbide tool tip to the light and nodding with a half smile, lathe behind him, 1920s machine shop",
-   "move": "right"
-  },
-  {
-   "s": 84,
-   "type": "words",
-   "lines": [
-    "NO ONE HAD",
-    "SEEN IT CUT",
-    "HOW MANY TIMES",
-    "FASTER THAN HSS?"
-   ]
-  },
-  {
-   "s": 87,
-   "type": "illus",
-   "prompt": "A crowd of men in 1920s suits and hats leaning in around a lathe at a trade fair hall in Leipzig, a demonstrator at the controls, hands behind backs, iron and glass roof, warm light",
-   "move": "in"
-  },
-  {
-   "s": 88,
-   "type": "compare",
-   "title": "LEIPZIG, 1927",
-   "left": [
-    "CARBIDE",
-    "UP TO 150 M/MIN"
-   ],
-   "right": [
-    "HIGH-SPEED STEEL",
-    "ALMOST 4X SLOWER"
-   ]
-  },
-  {
-   "s": 90,
-   "type": "illus",
-   "prompt": "A 1920s machinist finishing a heavy steel part at the end of a short work shift, a wall clock showing a quarter of the shift gone, other lathes still running, warm light",
-   "move": "left"
-  },
-  {
-   "s": 92,
-   "type": "photo",
-   "file": "lathe-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 93,
-   "type": "photo",
-   "file": "lathe-2.jpg",
-   "label": "Carbide tools on the market, 1927",
-   "move": "right"
-  },
-  {
-   "s": 94,
-   "type": "photo",
-   "file": "shop-5.jpg",
-   "move": "in"
-  },
-  {
-   "s": 96,
-   "type": "illus",
-   "prompt": "A grey carbide tool tip on a laboratory bench by a window, through the window a vast factory floor of lathes, a worker in a flat cap walking toward the factory carrying the tip, 1920s, warm light",
-   "move": "left"
-  },
-  {
-   "s": 97,
-   "type": "photo",
-   "file": "gold-2.jpg",
-   "move": "out"
-  },
-  {
-   "s": 99,
-   "type": "illus",
-   "prompt": "A brass balance scale with a pound weight on one side and a tiny grey tool tip on the other pan, a lathe tool and steel shank beside it, workshop bench, warm light",
-   "move": "right"
-  },
-  {
-   "s": 101,
-   "type": "photo",
-   "file": "toolbit-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 103,
-   "type": "compare",
-   "title": "A BRAZED CARBIDE TOOL",
-   "left": [
-    "STEEL SHANK",
-    "THE STRUCTURAL WORK"
-   ],
-   "right": [
-    "CARBIDE TIP",
-    "WHERE THE CUT HAPPENS"
-   ]
-  },
-  {
-   "s": 105,
-   "type": "illus",
-   "prompt": "A 1920s machine shop wall clock with a lathe running beneath it, an operator at the controls, a foreman with a pocket watch in the background, dusty light",
-   "move": "left"
-  },
-  {
-   "s": 107,
-   "type": "illus",
-   "prompt": "A 1920s machine shop floor with an operator at a lathe, a boss in a bowler hat watching with a pocket watch, a power meter on the wall, belts overhead, warm light",
-   "move": "out"
-  },
-  {
-   "s": 108,
-   "type": "illus",
-   "prompt": "One lathe in a 1920s shop with four ghostly translucent copies of it lined up behind it, an operator at the controls, chips flying, fine ink linework",
-   "move": "right"
-  },
-  {
-   "s": 109,
-   "type": "photo",
-   "file": "gold-8.jpg",
-   "move": "in"
-  },
-  {
-   "s": 112,
-   "type": "illus",
-   "prompt": "A busy 1930 machine shop, many lathes cutting steel at high speed with bright chip streams, operators in caps and aprons, belts and tall windows, warm light",
-   "move": "left"
-  },
-  {
-   "s": 113,
-   "type": "illus",
-   "prompt": "A 1929 office desk with an open weekly magazine seen from behind a man's shoulder, beside it a small grey carbide tool tip and a coffee cup, morning light",
-   "move": "out"
-  },
-  {
-   "s": 114,
-   "type": "words",
-   "lines": [
-    "CAST IRON, STEEL",
-    "COPPER, GLASS",
-    "PORCELAIN, BAKELITE",
-    "MICA, RUBBER"
-   ]
-  },
-  {
-   "s": 122,
-   "type": "photo",
-   "file": "insert-5.jpg",
-   "move": "right"
-  },
-  {
-   "s": 123,
-   "type": "illus",
-   "prompt": "A 1929 machine shop where a German flag and an American flag hang side by side from a rafter above a row of lathes, workers at their machines below, no text",
-   "move": "in"
-  },
-  {
-   "s": 124,
-   "type": "words",
-   "lines": [
-    "TWO COMPANIES",
-    "KRUPP: WIDIA"
-   ]
-  },
-  {
-   "s": 127,
-   "type": "illus",
-   "prompt": "A split scene: on the left a German steelworks with tall chimneys, on the right a large American electrical works with brick halls, a faint sea between them, 1920s, muted warm light",
-   "move": "left"
-  },
-  {
-   "s": 128,
-   "type": "illus",
-   "prompt": "An old New York trading house office in the 1920s, an elderly merchant in a stiff collar behind a rolltop desk with ledgers, a younger clerk handing him a sample case, wood paneling",
-   "move": "out"
-  },
-  {
-   "s": 129,
-   "type": "compare",
-   "title": "ONE GREY METAL, TWO NAMES",
-   "left": [
-    "WIDIA, GERMAN",
-    "ONE AGENT"
-   ],
-   "right": [
-    "CARBOLOY, AMERICAN",
-    "ONE SUBSIDIARY"
-   ]
-  },
-  {
-   "s": 131,
-   "type": "illus",
-   "prompt": "A researcher in a quiet library at night seen from behind, one lamp, a table with only a few sparse yellowed papers, tall empty shelves",
-   "move": "right"
-  },
-  {
-   "s": 133,
-   "type": "photo",
-   "file": "carbide-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 135,
-   "type": "photo",
-   "file": "gold-6.jpg",
-   "move": "left"
-  },
-  {
-   "s": 136,
-   "type": "words",
-   "lines": [
-    "WHO WON THE",
-    "PATENT ARGUMENTS?",
-    "NO SOURCE SETTLES IT"
-   ]
-  },
-  {
-   "s": 138,
-   "type": "photo",
-   "file": "lathe-1.jpg",
-   "move": "out"
-  },
-  {
-   "s": 139,
-   "type": "illus",
-   "prompt": "A 1920s European border crossing, a striped barrier pole across a road, a customs guard in a long coat, a cart of wooden crates passing, hills and a factory chimney in the distance",
-   "move": "right"
-  },
-  {
-   "s": 140,
-   "type": "illus",
-   "prompt": "A Soviet industrial plant in 1929, smoking stacks, cranes and a long brick machine hall, workers in caps and padded coats walking in, plain red cloth banners with no text, winter light",
-   "move": "in"
-  },
-  {
-   "s": 141,
-   "type": "words",
-   "lines": [
-    "POBEDIT",
-    "90% TUNGSTEN CARBIDE",
-    "10% COBALT"
-   ]
-  },
-  {
-   "s": 143,
-   "type": "photo",
-   "file": "insert-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 145,
-   "type": "photo",
-   "file": "carbide-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 147,
-   "type": "illus",
-   "prompt": "A technician in a 1929 German laboratory sifting fine grey powder through a brass sieve over a glass dish, a second technician at a furnace behind, tall windows, warm lamplight",
-   "move": "right"
-  },
-  {
-   "s": 148,
-   "type": "illus",
-   "prompt": "A lab technician at a brass microscope in 1929 comparing fine and coarse grey grains on a glass slide, a notebook beside him, warm lamplight",
-   "move": "in"
-  },
-  {
-   "s": 149,
-   "type": "words",
-   "lines": [
-    "1939",
-    "VANADIUM, TANTALUM",
-    "STOPPED GRAINS",
-    "GROWING TOO LARGE"
-   ]
-  },
-  {
-   "s": 150,
-   "type": "photo",
-   "file": "tungsten-4.jpg",
-   "move": "left"
-  },
-  {
-   "s": 151,
-   "type": "illus",
-   "prompt": "A German machine factory in 1940, a long hall of lathes with workers in overalls, a plain brick wall, grey wartime light, smoke from stacks outside",
-   "move": "out"
-  },
-  {
-   "s": 153,
-   "type": "photo",
-   "file": "tungsten-8.jpg",
-   "move": "right"
-  },
-  {
-   "s": 154,
-   "type": "illus",
-   "prompt": "A mountain tungsten mine entrance in Portugal in 1942, miners with lamps and carts, two groups of men in suits watching from opposite sides of a road, tense, dust",
-   "move": "in"
-  },
-  {
-   "s": 155,
-   "type": "photo",
-   "file": "munitions-2.jpg",
-   "move": "left"
-  },
-  {
-   "s": 156,
-   "type": "compare",
-   "title": "WHICH USE WAS BETTER?",
-   "left": [
-    "HIGH-SPEED STEEL",
-    "TUNGSTEN ALLOYED IN"
-   ],
-   "right": [
-    "CARBIDE",
-    "TUNGSTEN LOCKED IN"
-   ]
-  },
-  {
-   "s": 159,
-   "type": "photo",
-   "file": "munitions-1.jpg",
-   "move": "out"
-  },
-  {
-   "s": 160,
-   "type": "illus",
-   "prompt": "A German machine shop in 1941, a lathe turning a thick steel shaft with a small carbide-tipped tool, a skilled operator at the controls, a shelf of finished parts, grey light",
-   "move": "right"
-  },
-  {
-   "s": 162,
-   "type": "photo",
-   "file": "lathe-3.jpg",
-   "move": "in"
-  },
-  {
-   "s": 164,
-   "type": "photo",
-   "file": "lathe-5.jpg",
-   "move": "left"
-  },
-  {
-   "s": 165,
-   "type": "photo",
-   "file": "cnc-2.jpg",
-   "move": "out"
-  },
-  {
-   "s": 167,
-   "type": "photo",
-   "file": "cnc-7.jpg",
-   "move": "right"
-  },
-  {
-   "s": 169,
-   "type": "photo",
-   "file": "cnc-3.jpg",
-   "move": "in"
-  },
-  {
-   "s": 170,
-   "type": "words",
-   "lines": [
-    "MILD STEEL",
-    "HSS: 100 FT/MIN",
-    "CARBIDE: 400 FT/MIN"
-   ]
-  },
-  {
-   "s": 171,
-   "type": "illus",
-   "prompt": "A two inch steel bar held in a lathe chuck turning slowly, a tool cutting a long chip, a machinist's hand on the handwheel, modern workshop, cool light",
-   "move": "left"
-  },
-  {
-   "s": 173,
-   "type": "photo",
-   "file": "cnc-8.jpg",
-   "move": "out"
-  },
-  {
-   "s": 174,
-   "type": "photo",
-   "file": "cnc-5.jpg",
-   "move": "right"
-  },
-  {
-   "s": 175,
-   "type": "compare",
-   "title": "LEIPZIG VS TODAY",
-   "left": [
-    "LEIPZIG, 1927",
-    "UP TO 150 M/MIN"
-   ],
-   "right": [
-    "TODAY, MILD STEEL",
-    "122 M/MIN TO START"
-   ]
-  },
-  {
-   "s": 177,
-   "type": "photo",
-   "file": "cnc-3.jpg",
-   "move": "in"
-  },
-  {
-   "s": 178,
-   "type": "words",
-   "lines": [
-    "NOT THE LIMIT",
-    "IT IS WHERE",
-    "YOU BEGIN"
-   ]
-  },
-  {
-   "s": 180,
-   "type": "illus",
-   "prompt": "A machinist on a Monday morning in a modern shop, coffee cup beside the controls, setting a lathe going at a steady pace, quiet light through a high window, seen from behind",
-   "move": "left"
-  },
-  {
-   "s": 181,
-   "type": "photo",
-   "file": "cnc-7.jpg",
-   "move": "out"
-  },
-  {
-   "s": 182,
-   "type": "photo",
-   "file": "toolbit-2.jpg",
-   "move": "right"
-  },
-  {
-   "s": 184,
-   "type": "photo",
-   "file": "insert-5.jpg",
-   "move": "in"
-  },
-  {
-   "s": 185,
-   "type": "photo",
-   "file": "insert-2.jpg",
-   "label": "Sandvik Coromant, 1969",
-   "move": "left"
-  },
-  {
-   "s": 186,
-   "type": "illus",
-   "prompt": "Extreme close-up of a long golden-yellow steel chip curling off a high-speed steel tool, a machinist's eye watching it from behind a guard, warm light",
-   "move": "out"
-  },
-  {
-   "s": 187,
-   "type": "compare",
-   "title": "READ THE CUT BY THE CHIP",
-   "left": [
-    "HIGH-SPEED STEEL",
-    "STRAW TO GOLDEN YELLOW"
-   ],
-   "right": [
-    "CARBIDE",
-    "PURPLE TO BLUE"
-   ]
-  },
-  {
-   "s": 189,
-   "type": "illus",
-   "prompt": "A curling blue and purple steel chip flying off a carbide tip at a lathe, heat shimmer, a dark workshop, fine ink linework",
-   "move": "right"
-  },
-  {
-   "s": 191,
-   "type": "photo",
-   "file": "drill-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 193,
-   "type": "illus",
-   "prompt": "A workbench in a modern shop with a rack of twist drills, taps and reamers beside a tray of small carbide inserts, a machinist's hand reaching for a drill, warm light",
-   "move": "left"
-  },
-  {
-   "s": 195,
-   "type": "illus",
-   "prompt": "A small Pennsylvania machine works in 1938 near a rail line, a brick shed with a few lathes visible through doors, a man in a suit and hat with rolled plans standing outside, seen from behind, hills in the distance",
-   "move": "out"
-  },
-  {
-   "s": 196,
-   "type": "words",
-   "lines": [
-    "PHILIP McKENNA",
-    "FOUNDED KENNAMETAL",
-    "TO SELL HIS CARBIDE"
-   ]
-  },
-  {
-   "s": 197,
-   "type": "illus",
-   "prompt": "Two businessmen in suits shaking hands over a signed contract at a long boardroom table in 2002, a large window, their faces turned away from the viewer",
-   "move": "right"
-  },
-  {
-   "s": 198,
-   "type": "words",
-   "lines": [
-    "2009: WIDIA",
-    "REVIVED AS A BRAND",
-    "2026: 100 YEARS",
-    "SINCE 1926"
-   ]
-  },
-  {
-   "s": 200,
-   "type": "illus",
-   "prompt": "A tool crib shelf lined with rows of identical small grey boxes of carbide inserts, a worn brass key tag, soft warm light, no text on the boxes",
-   "move": "in"
-  },
-  {
-   "s": 201,
-   "type": "photo",
-   "file": "insert-3.jpg",
-   "move": "left"
-  },
-  {
-   "s": 202,
-   "type": "photo",
-   "file": "gold-8.jpg",
-   "move": "out"
-  },
-  {
-   "s": 205,
-   "type": "illus",
-   "prompt": "A huge dark steel wall in a dim workshop, a bright open door cut into it letting in golden light, a small machinist silhouette walking toward it, graphic novel style",
-   "move": "right"
-  },
-  {
-   "s": 206,
-   "type": "photo",
-   "file": "lathe-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 207,
-   "type": "photo",
-   "file": "filament-6.jpg",
-   "move": "left"
-  },
-  {
-   "s": 209,
-   "type": "words",
-   "lines": [
-    "A POWDER, COBALT",
-    "AND AN OVEN",
-    "HARD GRAINS HELD",
-    "BY SOMETHING TOUGH"
-   ]
-  },
-  {
-   "s": 211,
-   "type": "photo",
-   "file": "gold-2.jpg",
-   "move": "out"
-  },
-  {
-   "s": 212,
-   "type": "photo",
-   "file": "insert-7.jpg",
-   "move": "right"
-  },
-  {
-   "s": 213,
-   "type": "illus",
-   "prompt": "A shop owner in a vest and shirt sleeves in a cramped 1929 office, staring at a ledger and thinking, a lathe visible through the glass door behind him, warm light",
-   "move": "in"
-  },
-  {
-   "s": 214,
-   "type": "illus",
-   "prompt": "A salesman in a suit at a shop owner's desk, laying out a small velvet cloth with one tiny grey carbide tip beside a gold bar, 1929 office, brass lamp",
-   "move": "left"
-  },
-  {
-   "s": 215,
-   "type": "compare",
-   "title": "WOULD YOU HAVE PAID?",
-   "left": [
-    "PAY FOR CARBIDE",
-    "$500 A POUND"
-   ],
-   "right": [
-    "STAY WITH HSS",
-    "HIGH-SPEED STEEL"
-   ]
-  }
- ]
+  "style": "Detailed graphic novel illustration, cinematic lighting, muted warm palette of rust, brass and deep teal, fine ink linework, painterly texture, period accurate, 16:9 wide shot. No text, letters, numbers or logos.",
+  "shots": [
+    {
+      "s": 0,
+      "type": "illus",
+      "prompt": "A 1929 American office, a man in shirt sleeves and a vest at a wooden desk staring in disbelief at an open weekly news magazine, a green banker's lamp, a window with city rooftops, warm light",
+      "move": "in"
+    },
+    {
+      "s": 1,
+      "type": "words",
+      "lines": [
+        "$500 A POUND",
+        "ALMOST PLATINUM"
+      ]
+    },
+    {
+      "s": 3,
+      "type": "photo",
+      "file": "gold-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 5,
+      "type": "illus",
+      "prompt": "A machine shop foreman in a flat cap and apron, close view over his shoulder, holding a small lump of grey metal up to the light beside a metal lathe with a long bed, chuck and tool post, puzzled, dusty sunbeams",
+      "move": "out"
+    },
+    {
+      "s": 7,
+      "type": "compare",
+      "title": "TWO NAMES, ONE IDEA",
+      "left": [
+        "WIDIA",
+        "KRUPP, GERMANY"
+      ],
+      "right": [
+        "CARBOLOY",
+        "THE AMERICAN COUSIN"
+      ]
+    },
+    {
+      "s": 9,
+      "type": "photo",
+      "file": "filament-6.jpg",
+      "move": "right"
+    },
+    {
+      "s": 10,
+      "type": "illus",
+      "prompt": "A laboratory bench in the 1920s, a glass dish heaped with fine dark grey powder, a brass scale and a small steel mould beside it, a lamp factory visible through a window, warm light",
+      "move": "in"
+    },
+    {
+      "s": 11,
+      "type": "photo",
+      "file": "munitions-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 12,
+      "type": "title",
+      "text": "WHAT HAPPENED TO WIDIA?",
+      "prompt": "A close view of a tiny dark grey carbide tool tip held on a lathe tool beside a gold bar, dramatic cinematic light, dark workshop background, no text"
+    },
+    {
+      "s": 13,
+      "type": "photo",
+      "file": "filament-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 15,
+      "type": "photo",
+      "file": "filament-7.jpg",
+      "move": "right"
+    },
+    {
+      "s": 16,
+      "type": "photo",
+      "file": "tungsten-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 17,
+      "type": "photo",
+      "file": "filament-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 18,
+      "type": "illus",
+      "prompt": "A wire drawing bench in a 1910s factory, a thin bright wire being pulled through a small hard die set in a steel plate, a worker's hands guiding the wire onto a spool, warm light",
+      "move": "out"
+    },
+    {
+      "s": 19,
+      "type": "illus",
+      "prompt": "A 1910s wire drawing bench, a long thin bright wire passing through a small hard die in a steel plate and winding onto a drum, several finer wire coils beside it, a worn die held up in tweezers, oil lamp light, no text",
+      "move": "right"
+    },
+    {
+      "s": 21,
+      "type": "illus",
+      "prompt": "A 1920s German research laboratory, men in white coats around a small tube furnace glowing orange, glass jars of grey powders, brass instruments, tall windows",
+      "move": "in"
+    },
+    {
+      "s": 22,
+      "type": "photo",
+      "file": "carbide-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 23,
+      "type": "illus",
+      "prompt": "A researcher in a lab coat seen from behind at a workbench, holding a small grey pressed tool tip beside a rough diamond on a velvet cloth, 1920s laboratory, warm lamplight",
+      "move": "out"
+    },
+    {
+      "s": 24,
+      "type": "illus",
+      "prompt": "An 1890s French chemist's laboratory seen from behind, a man in a long coat beside a roaring electric arc furnace, bright white glare, carbon rods, brass fittings, stone walls",
+      "move": "right"
+    },
+    {
+      "s": 26,
+      "type": "photo",
+      "file": "tungsten-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 28,
+      "type": "illus",
+      "prompt": "A glowing red-hot edge of a steel cutting tool in extreme close-up, shimmering heat haze, a dark workshop around it, menacing orange light",
+      "move": "left"
+    },
+    {
+      "s": 30,
+      "type": "words",
+      "lines": [
+        "THE VILLAIN",
+        "IS HEAT"
+      ]
+    },
+    {
+      "s": 32,
+      "type": "illus",
+      "prompt": "Extreme close-up at the cutting edge of a lathe tool: a curl of steel shearing off a spinning steel bar as a chip sliding across the tool face, sparks, orange glow at the tip, fine ink linework",
+      "move": "out"
+    },
+    {
+      "s": 34,
+      "type": "illus",
+      "prompt": "A tiny glowing hot spot right at the cutting edge of a lathe tool, heat gathering in the steel, cross-section view, deep shadows, orange glow",
+      "move": "right"
+    },
+    {
+      "s": 35,
+      "type": "photo",
+      "file": "lathe-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 36,
+      "type": "illus",
+      "prompt": "A nineteenth-century machine shop lit by oil lamps, a lathe tool tip glowing cherry red and drooping soft while cutting a spinning iron bar, dull orange glow on a worker's face",
+      "move": "left"
+    },
+    {
+      "s": 39,
+      "type": "words",
+      "lines": [
+        "1868",
+        "MUSHET'S STEEL",
+        "FORERUNNER OF",
+        "HIGH-SPEED STEEL"
+      ]
+    },
+    {
+      "s": 40,
+      "type": "photo",
+      "file": "taylor-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 41,
+      "type": "compare",
+      "title": "CUTTING SPEED",
+      "left": [
+        "BEFORE",
+        "30 FT/MIN"
+      ],
+      "right": [
+        "AFTER",
+        "90 FT/MIN"
+      ]
+    },
+    {
+      "s": 42,
+      "type": "photo",
+      "file": "paris-7.jpg",
+      "move": "right"
+    },
+    {
+      "s": 44,
+      "type": "illus",
+      "prompt": "A steel lathe tool tip glowing dull red and sagging soft while cutting a spinning steel bar, sparks, a machinist's gloved hand on the handwheel seen from behind, dark workshop",
+      "move": "in"
+    },
+    {
+      "s": 48,
+      "type": "illus",
+      "prompt": "A 1900 machinist standing at a lathe with a glowing high-speed steel tool, looking thoughtfully at it and then at a block of grey tungsten carbide in his other hand, oil lamp light",
+      "move": "in"
+    },
+    {
+      "s": 50,
+      "type": "photo",
+      "file": "carbide-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 52,
+      "type": "illus",
+      "prompt": "A brittle block of grey carbide, very heavy, being clamped in a vise and cracking along a line under a hammer blow, 1920s workshop, steel filings on the bench",
+      "move": "out"
+    },
+    {
+      "s": 55,
+      "type": "illus",
+      "prompt": "A 1923 German patent office clerk's desk with sealed envelopes and a brass stamp, a man in round glasses handing over a sealed folder, window light, no writing visible",
+      "move": "in"
+    },
+    {
+      "s": 57,
+      "type": "illus",
+      "prompt": "A 1923 German research office, a man in a dark suit and round glasses seen from behind at a large desk, signing a sealed document under a green lamp, shelves of lab samples, a big window with factory chimneys",
+      "move": "right"
+    },
+    {
+      "s": 58,
+      "type": "words",
+      "lines": [
+        "GERMAN PATENT",
+        "NUMBER 420689"
+      ]
+    },
+    {
+      "s": 59,
+      "type": "illus",
+      "prompt": "A small hard drawing die, a steel block with a tiny polished hole, on a bench in a 1920s lamp factory beside a spool of fine wire and a clear glass light bulb, window light, no text",
+      "move": "in"
+    },
+    {
+      "s": 60,
+      "type": "illus",
+      "prompt": "Hands in a lab mixing fine dark grey tungsten carbide powder with a pale blue-grey cobalt powder in a dish, then a small steel press squeezing the powder into a tiny block, 1920s laboratory",
+      "move": "left"
+    },
+    {
+      "s": 63,
+      "type": "words",
+      "lines": [
+        "BAKED AT",
+        "1400 TO 1600",
+        "DEGREES C"
+      ]
+    },
+    {
+      "s": 64,
+      "type": "illus",
+      "prompt": "Cross-section style close-up: tiny hard angular grey grains surrounded by glowing molten cobalt flowing between them, inside a white-hot furnace, fine ink linework",
+      "move": "out"
+    },
+    {
+      "s": 65,
+      "type": "illus",
+      "prompt": "Coarse gravel held together by grey cement in a cutaway block, a hand tapping it, a metaphor for hard grains in tough metal, fine ink linework, muted palette",
+      "move": "right"
+    },
+    {
+      "s": 67,
+      "type": "photo",
+      "file": "insert-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 68,
+      "type": "illus",
+      "prompt": "A 1920s lamp factory floor in Germany, rows of women and men in aprons assembling glass light bulbs at long benches under glass roof, warm haze",
+      "move": "left"
+    },
+    {
+      "s": 71,
+      "type": "illus",
+      "prompt": "The Krupp steelworks at Essen in 1925, tall smoking chimneys, blast furnaces and rail yards at dusk, workers on a road in the foreground seen from behind, brooding sky",
+      "move": "out"
+    },
+    {
+      "s": 72,
+      "type": "words",
+      "lines": [
+        "WHY SELL?",
+        "REASON NOT GIVEN",
+        "IN THE SOURCES"
+      ]
+    },
+    {
+      "s": 74,
+      "type": "illus",
+      "prompt": "A 1925 German steelworks laboratory annex, one small experimental hydraulic press and a single small furnace in a large empty hall, a lone engineer in a long coat looking at them, dusty light",
+      "move": "right"
+    },
+    {
+      "s": 75,
+      "type": "photo",
+      "file": "mushet-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 76,
+      "type": "photo",
+      "file": "insert-7.jpg",
+      "move": "left"
+    },
+    {
+      "s": 78,
+      "type": "words",
+      "lines": [
+        "WIDIA",
+        "WIE DIAMANT",
+        "LIKE DIAMOND"
+      ]
+    },
+    {
+      "s": 80,
+      "type": "illus",
+      "prompt": "A rough uncut diamond and a small dark grey carbide tool tip side by side on a dark velvet cloth, dramatic light, close view",
+      "move": "out"
+    },
+    {
+      "s": 82,
+      "type": "illus",
+      "prompt": "A machinist in an apron holding up a small grey carbide tool tip to the light and nodding with a half smile, lathe behind him, 1920s machine shop",
+      "move": "right"
+    },
+    {
+      "s": 84,
+      "type": "illus",
+      "prompt": "A group of 1927 machinists crowding around a lathe, all staring at the tool tip with uncertain faces, one scratching his head, factory hall light",
+      "move": "in"
+    },
+    {
+      "s": 87,
+      "type": "illus",
+      "prompt": "A crowd of men in 1920s suits and hats leaning in around a lathe at a trade fair hall in Leipzig, a demonstrator at the controls, hands behind backs, iron and glass roof, warm light",
+      "move": "in"
+    },
+    {
+      "s": 88,
+      "type": "compare",
+      "title": "LEIPZIG, 1927",
+      "left": [
+        "CARBIDE",
+        "UP TO 150 M/MIN"
+      ],
+      "right": [
+        "HIGH-SPEED STEEL",
+        "ALMOST 4X SLOWER"
+      ]
+    },
+    {
+      "s": 90,
+      "type": "illus",
+      "prompt": "A 1920s machinist finishing a heavy steel part at the end of a short work shift, a wall clock showing a quarter of the shift gone, other lathes still running, warm light",
+      "move": "left"
+    },
+    {
+      "s": 92,
+      "type": "photo",
+      "file": "lathe-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 93,
+      "type": "illus",
+      "prompt": "A 1927 machine shop, a long heavy lathe with a small grey carbide tool tip clamped in its tool post cutting a steel shaft, a crowd of curious machinists in caps watching, bright window light, no text",
+      "move": "right"
+    },
+    {
+      "s": 94,
+      "type": "illus",
+      "prompt": "A 1928 American machine shop, a machinist fitting a small grey carbide-tipped tool into the tool post of a heavy lathe, window light, steel chips on the floor",
+      "move": "in"
+    },
+    {
+      "s": 96,
+      "type": "illus",
+      "prompt": "A grey carbide tool tip on a laboratory bench by a window, through the window a vast factory floor of lathes, a worker in a flat cap walking toward the factory carrying the tip, 1920s, warm light",
+      "move": "left"
+    },
+    {
+      "s": 97,
+      "type": "illus",
+      "prompt": "A single plain smooth gold bar with no stamps or engraving on a dark teal velvet cloth, beside it a tiny dark grey carbide tool tip, warm side light, blank surfaces, no text or markings",
+      "move": "out",
+      "seed": 7
+    },
+    {
+      "s": 99,
+      "type": "illus",
+      "prompt": "A brass balance scale with a pound weight on one side and a tiny grey tool tip on the other pan, a lathe tool and steel shank beside it, workshop bench, warm light",
+      "move": "right"
+    },
+    {
+      "s": 101,
+      "type": "photo",
+      "file": "toolbit-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 103,
+      "type": "compare",
+      "title": "A BRAZED CARBIDE TOOL",
+      "left": [
+        "STEEL SHANK",
+        "THE STRUCTURAL WORK"
+      ],
+      "right": [
+        "CARBIDE TIP",
+        "WHERE THE CUT HAPPENS"
+      ]
+    },
+    {
+      "s": 105,
+      "type": "illus",
+      "prompt": "A 1920s machinist at a heavy lathe, a tiny grey carbide tip clamped on the tool post that looks very small against the big machine, window light",
+      "move": "left"
+    },
+    {
+      "s": 107,
+      "type": "illus",
+      "prompt": "A 1920s machine shop floor with an operator at a lathe, a boss in a bowler hat watching with a pocket watch, a power meter on the wall, belts overhead, warm light",
+      "move": "out"
+    },
+    {
+      "s": 108,
+      "type": "illus",
+      "prompt": "One lathe in a 1920s shop with four ghostly translucent copies of it lined up behind it, an operator at the controls, chips flying, fine ink linework",
+      "move": "right"
+    },
+    {
+      "s": 109,
+      "type": "illus",
+      "prompt": "A brass balance scale: on one pan a tiny grey tool tip, on the other a small gold bar, the scale tilting slightly, machine shop background, warm light",
+      "move": "in"
+    },
+    {
+      "s": 112,
+      "type": "illus",
+      "prompt": "A busy 1930 machine shop, many lathes cutting steel at high speed with bright chip streams, operators in caps and aprons, belts and tall windows, warm light",
+      "move": "left"
+    },
+    {
+      "s": 113,
+      "type": "illus",
+      "prompt": "A man in a 1929 suit sitting at a wooden desk holding up a weekly news magazine so that only its blank back cover faces us, his hair and one hand visible above and beside it, a cup of coffee, a warm lamp, no readable print",
+      "move": "out",
+      "seed": 3
+    },
+    {
+      "s": 114,
+      "type": "words",
+      "lines": [
+        "CAST IRON, STEEL",
+        "COPPER, GLASS",
+        "PORCELAIN, BAKELITE",
+        "MICA, RUBBER"
+      ]
+    },
+    {
+      "s": 122,
+      "type": "photo",
+      "file": "insert-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 123,
+      "type": "illus",
+      "prompt": "A 1929 machine shop where a German flag and an American flag hang side by side from a rafter above a row of lathes, workers at their machines below, no text",
+      "move": "in"
+    },
+    {
+      "s": 124,
+      "type": "illus",
+      "prompt": "Two factory gates facing each other across a split scene: on the left a German steelworks with chimneys, on the right an American brick factory, dusk light, no signs or text",
+      "move": "in"
+    },
+    {
+      "s": 127,
+      "type": "illus",
+      "prompt": "A split scene: on the left a German steelworks with tall chimneys, on the right a large American electrical works with brick halls, a faint sea between them, 1920s, muted warm light",
+      "move": "left"
+    },
+    {
+      "s": 128,
+      "type": "illus",
+      "prompt": "An old New York trading house office in the 1920s, an elderly merchant in a stiff collar behind a rolltop desk with ledgers, a younger clerk handing him a sample case, wood paneling",
+      "move": "out"
+    },
+    {
+      "s": 129,
+      "type": "compare",
+      "title": "ONE GREY METAL, TWO NAMES",
+      "left": [
+        "WIDIA, GERMAN",
+        "ONE AGENT"
+      ],
+      "right": [
+        "CARBOLOY, AMERICAN",
+        "ONE SUBSIDIARY"
+      ]
+    },
+    {
+      "s": 131,
+      "type": "illus",
+      "prompt": "A researcher in a quiet library at night seen from behind, one lamp, a table with only a few sparse yellowed papers, tall empty shelves",
+      "move": "right"
+    },
+    {
+      "s": 133,
+      "type": "illus",
+      "prompt": "Three small glass dishes in a 1920s laboratory in a row: one with dark grey tungsten powder, one with black carbon powder, one with pale blue-grey cobalt powder, brass spoon, warm lamp light",
+      "move": "in"
+    },
+    {
+      "s": 135,
+      "type": "illus",
+      "prompt": "A 1929 man in shirt sleeves reading a weekly news magazine at a desk, a puzzled expression, a lathe tool and a small grey tip on the desk, evening lamp light, pages show only photographs",
+      "move": "left"
+    },
+    {
+      "s": 136,
+      "type": "illus",
+      "prompt": "A 1930s lawyer's office, two stacks of unlabeled legal papers on a desk facing each other with a closed leather folder between them, no writing visible, lamp light",
+      "move": "in"
+    },
+    {
+      "s": 138,
+      "type": "illus",
+      "prompt": "Several machinists in different 1920s workshops, each holding a small grey carbide tool tip, shown as a triptych of three connected scenes, the idea passing from hand to hand, warm light",
+      "move": "out"
+    },
+    {
+      "s": 139,
+      "type": "illus",
+      "prompt": "A 1920s European border crossing, a striped barrier pole across a road, a customs guard in a long coat, a cart of wooden crates passing, hills and a factory chimney in the distance",
+      "move": "right"
+    },
+    {
+      "s": 140,
+      "type": "illus",
+      "prompt": "A Soviet industrial plant in 1929, smoking stacks, cranes and a long brick machine hall, workers in caps and padded coats walking in, plain red cloth banners with no text, winter light",
+      "move": "in"
+    },
+    {
+      "s": 141,
+      "type": "words",
+      "lines": [
+        "POBEDIT",
+        "90% TUNGSTEN CARBIDE",
+        "10% COBALT"
+      ]
+    },
+    {
+      "s": 143,
+      "type": "photo",
+      "file": "insert-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 145,
+      "type": "photo",
+      "file": "carbide-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 147,
+      "type": "illus",
+      "prompt": "A technician in a 1929 German laboratory sifting fine grey powder through a brass sieve over a glass dish, a second technician at a furnace behind, tall windows, warm lamplight",
+      "move": "right"
+    },
+    {
+      "s": 148,
+      "type": "illus",
+      "prompt": "A lab technician at a brass microscope in 1929 comparing fine and coarse grey grains on a glass slide, a notebook beside him, warm lamplight",
+      "move": "in"
+    },
+    {
+      "s": 149,
+      "type": "words",
+      "lines": [
+        "1939",
+        "VANADIUM, TANTALUM",
+        "STOPPED GRAINS",
+        "GROWING TOO LARGE"
+      ]
+    },
+    {
+      "s": 150,
+      "type": "illus",
+      "prompt": "A scientist's hand adding a small pinch of fine dark powder to a ceramic crucible on a laboratory bench, a thin spoon, brass instruments, 1939 German laboratory, warm light",
+      "move": "left"
+    },
+    {
+      "s": 151,
+      "type": "illus",
+      "prompt": "A German machine factory in 1940, a long hall of lathes with workers in overalls, a plain brick wall, grey wartime light, smoke from stacks outside",
+      "move": "out"
+    },
+    {
+      "s": 153,
+      "type": "photo",
+      "file": "tungsten-8.jpg",
+      "move": "right"
+    },
+    {
+      "s": 154,
+      "type": "illus",
+      "prompt": "A mountain tungsten mine entrance in Portugal in 1942, miners with lamps and carts, two groups of men in suits watching from opposite sides of a road, tense, dust",
+      "move": "in"
+    },
+    {
+      "s": 155,
+      "type": "photo",
+      "file": "munitions-2.jpg",
+      "move": "left"
+    },
+    {
+      "s": 156,
+      "type": "compare",
+      "title": "WHICH USE WAS BETTER?",
+      "left": [
+        "HIGH-SPEED STEEL",
+        "TUNGSTEN ALLOYED IN"
+      ],
+      "right": [
+        "CARBIDE",
+        "TUNGSTEN LOCKED IN"
+      ]
+    },
+    {
+      "s": 159,
+      "type": "illus",
+      "prompt": "Two lathe tool bits side by side on a workbench: a plain bar of steel tool bit on the left and on the right a steel tool with a small grey carbide tip brazed on its end, German workshop in 1940, soft window light, no text",
+      "move": "out"
+    },
+    {
+      "s": 160,
+      "type": "illus",
+      "prompt": "A German machine shop in 1941, a lathe turning a thick steel shaft with a small carbide-tipped tool, a skilled operator at the controls, a shelf of finished parts, grey light",
+      "move": "right"
+    },
+    {
+      "s": 162,
+      "type": "illus",
+      "prompt": "A German factory worker in 1940 brazing a small carbide tip onto a steel tool shank with a gas torch, bright flame, sparks, dim workshop",
+      "move": "in"
+    },
+    {
+      "s": 164,
+      "type": "illus",
+      "prompt": "A cutaway brass artillery shell on a workbench in 1940, a small dense dark metal core visible inside it, a technician's hands holding a caliper, dim workshop light, clean corner, no signature",
+      "move": "left",
+      "seed": 11
+    },
+    {
+      "s": 165,
+      "type": "photo",
+      "file": "cnc-2.jpg",
+      "move": "out"
+    },
+    {
+      "s": 167,
+      "type": "photo",
+      "file": "cnc-7.jpg",
+      "move": "right"
+    },
+    {
+      "s": 169,
+      "type": "photo",
+      "file": "cnc-3.jpg",
+      "move": "in"
+    },
+    {
+      "s": 170,
+      "type": "words",
+      "lines": [
+        "MILD STEEL",
+        "HSS: 100 FT/MIN",
+        "CARBIDE: 400 FT/MIN"
+      ]
+    },
+    {
+      "s": 171,
+      "type": "illus",
+      "prompt": "A two inch steel bar held in a lathe chuck turning slowly, a tool cutting a long chip, a machinist's hand on the handwheel, modern workshop, cool light",
+      "move": "left"
+    },
+    {
+      "s": 173,
+      "type": "photo",
+      "file": "cnc-8.jpg",
+      "move": "out"
+    },
+    {
+      "s": 174,
+      "type": "illus",
+      "prompt": "A modern lathe cutting a thick mild steel bar with a carbide insert tool, a long steady ribbon chip curling off, machinist's hand near the controls, clean bright shop, no text",
+      "move": "right",
+      "seed": 5
+    },
+    {
+      "s": 175,
+      "type": "compare",
+      "title": "LEIPZIG VS TODAY",
+      "left": [
+        "LEIPZIG, 1927",
+        "UP TO 150 M/MIN"
+      ],
+      "right": [
+        "TODAY, MILD STEEL",
+        "122 M/MIN TO START"
+      ]
+    },
+    {
+      "s": 177,
+      "type": "illus",
+      "prompt": "A modern CNC lathe in a clean workshop turning a steel bar with a small carbide insert, a careful machinist watching through the glass door, soft light, no text or logos",
+      "move": "in"
+    },
+    {
+      "s": 178,
+      "type": "words",
+      "lines": [
+        "NOT THE LIMIT",
+        "IT IS WHERE",
+        "YOU BEGIN"
+      ]
+    },
+    {
+      "s": 180,
+      "type": "illus",
+      "prompt": "A machinist on a Monday morning in a modern shop, coffee cup beside the controls, setting a lathe going at a steady pace, quiet light through a high window, seen from behind",
+      "move": "left"
+    },
+    {
+      "s": 181,
+      "type": "illus",
+      "prompt": "A machinist at a modern lathe in the early morning, a small notebook beside him with a single number circled, steel bar turning steadily, quiet light, no readable text",
+      "move": "out",
+      "seed": 9
+    },
+    {
+      "s": 182,
+      "type": "photo",
+      "file": "toolbit-2.jpg",
+      "move": "right"
+    },
+    {
+      "s": 184,
+      "type": "photo",
+      "file": "insert-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 185,
+      "type": "photo",
+      "file": "insert-2.jpg",
+      "move": "left"
+    },
+    {
+      "s": 186,
+      "type": "illus",
+      "prompt": "Extreme close-up of a long golden-yellow ribbon of steel curling off the tip of a high-speed steel tool bit on a spinning bar, the ribbon the clear focus, gentle warm light, few sparks",
+      "move": "out",
+      "seed": 4
+    },
+    {
+      "s": 187,
+      "type": "compare",
+      "title": "READ THE CUT BY THE CHIP",
+      "left": [
+        "HIGH-SPEED STEEL",
+        "STRAW TO GOLDEN YELLOW"
+      ],
+      "right": [
+        "CARBIDE",
+        "PURPLE TO BLUE"
+      ]
+    },
+    {
+      "s": 189,
+      "type": "illus",
+      "prompt": "A curling blue and purple steel chip flying off a carbide tip at a lathe, heat shimmer, a dark workshop, fine ink linework",
+      "move": "right"
+    },
+    {
+      "s": 191,
+      "type": "photo",
+      "file": "drill-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 193,
+      "type": "illus",
+      "prompt": "A workbench in a modern shop with a rack of twist drills, taps and reamers beside a tray of small carbide inserts, a machinist's hand reaching for a drill, warm light",
+      "move": "left"
+    },
+    {
+      "s": 195,
+      "type": "illus",
+      "prompt": "A small Pennsylvania machine works in 1938 near a rail line, a brick shed with a few lathes visible through doors, a man in a suit and hat with rolled plans standing outside, seen from behind, hills in the distance",
+      "move": "out"
+    },
+    {
+      "s": 196,
+      "type": "words",
+      "lines": [
+        "PHILIP McKENNA",
+        "FOUNDED KENNAMETAL",
+        "TO SELL HIS CARBIDE"
+      ]
+    },
+    {
+      "s": 197,
+      "type": "illus",
+      "prompt": "Two businessmen in suits shaking hands over a signed contract at a long boardroom table in 2002, a large window, their faces turned away from the viewer",
+      "move": "right"
+    },
+    {
+      "s": 198,
+      "type": "words",
+      "lines": [
+        "2009: WIDIA",
+        "REVIVED AS A BRAND",
+        "2026: 100 YEARS",
+        "SINCE 1926"
+      ]
+    },
+    {
+      "s": 200,
+      "type": "illus",
+      "prompt": "A tool crib shelf lined with rows of identical small grey boxes of carbide inserts, a worn brass key tag, soft warm light, no text on the boxes",
+      "move": "in"
+    },
+    {
+      "s": 201,
+      "type": "photo",
+      "file": "insert-3.jpg",
+      "move": "left"
+    },
+    {
+      "s": 202,
+      "type": "illus",
+      "prompt": "A 1929 shop owner standing at his lathe holding a tiny grey carbide tip up to the light, a small stack of gold coins on the bench beside him, thoughtful expression, oil-lit shop, no text",
+      "move": "out"
+    },
+    {
+      "s": 205,
+      "type": "illus",
+      "prompt": "A huge dark steel wall in a dim workshop, a bright open door cut into it letting in golden light, a small machinist silhouette walking toward it, graphic novel style",
+      "move": "right"
+    },
+    {
+      "s": 206,
+      "type": "illus",
+      "prompt": "A 1920s machinist at a lathe turning a heavy steel shaft fast with a long bright chip stream, a stack of finished shafts beside him and a pleased foreman nodding, busy shop, no text",
+      "move": "in"
+    },
+    {
+      "s": 207,
+      "type": "photo",
+      "file": "filament-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 209,
+      "type": "words",
+      "lines": [
+        "A POWDER, COBALT",
+        "AND AN OVEN",
+        "HARD GRAINS HELD",
+        "BY SOMETHING TOUGH"
+      ]
+    },
+    {
+      "s": 211,
+      "type": "photo",
+      "file": "gold-6.jpg",
+      "move": "out"
+    },
+    {
+      "s": 212,
+      "type": "photo",
+      "file": "insert-7.jpg",
+      "move": "right"
+    },
+    {
+      "s": 213,
+      "type": "illus",
+      "prompt": "A shop owner in a vest and shirt sleeves in a cramped 1929 office, staring at a ledger and thinking, a lathe visible through the glass door behind him, warm light",
+      "move": "in"
+    },
+    {
+      "s": 214,
+      "type": "illus",
+      "prompt": "A salesman in a suit at a shop owner's desk, laying out a small velvet cloth with one tiny grey carbide tip beside a gold bar, 1929 office, brass lamp",
+      "move": "left"
+    },
+    {
+      "s": 215,
+      "type": "compare",
+      "title": "WOULD YOU HAVE PAID?",
+      "left": [
+        "PAY FOR CARBIDE",
+        "$500 A POUND"
+      ],
+      "right": [
+        "STAY WITH HSS",
+        "HIGH-SPEED STEEL"
+      ]
+    }
+  ]
 }
