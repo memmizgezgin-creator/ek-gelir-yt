@@ -9,7 +9,7 @@
         "ge"
       ],
       "start": 1.0,
-      "end": 74.873
+      "end": 73.593
     },
     {
       "index": 2,
@@ -19,8 +19,8 @@
         "wiredie",
         "tungsten"
       ],
-      "start": 74.873,
-      "end": 150.629
+      "start": 73.593,
+      "end": 147.899
     },
     {
       "index": 3,
@@ -30,8 +30,8 @@
         "mushet",
         "taylor"
       ],
-      "start": 150.629,
-      "end": 252.783
+      "start": 147.899,
+      "end": 247.449
     },
     {
       "index": 4,
@@ -41,8 +41,8 @@
         "sinter",
         "patent"
       ],
-      "start": 252.783,
-      "end": 351.322
+      "start": 247.449,
+      "end": 345.178
     },
     {
       "index": 5,
@@ -52,8 +52,8 @@
         "patent",
         "shop"
       ],
-      "start": 351.322,
-      "end": 425.009
+      "start": 345.178,
+      "end": 416.689
     },
     {
       "index": 6,
@@ -63,8 +63,8 @@
         "krupp",
         "lathe"
       ],
-      "start": 425.009,
-      "end": 503.714
+      "start": 416.689,
+      "end": 492.002
     },
     {
       "index": 7,
@@ -74,8 +74,8 @@
         "toolbit",
         "shop"
       ],
-      "start": 503.714,
-      "end": 601.648
+      "start": 492.002,
+      "end": 589.403
     },
     {
       "index": 8,
@@ -85,8 +85,8 @@
         "krupp",
         "patent"
       ],
-      "start": 601.648,
-      "end": 690.64
+      "start": 589.403,
+      "end": 677.691
     },
     {
       "index": 9,
@@ -96,8 +96,8 @@
         "lathe",
         "carbide"
       ],
-      "start": 690.64,
-      "end": 765.165
+      "start": 677.691,
+      "end": 750.872
     },
     {
       "index": 10,
@@ -107,8 +107,8 @@
         "shop",
         "tungsten"
       ],
-      "start": 765.165,
-      "end": 849.029
+      "start": 750.872,
+      "end": 834.735
     },
     {
       "index": 11,
@@ -118,8 +118,8 @@
         "cnc",
         "chips"
       ],
-      "start": 849.029,
-      "end": 987.876
+      "start": 834.735,
+      "end": 971.407
     },
     {
       "index": 12,
@@ -129,8 +129,8 @@
         "insert",
         "krupp"
       ],
-      "start": 987.876,
-      "end": 1048.532
+      "start": 971.407,
+      "end": 1029.396
     },
     {
       "index": 13,
@@ -140,1320 +140,1320 @@
         "gold",
         "shop"
       ],
-      "start": 1048.532,
-      "end": 1123.071
+      "start": 1029.396,
+      "end": 1102.612
     }
   ],
   "sentences": [
     {
       "section": 1,
       "start": 1.0,
-      "end": 8.701,
+      "end": 8.019,
       "text": "In January of 1929, Time magazine reported a price that sounded like a misprint."
     },
     {
       "section": 1,
-      "start": 9.051,
-      "end": 14.406,
+      "start": 8.369,
+      "end": 13.723,
       "text": "A new material for cutting tools was selling for five hundred dollars a pound."
     },
     {
       "section": 1,
-      "start": 14.756,
-      "end": 17.06,
+      "start": 14.073,
+      "end": 16.377,
       "text": "Almost the price of platinum."
     },
     {
       "section": 1,
-      "start": 17.41,
-      "end": 19.906,
+      "start": 16.727,
+      "end": 19.223,
       "text": "Almost twice the price of gold."
     },
     {
       "section": 1,
-      "start": 21.056,
-      "end": 23.637,
+      "start": 20.373,
+      "end": 22.955,
       "text": "And it was on sale to machine shops."
     },
     {
       "section": 1,
-      "start": 24.787,
-      "end": 26.195,
+      "start": 24.105,
+      "end": 25.513,
       "text": "What was this stuff?"
     },
     {
       "section": 1,
-      "start": 26.545,
-      "end": 34.609,
+      "start": 25.863,
+      "end": 33.927,
       "text": "Why would a factory pay more than the price of gold for a lump of grey metal that goes on the end of a lathe tool?"
     },
     {
       "section": 1,
-      "start": 34.959,
-      "end": 39.973,
+      "start": 34.277,
+      "end": 39.29,
       "text": "The material was called Widia, and in Germany it came from the Krupp works."
     },
     {
       "section": 1,
-      "start": 40.323,
-      "end": 43.416,
+      "start": 39.64,
+      "end": 42.733,
       "text": "Its American cousin was called Carboloy."
     },
     {
       "section": 1,
-      "start": 44.566,
-      "end": 50.07,
+      "start": 43.883,
+      "end": 49.387,
       "text": "The answer starts in a place nobody would expect, inside a light bulb factory."
     },
     {
       "section": 1,
-      "start": 50.42,
-      "end": 57.588,
+      "start": 49.737,
+      "end": 56.905,
       "text": "It runs through a rival that was already very good, and a hard powder that no one could use on its own."
     },
     {
       "section": 1,
-      "start": 57.938,
-      "end": 63.229,
+      "start": 57.255,
+      "end": 62.546,
       "text": "Later we will meet a country that ran short of its main ingredient in a war."
     },
     {
       "section": 1,
-      "start": 63.579,
-      "end": 72.923,
+      "start": 62.896,
+      "end": 71.643,
       "text": "And at the end, I will show you one machinist's number that tells you how far this material has come since 1929."
     },
     {
       "section": 2,
-      "start": 74.873,
-      "end": 77.795,
+      "start": 73.593,
+      "end": 76.515,
       "text": "The story does not begin with a lathe."
     },
     {
       "section": 2,
-      "start": 78.145,
-      "end": 80.193,
+      "start": 76.865,
+      "end": 78.913,
       "text": "It begins with a lamp."
     },
     {
       "section": 2,
-      "start": 81.343,
-      "end": 87.061,
+      "start": 80.063,
+      "end": 85.781,
       "text": "Early in the twentieth century, the best light bulbs used a thin wire of tungsten."
     },
     {
       "section": 2,
-      "start": 87.411,
-      "end": 95.155,
+      "start": 86.131,
+      "end": 93.875,
       "text": "Tungsten has the highest melting point of any element, three thousand four hundred and twenty two degrees Celsius."
     },
     {
       "section": 2,
-      "start": 95.505,
-      "end": 99.963,
+      "start": 94.225,
+      "end": 98.683,
       "text": "That is why it can glow white hot inside a bulb and not melt."
     },
     {
       "section": 2,
-      "start": 101.113,
-      "end": 107.812,
+      "start": 99.833,
+      "end": 106.532,
       "text": "Wire like that is made by pulling it through a tiny hole in a hard block called a drawing die."
     },
     {
       "section": 2,
-      "start": 108.162,
-      "end": 112.279,
+      "start": 106.882,
+      "end": 110.999,
       "text": "Each pass makes the wire thinner, and the die slowly wears."
     },
     {
       "section": 2,
-      "start": 113.429,
-      "end": 117.12,
+      "start": 112.149,
+      "end": 115.84,
       "text": "So the lamp industry needed very hard dies."
     },
     {
       "section": 2,
-      "start": 117.47,
-      "end": 122.505,
+      "start": 116.19,
+      "end": 121.225,
       "text": "In Germany, a research group tied to the lamp maker Osram went looking."
     },
     {
       "section": 2,
-      "start": 122.855,
-      "end": 127.655,
+      "start": 121.575,
+      "end": 126.375,
       "text": "They worked with tungsten carbide, a compound of tungsten and carbon."
     },
     {
       "section": 2,
-      "start": 128.005,
-      "end": 133.871,
+      "start": 126.725,
+      "end": 132.591,
       "text": "Their stated aim was a sintered material that could replace diamonds for working metal."
     },
     {
       "section": 2,
-      "start": 135.021,
-      "end": 137.709,
+      "start": 133.741,
+      "end": 136.429,
       "text": "Tungsten carbide was not new."
     },
     {
       "section": 2,
-      "start": 138.059,
-      "end": 144.438,
+      "start": 136.779,
+      "end": 141.707,
       "text": "The French chemist Henri Moissan had first made it in 1893."
     },
     {
       "section": 2,
-      "start": 144.788,
-      "end": 146.665,
+      "start": 142.057,
+      "end": 143.935,
       "text": "It was extremely hard."
     },
     {
       "section": 2,
-      "start": 147.015,
-      "end": 148.679,
+      "start": 144.285,
+      "end": 145.949,
       "text": "It was also a problem."
     },
     {
       "section": 3,
-      "start": 150.629,
-      "end": 155.28,
+      "start": 147.899,
+      "end": 152.549,
       "text": "Before we get to that problem, we need to meet the real villain of this story."
     },
     {
       "section": 3,
-      "start": 155.63,
-      "end": 157.913,
+      "start": 152.899,
+      "end": 155.182,
       "text": "It is not a rival company."
     },
     {
       "section": 3,
-      "start": 158.263,
-      "end": 159.5,
+      "start": 155.532,
+      "end": 156.769,
       "text": "It is heat."
     },
     {
       "section": 3,
-      "start": 160.65,
-      "end": 164.021,
+      "start": 157.919,
+      "end": 161.29,
       "text": "When a lathe tool cuts steel, it does not slice."
     },
     {
       "section": 3,
-      "start": 164.371,
-      "end": 169.0,
+      "start": 161.64,
+      "end": 166.269,
       "text": "It shoves into the metal and forces a layer to shear off as a chip."
     },
     {
       "section": 3,
-      "start": 169.35,
-      "end": 173.702,
+      "start": 166.619,
+      "end": 170.971,
       "text": "That chip slides across the face of the tool under huge pressure."
     },
     {
       "section": 3,
-      "start": 174.052,
-      "end": 180.047,
+      "start": 171.321,
+      "end": 177.316,
       "text": "Much of that effort turns into heat, and it gathers in a tiny spot right at the cutting edge."
     },
     {
       "section": 3,
-      "start": 181.197,
-      "end": 185.25,
+      "start": 178.466,
+      "end": 182.519,
       "text": "For most of the nineteenth century, tools were carbon steel."
     },
     {
       "section": 3,
-      "start": 185.6,
-      "end": 187.392,
+      "start": 182.869,
+      "end": 184.661,
       "text": "Hot steel goes soft."
     },
     {
       "section": 3,
-      "start": 187.742,
-      "end": 192.03,
+      "start": 185.011,
+      "end": 189.299,
       "text": "So the machinist's rule was simple: go slow and keep it cool."
     },
     {
       "section": 3,
-      "start": 193.18,
-      "end": 195.548,
+      "start": 190.449,
+      "end": 192.817,
       "text": "Then steel makers fought back."
     },
     {
       "section": 3,
-      "start": 195.898,
-      "end": 207.674,
+      "start": 193.167,
+      "end": 203.535,
       "text": "In 1868 an English metallurgist named Robert Forester Mushet made a steel that is considered the forerunner of modern high-speed steel."
     },
     {
       "section": 3,
-      "start": 208.024,
-      "end": 221.016,
+      "start": 203.885,
+      "end": 215.619,
       "text": "In 1899 and 1900, Frederick Winslow Taylor and Maunsel White at Bethlehem Steel heated tool steels far hotter than the trade thought sensible."
     },
     {
       "section": 3,
-      "start": 221.366,
-      "end": 226.465,
+      "start": 215.969,
+      "end": 221.067,
       "text": "Cutting speed roughly tripled, from thirty to ninety surface feet per minute."
     },
     {
       "section": 3,
-      "start": 226.815,
-      "end": 232.468,
+      "start": 221.417,
+      "end": 227.135,
       "text": "The new tools caused a sensation at the Paris Exhibition of 1900."
     },
     {
       "section": 3,
-      "start": 233.618,
-      "end": 235.559,
+      "start": 228.285,
+      "end": 230.226,
       "text": "That was high-speed steel."
     },
     {
       "section": 3,
-      "start": 235.909,
-      "end": 237.061,
+      "start": 230.576,
+      "end": 231.728,
       "text": "It was good."
     },
     {
       "section": 3,
-      "start": 237.411,
-      "end": 238.883,
+      "start": 232.078,
+      "end": 233.55,
       "text": "It was cheap enough."
     },
     {
       "section": 3,
-      "start": 239.233,
-      "end": 240.812,
+      "start": 233.9,
+      "end": 235.479,
       "text": "And it was the wall."
     },
     {
       "section": 3,
-      "start": 241.162,
-      "end": 245.194,
+      "start": 235.829,
+      "end": 239.861,
       "text": "A steel tool can only run so hot before it gives up."
     },
     {
       "section": 3,
-      "start": 246.344,
-      "end": 248.435,
+      "start": 241.011,
+      "end": 243.101,
       "text": "So the question was this."
     },
     {
       "section": 3,
-      "start": 248.785,
-      "end": 250.833,
+      "start": 243.451,
+      "end": 245.499,
       "text": "Could anything push past it?"
     },
     {
       "section": 4,
-      "start": 252.783,
-      "end": 255.641,
+      "start": 247.449,
+      "end": 250.308,
       "text": "Tungsten carbide looked like the answer."
     },
     {
       "section": 4,
-      "start": 255.991,
-      "end": 262.093,
+      "start": 250.658,
+      "end": 256.759,
       "text": "Its Mohs hardness is somewhere between nine and nine and a half, right below diamond."
     },
     {
       "section": 4,
-      "start": 262.443,
-      "end": 263.851,
+      "start": 257.109,
+      "end": 258.517,
       "text": "And it is heavy."
     },
     {
       "section": 4,
-      "start": 264.201,
-      "end": 267.145,
+      "start": 258.867,
+      "end": 261.811,
       "text": "It is about twice as dense as steel."
     },
     {
       "section": 4,
-      "start": 268.295,
-      "end": 272.284,
+      "start": 262.961,
+      "end": 266.951,
       "text": "But a pure carbide body was not a practical cutting tool."
     },
     {
       "section": 4,
-      "start": 272.634,
-      "end": 275.642,
+      "start": 267.301,
+      "end": 270.309,
       "text": "Something had to bind the grains together."
     },
     {
       "section": 4,
-      "start": 276.792,
-      "end": 278.883,
+      "start": 271.459,
+      "end": 273.549,
       "text": "The fix came from a patent."
     },
     {
       "section": 4,
-      "start": 279.233,
-      "end": 292.097,
+      "start": 273.899,
+      "end": 285.953,
       "text": "On the thirtieth of March, 1923, Karl Schröter, then head of research and development at Osram, filed what is regarded as the first cemented carbide patent."
     },
     {
       "section": 4,
-      "start": 292.447,
-      "end": 296.756,
+      "start": 286.303,
+      "end": 290.612,
       "text": "It was German patent number four two zero six eight nine."
     },
     {
       "section": 4,
-      "start": 297.106,
-      "end": 302.226,
+      "start": 290.962,
+      "end": 296.082,
       "text": "The material was first meant for drawing dies in the light bulb industry."
     },
     {
       "section": 4,
-      "start": 303.376,
-      "end": 306.043,
+      "start": 297.232,
+      "end": 299.899,
       "text": "The idea was simple, and clever."
     },
     {
       "section": 4,
-      "start": 306.393,
-      "end": 309.827,
+      "start": 300.249,
+      "end": 303.683,
       "text": "Mix fine tungsten carbide powder with cobalt."
     },
     {
       "section": 4,
-      "start": 310.177,
-      "end": 311.692,
+      "start": 304.033,
+      "end": 305.548,
       "text": "Press it into shape."
     },
     {
       "section": 4,
-      "start": 312.042,
-      "end": 319.381,
+      "start": 305.898,
+      "end": 313.237,
       "text": "Then bake it, a process called sintering, at between fourteen hundred and sixteen hundred degrees Celsius."
     },
     {
       "section": 4,
-      "start": 319.731,
-      "end": 324.787,
+      "start": 313.587,
+      "end": 318.643,
       "text": "At that heat the cobalt melts and partly dissolves the carbide grains."
     },
     {
       "section": 4,
-      "start": 325.137,
-      "end": 330.513,
+      "start": 318.993,
+      "end": 324.369,
       "text": "When it cools, the cobalt locks everything together, like cement around gravel."
     },
     {
       "section": 4,
-      "start": 331.663,
-      "end": 334.543,
+      "start": 325.519,
+      "end": 328.399,
       "text": "Hard grains, held by a tough metal."
     },
     {
       "section": 4,
-      "start": 334.893,
-      "end": 340.823,
+      "start": 328.749,
+      "end": 334.679,
       "text": "That one idea is still behind every carbide insert in a modern machine shop."
     },
     {
       "section": 4,
-      "start": 341.973,
-      "end": 344.384,
+      "start": 335.829,
+      "end": 338.24,
       "text": "But a patent is not a product."
     },
     {
       "section": 4,
-      "start": 344.734,
-      "end": 346.419,
+      "start": 338.59,
+      "end": 340.275,
       "text": "Osram made lamps."
     },
     {
       "section": 4,
-      "start": 346.769,
-      "end": 349.372,
+      "start": 340.625,
+      "end": 343.228,
       "text": "So who would turn this into a tool?"
     },
     {
       "section": 5,
-      "start": 351.322,
-      "end": 359.919,
+      "start": 345.178,
+      "end": 353.093,
       "text": "At the end of 1925, Osram sold the license to Friedrich Krupp, the great steel maker in Essen."
     },
     {
       "section": 5,
-      "start": 361.069,
-      "end": 362.179,
+      "start": 354.243,
+      "end": 355.352,
       "text": "Why sell?"
     },
     {
       "section": 5,
-      "start": 362.529,
-      "end": 366.561,
+      "start": 355.702,
+      "end": 359.734,
       "text": "The sources I found do not give Osram's own reason."
     },
     {
       "section": 5,
-      "start": 366.911,
-      "end": 373.545,
+      "start": 360.084,
+      "end": 366.719,
       "text": "One notes that Krupp did not yet have the equipment to use the material on an industrial scale."
     },
     {
       "section": 5,
-      "start": 373.895,
-      "end": 379.442,
+      "start": 367.069,
+      "end": 372.615,
       "text": "Even so, Krupp was a steel maker, and it knew the customers who needed to cut steel."
     },
     {
       "section": 5,
-      "start": 380.592,
-      "end": 382.043,
+      "start": 373.765,
+      "end": 375.216,
       "text": "It moved fast."
     },
     {
       "section": 5,
-      "start": 382.393,
-      "end": 389.475,
+      "start": 375.566,
+      "end": 382.03,
       "text": "In 1926 the company put the sintered carbide on the market under a brand name."
     },
     {
       "section": 5,
-      "start": 389.825,
-      "end": 391.169,
+      "start": 382.38,
+      "end": 383.724,
       "text": "It was Widia."
     },
     {
       "section": 5,
-      "start": 391.519,
-      "end": 396.81,
+      "start": 384.074,
+      "end": 389.365,
       "text": "The name is short for the German words wie Diamant, which means like diamond."
     },
     {
       "section": 5,
-      "start": 397.96,
-      "end": 399.603,
+      "start": 390.515,
+      "end": 392.157,
       "text": "It was a bold name."
     },
     {
       "section": 5,
-      "start": 399.953,
-      "end": 406.694,
+      "start": 392.507,
+      "end": 399.249,
       "text": "Even a modern writer calls the marketing a little hyperbolic, since carbide is not quite diamond."
     },
     {
       "section": 5,
-      "start": 407.044,
-      "end": 410.543,
+      "start": 399.599,
+      "end": 403.097,
       "text": "But as a promise to a machinist, it was close enough."
     },
     {
       "section": 5,
-      "start": 411.693,
-      "end": 417.538,
+      "start": 404.247,
+      "end": 409.218,
       "text": "So by 1926 the material existed, and it had a brand."
     },
     {
       "section": 5,
-      "start": 417.888,
-      "end": 420.171,
+      "start": 409.568,
+      "end": 411.851,
       "text": "But no one had seen it cut."
     },
     {
       "section": 5,
-      "start": 420.521,
-      "end": 423.059,
+      "start": 412.201,
+      "end": 414.739,
       "text": "That would happen in front of a crowd."
     },
     {
       "section": 6,
-      "start": 425.009,
-      "end": 431.495,
+      "start": 416.689,
+      "end": 423.175,
       "text": "Quick guess before I answer: how many times faster than high-speed steel do you think it cut?"
     },
     {
       "section": 6,
-      "start": 432.645,
-      "end": 439.45,
+      "start": 424.325,
+      "end": 430.405,
       "text": "In 1927 carbide cutting tools were shown at an exhibition in Leipzig."
     },
     {
       "section": 6,
-      "start": 439.8,
-      "end": 446.221,
+      "start": 430.755,
+      "end": 437.176,
       "text": "What they saw was steel being cut at speeds of up to one hundred and fifty meters per minute."
     },
     {
       "section": 6,
-      "start": 446.571,
-      "end": 450.475,
+      "start": 437.526,
+      "end": 441.43,
       "text": "That is almost four times faster than high-speed steel."
     },
     {
       "section": 6,
-      "start": 451.625,
-      "end": 454.633,
+      "start": 442.58,
+      "end": 445.588,
       "text": "Think about what that means on the shop floor."
     },
     {
       "section": 6,
-      "start": 454.983,
-      "end": 459.719,
+      "start": 445.938,
+      "end": 450.674,
       "text": "A job that took a whole shift might now take a quarter of the time."
     },
     {
       "section": 6,
-      "start": 460.069,
-      "end": 465.168,
+      "start": 451.024,
+      "end": 456.123,
       "text": "A machine that sat waiting for the tool could finally be pushed to its limit."
     },
     {
       "section": 6,
-      "start": 466.318,
-      "end": 474.425,
+      "start": 457.273,
+      "end": 464.803,
       "text": "One handbook, Machinery's Handbook, gives 1927 as the year carbide tools reached the market."
     },
     {
       "section": 6,
-      "start": 474.775,
-      "end": 480.065,
+      "start": 465.153,
+      "end": 469.591,
       "text": "One reference gives 1928 for the United States."
     },
     {
       "section": 6,
-      "start": 480.415,
-      "end": 484.319,
+      "start": 469.941,
+      "end": 473.845,
       "text": "The dates differ by source, but the picture is the same."
     },
     {
       "section": 6,
-      "start": 484.669,
-      "end": 494.333,
+      "start": 474.195,
+      "end": 482.621,
       "text": "Between 1926 and 1928, a new class of cutting tool left the lab and walked into the factory."
     },
     {
       "section": 6,
-      "start": 495.483,
-      "end": 499.067,
+      "start": 483.771,
+      "end": 487.355,
       "text": "And it still cost almost twice as much as gold."
     },
     {
       "section": 6,
-      "start": 499.417,
-      "end": 501.764,
+      "start": 487.705,
+      "end": 490.052,
       "text": "So why did anyone buy it?"
     },
     {
       "section": 7,
-      "start": 503.714,
-      "end": 508.706,
+      "start": 492.002,
+      "end": 496.994,
       "text": "Here is the logic, and it is the same logic a shop would use today."
     },
     {
       "section": 7,
-      "start": 509.856,
-      "end": 513.632,
+      "start": 498.144,
+      "end": 501.92,
       "text": "The price in the magazine was per pound of the material."
     },
     {
       "section": 7,
-      "start": 513.982,
-      "end": 517.459,
+      "start": 502.27,
+      "end": 505.747,
       "text": "But no lathe tool is made of a pound of carbide."
     },
     {
       "section": 7,
-      "start": 517.809,
-      "end": 522.631,
+      "start": 506.097,
+      "end": 510.919,
       "text": "A small tip, brazed onto a cheap steel shank, uses only a sliver."
     },
     {
       "section": 7,
-      "start": 522.981,
-      "end": 525.477,
+      "start": 511.269,
+      "end": 513.765,
       "text": "The steel does the structural work."
     },
     {
       "section": 7,
-      "start": 525.827,
-      "end": 528.643,
+      "start": 514.115,
+      "end": 516.931,
       "text": "The carbide sits where the cutting happens."
     },
     {
       "section": 7,
-      "start": 529.793,
-      "end": 532.95,
+      "start": 518.081,
+      "end": 521.238,
       "text": "So the cost of the tip itself was small."
     },
     {
       "section": 7,
-      "start": 533.3,
-      "end": 536.244,
+      "start": 521.588,
+      "end": 524.532,
       "text": "What counted was the cost of the hour."
     },
     {
       "section": 7,
-      "start": 536.594,
-      "end": 542.397,
+      "start": 524.882,
+      "end": 530.685,
       "text": "A lathe, an operator, a floor, a boss and a power bill all run by the hour."
     },
     {
       "section": 7,
-      "start": 542.747,
-      "end": 549.509,
+      "start": 531.035,
+      "end": 537.797,
       "text": "If a tool lets you make parts in a quarter of the time, you have a lathe that is worth almost four lathes."
     },
     {
       "section": 7,
-      "start": 550.659,
-      "end": 555.267,
+      "start": 538.947,
+      "end": 543.555,
       "text": "That is why the price per pound did not matter as much as it sounds."
     },
     {
       "section": 7,
-      "start": 555.617,
-      "end": 557.665,
+      "start": 543.905,
+      "end": 545.953,
       "text": "A shop did not buy pounds."
     },
     {
       "section": 7,
-      "start": 558.015,
-      "end": 560.042,
+      "start": 546.303,
+      "end": 548.33,
       "text": "It bought finished parts per hour."
     },
     {
       "section": 7,
-      "start": 561.192,
-      "end": 566.845,
+      "start": 549.48,
+      "end": 555.133,
       "text": "And that is also why carbide spread so fast to jobs where speed had been a dream."
     },
     {
       "section": 7,
-      "start": 567.195,
-      "end": 572.401,
+      "start": 555.483,
+      "end": 560.155,
       "text": "In January 1929, Time reported what it could cut."
     },
     {
       "section": 7,
-      "start": 572.751,
-      "end": 573.967,
+      "start": 560.505,
+      "end": 561.721,
       "text": "Cast iron."
     },
     {
       "section": 7,
-      "start": 574.317,
-      "end": 575.234,
+      "start": 562.071,
+      "end": 562.989,
       "text": "Steel."
     },
     {
       "section": 7,
-      "start": 575.584,
-      "end": 576.715,
+      "start": 563.339,
+      "end": 564.469,
       "text": "Copper."
     },
     {
       "section": 7,
-      "start": 577.065,
-      "end": 577.918,
+      "start": 564.819,
+      "end": 565.673,
       "text": "Glass."
     },
     {
       "section": 7,
-      "start": 578.268,
-      "end": 579.313,
+      "start": 566.023,
+      "end": 567.068,
       "text": "Porcelain."
     },
     {
       "section": 7,
-      "start": 579.663,
-      "end": 580.73,
+      "start": 567.418,
+      "end": 568.485,
       "text": "Bakelite."
     },
     {
       "section": 7,
-      "start": 581.08,
-      "end": 581.997,
+      "start": 568.835,
+      "end": 569.752,
       "text": "Mica."
     },
     {
       "section": 7,
-      "start": 582.347,
-      "end": 583.158,
+      "start": 570.102,
+      "end": 570.913,
       "text": "Rubber."
     },
     {
       "section": 7,
-      "start": 583.508,
-      "end": 591.103,
+      "start": 571.263,
+      "end": 578.857,
       "text": "The article said carbide did everything the finest, hardest tool steel could do, and many other jobs besides."
     },
     {
       "section": 7,
-      "start": 592.253,
-      "end": 599.698,
+      "start": 580.007,
+      "end": 587.453,
       "text": "But the hardest material in the shop was about to find a rival of a different kind, a rival with a flag."
     },
     {
       "section": 8,
-      "start": 601.648,
-      "end": 605.787,
+      "start": 589.403,
+      "end": 593.541,
       "text": "That Time article was not really about one company."
     },
     {
       "section": 8,
-      "start": 606.137,
-      "end": 607.609,
+      "start": 593.891,
+      "end": 595.363,
       "text": "It was about two."
     },
     {
       "section": 8,
-      "start": 607.959,
-      "end": 610.455,
+      "start": 595.713,
+      "end": 598.209,
       "text": "Krupp called its material Widia."
     },
     {
       "section": 8,
-      "start": 610.805,
-      "end": 617.61,
+      "start": 598.559,
+      "end": 605.365,
       "text": "General Electric called its own Carboloy, sold by a GE subsidiary, the Carboloy Company."
     },
     {
       "section": 8,
-      "start": 618.76,
-      "end": 628.019,
+      "start": 606.515,
+      "end": 615.773,
       "text": "In the United States, Krupp's selling agent was an old firm, Thomas Prosser and Son, which had represented Krupp for seventy five years."
     },
     {
       "section": 8,
-      "start": 628.369,
-      "end": 631.313,
+      "start": 616.123,
+      "end": 619.067,
       "text": "So the rivalry on the page was simple."
     },
     {
       "section": 8,
-      "start": 631.663,
-      "end": 640.132,
+      "start": 619.417,
+      "end": 627.887,
       "text": "German Widia against American Carboloy, one agent against one subsidiary, the same grey metal under two names."
     },
     {
       "section": 8,
-      "start": 641.282,
-      "end": 646.637,
+      "start": 629.037,
+      "end": 634.391,
       "text": "Here the story gets harder to tell, because the record I could confirm is thin."
     },
     {
       "section": 8,
-      "start": 646.987,
-      "end": 649.888,
+      "start": 634.741,
+      "end": 637.643,
       "text": "I can tell you what Time reported."
     },
     {
       "section": 8,
-      "start": 650.238,
-      "end": 654.59,
+      "start": 637.993,
+      "end": 642.345,
       "text": "Both materials were a mix of tungsten, carbon and cobalt."
     },
     {
       "section": 8,
-      "start": 654.94,
-      "end": 658.183,
+      "start": 642.695,
+      "end": 645.937,
       "text": "Both sold at the same eye watering price."
     },
     {
       "section": 8,
-      "start": 658.533,
-      "end": 665.893,
+      "start": 646.287,
+      "end": 652.943,
       "text": "And both were new enough in 1929 that a magazine had to explain them to its readers."
     },
     {
       "section": 8,
-      "start": 667.043,
-      "end": 671.992,
+      "start": 654.093,
+      "end": 659.043,
       "text": "What I cannot tell you is who won the patent arguments behind the scenes."
     },
     {
       "section": 8,
-      "start": 672.342,
-      "end": 676.289,
+      "start": 659.393,
+      "end": 663.339,
       "text": "I did not find a source that settles it, so I will not guess."
     },
     {
       "section": 8,
-      "start": 677.439,
-      "end": 683.732,
+      "start": 664.489,
+      "end": 670.783,
       "text": "What I can tell you is that the idea was spreading faster than any one company could hold it."
     },
     {
       "section": 8,
-      "start": 684.082,
-      "end": 688.69,
+      "start": 671.133,
+      "end": 675.741,
       "text": "And it was also spreading across a border that Krupp did not control."
     },
     {
       "section": 9,
-      "start": 690.64,
-      "end": 699.579,
+      "start": 677.691,
+      "end": 686.117,
       "text": "In 1929, the same year as the Time article, the Soviet Union developed its own cemented carbide."
     },
     {
       "section": 9,
-      "start": 699.929,
-      "end": 701.763,
+      "start": 686.467,
+      "end": 688.302,
       "text": "It was called Pobedit."
     },
     {
       "section": 9,
-      "start": 702.913,
-      "end": 708.375,
+      "start": 689.452,
+      "end": 694.913,
       "text": "Pobedit was about ninety percent tungsten carbide and ten percent cobalt."
     },
     {
       "section": 9,
-      "start": 708.725,
-      "end": 712.031,
+      "start": 695.263,
+      "end": 698.57,
       "text": "It was the same basic recipe as Widia."
     },
     {
       "section": 9,
-      "start": 712.381,
-      "end": 715.261,
+      "start": 698.92,
+      "end": 701.8,
       "text": "Different flag, same cement and gravel."
     },
     {
       "section": 9,
-      "start": 716.411,
-      "end": 718.993,
+      "start": 702.95,
+      "end": 705.531,
       "text": "So the basic idea was spreading."
     },
     {
       "section": 9,
-      "start": 719.343,
-      "end": 723.78,
+      "start": 705.881,
+      "end": 710.319,
       "text": "The craft was in the details, and the details were in the grains."
     },
     {
       "section": 9,
-      "start": 724.13,
-      "end": 733.73,
+      "start": 710.669,
+      "end": 719.693,
       "text": "By 1929, workers at Krupp and Osram had identified the benefits of making the tungsten carbide grains finer."
     },
     {
       "section": 9,
-      "start": 734.08,
-      "end": 740.309,
+      "start": 720.043,
+      "end": 726.272,
       "text": "Early on, a grain size of about half a micron to three microns counted as fine."
     },
     {
       "section": 9,
-      "start": 740.659,
-      "end": 752.03,
+      "start": 726.622,
+      "end": 737.737,
       "text": "By 1939 the same group found that a small amount of vanadium and tantalum carbide stopped some grains from growing too large during sintering."
     },
     {
       "section": 9,
-      "start": 753.18,
-      "end": 760.433,
+      "start": 738.887,
+      "end": 746.14,
       "text": "These sound like small steps, but they show a material still being tuned a decade after the first patent."
     },
     {
       "section": 9,
-      "start": 760.783,
-      "end": 763.215,
+      "start": 746.49,
+      "end": 748.922,
       "text": "And then Germany went to war."
     },
     {
       "section": 10,
-      "start": 765.165,
-      "end": 769.283,
+      "start": 750.872,
+      "end": 754.989,
       "text": "Now we come back to the country that had to ration carbide."
     },
     {
       "section": 10,
-      "start": 770.433,
-      "end": 775.275,
+      "start": 756.139,
+      "end": 760.982,
       "text": "During the Second World War, Germany had almost no tungsten of its own."
     },
     {
       "section": 10,
-      "start": 775.625,
-      "end": 783.263,
+      "start": 761.332,
+      "end": 768.969,
       "text": "It had no native source, and Portugal, the main European source, came under pressure from both sides of the war."
     },
     {
       "section": 10,
-      "start": 783.613,
-      "end": 790.141,
+      "start": 769.319,
+      "end": 775.847,
       "text": "Tungsten was an important raw material for weapons, equipment and the tools that made them."
     },
     {
       "section": 10,
-      "start": 791.291,
-      "end": 796.027,
+      "start": 776.997,
+      "end": 781.733,
       "text": "Tungsten went into high-speed steel, and tungsten went into carbide."
     },
     {
       "section": 10,
-      "start": 796.377,
-      "end": 798.211,
+      "start": 782.083,
+      "end": 783.918,
       "text": "Which use was better?"
     },
     {
       "section": 10,
-      "start": 799.361,
-      "end": 802.945,
+      "start": 785.068,
+      "end": 788.652,
       "text": "The answer, according to the sources, was carbide."
     },
     {
       "section": 10,
-      "start": 803.295,
-      "end": 811.146,
+      "start": 789.002,
+      "end": 796.853,
       "text": "Tungsten cuts metal more efficiently when it is locked in a carbide tool than when it is alloyed into high-speed steel."
     },
     {
       "section": 10,
-      "start": 811.496,
-      "end": 815.997,
+      "start": 797.203,
+      "end": 801.704,
       "text": "So Germany used carbide for metal cutting as much as it could."
     },
     {
       "section": 10,
-      "start": 817.147,
-      "end": 819.089,
+      "start": 802.854,
+      "end": 804.795,
       "text": "Let me say that plainly."
     },
     {
       "section": 10,
-      "start": 819.439,
-      "end": 824.665,
+      "start": 805.145,
+      "end": 810.372,
       "text": "A country short of tungsten used carbide for metal cutting wherever it could."
     },
     {
       "section": 10,
-      "start": 825.015,
-      "end": 827.746,
+      "start": 810.722,
+      "end": 813.453,
       "text": "That is a verdict on the material."
     },
     {
       "section": 10,
-      "start": 828.896,
-      "end": 838.453,
+      "start": 814.603,
+      "end": 824.16,
       "text": "Tungsten semicarbide was also used for a small number of projectiles, but with limited reserves it was mainly kept for machine tools."
     },
     {
       "section": 10,
-      "start": 839.603,
-      "end": 843.145,
+      "start": 825.31,
+      "end": 828.851,
       "text": "Which brings us to the question I promised to answer."
     },
     {
       "section": 10,
-      "start": 843.495,
-      "end": 847.079,
+      "start": 829.201,
+      "end": 832.785,
       "text": "What does all this look like on a real shop floor today?"
     },
     {
       "section": 11,
-      "start": 849.029,
-      "end": 851.653,
+      "start": 834.735,
+      "end": 837.359,
       "text": "Here is what a machinist sees today."
     },
     {
       "section": 11,
-      "start": 852.003,
-      "end": 854.051,
+      "start": 837.709,
+      "end": 839.757,
       "text": "Start with the plain numbers."
     },
     {
       "section": 11,
-      "start": 854.401,
-      "end": 862.251,
+      "start": 840.107,
+      "end": 847.958,
       "text": "A common rule of thumb says that carbide can start at about four times the surface speed of high-speed steel."
     },
     {
       "section": 11,
-      "start": 862.601,
-      "end": 872.564,
+      "start": 848.308,
+      "end": 858.271,
       "text": "On low carbon, mild steel, that works out to about one hundred surface feet per minute for high-speed steel, and about four hundred for carbide."
     },
     {
       "section": 11,
-      "start": 873.714,
-      "end": 875.527,
+      "start": 859.421,
+      "end": 861.234,
       "text": "Take a two inch bar."
     },
     {
       "section": 11,
-      "start": 875.877,
-      "end": 881.083,
+      "start": 861.584,
+      "end": 866.789,
       "text": "At one hundred feet per minute, that is about two hundred revolutions per minute."
     },
     {
       "section": 11,
-      "start": 881.433,
-      "end": 886.19,
+      "start": 867.139,
+      "end": 871.897,
       "text": "With carbide at four hundred, the same bar turns at about eight hundred."
     },
     {
       "section": 11,
-      "start": 886.54,
-      "end": 891.916,
+      "start": 872.247,
+      "end": 877.623,
       "text": "Four hundred feet per minute is about one hundred and twenty two meters per minute."
     },
     {
       "section": 11,
-      "start": 893.066,
-      "end": 897.93,
+      "start": 878.773,
+      "end": 882.954,
       "text": "Now compare that with Leipzig in 1927."
     },
     {
       "section": 11,
-      "start": 898.28,
-      "end": 903.229,
+      "start": 883.304,
+      "end": 888.253,
       "text": "The headline figure then was up to one hundred and fifty meters per minute."
     },
     {
       "section": 11,
-      "start": 903.579,
-      "end": 910.449,
+      "start": 888.603,
+      "end": 895.473,
       "text": "Today, one hundred and twenty two is the starting number for a careful machinist on mild steel."
     },
     {
       "section": 11,
-      "start": 910.799,
-      "end": 912.463,
+      "start": 895.823,
+      "end": 897.487,
       "text": "It is not the limit."
     },
     {
       "section": 11,
-      "start": 912.813,
-      "end": 914.775,
+      "start": 897.837,
+      "end": 899.799,
       "text": "It is where you begin."
     },
     {
       "section": 11,
-      "start": 915.125,
-      "end": 919.072,
+      "start": 900.149,
+      "end": 904.096,
       "text": "That is my answer to the number I promised at the start."
     },
     {
       "section": 11,
-      "start": 919.422,
-      "end": 925.886,
+      "start": 904.446,
+      "end": 910.185,
       "text": "The record of 1927 is now the first guess on a Monday morning."
     },
     {
       "section": 11,
-      "start": 927.036,
-      "end": 929.212,
+      "start": 911.335,
+      "end": 913.511,
       "text": "The tool has changed too."
     },
     {
       "section": 11,
-      "start": 929.562,
-      "end": 935.706,
+      "start": 913.861,
+      "end": 920.005,
       "text": "Today the cutting edge is often a separate piece, brazed, welded or clamped to a holder."
     },
     {
       "section": 11,
-      "start": 936.056,
-      "end": 941.368,
+      "start": 920.355,
+      "end": 925.667,
       "text": "A clamped indexable insert lets you turn to a fresh edge when one wears."
     },
     {
       "section": 11,
-      "start": 941.718,
-      "end": 955.542,
+      "start": 926.017,
+      "end": 939.073,
       "text": "Sandvik Coromant in 1969 was the first in the world to offer ceramic coated carbide inserts, and it said its coating raised cutting performance by as much as fifty percent."
     },
     {
       "section": 11,
-      "start": 956.692,
-      "end": 959.252,
+      "start": 940.223,
+      "end": 942.783,
       "text": "You can still read the cut by the chip."
     },
     {
       "section": 11,
-      "start": 959.602,
-      "end": 964.402,
+      "start": 943.133,
+      "end": 947.933,
       "text": "On a high-speed steel tool, a good chip comes off straw to golden yellow."
     },
     {
       "section": 11,
-      "start": 964.752,
-      "end": 968.144,
+      "start": 948.283,
+      "end": 951.675,
       "text": "On carbide, a good chip runs purple to blue."
     },
     {
       "section": 11,
-      "start": 968.494,
-      "end": 971.95,
+      "start": 952.025,
+      "end": 955.481,
       "text": "It is the same old rule, written in colour."
     },
     {
       "section": 11,
-      "start": 972.3,
-      "end": 974.775,
+      "start": 955.831,
+      "end": 958.305,
       "text": "The carbide tool runs hotter."
     },
     {
       "section": 11,
-      "start": 975.925,
-      "end": 978.506,
+      "start": 959.455,
+      "end": 962.037,
       "text": "And not everything is carbide."
     },
     {
       "section": 11,
-      "start": 978.856,
-      "end": 983.741,
+      "start": 962.387,
+      "end": 967.272,
       "text": "Drill bits, taps and reamers are often still made of high-speed steel."
     },
     {
       "section": 11,
-      "start": 984.091,
-      "end": 985.926,
+      "start": 967.622,
+      "end": 969.457,
       "text": "A good shop keeps both."
     },
     {
       "section": 12,
-      "start": 987.876,
-      "end": 991.289,
+      "start": 971.407,
+      "end": 974.82,
       "text": "The story of the name has a quiet last chapter."
     },
     {
       "section": 12,
-      "start": 992.439,
-      "end": 999.287,
+      "start": 975.97,
+      "end": 982.029,
       "text": "In 1938, Philip McKenna founded Kennametal near Latrobe, Pennsylvania."
     },
     {
       "section": 12,
-      "start": 999.637,
-      "end": 1008.555,
+      "start": 982.379,
+      "end": 991.296,
       "text": "He had developed and patented a tungsten titanium carbide while working at a steel company, and he started Kennametal to sell it."
     },
     {
       "section": 12,
-      "start": 1009.705,
-      "end": 1016.617,
+      "start": 992.446,
+      "end": 999.145,
       "text": "In 2002, Kennametal bought the Widia group for one hundred and eighty eight million euros."
     },
     {
       "section": 12,
-      "start": 1016.967,
-      "end": 1021.148,
+      "start": 999.495,
+      "end": 1003.313,
       "text": "In 2009 it revived Widia as a brand."
     },
     {
       "section": 12,
-      "start": 1021.498,
-      "end": 1028.773,
+      "start": 1003.663,
+      "end": 1009.637,
       "text": "In 2026 the brand marked one hundred years since 1926."
     },
     {
       "section": 12,
-      "start": 1029.923,
-      "end": 1040.504,
+      "start": 1010.787,
+      "end": 1021.368,
       "text": "So the name that began as a Krupp promise to look like diamond now sits on the shelf in a company that grew from the American side of the same idea."
     },
     {
       "section": 12,
-      "start": 1041.654,
-      "end": 1046.582,
+      "start": 1022.518,
+      "end": 1027.446,
       "text": "Widia has also become a generic word for carbide in several countries."
     },
     {
       "section": 13,
-      "start": 1048.532,
-      "end": 1052.564,
+      "start": 1029.396,
+      "end": 1033.428,
       "text": "So why did a shop pay more than the price of gold for carbide?"
     },
     {
       "section": 13,
-      "start": 1053.714,
-      "end": 1056.658,
+      "start": 1034.578,
+      "end": 1037.522,
       "text": "Because the thing they bought was not metal."
     },
     {
       "section": 13,
-      "start": 1057.008,
-      "end": 1058.288,
+      "start": 1037.872,
+      "end": 1039.152,
       "text": "It was time."
     },
     {
       "section": 13,
-      "start": 1058.638,
-      "end": 1062.649,
+      "start": 1039.502,
+      "end": 1043.513,
       "text": "High-speed steel was a wall, and carbide was a door in it."
     },
     {
       "section": 13,
-      "start": 1062.999,
-      "end": 1071.297,
+      "start": 1043.863,
+      "end": 1052.161,
       "text": "A machine that could cut almost four times faster paid for the price very quickly, even at five hundred dollars a pound."
     },
     {
       "section": 13,
-      "start": 1072.447,
-      "end": 1075.711,
+      "start": 1053.311,
+      "end": 1056.575,
       "text": "And the odd thing is how plain the idea is."
     },
     {
       "section": 13,
-      "start": 1076.061,
-      "end": 1079.283,
+      "start": 1056.925,
+      "end": 1060.147,
       "text": "A diamond substitute for a light bulb die."
     },
     {
       "section": 13,
-      "start": 1079.633,
-      "end": 1082.683,
+      "start": 1060.497,
+      "end": 1063.547,
       "text": "A powder, a bit of cobalt and an oven."
     },
     {
       "section": 13,
-      "start": 1083.033,
-      "end": 1086.404,
+      "start": 1063.897,
+      "end": 1067.268,
       "text": "Hard grains, held together by something tough."
     },
     {
       "section": 13,
-      "start": 1087.554,
-      "end": 1091.735,
+      "start": 1068.418,
+      "end": 1071.917,
       "text": "It cost more than gold in 1929."
     },
     {
       "section": 13,
-      "start": 1092.085,
-      "end": 1098.784,
+      "start": 1072.267,
+      "end": 1078.965,
       "text": "Today the same idea sits in machine shops everywhere, in a tip small enough to lose on the floor."
     },
     {
       "section": 13,
-      "start": 1099.934,
-      "end": 1104.286,
+      "start": 1080.115,
+      "end": 1083.827,
       "text": "Imagine you run a shop in 1929."
     },
     {
       "section": 13,
-      "start": 1104.636,
-      "end": 1111.441,
+      "start": 1084.177,
+      "end": 1090.983,
       "text": "A salesman offers you carbide at five hundred dollars a pound, almost twice the price of gold."
     },
     {
       "section": 13,
-      "start": 1111.791,
-      "end": 1115.738,
+      "start": 1091.333,
+      "end": 1095.279,
       "text": "Would you have paid for carbide, or stayed with high-speed steel?"
     },
     {
       "section": 13,
-      "start": 1116.088,
-      "end": 1117.859,
+      "start": 1095.629,
+      "end": 1097.4,
       "text": "Tell us in the comments."
     },
     {
       "section": 13,
-      "start": 1119.009,
-      "end": 1121.121,
+      "start": 1098.55,
+      "end": 1100.662,
       "text": "Subscribe for the next story."
     }
   ],
   "sample_rate": 24000,
-  "duration": 1123.071
+  "duration": 1102.612
 }

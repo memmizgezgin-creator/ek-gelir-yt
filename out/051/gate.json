@@ -3,11 +3,11 @@
   "checks": {
     "duration": {
       "ok": true,
-      "detail": "18.72 min"
+      "detail": "18.38 min"
     },
     "sync": {
       "ok": true,
-      "detail": "video 1123.08s, audio 1123.07s"
+      "detail": "video 1102.64s, audio 1102.61s"
     },
     "resolution": {
       "ok": true,
@@ -27,11 +27,11 @@
     },
     "pace": {
       "ok": true,
-      "detail": "168 shots, average 6.68s, too long none, overused none, cards 18% (max 25%)"
+      "detail": "162 shots, average 6.81s, too long none, overused none, cards 20% (max 25%)"
     },
     "illustrations": {
       "ok": true,
-      "detail": "80 (max 82)"
+      "detail": "81 (max 82)"
     },
     "visual_qa": {
       "ok": true,

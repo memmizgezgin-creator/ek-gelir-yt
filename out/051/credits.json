@@ -82,22 +82,22 @@
   {
     "key": "shop",
     "file": "shop-2.jpg",
-    "title": "File:VIEW SHOWING NORTHEAST FRONT OF POWER PLANT-MACHINE SHOP - Clay Spur Bentonite Plant and Camp, Power Plant-Machine Shop, Clay Spur Siding on Burlington Northern Railroad, HAER WYO,23-OSAG.V,1-M-1.tif",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "https://www.loc.gov/pictures/item/wy0214.photos.174674p",
-    "source": "https://commons.wikimedia.org/wiki/File:VIEW_SHOWING_NORTHEAST_FRONT_OF_POWER_PLANT-MACHINE_SHOP_-_Clay_Spur_Bentonite_Plant_and_Camp,_Power_Plant-Machine_Shop,_Clay_Spur_Siding_on_Burlington_Northern_Railroad,_HAER_WYO,23-OSAG.V,1-M-1.tif"
-  },
-  {
-    "key": "shop",
-    "file": "shop-3.jpg",
     "title": "File:VIEW SHOWING SOUTHWEST REAR AND SOUTHEAST SIDE OF POWER PLANT-MACHINE SHOP - Clay Spur Bentonite Plant and Camp, Power Plant-Machine Shop, Clay Spur Siding on Burlington HAER WYO,23-OSAG.V,1-M-4.tif",
     "license": "Public domain",
     "license_url": "",
     "artist": "Unknown author",
     "credit": "https://www.loc.gov/pictures/item/wy0214.photos.174677p",
     "source": "https://commons.wikimedia.org/wiki/File:VIEW_SHOWING_SOUTHWEST_REAR_AND_SOUTHEAST_SIDE_OF_POWER_PLANT-MACHINE_SHOP_-_Clay_Spur_Bentonite_Plant_and_Camp,_Power_Plant-Machine_Shop,_Clay_Spur_Siding_on_Burlington_HAER_WYO,23-OSAG.V,1-M-4.tif"
+  },
+  {
+    "key": "shop",
+    "file": "shop-3.jpg",
+    "title": "File:VIEW SHOWING NORTHEAST FRONT OF POWER PLANT-MACHINE SHOP - Clay Spur Bentonite Plant and Camp, Power Plant-Machine Shop, Clay Spur Siding on Burlington Northern Railroad, HAER WYO,23-OSAG.V,1-M-1.tif",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown author",
+    "credit": "https://www.loc.gov/pictures/item/wy0214.photos.174674p",
+    "source": "https://commons.wikimedia.org/wiki/File:VIEW_SHOWING_NORTHEAST_FRONT_OF_POWER_PLANT-MACHINE_SHOP_-_Clay_Spur_Bentonite_Plant_and_Camp,_Power_Plant-Machine_Shop,_Clay_Spur_Siding_on_Burlington_Northern_Railroad,_HAER_WYO,23-OSAG.V,1-M-1.tif"
   },
   {
     "key": "shop",
@@ -212,26 +212,6 @@
   {
     "key": "toolbit",
     "file": "toolbit-6.jpg",
-    "title": "File:Spiral Bit for Foot Lathe Used by William Beattie of Beattie Manufacturing Company, St. Louis - DPLA - dce3cad1f80112f1cdde93c66aebaa74 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Heartland Hub.\nRecord in source catalog\nDPLA identifier: dce3cad1f80112f1cdde93c66aebaa74\nMissouri Historical Society identifier: 2021-014-0019",
-    "source": "https://commons.wikimedia.org/wiki/File:Spiral_Bit_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_dce3cad1f80112f1cdde93c66aebaa74_(page_1).jpg"
-  },
-  {
-    "key": "toolbit",
-    "file": "toolbit-7.jpg",
-    "title": "File:Forstner Bit for Foot Lathe Used by William Beattie of Beattie Manufacturing Company, St. Louis - DPLA - e381440041915076d04a2d4aeda70e39 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Heartland Hub.\nRecord in source catalog\nDPLA identifier: e381440041915076d04a2d4aeda70e39\nMissouri Historical Society identifier: 2021-014-0021",
-    "source": "https://commons.wikimedia.org/wiki/File:Forstner_Bit_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_e381440041915076d04a2d4aeda70e39_(page_1).jpg"
-  },
-  {
-    "key": "toolbit",
-    "file": "toolbit-8.jpg",
     "title": "File:Forstner Bit for Foot Lathe Used by William Beattie of Beattie Manufacturing Company, St. Louis - DPLA - a0efd8ff5456ad7874d989464cd6bf4a (page 1).jpg",
     "license": "Public domain",
     "license_url": "",
@@ -241,13 +221,33 @@
   },
   {
     "key": "toolbit",
-    "file": "toolbit-9.jpg",
+    "file": "toolbit-7.jpg",
     "title": "File:Spiral Bit for Foot Lathe Used by William Beattie of Beattie Manufacturing Company, St. Louis - DPLA - dce3cad1f80112f1cdde93c66aebaa74 (page 2).jpg",
     "license": "Public domain",
     "license_url": "",
     "artist": "Unknown author",
     "credit": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Heartland Hub.\nRecord in source catalog\nDPLA identifier: dce3cad1f80112f1cdde93c66aebaa74\nMissouri Historical Society identifier: 2021-014-0019",
     "source": "https://commons.wikimedia.org/wiki/File:Spiral_Bit_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_dce3cad1f80112f1cdde93c66aebaa74_(page_2).jpg"
+  },
+  {
+    "key": "toolbit",
+    "file": "toolbit-8.jpg",
+    "title": "File:Spiral Bit for Foot Lathe Used by William Beattie of Beattie Manufacturing Company, St. Louis - DPLA - dce3cad1f80112f1cdde93c66aebaa74 (page 1).jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown author",
+    "credit": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Heartland Hub.\nRecord in source catalog\nDPLA identifier: dce3cad1f80112f1cdde93c66aebaa74\nMissouri Historical Society identifier: 2021-014-0019",
+    "source": "https://commons.wikimedia.org/wiki/File:Spiral_Bit_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_dce3cad1f80112f1cdde93c66aebaa74_(page_1).jpg"
+  },
+  {
+    "key": "toolbit",
+    "file": "toolbit-9.jpg",
+    "title": "File:Forstner Bit for Foot Lathe Used by William Beattie of Beattie Manufacturing Company, St. Louis - DPLA - e381440041915076d04a2d4aeda70e39 (page 1).jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown author",
+    "credit": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Heartland Hub.\nRecord in source catalog\nDPLA identifier: e381440041915076d04a2d4aeda70e39\nMissouri Historical Society identifier: 2021-014-0021",
+    "source": "https://commons.wikimedia.org/wiki/File:Forstner_Bit_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_e381440041915076d04a2d4aeda70e39_(page_1).jpg"
   },
   {
     "key": "mushet",
@@ -392,22 +392,22 @@
   {
     "key": "taylor",
     "file": "taylor-6.jpg",
-    "title": "File:F. Taylor at 1873.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Grap",
-    "credit": "Gaugler, Eduard (Hrsg.): Taylor, Frederick Winslow : The principles of scientific management ; Vademecum zu dem Klassiker der Wissenschaftlichen Betriebsführung. Düsseldorf: Verlag Wirtschaft und Finanzen, 1996.",
-    "source": "https://commons.wikimedia.org/wiki/File:F._Taylor_at_1873.jpg"
-  },
-  {
-    "key": "taylor",
-    "file": "taylor-7.jpg",
     "title": "File:F. Taylor at 1886.jpg",
     "license": "Public domain",
     "license_url": "",
     "artist": "Grap",
     "credit": "Gaugler, Eduard (Hrsg.): Taylor, Frederick Winslow : The principles of scientific management ; Vademecum zu dem Klassiker der Wissenschaftlichen Betriebsführung. Düsseldorf: Verlag Wirtschaft und Finanzen, 1996.",
     "source": "https://commons.wikimedia.org/wiki/File:F._Taylor_at_1886.jpg"
+  },
+  {
+    "key": "taylor",
+    "file": "taylor-7.jpg",
+    "title": "File:F. Taylor at 1873.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Grap",
+    "credit": "Gaugler, Eduard (Hrsg.): Taylor, Frederick Winslow : The principles of scientific management ; Vademecum zu dem Klassiker der Wissenschaftlichen Betriebsführung. Düsseldorf: Verlag Wirtschaft und Finanzen, 1996.",
+    "source": "https://commons.wikimedia.org/wiki/File:F._Taylor_at_1873.jpg"
   },
   {
     "key": "taylor",
@@ -502,22 +502,22 @@
   {
     "key": "paris",
     "file": "paris-8.jpg",
-    "title": "File:Exposition Universelle de 1900 la section française de l'Alimentation dans l'ancienne Galerie des Machines de l'Exposi, PH2437-19.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Cresson, Lucien, photographe",
-    "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/exposition-universelle-de-1900-la-section-francaise-de-l-alimentation-dans#infos-principales",
-    "source": "https://commons.wikimedia.org/wiki/File:Exposition_Universelle_de_1900_la_section_fran%C3%A7aise_de_l%27Alimentation_dans_l%27ancienne_Galerie_des_Machines_de_l%27Exposi,_PH2437-19.jpg"
-  },
-  {
-    "key": "paris",
-    "file": "paris-9.jpg",
     "title": "File:Exposition Universelle de 1900 la section française de l'Alimentation dans l'ancienne Galerie des Machines de l'Exposi, PH61887-1.jpg",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "artist": "Cresson, Lucien, photographe",
     "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/exposition-universelle-de-1900-la-section-francaise-de-l-alimentation-1#infos-principales",
     "source": "https://commons.wikimedia.org/wiki/File:Exposition_Universelle_de_1900_la_section_fran%C3%A7aise_de_l%27Alimentation_dans_l%27ancienne_Galerie_des_Machines_de_l%27Exposi,_PH61887-1.jpg"
+  },
+  {
+    "key": "paris",
+    "file": "paris-9.jpg",
+    "title": "File:Exposition Universelle de 1900 la section française de l'Alimentation dans l'ancienne Galerie des Machines de l'Exposi, PH2437-19.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cresson, Lucien, photographe",
+    "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/exposition-universelle-de-1900-la-section-francaise-de-l-alimentation-dans#infos-principales",
+    "source": "https://commons.wikimedia.org/wiki/File:Exposition_Universelle_de_1900_la_section_fran%C3%A7aise_de_l%27Alimentation_dans_l%27ancienne_Galerie_des_Machines_de_l%27Exposi,_PH2437-19.jpg"
   },
   {
     "key": "filament",
@@ -552,22 +552,22 @@
   {
     "key": "filament",
     "file": "filament-4.jpg",
-    "title": "File:Нить лампы накаливания.tif",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Alexander Klepnev",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D1%82%D1%8C_%D0%BB%D0%B0%D0%BC%D0%BF%D1%8B_%D0%BD%D0%B0%D0%BA%D0%B0%D0%BB%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.tif"
-  },
-  {
-    "key": "filament",
-    "file": "filament-5.jpg",
     "title": "File:Tungsten filament (2746192097).jpg",
     "license": "CC BY 2.0",
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "artist": "Anderson Mancini from Sao Paulo, Brazil",
     "credit": "Tungsten filament",
     "source": "https://commons.wikimedia.org/wiki/File:Tungsten_filament_(2746192097).jpg"
+  },
+  {
+    "key": "filament",
+    "file": "filament-5.jpg",
+    "title": "File:Нить лампы накаливания.tif",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Alexander Klepnev",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D1%82%D1%8C_%D0%BB%D0%B0%D0%BC%D0%BF%D1%8B_%D0%BD%D0%B0%D0%BA%D0%B0%D0%BB%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.tif"
   },
   {
     "key": "filament",
@@ -672,32 +672,32 @@
   {
     "key": "wiredie",
     "file": "wiredie-7.jpg",
-    "title": "File:W. H. Dayton Machines for Feeding Wire to Hammer - Dies - DPLA - fe4ede7543d68cc3ceabe18fd4164b9b (page 4).jpg",
+    "title": "File:W. H. Dayton Machines for Feeding Wire to Hammer - Dies - DPLA - fe4ede7543d68cc3ceabe18fd4164b9b (page 2).jpg",
     "license": "Public domain",
     "license_url": "",
     "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
     "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: fe4ede7543d68cc3ceabe18fd4164b9b\nNational Archives Identifier: 195998595",
-    "source": "https://commons.wikimedia.org/wiki/File:W._H._Dayton_Machines_for_Feeding_Wire_to_Hammer_-_Dies_-_DPLA_-_fe4ede7543d68cc3ceabe18fd4164b9b_(page_4).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:W._H._Dayton_Machines_for_Feeding_Wire_to_Hammer_-_Dies_-_DPLA_-_fe4ede7543d68cc3ceabe18fd4164b9b_(page_2).jpg"
   },
   {
     "key": "wiredie",
     "file": "wiredie-8.jpg",
-    "title": "File:W. H. Dayton Machines for Feeding Wire to Hammer - Dies - DPLA - fe4ede7543d68cc3ceabe18fd4164b9b (page 5).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: fe4ede7543d68cc3ceabe18fd4164b9b\nNational Archives Identifier: 195998595",
-    "source": "https://commons.wikimedia.org/wiki/File:W._H._Dayton_Machines_for_Feeding_Wire_to_Hammer_-_Dies_-_DPLA_-_fe4ede7543d68cc3ceabe18fd4164b9b_(page_5).jpg"
-  },
-  {
-    "key": "wiredie",
-    "file": "wiredie-9.jpg",
     "title": "File:W. H. Dayton Machines for Feeding Wire to Hammer - Dies - DPLA - fe4ede7543d68cc3ceabe18fd4164b9b (page 6).jpg",
     "license": "Public domain",
     "license_url": "",
     "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
     "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: fe4ede7543d68cc3ceabe18fd4164b9b\nNational Archives Identifier: 195998595",
     "source": "https://commons.wikimedia.org/wiki/File:W._H._Dayton_Machines_for_Feeding_Wire_to_Hammer_-_Dies_-_DPLA_-_fe4ede7543d68cc3ceabe18fd4164b9b_(page_6).jpg"
+  },
+  {
+    "key": "wiredie",
+    "file": "wiredie-9.jpg",
+    "title": "File:W. H. Dayton Machines for Feeding Wire to Hammer - Dies - DPLA - fe4ede7543d68cc3ceabe18fd4164b9b (page 4).jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
+    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: fe4ede7543d68cc3ceabe18fd4164b9b\nNational Archives Identifier: 195998595",
+    "source": "https://commons.wikimedia.org/wiki/File:W._H._Dayton_Machines_for_Feeding_Wire_to_Hammer_-_Dies_-_DPLA_-_fe4ede7543d68cc3ceabe18fd4164b9b_(page_4).jpg"
   },
   {
     "key": "tungsten",
@@ -732,22 +732,22 @@
   {
     "key": "tungsten",
     "file": "tungsten-4.jpg",
-    "title": "File:Wolframite, quartz, calcite.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Parent Géry",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Wolframite,_quartz,_calcite.jpg"
-  },
-  {
-    "key": "tungsten",
-    "file": "tungsten-5.jpg",
     "title": "File:Wolframite, arsénopyrite, quartz, calcite.jpg",
     "license": "CC BY-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "artist": "Parent Géry",
     "credit": "Own work",
     "source": "https://commons.wikimedia.org/wiki/File:Wolframite,_ars%C3%A9nopyrite,_quartz,_calcite.jpg"
+  },
+  {
+    "key": "tungsten",
+    "file": "tungsten-5.jpg",
+    "title": "File:Wolframite, quartz, calcite.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Parent Géry",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Wolframite,_quartz,_calcite.jpg"
   },
   {
     "key": "tungsten",
@@ -821,17 +821,7 @@
   },
   {
     "key": "carbide",
-    "file": "carbide-4.png",
-    "title": "File:Spherical Tungster Carbide under Scanning Electron Microscope.png",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Gabriela P.",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Spherical_Tungster_Carbide_under_Scanning_Electron_Microscope.png"
-  },
-  {
-    "key": "carbide",
-    "file": "carbide-5.jpg",
+    "file": "carbide-4.jpg",
     "title": "File:Tungsten carbide tool.jpg",
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
@@ -841,23 +831,33 @@
   },
   {
     "key": "carbide",
-    "file": "carbide-6.jpg",
-    "title": "File:Tungsten Carbide.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "LUCIUS CORNELIUS SULLA FELIX",
+    "file": "carbide-5.png",
+    "title": "File:Spherical Tungster Carbide under Scanning Electron Microscope.png",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Gabriela P.",
     "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Tungsten_Carbide.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Spherical_Tungster_Carbide_under_Scanning_Electron_Microscope.png"
   },
   {
     "key": "carbide",
-    "file": "carbide-7.jpg",
+    "file": "carbide-6.jpg",
     "title": "File:Carbide Wolfram.jpg",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "19Eugene88",
     "credit": "Own work",
     "source": "https://commons.wikimedia.org/wiki/File:Carbide_Wolfram.jpg"
+  },
+  {
+    "key": "carbide",
+    "file": "carbide-7.jpg",
+    "title": "File:Tungsten Carbide.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "LUCIUS CORNELIUS SULLA FELIX",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Tungsten_Carbide.jpg"
   },
   {
     "key": "carbide",
@@ -1202,22 +1202,22 @@
   {
     "key": "soviet",
     "file": "soviet-2.jpg",
-    "title": "File:Облигация на сумму 25 рублей второй государственный заем индустриализации народного хозяйства front.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USSR government (issuer); designer and engraver not identified in the museum catalogue. Digital reproduction: Museum of ",
-    "credit": "Облигация на сумму 25 рублей, второй государственный заем индустриализации народного хозяйства (Russian); Аблігацыя на суму 25 рублёў, другая дзяржаўная пазыка індустрыялізацыі сельскай гаспадаркі (Belarusian); original JPEG. Retrieved 2026-10-20. The Belarusian catalogue heading says agricultural economy; the printed loan title and Russian catalogue say national economy.",
-    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BB%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D1%81%D1%83%D0%BC%D0%BC%D1%83_25_%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B9_%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%B5%D0%BC_%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D1%85%D0%BE%D0%B7%D1%8F%D0%B9%D1%81%D1%82%D0%B2%D0%B0_front.jpg"
-  },
-  {
-    "key": "soviet",
-    "file": "soviet-3.jpg",
     "title": "File:Облигация на сумму 5 рублей второй государственный заем индустриализации народного хозяйства front.jpg",
     "license": "Public domain",
     "license_url": "",
     "artist": "USSR government (issuer); designer and engraver not identified in the museum catalogue. Digital reproduction: Museum of ",
     "credit": "Облигация на сумму 5 рублей, второй государственный заем индустриализации народного хозяйства (Russian); Аблігацыя на суму 5 рублёў, другая дзяржаўная пазыка індустрыялізацыі сельскай гаспадаркі (Belarusian); original JPEG. Retrieved 2026-10-20. The Belarusian catalogue heading says agricultural economy; the printed loan title and Russian catalogue say national economy.",
     "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BB%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D1%81%D1%83%D0%BC%D0%BC%D1%83_5_%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B9_%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%B5%D0%BC_%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D1%85%D0%BE%D0%B7%D1%8F%D0%B9%D1%81%D1%82%D0%B2%D0%B0_front.jpg"
+  },
+  {
+    "key": "soviet",
+    "file": "soviet-3.jpg",
+    "title": "File:Облигация на сумму 25 рублей второй государственный заем индустриализации народного хозяйства front.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USSR government (issuer); designer and engraver not identified in the museum catalogue. Digital reproduction: Museum of ",
+    "credit": "Облигация на сумму 25 рублей, второй государственный заем индустриализации народного хозяйства (Russian); Аблігацыя на суму 25 рублёў, другая дзяржаўная пазыка індустрыялізацыі сельскай гаспадаркі (Belarusian); original JPEG. Retrieved 2026-10-20. The Belarusian catalogue heading says agricultural economy; the printed loan title and Russian catalogue say national economy.",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BB%D0%B8%D0%B3%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D1%81%D1%83%D0%BC%D0%BC%D1%83_25_%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B9_%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%B5%D0%BC_%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D1%85%D0%BE%D0%B7%D1%8F%D0%B9%D1%81%D1%82%D0%B2%D0%B0_front.jpg"
   },
   {
     "key": "soviet",
@@ -1362,26 +1362,6 @@
   {
     "key": "cnc",
     "file": "cnc-4.jpg",
-    "title": "File:Turning (machining process)-Qom City 2007-Iran 04.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Mostafameraji",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Turning_(machining_process)-Qom_City_2007-Iran_04.jpg"
-  },
-  {
-    "key": "cnc",
-    "file": "cnc-5.jpg",
-    "title": "File:Turning (machining process)-Qom City 2007-Iran 02.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Mostafameraji",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Turning_(machining_process)-Qom_City_2007-Iran_02.jpg"
-  },
-  {
-    "key": "cnc",
-    "file": "cnc-6.jpg",
     "title": "File:Turning (machining process)-Qom City 2007-Iran 05.jpg",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -1391,7 +1371,7 @@
   },
   {
     "key": "cnc",
-    "file": "cnc-7.jpg",
+    "file": "cnc-5.jpg",
     "title": "File:Lathe workshop.jpg",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1401,13 +1381,33 @@
   },
   {
     "key": "cnc",
-    "file": "cnc-8.jpg",
+    "file": "cnc-6.jpg",
+    "title": "File:Turning (machining process)-Qom City 2007-Iran 02.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Mostafameraji",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Turning_(machining_process)-Qom_City_2007-Iran_02.jpg"
+  },
+  {
+    "key": "cnc",
+    "file": "cnc-7.jpg",
     "title": "File:Turning (machining process)-Qom City 2007-Iran 01.jpg",
     "license": "CC0",
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "artist": "Mostafameraji",
     "credit": "Own work",
     "source": "https://commons.wikimedia.org/wiki/File:Turning_(machining_process)-Qom_City_2007-Iran_01.jpg"
+  },
+  {
+    "key": "cnc",
+    "file": "cnc-8.jpg",
+    "title": "File:Turning (machining process)-Qom City 2007-Iran 04.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Mostafameraji",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Turning_(machining_process)-Qom_City_2007-Iran_04.jpg"
   },
   {
     "key": "cnc",
