@@ -10,7 +10,7 @@ import argparse
 import numpy as np
 import soundfile as sf
 
-from common import MODELS, OUT, find_script, log, parse_script, save_json, split_sentences, fail
+from common import MODELS, OUT, find_script, log, parse_script, save_json, speakable, split_sentences, fail
 
 SR = 24000
 PAUSE_SENT = 0.35
@@ -69,7 +69,7 @@ def main() -> None:
         sec_start = t
         for pi, par in enumerate(sec.paragraphs):
             for sent in split_sentences(par):
-                audio, sr = kokoro.create(sent, voice=voice, speed=speed, lang=lang)
+                audio, sr = kokoro.create(speakable(sent), voice=voice, speed=speed, lang=lang)
                 if sr != SR:
                     fail(f"unexpected sample rate {sr}")
                 audio = audio.astype(np.float32)

@@ -116,3 +116,46 @@ def load_json(p: Path, default=None):
 def save_json(p: Path, data) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+# ---- spoken numbers: Kokoro reads "1818" as "one thousand eight hundred eighteen", nobody says a year like that
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+_UNITS_AFTER = re.compile(r"\s*(?:°|%|degrees?|percent|rpm|revolutions|metres?|meters?|mm|millimet|centimet|cm|km|kilomet|feet|foot|ft|inch|inches|miles?|tons?|tonnes?|pounds?|lbs?|kg|kilo|grams?|dollars?|marks?|francs?|pieces?|workers?|men|people|employees|units?|tools?|copies|times|hours?|minutes?|seconds?|surface|sfm|m/min|horsepower|hp|watts?)\b", re.I)
+
+
+def _two(n: int) -> str:
+    if n < 20:
+        return _ONES[n]
+    return _TENS[n // 10] + ("" if n % 10 == 0 else "-" + _ONES[n % 10])
+
+
+def say_year(y: int, plural: bool = False) -> str:
+    """1818 -> eighteen eighteen, 1907 -> nineteen oh seven, 1900 -> nineteen hundred, 2005 -> two thousand five,
+    2019 -> twenty nineteen; plural: 1920s -> nineteen twenties, 1800s -> eighteen hundreds."""
+    hi, lo = divmod(y, 100)
+    if 2000 <= y <= 2009:
+        words = "two thousand" + ("" if lo == 0 else " " + _ONES[lo])
+        return words + ("s" if plural else "")
+    if lo == 0:
+        return _two(hi) + (" hundreds" if plural else " hundred")
+    tail = ("oh " + _ONES[lo]) if lo < 10 else _two(lo)
+    if plural:
+        tail = tail[:-1] + "ies" if tail.endswith("y") else tail + "s"
+    return f"{_two(hi)} {tail}"
+
+
+def speakable(text: str) -> str:
+    """Text for the voice only (captions keep the digits). Years 1100-2099 are said the way people say them."""
+    def rep(m: re.Match) -> str:
+        num, s = m.group(1), m.group(2)
+        y = int(num)
+        if not 1100 <= y <= 2099:
+            return m.group(0)
+        if not s and _UNITS_AFTER.match(text, m.end()):
+            return m.group(0)          # "1500 degrees", "3000 rpm" are quantities, not years
+        start = m.start()
+        if start and text[start - 1] in "$€£":
+            return m.group(0)
+        return say_year(y, plural=bool(s))
+    return re.sub(r"(?<![\d,.])(\d{4})('?s)?(?![\d,.]\d)(?!,\d)", rep, text)
