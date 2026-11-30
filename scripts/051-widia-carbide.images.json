@@ -1,0 +1,116 @@
+{
+  "_exclude": [],
+  "_exclude_words": [
+    "skyline",
+    "exterior"
+  ],
+  "lathe": [
+    "lathe 1920s machine shop",
+    "engine lathe antique",
+    "metal lathe historic photograph"
+  ],
+  "shop": [
+    "machine shop workers lathes 1920s",
+    "machine shop interior early 20th century photograph",
+    "factory lathes belts line shaft photograph"
+  ],
+  "toolbit": [
+    "lathe tool bit",
+    "lathe tool post cutting",
+    "brazed carbide tool bit"
+  ],
+  "mushet": [
+    "Robert Forester Mushet",
+    "crucible steel furnace Sheffield",
+    "Sheffield steel works 19th century"
+  ],
+  "taylor": [
+    "Frederick Winslow Taylor",
+    "Frederick Winslow Taylor stopwatch machine shop",
+    "Bethlehem Steel machine shop 1900s"
+  ],
+  "paris": [
+    "Exposition Universelle 1900 Paris machinery",
+    "Paris Exposition 1900 Galerie des machines"
+  ],
+  "filament": [
+    "tungsten filament lamp",
+    "incandescent lamp factory 1920s",
+    "Osram lamp production"
+  ],
+  "wiredie": [
+    "wire drawing die",
+    "wire drawing machine historic",
+    "drawing die tungsten carbide"
+  ],
+  "tungsten": [
+    "tungsten metal",
+    "wolframite ore",
+    "tungsten powder"
+  ],
+  "carbide": [
+    "tungsten carbide",
+    "cemented carbide",
+    "carbide tipped tool"
+  ],
+  "sinter": [
+    "sintering furnace powder metallurgy",
+    "powder metallurgy press die",
+    "hydraulic press powder compaction"
+  ],
+  "patent": [
+    "patent drawing lathe tool 1920s",
+    "German patent drawing 1923",
+    "Patentschrift 1923"
+  ],
+  "krupp": [
+    "Krupp Gussstahlfabrik Essen interior",
+    "Krupp works Essen workers 1920s",
+    "Krupp Essen steel works historical"
+  ],
+  "leipzig": [
+    "Leipziger Messe 1927",
+    "Leipzig trade fair 1920s",
+    "Leipziger Messe Messehaus 1920s"
+  ],
+  "gold": [
+    "gold bars",
+    "gold coin 1920s double eagle",
+    "gold ingot stack"
+  ],
+  "ge": [
+    "General Electric Schenectady works 1920s",
+    "General Electric factory interior 1920s",
+    "Schenectady General Electric laboratory"
+  ],
+  "munitions": [
+    "shell factory World War II lathe",
+    "machine shop World War II workers lathe",
+    "war production machine shop 1940s"
+  ],
+  "soviet": [
+    "Soviet machine shop 1930s",
+    "Soviet factory lathe 1930s workers",
+    "Soviet industrialization factory workers"
+  ],
+  "insert": [
+    "indexable insert",
+    "carbide insert turning",
+    "CNC turning insert"
+  ],
+  "chips": [
+    "steel chips lathe turning",
+    "metal chips lathe swarf",
+    "turning steel chip blue"
+  ],
+  "cnc": [
+    "CNC lathe turning",
+    "CNC machining center cutting",
+    "end mill carbide milling"
+  ],
+  "drill": [
+    "twist drill bit carbide",
+    "solid carbide end mill",
+    "carbide drill"
+  ]
+}
