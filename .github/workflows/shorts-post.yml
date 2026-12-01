@@ -3,7 +3,7 @@ name: shorts-post
 # Uploads the oldest waiting Short twice a day, so Shorts spread out instead of arriving in bursts.
 on:
   schedule:
-    - cron: "23 12,18 * * *"   # 13:23 and 19:23 Amsterdam (winter); GitHub may start late
+    - cron: "23 */2 * * *"   # GitHub skips many scheduled runs, so it checks every 2 hours; a Short goes out only if the last one is 5+ hours old
   workflow_dispatch:
     inputs:
       count:
@@ -34,7 +34,8 @@ jobs:
         id: next
         run: |
           n="${{ github.event.inputs.count || '1' }}"
-          files=$(python -c "import json,os,sys;q=json.load(open('shorts/queue.json')) if os.path.exists('shorts/queue.json') else [];print(' '.join([x['file'] for x in q if x.get('status')=='pending'][:int(sys.argv[1])]))" "$n")
+          gap=5; [ "${{ github.event_name }}" = "workflow_dispatch" ] && gap=0
+          files=$(cd pipeline && python shorts.py due "$n" "$gap")
           echo "files=$files" >> "$GITHUB_OUTPUT"
           mkdir -p shorts/files
           for f in $files; do gh release download shorts-files -p "$f" -D shorts/files --clobber; done

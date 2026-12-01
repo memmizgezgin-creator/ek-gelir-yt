@@ -147,6 +147,17 @@ def render(vid: str, src: Path) -> None:
     save_json(QUEUE, queue)
 
 
+def due(count: int, gap_hours: float) -> str:
+    """Files to post now: none if the last Short went out less than gap_hours ago (cron fires often, posts rarely)."""
+    queue = load_json(QUEUE, [])
+    last = max((q.get("posted_at", "") for q in queue if q.get("status") == "posted"), default="")
+    if last and gap_hours > 0:
+        age = (time.time() - time.mktime(time.strptime(last, "%Y-%m-%dT%H:%M:%SZ")) + time.timezone) / 3600
+        if age < gap_hours:
+            return ""
+    return " ".join([q["file"] for q in queue if q.get("status") == "pending"][:count])
+
+
 def post_next(count: int) -> None:
     sys.path.insert(0, str(Path(__file__).parent))
     from upload import access_token, resumable_upload
@@ -190,6 +201,8 @@ def post_next(count: int) -> None:
 if __name__ == "__main__":
     if len(sys.argv) >= 4 and sys.argv[1] == "render":
         render(sys.argv[2], Path(sys.argv[3]))
+    elif len(sys.argv) >= 4 and sys.argv[1] == "due":
+        print(due(int(sys.argv[2]), float(sys.argv[3])))
     elif len(sys.argv) >= 2 and sys.argv[1] == "post-next":
         post_next(int(sys.argv[2]) if len(sys.argv) > 2 else 1)
     else:
