@@ -28,7 +28,7 @@ BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 QUEUE = ROOT / "shorts" / "queue.json"
 MIN_S, MAX_S = 20.0, 58.5
-FG_CROP_W, FG_CROP_H = 1600, 790   # top 790 rows (the long video's own captions sit below), a little trimmed at the sides
+FG_CROP_W, FG_CROP_H = 1920, 790   # top 790 rows (the long video's own captions sit below), a little trimmed at the sides
 FG_Y = 610               # where the picture sits in the vertical frame
 CAP_MARGIN_V = 500       # captions: bottom margin in the 1920 high frame
 
@@ -127,9 +127,10 @@ def render(vid: str, src: Path) -> None:
         overlay_png(p["hook"], png)
         captions_ass(sents[a:b + 1], t0, ass)
         out = dst_dir / f"{vid}-short-{n}.mp4"
-        filt = (f"[0:v]split[a][b];"
-                f"[a]scale=-2:{H},crop={W}:{H},boxblur=24:2,eq=brightness=-0.18[bg];"
-                f"[b]crop={FG_CROP_W}:{FG_CROP_H}:{(1920 - FG_CROP_W) // 2}:0,scale={W}:-2[fg];"
+        # both layers come from the top 790 rows, so the long video's own captions never show, not even blurred
+        filt = (f"[0:v]crop={FG_CROP_W}:{FG_CROP_H}:{(1920 - FG_CROP_W) // 2}:0,split[a][b];"
+                f"[a]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
+                f"[b]scale={W}:-2[fg];"
                 f"[bg][fg]overlay=0:{FG_Y}[v1];[v1][1:v]overlay=0:0[v2];"
                 f"[v2]subtitles={ass}[v];"
                 f"[0:a]afade=t=in:d=0.25,afade=t=out:st={dur - 0.5:.2f}:d=0.5[aud]")
