@@ -1,0 +1,50 @@
+name: fix-meta
+
+# One-off backfill (2026-12-01 audit): rebuild descriptions (credits no longer cut off the music
+# credit and AI note), refresh localized descriptions, publish credits pages, set the AI disclosure flag.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Episode ids, space separated"
+        default: "001 002 051"
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Credits pages
+        run: |
+          cd pipeline
+          for i in ${{ github.event.inputs.ids }}; do
+            python -c "import sys;from upload import credits_page;from common import *;v=sys.argv[1];credits_page(v,parse_script(find_script(v)).meta['title'],load_json(OUT/v/'credits.json',[]))" $i
+          done
+      - name: Descriptions
+        run: |
+          cd pipeline
+          for i in ${{ github.event.inputs.ids }}; do
+            python set_title.py $i
+            [ -f ../out/$i/localizations.json ] && python localize.py $i || true
+          done
+      - name: AI disclosure flag
+        run: cd pipeline && python set_synthetic.py
+      - name: Commit credits pages
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/credits
+          git commit -m "credits pages" || true
+          git pull --rebase --autostash -q origin main
+          git push

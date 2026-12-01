@@ -341,7 +341,7 @@ jobs:
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           d=out/${{ steps.topic.outputs.id }}
-          for f in topics.json scripts docs/learnings.md $d/music.json $d/shots-report.json $d/shots-preview.jpg $d/qa.json $d/credits.txt $d/credits.json $d/gate.json $d/*.srt $d/timeline.json $d/preview.jpg $d/thumbnail.jpg $d/thumb-variants $d/costs.json $d/upload.json $d/localizations.json; do
+          for f in topics.json scripts docs/learnings.md $d/music.json $d/shots-report.json $d/shots-preview.jpg $d/qa.json $d/credits.txt $d/credits.json $d/gate.json $d/*.srt $d/timeline.json $d/preview.jpg $d/thumbnail.jpg $d/thumb-variants $d/costs.json $d/upload.json $d/localizations.json docs/credits/${{ steps.topic.outputs.id }}.html; do
             [ -e "$f" ] && git add "$f"
           done
           git commit -m "video ${{ steps.topic.outputs.id }} ${{ steps.topic.outputs.slug }}: produced" || echo "nothing to commit"

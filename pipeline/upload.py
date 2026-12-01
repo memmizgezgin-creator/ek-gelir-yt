@@ -54,6 +54,26 @@ def resources(script) -> list[str]:
     return ([""] + out) if out else []
 
 
+HASHTAGS = "#machininghistory #cuttingtools #industrialhistory"
+CREDITS_URL = "https://memmizgezgin-creator.github.io/ek-gelir-yt/credits/"
+
+
+def credits_page(vid: str, title: str, credits: list[dict]) -> None:
+    """docs/credits/<vid>.html (GitHub Pages): every image with author, license and source link."""
+    import html
+    rows = "".join(
+        f"<li><a href=\"{html.escape(c['source'])}\">{html.escape(c['title'].removeprefix('File:'))}</a>: "
+        f"{html.escape(c['artist'])}, {html.escape(c['license'])}</li>" for c in credits)
+    music = load_json(OUT / vid / "music.json", {}).get("credit", "")
+    page = (f"<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+            f"<title>Credits {html.escape(title)}</title><body style='font:15px/1.5 sans-serif;max-width:900px;margin:2em auto;padding:0 1em'>"
+            f"<h1>{html.escape(title)}</h1><p>Lost Tool Archive. Image credits (Wikimedia Commons).</p><ol>{rows}</ol>"
+            f"<p>{html.escape(music)}</p></body>")
+    d = ROOT / "docs" / "credits"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{vid}.html").write_text(page, encoding="utf-8")
+
+
 def description(script, credits: list[dict]) -> str:
     srcs = [s.strip() for s in script.meta.get("sources", "").split("|") if s.strip()]
     lines = [script.meta.get("summary", "")]
@@ -67,16 +87,29 @@ def description(script, credits: list[dict]) -> str:
         t = 0 if i == 0 else int(s["start"])
         lines.append(f"{t // 60:02d}:{t % 60:02d} {s['title']}")
     lines += ["", "Sources"] + [f"- {s}" for s in srcs]
-    lines += ["", "Image credits (Wikimedia Commons)"]
-    lines += [f"- {c['title'].removeprefix('File:')}: {c['artist']}, {c['license']}, {c['source']}" for c in credits]
-    txt = OUT / script.vid / "credits.txt"
-    if not credits and txt.exists():
-        lines += [txt.read_text(encoding="utf-8").strip()]
     music = load_json(OUT / script.vid / "music.json", {})
     if music.get("credit"):
         lines += ["", music["credit"]]
-    lines += ["", "Narration is synthetic (text-to-speech). Script researched and fact-checked by the channel."]
-    text = "\n".join(x for x in lines if x is not None).strip()
+    lines += ["", "Narration is synthetic (text-to-speech). Some illustrations are AI-generated dramatized "
+              "reconstructions, not photographs. Script researched and fact-checked by the channel."]
+    # image credits last: full list on the credits page, compact lines in the description while they fit
+    head = "\n".join(x for x in lines if x is not None).strip()
+    tail = "\n\n" + HASHTAGS
+    if credits:
+        cl = ["", f"Image credits (Wikimedia Commons), full list: {CREDITS_URL}{script.vid}.html"]
+        # licenses that require attribution first, public domain after
+        for c in sorted(credits, key=lambda c: "public domain" in c.get("license", "").lower() or "cc0" in c.get("license", "").lower()):
+            line = f"- {c['title'].removeprefix('File:')[:90]}: {c['artist'][:60]}, {c['license']}"
+            if len(head) + len("\n".join(cl)) + len(line) + len(tail) + 40 > 4900:
+                cl.append("- more on the credits page")
+                break
+            cl.append(line)
+        head += "\n" + "\n".join(cl)
+    else:
+        txt = OUT / script.vid / "credits.txt"
+        if txt.exists():
+            head += "\n\n" + txt.read_text(encoding="utf-8").strip()
+    text = (head[:4900 - len(tail)] + tail).strip()
     return text[:4900]
 
 
@@ -124,6 +157,7 @@ def main() -> None:
     mp4 = OUT / f"{script_path.stem}.mp4"
     if not mp4.exists():
         mp4 = next(OUT.glob(f"{args.vid}-*.mp4"))
+    credits_page(args.vid, script.meta["title"], credits)
     vid_id = resumable_upload(token, mp4, meta)
     log(f"uploaded {vid_id} as {privacy}")
     try:  # topic group playlist (config/playlists.json, made by channel_setup.py)

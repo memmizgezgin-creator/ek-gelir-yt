@@ -172,7 +172,8 @@ def post_next(count: int) -> None:
         tags = [t.strip() for t in script.meta.get("tags", "").strip("[]").split(",") if t.strip()][:10]
         meta = {"snippet": {"title": title, "description": desc, "tags": tags + ["shorts"], "categoryId": "27",
                             "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-                "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
+                "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                           "containsSyntheticMedia": True}}
         vid_id = resumable_upload(token, f, meta)
         q.update(status="posted", video_id=vid_id, url=f"https://youtube.com/shorts/{vid_id}",
                  posted_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
