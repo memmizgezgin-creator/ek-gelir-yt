@@ -34,7 +34,7 @@ jobs:
         id: next
         run: |
           n="${{ github.event.inputs.count || '1' }}"
-          files=$(python -c "import json,sys;q=json.load(open('shorts/queue.json')) if __import__('os').path.exists('shorts/queue.json') else [];print(' '.join(x['file'] for x in q if x.get('status')=='pending'][:int(sys.argv[1])]))" "$n")
+          files=$(python -c "import json,os,sys;q=json.load(open('shorts/queue.json')) if os.path.exists('shorts/queue.json') else [];print(' '.join([x['file'] for x in q if x.get('status')=='pending'][:int(sys.argv[1])]))" "$n")
           echo "files=$files" >> "$GITHUB_OUTPUT"
           mkdir -p shorts/files
           for f in $files; do gh release download shorts-files -p "$f" -D shorts/files --clobber; done
