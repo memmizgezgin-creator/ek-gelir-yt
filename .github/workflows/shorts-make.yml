@@ -1,0 +1,104 @@
+name: shorts-make
+
+# Cuts 3 vertical Shorts from finished long episodes and queues them; shorts-post.yml uploads them spread over days.
+# produce.yml starts this after every new upload.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Episode ids, space separated, e.g. 001 002 051"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+  issues: write
+  id-token: write
+
+concurrency:
+  group: shorts-queue
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHORTS_NO_YEARS: "001 002"   # these two were voiced before years were spoken properly
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+
+      - name: Long videos (from the produce artifacts)
+        run: |
+          mkdir -p long
+          for id in ${{ github.event.inputs.ids }}; do
+            aid=$(gh api "repos/${{ github.repository }}/actions/artifacts?name=video-$id&per_page=20" \
+                  --jq '[.artifacts[]|select(.expired|not)]|sort_by(.created_at)|last|.id')
+            if [ -z "$aid" ] || [ "$aid" = "null" ]; then echo "::warning::no artifact for $id"; continue; fi
+            gh api "repos/${{ github.repository }}/actions/artifacts/$aid/zip" > long/$id.zip
+            mkdir -p long/$id && unzip -o -q long/$id.zip -d long/$id && rm long/$id.zip
+            ls -la long/$id
+          done
+
+      - name: Pick prompt
+        id: p
+        run: |
+          {
+            echo 'text<<EOP'
+            echo "Do this for each of these episodes, one after the other: ${{ github.event.inputs.ids }}. Skip an episode whose out/<id>/shorts.json already exists or that has no folder long/<id>."
+            for id in ${{ github.event.inputs.ids }}; do
+              legacy=""
+              case " $SHORTS_NO_YEARS " in *" $id "*) legacy="- This episode's voice reads years badly: use no sentence that contains a year written in digits (like 1818).";; esac
+              echo; echo "=== Episode $id ==="
+              sed -e "s/{{ID}}/$id/g" -e "s/{{LEGACY}}/$legacy/" prompts/shorts-pick.md
+            done
+            echo 'EOP'
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Pick moments (Claude, Max subscription)
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.p.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 40
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+
+      - name: Render Shorts
+        run: |
+          for id in ${{ github.event.inputs.ids }}; do
+            src=$(find long/$id -name "*.mp4" -size +20M | sort | head -1)
+            [ -n "$src" ] && [ -f out/$id/shorts.json ] || { echo "::warning::skip $id"; continue; }
+            (cd pipeline && python shorts.py render $id ../$src)
+          done
+
+      - name: Store files for the daily uploads (release shorts-files)
+        run: |
+          gh release view shorts-files >/dev/null 2>&1 || gh release create shorts-files --title "Shorts files" --notes "Rendered Shorts waiting for shorts-post.yml. Do not delete." --prerelease
+          for f in out/*/shorts/*.mp4; do [ -e "$f" ] && gh release upload shorts-files "$f" --clobber; done
+
+      - name: Commit queue
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shorts/queue.json out/*/shorts.json
+          git commit -m "shorts: queued ${{ github.event.inputs.ids }}" || true
+          git pull --rebase --autostash -q origin main
+          git push
+
+      - name: Report failure
+        if: failure()
+        run: |
+          gh label create pipeline-failure --color B60205 2>/dev/null || true
+          gh issue create --label pipeline-failure --title "Shorts failed: ${{ github.event.inputs.ids }} ($(date -u +%F))" \
+            --body "Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

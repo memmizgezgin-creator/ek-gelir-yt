@@ -1,0 +1,62 @@
+name: shorts-post
+
+# Uploads the oldest waiting Short twice a day, so Shorts spread out instead of arriving in bursts.
+on:
+  schedule:
+    - cron: "23 12,18 * * *"   # 13:23 and 19:23 Amsterdam (winter); GitHub may start late
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "How many Shorts to post now"
+        default: "1"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: shorts-queue
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Download the next files
+        id: next
+        run: |
+          n="${{ github.event.inputs.count || '1' }}"
+          files=$(python -c "import json,sys;q=json.load(open('shorts/queue.json')) if __import__('os').path.exists('shorts/queue.json') else [];print(' '.join(x['file'] for x in q if x.get('status')=='pending'][:int(sys.argv[1])]))" "$n")
+          echo "files=$files" >> "$GITHUB_OUTPUT"
+          mkdir -p shorts/files
+          for f in $files; do gh release download shorts-files -p "$f" -D shorts/files --clobber; done
+      - name: Upload to YouTube
+        if: steps.next.outputs.files != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd pipeline && python shorts.py post-next ${{ github.event.inputs.count || '1' }}
+      - name: Commit queue
+        if: always() && steps.next.outputs.files != ''
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shorts/queue.json
+          git commit -m "shorts: posted" || true
+          git pull --rebase --autostash -q origin main
+          git push
+      - name: Report failure
+        if: failure()
+        run: |
+          gh label create pipeline-failure --color B60205 2>/dev/null || true
+          gh issue create --label pipeline-failure --title "Short upload failed ($(date -u +%F))" \
+            --body "Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
