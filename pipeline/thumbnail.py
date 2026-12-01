@@ -20,7 +20,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
-from common import ASSETS, OUT, find_script, load_json, log, parse_script, save_json
+from common import ASSETS, OUT, fail, find_script, load_json, log, parse_script, save_json
 
 TW, TH = 1280, 720
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -146,6 +146,87 @@ def ab_set(script, out: Path, words: str, costs: dict) -> None:
     save_json(out / "costs.json", costs)
 
 
+def sepia_photo(path: Path) -> Image.Image:
+    """Archive photo, full bleed, sepia toned and darkened on the left where the words go."""
+    img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    img = ImageOps.fit(img, (TW, TH), Image.LANCZOS, centering=(0.5, 0.45))
+    g = ImageOps.autocontrast(ImageOps.grayscale(img), cutoff=1)
+    img = ImageOps.colorize(g, black=(18, 12, 8), white=(240, 222, 188), mid=(140, 108, 74))
+    img = ImageEnhance.Contrast(img).enhance(1.12)
+    shade = Image.new("L", (TW, TH), 0)
+    ds = ImageDraw.Draw(shade)
+    for x in range(TW):                       # dark on the left 45 %, fading out to 70 %
+        a = 235 if x < TW * 0.45 else max(0, int(235 * (1 - (x - TW * 0.45) / (TW * 0.25))))
+        ds.line([(x, 0), (x, TH)], fill=a)
+    img = Image.composite(Image.new("RGB", (TW, TH), (12, 9, 7)), img, shade)
+    vig = Image.new("L", (TW, TH), 0)
+    ImageDraw.Draw(vig).ellipse([-TW * 0.25, -TH * 0.35, TW * 1.25, TH * 1.35], fill=255)
+    vig = vig.filter(ImageFilter.GaussianBlur(120))
+    return Image.composite(img, Image.new("RGB", (TW, TH), (8, 6, 5)), vig)
+
+
+def text_on_photo(img: Image.Image, words: str) -> Image.Image:
+    d = ImageDraw.Draw(img)
+    lines = words.upper().split("|") if "|" in words else _split(words.upper())
+    colors = [(255, 255, 255), (255, 200, 40), (255, 255, 255), (255, 200, 40)]
+    max_w, size = int(TW * 0.52), 170
+    while size > 50 and (max(d.textlength(l, font=ImageFont.truetype(BOLD, size)) for l in lines) > max_w
+                         or len(lines) * size * 1.08 > TH * 0.86):
+        size -= 6
+    f = ImageFont.truetype(BOLD, size)
+    y = (TH - len(lines) * int(size * 1.08)) // 2
+    for i, ln in enumerate(lines):
+        d.text((44, y), ln, font=f, fill=colors[i % 4], stroke_width=max(6, size // 14), stroke_fill=(0, 0, 0))
+        y += int(size * 1.08)
+    return img
+
+
+def style_b(vid: str, script, out: Path) -> None:
+    """Free archive style: three real Commons photos (sepia, one object close), same big words as the current set.
+    Writes out/<id>/style-b/1-3.jpg and compare.jpg (current thumbnails on top, style B below)."""
+    credits = load_json(OUT / vid / "credits.json", [])
+    files = [(c, ASSETS / vid / c["file"]) for c in credits if (ASSETS / vid / c["file"]).exists()]
+    if not files:
+        fail(f"{vid}: no archive photos in assets/{vid} (run images.py first)")
+    def score(item):
+        c, f = item
+        try:
+            w, h = Image.open(f).size
+        except Exception:
+            return 0
+        return w * h * (3 if c["key"] == script.meta.get("thumb_key") else 1)
+    picks, keys = [], set()
+    for c, f in sorted(files, key=score, reverse=True):       # biggest pictures, different subjects
+        if c["key"] in keys:
+            continue
+        picks.append(f)
+        keys.add(c["key"])
+        if len(picks) == 3:
+            break
+    dst = out / "style-b"
+    dst.mkdir(parents=True, exist_ok=True)
+    texts = [script.meta.get("thumb_text"), script.meta.get("thumb_text_2"), script.meta.get("thumb_text_3")]
+    made = []
+    for n, f in enumerate(picks, 1):
+        words = texts[n - 1] or texts[0] or ""
+        p = dst / f"{n}.jpg"
+        text_on_photo(sepia_photo(f), words).save(p, quality=90)
+        made.append(p)
+        log(f"style B {n}: {f.name} '{words}'")
+    current = sorted((out / "test-compare").glob("[123].jpg")) or [out / "thumbnail.jpg"]
+    tw, th = 640, 360
+    sheet = Image.new("RGB", (tw * 3 + 40, th * 2 + 150), (245, 243, 238))
+    d = ImageDraw.Draw(sheet)
+    fl = ImageFont.truetype(BOLD, 30)
+    d.text((10, 8), f"{vid}  A: current (cartoon)", font=fl, fill=(20, 20, 20))
+    d.text((10, th + 80), f"{vid}  B: archive photo", font=fl, fill=(20, 20, 20))
+    for i, p in enumerate(current[:3]):
+        sheet.paste(Image.open(p).resize((tw, th)), (10 + i * (tw + 10), 50))
+    for i, p in enumerate(made):
+        sheet.paste(Image.open(p).resize((tw, th)), (10 + i * (tw + 10), th + 122))
+    sheet.save(dst / "compare.jpg", quality=88)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
@@ -157,6 +238,9 @@ def main() -> None:
     words = script.meta.get("thumb_text") or script.meta.get("slug", "").replace("-", " ")
     scene = script.meta.get("thumb_prompt", "")
     costs = load_json(out / "costs.json", {"items": []})
+    if os.environ.get("THUMB_STYLE") == "b":
+        style_b(args.vid, script, out)
+        return
     if os.environ.get("THUMB_AB"):
         ab_set(script, out, words, costs)
         return
