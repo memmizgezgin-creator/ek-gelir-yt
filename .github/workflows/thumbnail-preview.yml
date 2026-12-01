@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   thumb:
@@ -41,7 +42,22 @@ jobs:
       - run: pip install pillow requests numpy
       - name: Archive photos for style B (Wikimedia Commons)
         if: github.event.inputs.style_b == 'true'
-        run: python pipeline/images.py ${{ github.event.inputs.id }}
+        run: |
+          python pipeline/images.py ${{ github.event.inputs.id }}
+          THUMB_STYLE=contact python pipeline/thumbnail.py ${{ github.event.inputs.id }}
+          { echo 'text<<EOP'; sed -e "s/{{ID}}/${{ github.event.inputs.id }}/g" prompts/thumb-b.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+        id: tb
+      - name: Pick photos (Claude, Max subscription)
+        if: github.event.inputs.style_b == 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.tb.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 30
+            --allowedTools "Read,Write,Glob"
       - name: Thumbnail
         env:
           THUMB_STYLE: ${{ github.event.inputs.style_b == 'true' && 'b' || '' }}
@@ -66,12 +82,15 @@ jobs:
         run: python pipeline/set_title.py ${{ github.event.inputs.id }}
       - name: Commit
         run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           d=out/${{ github.event.inputs.id }}
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $d/thumbnail.jpg $d/thumb-variants $d/costs.json
           [ -d $d/test-compare ] && git add $d/test-compare
           [ -d $d/style-b ] && git add $d/style-b
+          [ -f $d/thumb-b.json ] && git add $d/thumb-b.json
           git commit -m "thumbnail ${{ github.event.inputs.id }}" || true
           git pull --rebase --autostash -q origin main
           git push

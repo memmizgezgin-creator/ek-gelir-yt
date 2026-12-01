@@ -146,10 +146,16 @@ def ab_set(script, out: Path, words: str, costs: dict) -> None:
     save_json(out / "costs.json", costs)
 
 
-def sepia_photo(path: Path) -> Image.Image:
+def sepia_photo(path: Path, focus: tuple = (0.5, 0.45)) -> Image.Image:
     """Archive photo, full bleed, sepia toned and darkened on the left where the words go."""
     img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
-    img = ImageOps.fit(img, (TW, TH), Image.LANCZOS, centering=(0.5, 0.45))
+    # the object sits right of centre, clear of the words: crop so the focus point lands at about 70 % across
+    fx, fy = focus
+    scale = max(TW / img.width, TH / img.height) * 1.15
+    img = img.resize((int(img.width * scale), int(img.height * scale)), Image.LANCZOS)
+    x = int(min(max(fx * img.width - TW * 0.70, 0), img.width - TW))
+    y = int(min(max(fy * img.height - TH * 0.5, 0), img.height - TH))
+    img = img.crop((x, y, x + TW, y + TH))
     g = ImageOps.autocontrast(ImageOps.grayscale(img), cutoff=1)
     img = ImageOps.colorize(g, black=(18, 12, 8), white=(240, 222, 188), mid=(140, 108, 74))
     img = ImageEnhance.Contrast(img).enhance(1.12)
@@ -181,6 +187,35 @@ def text_on_photo(img: Image.Image, words: str) -> Image.Image:
     return img
 
 
+def contact_sheets(vid: str, out: Path) -> None:
+    """Numbered tiles of every archive photo, so Claude can pick thumbnail photos by looking (prompts/thumb-b.md)."""
+    credits = load_json(OUT / vid / "credits.json", [])
+    files = [c for c in credits if (ASSETS / vid / c["file"]).exists()]
+    dst = out / "thumb-candidates"
+    dst.mkdir(parents=True, exist_ok=True)
+    for old in dst.glob("sheet-*.jpg"):
+        old.unlink()
+    tw, th, cols, per = 400, 300, 6, 24
+    f = ImageFont.truetype(BOLD, 34)
+    index = {}
+    for s in range(0, len(files), per):
+        chunk = files[s:s + per]
+        sheet = Image.new("RGB", (cols * tw, ((len(chunk) + cols - 1) // cols) * th), (30, 30, 30))
+        d = ImageDraw.Draw(sheet)
+        for k, c in enumerate(chunk):
+            n = s + k + 1
+            index[str(n)] = c["file"]
+            img = ImageOps.contain(ImageOps.exif_transpose(Image.open(ASSETS / vid / c["file"])).convert("RGB"),
+                                   (tw - 8, th - 8))
+            x, y = (k % cols) * tw, (k // cols) * th
+            sheet.paste(img, (x + (tw - img.width) // 2, y + (th - img.height) // 2))
+            d.rectangle([x + 4, y + 4, x + 84, y + 48], fill=(0, 0, 0))
+            d.text((x + 10, y + 8), str(n), font=f, fill=(255, 210, 60))
+        sheet.save(dst / f"sheet-{s // per + 1:02d}.jpg", quality=85)
+    save_json(dst / "index.json", index)
+    log(f"{vid}: {len(files)} candidate photos on {len(list(dst.glob('sheet-*.jpg')))} sheets")
+
+
 def style_b(vid: str, script, out: Path) -> None:
     """Free archive style: three real Commons photos (sepia, one object close), same big words as the current set.
     Writes out/<id>/style-b/1-3.jpg and compare.jpg (current thumbnails on top, style B below)."""
@@ -203,14 +238,27 @@ def style_b(vid: str, script, out: Path) -> None:
         keys.add(c["key"])
         if len(picks) == 3:
             break
+    texts = [script.meta.get("thumb_text"), script.meta.get("thumb_text_2"), script.meta.get("thumb_text_3")]
+    focus = [(0.5, 0.45)] * 3
+    chosen = load_json(out / "thumb-b.json", [])          # Claude's picks (prompts/thumb-b.md), best first
+    index = load_json(out / "thumb-candidates" / "index.json", {})
+    if chosen:
+        picks, focus = [], []
+        for c in chosen[:3]:
+            f = ASSETS / vid / index.get(str(c.get("photo")), "")
+            if f.is_file():
+                picks.append(f)
+                focus.append(tuple(c.get("focus", (0.5, 0.45))))
+                if c.get("text"):
+                    texts[len(picks) - 1] = c["text"]
+        log(f"style B: {len(picks)} photos picked by Claude")
     dst = out / "style-b"
     dst.mkdir(parents=True, exist_ok=True)
-    texts = [script.meta.get("thumb_text"), script.meta.get("thumb_text_2"), script.meta.get("thumb_text_3")]
     made = []
     for n, f in enumerate(picks, 1):
         words = texts[n - 1] or texts[0] or ""
         p = dst / f"{n}.jpg"
-        text_on_photo(sepia_photo(f), words).save(p, quality=90)
+        text_on_photo(sepia_photo(f, focus[n - 1]), words).save(p, quality=90)
         made.append(p)
         log(f"style B {n}: {f.name} '{words}'")
     current = sorted((out / "test-compare").glob("[123].jpg")) or [out / "thumbnail.jpg"]
@@ -238,6 +286,9 @@ def main() -> None:
     words = script.meta.get("thumb_text") or script.meta.get("slug", "").replace("-", " ")
     scene = script.meta.get("thumb_prompt", "")
     costs = load_json(out / "costs.json", {"items": []})
+    if os.environ.get("THUMB_STYLE") == "contact":
+        contact_sheets(args.vid, out)
+        return
     if os.environ.get("THUMB_STYLE") == "b":
         style_b(args.vid, script, out)
         return
