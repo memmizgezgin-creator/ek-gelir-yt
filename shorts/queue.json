@@ -13,23 +13,13 @@
     "posted_at": "2026-12-01T14:52:04Z"
   },
   {
-    "key": "001-2",
-    "id": "001",
-    "n": 2,
-    "file": "001-short-2.mp4",
-    "title": "Hard on the bench, soft in the cut: the tool problem",
-    "hook": "HARD, THEN SUDDENLY SOFT",
-    "seconds": 53.0,
-    "status": "pending"
-  },
-  {
-    "key": "001-3",
-    "id": "001",
-    "n": 3,
-    "file": "001-short-3.mp4",
-    "title": "The irony that killed Stellite",
-    "hook": "BUILT FROM ITS OWN RIVAL",
-    "seconds": 33.4,
+    "key": "051-1",
+    "id": "051",
+    "n": 1,
+    "file": "051-short-1.mp4",
+    "title": "The cutting tool that cost twice the price of gold",
+    "hook": "COST MORE THAN GOLD",
+    "seconds": 49.0,
     "status": "pending"
   },
   {
@@ -43,33 +33,13 @@
     "status": "pending"
   },
   {
-    "key": "002-2",
-    "id": "002",
+    "key": "001-2",
+    "id": "001",
     "n": 2,
-    "file": "002-short-2.mp4",
-    "title": "Ninety percent faster with no new machine",
-    "hook": "NINETY PERCENT FASTER",
-    "seconds": 38.4,
-    "status": "pending"
-  },
-  {
-    "key": "002-3",
-    "id": "002",
-    "n": 3,
-    "file": "002-short-3.mp4",
-    "title": "Why keeping a secret never made him rich",
-    "hook": "A SECRET THAT FAILED",
-    "seconds": 29.3,
-    "status": "pending"
-  },
-  {
-    "key": "051-1",
-    "id": "051",
-    "n": 1,
-    "file": "051-short-1.mp4",
-    "title": "The cutting tool that cost twice the price of gold",
-    "hook": "COST MORE THAN GOLD",
-    "seconds": 49.0,
+    "file": "001-short-2.mp4",
+    "title": "Hard on the bench, soft in the cut: the tool problem",
+    "hook": "HARD, THEN SUDDENLY SOFT",
+    "seconds": 53.0,
     "status": "pending"
   },
   {
@@ -83,6 +53,26 @@
     "status": "pending"
   },
   {
+    "key": "002-2",
+    "id": "002",
+    "n": 2,
+    "file": "002-short-2.mp4",
+    "title": "Ninety percent faster with no new machine",
+    "hook": "NINETY PERCENT FASTER",
+    "seconds": 38.4,
+    "status": "pending"
+  },
+  {
+    "key": "001-3",
+    "id": "001",
+    "n": 3,
+    "file": "001-short-3.mp4",
+    "title": "The irony that killed Stellite",
+    "hook": "BUILT FROM ITS OWN RIVAL",
+    "seconds": 33.4,
+    "status": "pending"
+  },
+  {
     "key": "051-3",
     "id": "051",
     "n": 3,
@@ -90,6 +80,16 @@
     "title": "The country that ran out of tungsten in a war",
     "hook": "RAN OUT OF TUNGSTEN",
     "seconds": 46.2,
+    "status": "pending"
+  },
+  {
+    "key": "002-3",
+    "id": "002",
+    "n": 3,
+    "file": "002-short-3.mp4",
+    "title": "Why keeping a secret never made him rich",
+    "hook": "A SECRET THAT FAILED",
+    "seconds": 29.3,
     "status": "pending"
   }
 ]
