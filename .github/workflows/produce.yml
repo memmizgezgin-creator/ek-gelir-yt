@@ -259,7 +259,33 @@ jobs:
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
-        run: python pipeline/thumbnail.py ${{ steps.topic.outputs.id }}
+          THUMB_AI_VARIANTS: "2"
+        run: |
+          python pipeline/thumbnail.py ${{ steps.topic.outputs.id }}
+          THUMB_STYLE=contact python pipeline/thumbnail.py ${{ steps.topic.outputs.id }}
+          { echo 'text<<EOP'; sed -e "s/{{ID}}/${{ steps.topic.outputs.id }}/g" prompts/thumb-b.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+        id: thumb
+
+      - name: Thumbnail photos for style B (Claude, Max subscription)
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.thumb.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 30
+            --allowedTools "Read,Write,Glob"
+
+      - name: Thumbnail style B (archive photo, third variant)
+        continue-on-error: true
+        env:
+          THUMB_STYLE: b
+          THUMB_B_AS_VARIANT: "1"
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          python pipeline/thumbnail.py ${{ steps.topic.outputs.id }}
 
       - name: Quality gate
         run: python pipeline/verify.py ${{ steps.topic.outputs.id }}
@@ -341,7 +367,7 @@ jobs:
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           d=out/${{ steps.topic.outputs.id }}
-          for f in topics.json scripts docs/learnings.md $d/music.json $d/shots-report.json $d/shots-preview.jpg $d/qa.json $d/credits.txt $d/credits.json $d/gate.json $d/*.srt $d/timeline.json $d/preview.jpg $d/thumbnail.jpg $d/thumb-variants $d/costs.json $d/upload.json $d/localizations.json docs/credits/${{ steps.topic.outputs.id }}.html; do
+          for f in topics.json scripts docs/learnings.md $d/music.json $d/shots-report.json $d/shots-preview.jpg $d/qa.json $d/credits.txt $d/credits.json $d/gate.json $d/*.srt $d/timeline.json $d/preview.jpg $d/thumbnail.jpg $d/thumb-variants $d/style-b $d/thumb-b.json $d/costs.json $d/upload.json $d/localizations.json docs/credits/${{ steps.topic.outputs.id }}.html; do
             [ -e "$f" ] && git add "$f"
           done
           git commit -m "video ${{ steps.topic.outputs.id }} ${{ steps.topic.outputs.slug }}: produced" || echo "nothing to commit"

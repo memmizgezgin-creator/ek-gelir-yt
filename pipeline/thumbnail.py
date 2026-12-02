@@ -29,7 +29,7 @@ STYLE = ("Bold clean cartoon illustration, thick black outlines, flat warm satur
          "strong contrast, dramatic warm lighting, simple dark uncluttered background, square "
          "composition with the character and the object both large and centered. "
          "Absolutely no text, letters, numbers or logos.")
-VARIANTS = 3
+VARIANTS = int(os.environ.get('THUMB_AI_VARIANTS', '3'))   # produce.yml uses 2 AI + 1 archive photo (style B)
 COST_PER_IMAGE = {"deepinfra": 0.009, "fal": 0.025}   # USD, approximate list prices
 
 
@@ -261,6 +261,12 @@ def style_b(vid: str, script, out: Path) -> None:
         text_on_photo(sepia_photo(f, focus[n - 1]), words).save(p, quality=90)
         made.append(p)
         log(f"style B {n}: {f.name} '{words}'")
+    if made and os.environ.get("THUMB_B_AS_VARIANT"):
+        var_dir = out / "thumb-variants"
+        var_dir.mkdir(parents=True, exist_ok=True)
+        n = len(list(var_dir.glob("v*.jpg"))) + 1
+        Image.open(made[0]).save(var_dir / f"v{n}.jpg", quality=90)
+        log(f"style B photo saved as thumbnail variant v{n}")
     current = sorted((out / "test-compare").glob("[123].jpg")) or [out / "thumbnail.jpg"]
     tw, th = 640, 360
     sheet = Image.new("RGB", (tw * 3 + 40, th * 2 + 150), (245, 243, 238))
