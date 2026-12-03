@@ -1,4 +1,4 @@
-"""Update title and description of an already uploaded video from its script front matter
+"""Update title, description and tags of an already uploaded video from its script front matter
 (plus the series part tag and previous/next links, see series.py)."""
 import argparse
 
@@ -22,13 +22,16 @@ def update(vid: str, h: dict | None = None) -> bool:
     if not items:
         fail(f"video {up['video_id']} not found ({r.status_code})")
     snip = items[0]["snippet"]
-    old = (snip.get("title"), snip.get("description"))
+    old = (snip.get("title"), snip.get("description"), snip.get("tags"))
     credits = load_json(OUT / vid / "credits.json", [])
     snip["title"] = series.title(vid, script.meta["title"])
     if credits:
         snip["description"] = description(script, credits)
-    if (snip["title"], snip.get("description")) == old:
-        log(f"{vid}: title and description already current")
+    tags = [t.strip() for t in script.meta.get("tags", "").split(",") if t.strip()]
+    if tags:  # search phrases from the script (prompts/script-gen.md), same list upload.py sends
+        snip["tags"] = tags
+    if (snip["title"], snip.get("description"), snip.get("tags")) == old:
+        log(f"{vid}: title, description and tags already current")
         return False
     body = {"id": up["video_id"], "snippet": {k: snip[k] for k in
             ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in snip}}
