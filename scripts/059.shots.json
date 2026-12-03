@@ -1,0 +1,896 @@
+{
+ "style": "Detailed graphic novel illustration, cinematic lighting, muted warm palette of rust, brass and deep teal, fine ink linework, painterly texture, period accurate, 16:9 wide shot. No text, letters, numbers or logos.",
+ "shots": [
+  {
+   "s": 0,
+   "type": "illus",
+   "prompt": "A grand 1900 exhibition hall with a long steel metal lathe on display, a chuck holding a spinning steel bar and a cutting tool whose tip glows dull red while a bright curl of steel chip peels away, a crowd of men in bowler hats and long coats watching from behind a rope",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "words",
+   "lines": [
+    "It kept cutting.",
+    "A tool that changes",
+    "colour is finished."
+   ]
+  },
+  {
+   "s": 3,
+   "type": "photo",
+   "file": "paris-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 5,
+   "type": "illus",
+   "prompt": "Five different cutting tool bits laid in a row on a worn wooden workbench, from a plain dark steel bit to a pale ceramic tip, warm lamplight, no markings",
+   "move": "right"
+  },
+  {
+   "s": 6,
+   "type": "photo",
+   "file": "lathe-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 11,
+   "type": "photo",
+   "file": "lathe-2.jpg",
+   "move": "right"
+  },
+  {
+   "s": 12,
+   "type": "words",
+   "lines": [
+    "Each one has a number",
+    "where it quits."
+   ]
+  },
+  {
+   "s": 14,
+   "type": "title",
+   "text": "WHAT HAPPENED TO THE GLOWING EDGE?",
+   "prompt": "A dark 1900 machine shop with a metal lathe in silhouette, its cutting tool tip glowing red-orange in the gloom, a thin curl of hot chip, drifting dust"
+  },
+  {
+   "s": 15,
+   "type": "illus",
+   "prompt": "A hot orange glowing steel chip curling off the cutting tool of a metal lathe, a spinning steel bar in the chuck, extreme close-up, heat shimmer",
+   "move": "in"
+  },
+  {
+   "s": 19,
+   "type": "illus",
+   "prompt": "Extreme close-up cutaway of a lathe cutting tool shearing a steel chip that slides across the tool face, glowing orange where the chip meets the edge, ink linework",
+   "move": "in"
+  },
+  {
+   "s": 20,
+   "type": "illus",
+   "prompt": "A tiny bright orange hot zone at the very tip of a cutting tool, steel chip sliding over it, macro view, dark background"
+  },
+  {
+   "s": 22,
+   "type": "illus",
+   "prompt": "A tense machinist in 1900 clothes stands at a lathe watching the tip of the cutting tool, face lit by the orange glow of the chip, workshop behind"
+  },
+  {
+   "s": 24,
+   "type": "words",
+   "lines": [
+    "Below a certain point",
+    "the tool stays hard",
+    "and cuts."
+   ]
+  },
+  {
+   "s": 26,
+   "type": "photo",
+   "file": "lathe-1.png",
+   "move": "in"
+  },
+  {
+   "s": 28,
+   "type": "illus",
+   "prompt": "A polished steel strip heated over a flame showing pale straw yellow colour on its surface, a blacksmith's tongs holding it, oil lamp light",
+   "move": "left"
+  },
+  {
+   "s": 29,
+   "type": "words",
+   "lines": [
+    "Dark straw: 226°C",
+    "Dark blue: 310°C"
+   ]
+  },
+  {
+   "s": 31,
+   "type": "illus",
+   "prompt": "Close-up of a machinist's hand pointing at a thin blue coloured steel chip curling from a lathe tool, oil lamp light, apron sleeve",
+   "move": "in"
+  },
+  {
+   "s": 33,
+   "type": "photo",
+   "file": "lathe-4.jpg",
+   "move": "out"
+  },
+  {
+   "s": 35,
+   "type": "illus",
+   "prompt": "Two lathes side by side in a shop: on one a tool tip glows red and keeps cutting smoothly, on the other a dull tool rubs and smokes, flat-belt drives overhead",
+   "move": "right"
+  },
+  {
+   "s": 36,
+   "type": "illus",
+   "prompt": "A 19th century machinist in an apron at a belt-driven metal lathe with a long bed, a chuck holding a slowly turning steel bar and a carbon steel tool in the tool post, oil lamps only, no electric bulbs",
+   "move": "in"
+  },
+  {
+   "s": 38,
+   "type": "illus",
+   "prompt": "A smith in a leather apron plunges a glowing red steel tool into a tub of water at a coal forge, steam rising, oil lamp glow"
+  },
+  {
+   "s": 40,
+   "type": "illus",
+   "prompt": "A smith holds a tool steel bit over a coal forge with tongs, its surface showing bands of straw and blue colour, dim workshop, oil lamp only",
+   "move": "left"
+  },
+  {
+   "s": 42,
+   "type": "words",
+   "lines": [
+    "1.5% carbon steel",
+    "softens above about",
+    "290°C when tempered"
+   ]
+  },
+  {
+   "s": 43,
+   "type": "photo",
+   "file": "shop-5.jpg"
+  },
+  {
+   "s": 44,
+   "type": "illus",
+   "prompt": "A carbon steel cutting tool in a lathe pushed fast, its edge glowing and slumping soft as a bright chip flies, close-up, dark shop"
+  },
+  {
+   "s": 45,
+   "type": "photo",
+   "file": "lathe-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 49,
+   "type": "illus",
+   "prompt": "A crowded 1890s machine shop with rows of belt-driven lathes under long line shafts, workers glancing at their tool edges, oil lamps and smoky window light, no electric bulbs",
+   "move": "out"
+  },
+  {
+   "s": 50,
+   "type": "photo",
+   "file": "lathe-3.jpg",
+   "move": "right"
+  },
+  {
+   "s": 52,
+   "type": "words",
+   "lines": [
+    "Round one:",
+    "carbon steel is",
+    "first to drop out."
+   ]
+  },
+  {
+   "s": 53,
+   "type": "photo",
+   "file": "mushet-1.jpg",
+   "label": "1868",
+   "move": "in"
+  },
+  {
+   "s": 54,
+   "type": "illus",
+   "prompt": "A freshly forged steel tool bar cooling by itself on an iron rack in still air beside a forge, no water tub nearby, faint orange fading to grey"
+  },
+  {
+   "s": 57,
+   "type": "photo",
+   "file": "lathe-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 58,
+   "type": "illus",
+   "prompt": "A Victorian steelworks master turns a dark tool bit in his fingers by oil lamp light, a forge glowing behind him, seen in three-quarter view from behind"
+  },
+  {
+   "s": 60,
+   "type": "photo",
+   "file": "lathe-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 62,
+   "type": "illus",
+   "prompt": "A Pennsylvania steelworks shop floor of the 1890s, a group of men in work clothes gathered at a lathe and a furnace, one shaking his head, dissatisfied, smoke and furnace light, oil lamps"
+  },
+  {
+   "s": 63,
+   "type": "illus",
+   "prompt": "A foreman scratching his head and staring at a furnace with tool steel bars, seen from behind, strange idea, dim warm light"
+  },
+  {
+   "s": 64,
+   "type": "photo",
+   "file": "taylor-1.jpg",
+   "label": "Bethlehem Steel, 1899–1900"
+  },
+  {
+   "s": 65,
+   "type": "photo",
+   "file": "taylor-2.png",
+   "move": "in"
+  },
+  {
+   "s": 66,
+   "type": "illus",
+   "prompt": "Two men in work clothes seen from behind at a furnace glowing blinding bright orange-white, tool steel bars inside, sparks, 1899 steelworks"
+  },
+  {
+   "s": 67,
+   "type": "photo",
+   "file": "taylor-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 69,
+   "type": "words",
+   "lines": [
+    "Extra heat dissolves",
+    "more tungsten carbide",
+    "into the steel"
+   ]
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "Cutaway view of a high-speed steel lathe tool cutting hot steel, its edge staying sharp while the chip glows, ink linework, 1900",
+   "move": "right"
+  },
+  {
+   "s": 71,
+   "type": "compare",
+   "title": "CUTTING SPEED",
+   "left": [
+    "BEFORE",
+    "30 surface ft/min"
+   ],
+   "right": [
+    "TAYLOR & WHITE",
+    "90 surface ft/min"
+   ]
+  },
+  {
+   "s": 73,
+   "type": "photo",
+   "file": "paris-3.jpg",
+   "label": "Paris, 1900",
+   "move": "out"
+  },
+  {
+   "s": 74,
+   "type": "photo",
+   "file": "paris-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 75,
+   "type": "photo",
+   "file": "lathe-2.jpg",
+   "move": "out"
+  },
+  {
+   "s": 76,
+   "type": "illus",
+   "prompt": "Bars of tungsten and molybdenum high-speed tool steel stacked in a tool store, a grinder throwing sparks in the background, 1920s"
+  },
+  {
+   "s": 77,
+   "type": "photo",
+   "file": "shop-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 78,
+   "type": "compare",
+   "title": "RED HARDNESS",
+   "left": [
+    "M1",
+    "LESS RED HARDNESS"
+   ],
+   "right": [
+    "M42",
+    "SUPERIOR RED HARDNESS"
+   ]
+  },
+  {
+   "s": 79,
+   "type": "illus",
+   "prompt": "A tray of tool bits, drills and tools made of high-speed steel on a machinist's bench, cool steel colours, window light",
+   "move": "left"
+  },
+  {
+   "s": 81,
+   "type": "photo",
+   "file": "lathe-1.png",
+   "move": "out"
+  },
+  {
+   "s": 82,
+   "type": "illus",
+   "prompt": "On a workbench two lathe tools side by side, one a dull silvery cobalt alloy bit and one a dark grey carbide-tipped bit, a machinist's hands resting beside them, warm window light",
+   "move": "in"
+  },
+  {
+   "s": 83,
+   "type": "illus",
+   "prompt": "A high-speed steel tool in a lathe running hard, glowing at the nose, chip glowing, the glow rising toward its limit, dark shop",
+   "move": "right"
+  },
+  {
+   "s": 85,
+   "type": "words",
+   "lines": [
+    "Red hardness:",
+    "stays hard",
+    "while glowing"
+   ]
+  },
+  {
+   "s": 87,
+   "type": "illus",
+   "prompt": "A 1920s federal courtroom seen from behind the spectators, judges in black robes at a high bench examining a small steel lathe tool bit under lamplight, no papers with writing",
+   "move": "in"
+  },
+  {
+   "s": 88,
+   "type": "illus",
+   "prompt": "A steel tool bit glowing red and sagging soft under pressure at a lathe, edge slumped, close-up"
+  },
+  {
+   "s": 91,
+   "type": "photo",
+   "file": "haynes-1.png",
+   "label": "Elwood Haynes"
+  },
+  {
+   "s": 92,
+   "type": "photo",
+   "file": "haynes-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 93,
+   "type": "illus",
+   "prompt": "A marble federal appeals courtroom in 1927, judges in black robes seen from a distance at a high bench, wood paneling, no papers with writing"
+  },
+  {
+   "s": 94,
+   "type": "illus",
+   "prompt": "A cobalt alloy cutting tool glowing dull red yet still cutting a steel bar on a lathe, a spiral chip, dark shop",
+   "move": "in"
+  },
+  {
+   "s": 96,
+   "type": "words",
+   "lines": [
+    "About 600°C",
+    "up to about",
+    "1,000°C"
+   ]
+  },
+  {
+   "s": 97,
+   "type": "photo",
+   "file": "lathe-5.jpg",
+   "move": "left"
+  },
+  {
+   "s": 100,
+   "type": "illus",
+   "prompt": "A single cobalt alloy tool bit under a lamp on a wooden desk with a magnifying glass beside it, quiet suspense",
+   "move": "in"
+  },
+  {
+   "s": 101,
+   "type": "illus",
+   "prompt": "A 1920s machinist uses a cobalt alloy tool on a lathe, a bright chip spiralling off a steel bar spinning twice as fast as the neighbouring lathe, workers watching",
+   "move": "right"
+  },
+  {
+   "s": 103,
+   "type": "compare",
+   "title": "SPEED IN SUITABLE WORK",
+   "left": [
+    "BEST HIGH-SPEED STEEL",
+    "SPEED"
+   ],
+   "right": [
+    "STELLITE",
+    "DOUBLE"
+   ]
+  },
+  {
+   "s": 104,
+   "type": "illus",
+   "prompt": "A foreman holding up one hand to stop an apprentice from mounting a tool blank on a heavy mixed workbench, a lathe behind, caution",
+   "move": "in"
+  },
+  {
+   "s": 106,
+   "type": "illus",
+   "prompt": "A machinist carefully grinding a cobalt alloy tool blank on a grinding wheel, sparks streaming, goggles, close-up on hands"
+  },
+  {
+   "s": 108,
+   "type": "illus",
+   "prompt": "Close-up of a small tool blank with a scratched dot at one end resting on a bench, a chipped edge on a second blank beside it, no letters"
+  },
+  {
+   "s": 109,
+   "type": "illus",
+   "prompt": "A cobalt alloy tool cutting a bar of stainless steel while a worn carbon steel tool lies discarded beside the lathe, sharp bright chip",
+   "move": "out"
+  },
+  {
+   "s": 110,
+   "type": "words",
+   "lines": [
+    "Round four:",
+    "Stellite beats",
+    "high-speed steel,",
+    "in the right work"
+   ]
+  },
+  {
+   "s": 112,
+   "type": "photo",
+   "file": "haynes-8.jpg",
+   "move": "left"
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "A 1920s light bulb factory interior with rows of glass bulbs on racks, workers in white coats, warm glow, no text"
+  },
+  {
+   "s": 116,
+   "type": "illus",
+   "prompt": "A 1920s German research laboratory with a small sintering furnace glowing and chemists in white coats, hard dark powders in dishes, seen from a slight distance",
+   "move": "in"
+  },
+  {
+   "s": 117,
+   "type": "illus",
+   "prompt": "A 1926 German steelworks at its peak, tall chimneys and long workshop halls, lathes with carbide-tipped tools cutting, workers in caps, smoke and sunbeams",
+   "move": "right"
+  },
+  {
+   "s": 118,
+   "type": "words",
+   "lines": [
+    "WIDIA means",
+    "'like diamond'"
+   ]
+  },
+  {
+   "s": 119,
+   "type": "photo",
+   "file": "carbide-8.jpg"
+  },
+  {
+   "s": 120,
+   "type": "words",
+   "lines": [
+    "The binder is",
+    "the clever part."
+   ]
+  },
+  {
+   "s": 122,
+   "type": "photo",
+   "file": "carbide-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 124,
+   "type": "photo",
+   "file": "toolbit-2.jpg",
+   "move": "left"
+  },
+  {
+   "s": 126,
+   "type": "photo",
+   "file": "carbide-6.jpg",
+   "move": "in"
+  },
+  {
+   "s": 127,
+   "type": "compare",
+   "title": "MILD STEEL, SURFACE SPEED",
+   "left": [
+    "HIGH-SPEED STEEL",
+    "100 ft/min"
+   ],
+   "right": [
+    "CARBIDE",
+    "250 ft/min"
+   ]
+  },
+  {
+   "s": 128,
+   "type": "illus",
+   "prompt": "A machinist cutting a free machining stainless steel bar on a lathe with a carbide-tipped tool, long bright chips, 1950s shop",
+   "move": "right"
+  },
+  {
+   "s": 129,
+   "type": "photo",
+   "file": "carbide-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 130,
+   "type": "illus",
+   "prompt": "A single cobalt alloy cutting tool resting alone on a shelf in a quiet old shop, dust in the light, nostalgic",
+   "move": "out"
+  },
+  {
+   "s": 132,
+   "type": "illus",
+   "prompt": "A lone white ceramic cutting tip on a dark workbench in a spotlight, the earlier tool bits fading into the shadows behind",
+   "move": "in"
+  },
+  {
+   "s": 135,
+   "type": "illus",
+   "prompt": "A white ceramic cutting insert, a silicon nitride insert and a sialon tip lined up on a dark workbench in a pool of light, the heat scale ending here, no markings"
+  },
+  {
+   "s": 137,
+   "type": "words",
+   "lines": [
+    "No source gives one",
+    "clean red-hardness",
+    "number for ceramic"
+   ]
+  },
+  {
+   "s": 139,
+   "type": "illus",
+   "prompt": "A white ceramic insert glowing at the cutting edge on a lathe, turning a dark heat-resistant alloy bar, bright orange chip, modern shop",
+   "move": "in"
+  },
+  {
+   "s": 140,
+   "type": "compare",
+   "title": "CERAMIC VS CARBIDE IN MILLING",
+   "left": [
+    "CARBIDE",
+    "SPEED"
+   ],
+   "right": [
+    "CERAMIC",
+    "5 TO 10 TIMES"
+   ]
+  },
+  {
+   "s": 142,
+   "type": "illus",
+   "prompt": "A milling machine with a ceramic-tipped cutter spinning at high speed against a block of metal, orange sparks of chips flying, modern workshop",
+   "move": "right"
+  },
+  {
+   "s": 143,
+   "type": "illus",
+   "prompt": "A lathe turning a bar of nickel superalloy with a sialon tool, a glowing orange chip, an engineer in safety glasses watching, modern shop",
+   "move": "in"
+  },
+  {
+   "s": 144,
+   "type": "illus",
+   "prompt": "A test setup in a research laboratory with a whisker-reinforced alumina tool turning a test bar, instruments and a stack of worn tool tips on a tray, modern lab"
+  },
+  {
+   "s": 145,
+   "type": "illus",
+   "prompt": "Two extreme close-ups of worn ceramic tool edges: one with a small notch cut at the depth line, one with a worn flat flank face, grey and white, macro"
+  },
+  {
+   "s": 147,
+   "type": "illus",
+   "prompt": "A white ceramic cutting tip glowing at the edge of a fast lathe cut, bright orange chip, the tool still hard and unharmed, triumphant dramatic light",
+   "move": "in"
+  },
+  {
+   "s": 149,
+   "type": "words",
+   "lines": [
+    "Ceramic is more",
+    "fragile than carbide",
+    "Alumina is brittle"
+   ]
+  },
+  {
+   "s": 151,
+   "type": "illus",
+   "prompt": "A stylised macro view of tiny silicon carbide whiskers woven through a white ceramic matrix like straw in clay, ink linework"
+  },
+  {
+   "s": 152,
+   "type": "illus",
+   "prompt": "A ceramic-tipped milling cutter at high speed with a small piece of its edge breaking off in a flash of sparks, close-up",
+   "move": "left"
+  },
+  {
+   "s": 153,
+   "type": "illus",
+   "prompt": "A close-up of the hot chip edge meeting the tool at the depth of cut line, a notch forming at that line in the glowing tool, cutaway view, ink linework"
+  },
+  {
+   "s": 154,
+   "type": "words",
+   "lines": [
+    "Ceramic is run dry"
+   ]
+  },
+  {
+   "s": 155,
+   "type": "illus",
+   "prompt": "Extreme close-up of a chip pressed tight against the face of a ceramic tool with no gap, nothing able to get between them, cutaway, orange glow"
+  },
+  {
+   "s": 156,
+   "type": "illus",
+   "prompt": "A sudden jet of coolant hitting a glowing ceramic cutting tip, steam bursting and a crack running through the tool, dramatic close-up",
+   "move": "in"
+  },
+  {
+   "s": 157,
+   "type": "illus",
+   "prompt": "A research engineer in a modern laboratory studies a ceramic cutting test on a lathe, a long hot chip curling away, instruments on a bench, clean light",
+   "move": "right"
+  },
+  {
+   "s": 158,
+   "type": "illus",
+   "prompt": "A hot spiral orange chip flying off a fast cut carrying heat away from the tool, which stays dark, close-up, speed lines",
+   "move": "right"
+  },
+  {
+   "s": 159,
+   "type": "illus",
+   "prompt": "A fast lathe cut seen from the side, a long coloured chip leaving the work with a trail of heat while the cutting tool stays comparatively dark",
+   "move": "in"
+  },
+  {
+   "s": 161,
+   "type": "illus",
+   "prompt": "A machinist watches a hot blue and purple chip curl away from a fast cut on a lathe, a nod of recognition, workshop light"
+  },
+  {
+   "s": 163,
+   "type": "illus",
+   "prompt": "A 1880s machinist at a slow belt-driven lathe taking a gentle cut with a carbon steel tool, a thin cool chip, oil lamp light, calm and careful",
+   "move": "in"
+  },
+  {
+   "s": 164,
+   "type": "illus",
+   "prompt": "A fast lathe cut where a tool tip glows red but stays sharp and the chip flies away bright orange, a machinist watching calmly, 1950s workshop",
+   "move": "right"
+  },
+  {
+   "s": 166,
+   "type": "words",
+   "lines": [
+    "The chip takes",
+    "much of the heat.",
+    "The glow is the cost",
+    "of cutting fast."
+   ]
+  },
+  {
+   "s": 169,
+   "type": "photo",
+   "file": "paris-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 171,
+   "type": "illus",
+   "prompt": "A modern CNC machine shop with a numerically controlled lathe cutting a metal part and bright chips, an operator in safety glasses, clean industrial light"
+  },
+  {
+   "s": 172,
+   "type": "photo",
+   "file": "lathe-7.jpg",
+   "move": "out"
+  },
+  {
+   "s": 174,
+   "type": "photo",
+   "file": "toolbit-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 175,
+   "type": "illus",
+   "prompt": "A cobalt grade high-speed steel drill glowing at the tip as it bores into a steel plate, heat haze, modern shop"
+  },
+  {
+   "s": 177,
+   "type": "compare",
+   "title": "COBALT IN HIGH-SPEED STEEL",
+   "left": [
+    "M35",
+    "ABOUT 5% COBALT"
+   ],
+   "right": [
+    "M42",
+    "A FURTHER 8% COBALT"
+   ]
+  },
+  {
+   "s": 179,
+   "type": "photo",
+   "file": "toolbit-9.jpg",
+   "move": "in"
+  },
+  {
+   "s": 181,
+   "type": "illus",
+   "prompt": "A welder in a hood, seen from behind, laying a bright hardfacing overlay onto a large steel valve seat, glowing arc, workshop sparks",
+   "move": "in"
+  },
+  {
+   "s": 182,
+   "type": "photo",
+   "file": "carbide-6.jpg",
+   "move": "in"
+  },
+  {
+   "s": 184,
+   "type": "photo",
+   "file": "toolbit-2.jpg",
+   "move": "left"
+  },
+  {
+   "s": 185,
+   "type": "compare",
+   "title": "MILD STEEL, STARTING SPEED",
+   "left": [
+    "HIGH-SPEED STEEL",
+    "100 ft/min"
+   ],
+   "right": [
+    "CARBIDE",
+    "250 ft/min"
+   ]
+  },
+  {
+   "s": 187,
+   "type": "illus",
+   "prompt": "A ceramic-tipped tool turning a cast iron brake drum dry, a continuous cut with a bright orange chip, no coolant, modern machine shop",
+   "move": "in"
+  },
+  {
+   "s": 188,
+   "type": "words",
+   "lines": [
+    "Interrupted cuts",
+    "show the brittleness."
+   ]
+  },
+  {
+   "s": 189,
+   "type": "illus",
+   "prompt": "A high-speed milling cutter with coated silicon nitride inserts hitting a block of ductile iron, bright sparks and dark chips flying, modern machine shop"
+  },
+  {
+   "s": 190,
+   "type": "illus",
+   "prompt": "A bookshelf-like wall of old steel cutting tools in a museum-style display case: carbon steel, high-speed steel, cobalt alloy, carbide and ceramic, warm gallery light, no labels",
+   "move": "in"
+  },
+  {
+   "s": 192,
+   "type": "words",
+   "lines": [
+    "The scorecard:",
+    "carbon steel",
+    "loses on heat."
+   ]
+  },
+  {
+   "s": 194,
+   "type": "photo",
+   "file": "taylor-8.jpg",
+   "move": "in"
+  },
+  {
+   "s": 196,
+   "type": "photo",
+   "file": "haynes-1.png",
+   "move": "left"
+  },
+  {
+   "s": 198,
+   "type": "illus",
+   "prompt": "A white ceramic cutting tip spinning in a milling cutter at blazing speed, an edge visibly chipping, bright orange chips, modern lab",
+   "move": "in"
+  },
+  {
+   "s": 199,
+   "type": "illus",
+   "prompt": "A rough interrupted cut and a steady hot cut shown as two lathes side by side, one tool glowing, one tool cracking, 1950s shop, dramatic light",
+   "move": "out"
+  },
+  {
+   "s": 201,
+   "type": "compare",
+   "title": "WHY CARBIDE WON",
+   "left": [
+    "HIGH-SPEED STEEL",
+    "1X SPEED"
+   ],
+   "right": [
+    "CARBIDE",
+    "2.5X SPEED, LESS FRAGILE"
+   ]
+  },
+  {
+   "s": 203,
+   "type": "illus",
+   "prompt": "A modern workshop shelf holding five different cutting tools in a row: a dark carbon steel bit, a high-speed steel bit, a silvery cobalt alloy bit, a carbide insert and a white ceramic tip, soft light",
+   "move": "in"
+  },
+  {
+   "s": 204,
+   "type": "photo",
+   "file": "paris-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 206,
+   "type": "illus",
+   "prompt": "A rough interrupted cut: a milling cutter striking the corner of a block of iron with bright sparks, and next to it a red-hot tool tip in steady glow, divided frame feel",
+   "move": "right"
+  },
+  {
+   "s": 207,
+   "type": "compare",
+   "title": "WHICH WOULD YOU PICK?",
+   "left": [
+    "HOT HARDNESS",
+    "HARD AT A GLOW"
+   ],
+   "right": [
+    "TOUGHNESS",
+    "SURVIVES ROUGH CUTS"
+   ]
+  },
+  {
+   "s": 208,
+   "type": "photo",
+   "file": "paris-1.jpg",
+   "move": "in"
+  }
+ ]
+}
