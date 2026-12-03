@@ -5,7 +5,7 @@ voice: bm_george
 speed: 0.92
 sources: https://en.wikipedia.org/wiki/Robert_Forester_Mushet | https://en.wikipedia.org/wiki/Mushet_steel | https://en.wikipedia.org/wiki/High-speed_steel | https://en.wikipedia.org/wiki/Bessemer_process | https://en.wikipedia.org/wiki/Henry_Bessemer | https://en.wikipedia.org/wiki/Frederick_Winslow_Taylor | https://en.wikipedia.org/wiki/Spiegeleisen | https://en.wikipedia.org/wiki/Samuel_Osborn_%26_Company | https://collection.sciencemuseumgroup.org.uk/people/cp119855/s-osborn-co-ltd | https://westyorkssteel.com/blog/a-history-of-high-speed-steel
 title: "The Secret Steel That Led to High-Speed Steel: Mushet"
-summary: In 1868 Robert Forester Mushet made a tool steel that hardened by itself in plain air. He never patented it, kept the recipe secret, and Frederick Taylor later measured it cutting up to ninety percent faster than carbon steel. This is how the first self-hardening steel led straight to high-speed steel, and why its maker never got the fortune.
+summary: The history of high-speed steel starts with Mushet steel, the first self-hardening tool steel. In 1868 Robert Forester Mushet made a tool steel that hardened by itself in plain air. He never patented it, kept the recipe secret, and Frederick Taylor later measured it cutting up to ninety percent faster than carbon steel. This is how the first self-hardening steel led straight to high-speed steel, and why its maker never got the fortune.
 thumb_text_2: UP TO|90% FASTER
 thumb_prompt_2: An 1890s American machinist in shirt sleeves and suspenders holds a big brass stopwatch up to his face in total shock, eyes huge, while beside him a heavy belt-driven lathe throws a long fast stream of blue steel chips from a small dark tool bit. Sparks and motion lines. The stopwatch and the flying chips are the focal point.
 thumb_text_3: NO FORTUNE|FOR HIM
@@ -13,7 +13,7 @@ thumb_prompt_3: A thin Victorian inventor with grey mutton chop sideburns stands
 comment_question: Robert Mushet never patented his steel and kept the recipe secret. Was that the smart move, or should he have patented it?
 comment_options: Keep it secret | Patent it
 skeleton: cold-open-crisis
-tags: Mushet steel, Robert Forester Mushet, self-hardening steel, air hardening steel, tool steel history, high speed steel, Frederick Winslow Taylor, Taylor White, Samuel Osborn, Sheffield steel, machining history, cutting tools, lathe, metallurgy, Bessemer process
+tags: Mushet steel, history of high speed steel, who invented high speed steel, history of tool steel, Robert Forester Mushet, self-hardening steel, air hardening steel, tool steel history, high speed steel, Frederick Winslow Taylor, Taylor White, Samuel Osborn, Sheffield steel, machining history, cutting tools, lathe, metallurgy, Bessemer process
 thumb_key: lathe
 thumb_text: HE NEVER|PATENTED IT
 thumb_prompt: A Victorian ironmaster with grey mutton chop sideburns and a waistcoat holds one finger to his lips in a sly secretive shh gesture, winking. In his other hand, held with tongs, a glowing orange steel tool bar cools by itself in the air. Behind him a confused blacksmith stares at an empty water quench bucket. Dim stone forge with wooden barrels. The ironmaster's face and the glowing bar are large and centered.

@@ -5,7 +5,7 @@ title: "The Carbide That Cost More Than Gold: Widia"
 voice: bm_george
 speed: 0.92
 sources: https://en.wikipedia.org/wiki/Cemented_carbide | https://www.sandvik.coromant.com/fi-fi/press/celebrating-cemented-carbide | https://time.com/archive/6656825/science-carboloy-widia/ | https://www.itia.info/history-of-tungsten/ | https://en.wikipedia.org/wiki/Tungsten_carbide | https://en.wikipedia.org/wiki/Tungsten | https://en.wikipedia.org/wiki/High-speed_steel | https://en.wikipedia.org/wiki/Kennametal | https://themachinemaker.com/news/widia-marks-100-years-of-innovation-in-metal-cutting/ | https://openwa.pressbooks.pub/intromachining1/chapter/wa10-9/ | https://en.wikipedia.org/wiki/Cutting_tool_(machining)
-summary: In 1929 a new cutting material from Germany sold for five hundred dollars a pound, almost twice the price of gold. It was tungsten carbide, sold by Krupp as Widia. This is the story of how a die for light bulb wire became a tool that cut steel almost four times faster than high-speed steel, why shops paid the price, and where carbide still does the work today.
+summary: The history of tungsten carbide cutting tools starts with Widia, the first carbide sold for machining. In 1929 a new cutting material from Germany sold for five hundred dollars a pound, almost twice the price of gold. It was tungsten carbide, sold by Krupp as Widia. This is the story of how a die for light bulb wire became a tool that cut steel almost four times faster than high-speed steel, why shops paid the price, and where carbide still does the work today.
 thumb_key: carbide
 thumb_text: COSTS MORE|THAN GOLD
 thumb_prompt: A 1920s tool crib clerk in a brown dust coat and round glasses stares in total shock at a price tag, mouth wide open, eyebrows raised, one hand pressed to his cheek. On the counter in front of him, on a small velvet cloth beside a gold bar, sits one tiny dark grey carbide tool tip no bigger than a thumbnail. The tiny tool tip and the gold bar are the focal point, large on the right of the frame.
@@ -16,7 +16,7 @@ thumb_prompt_3: A smug 1920s German industrialist in a dark suit and bowler hat 
 comment_question: In 1929 carbide cost almost twice as much as gold per pound, yet it cut steel almost four times faster than high-speed steel. Would you have paid for it, or stayed with high-speed steel?
 comment_options: Pay for carbide | Stay with HSS
 skeleton: investigation
-tags: Widia, tungsten carbide, cemented carbide, Krupp, Osram, Karl Schröter, Carboloy, Kennametal, high speed steel, cutting tools, machining history, lathe, carbide inserts, metallurgy, industrial history
+tags: Widia, history of tungsten carbide, who invented carbide inserts, history of carbide cutting tools, tungsten carbide, cemented carbide, Krupp, Osram, Karl Schröter, Carboloy, Kennametal, high speed steel, cutting tools, machining history, lathe, carbide inserts, metallurgy, industrial history
 ---
 
 ## Five hundred dollars a pound
