@@ -19,14 +19,14 @@
   {
    "s": 3,
    "type": "photo",
-   "file": "paris-4.jpg",
+   "file": "paris-5.jpg",
    "move": "in"
   },
   {
    "s": 5,
    "type": "illus",
-   "prompt": "Five different cutting tool bits laid in a row on a worn wooden workbench, from a plain dark steel bit to a pale ceramic tip, warm lamplight, no markings",
-   "move": "right"
+   "move": "right",
+   "prompt": "Five blocky square-section steel lathe tool bits standing upright in a row in a wooden rack on a workbench, each with a flat chisel-shaped cut at the top, from a plain dark steel bit to a pale white ceramic tip, soft daylight from a window, clean corners"
   },
   {
    "s": 6,
@@ -52,7 +52,7 @@
    "s": 14,
    "type": "title",
    "text": "WHAT HAPPENED TO THE GLOWING EDGE?",
-   "prompt": "A dark 1900 machine shop with a metal lathe in silhouette, its cutting tool tip glowing red-orange in the gloom, a thin curl of hot chip, drifting dust"
+   "prompt": "A dark 1900 machine shop with a metal lathe in silhouette and nobody in view, its cutting tool tip glowing red-orange in the gloom, a thin curl of hot chip, drifting dust"
   },
   {
    "s": 15,
@@ -94,7 +94,7 @@
   {
    "s": 28,
    "type": "illus",
-   "prompt": "A polished steel strip heated over a flame showing pale straw yellow colour on its surface, a blacksmith's tongs holding it, oil lamp light",
+   "prompt": "A thin polished steel strip lying on a blacksmith's anvil with a band of pale straw yellow colour across its surface, no flames, held with tongs, oil lamp light, close-up",
    "move": "left"
   },
   {
@@ -108,7 +108,7 @@
   {
    "s": 31,
    "type": "illus",
-   "prompt": "Close-up of a machinist's hand pointing at a thin blue coloured steel chip curling from a lathe tool, oil lamp light, apron sleeve",
+   "prompt": "A machinist's hand holding up a thin blue coloured steel strip beside a lathe tool, to inspect its colour, daylight from a window, apron sleeve, clean corners, no dials",
    "move": "in"
   },
   {
@@ -126,8 +126,9 @@
   {
    "s": 36,
    "type": "illus",
-   "prompt": "A 19th century machinist in an apron at a belt-driven metal lathe with a long bed, a chuck holding a slowly turning steel bar and a carbon steel tool in the tool post, oil lamps only, no electric bulbs",
-   "move": "in"
+   "move": "in",
+   "prompt": "A 19th century machinist in an apron at a belt-driven metal lathe with a long bed, a chuck holding a slowly turning steel bar and a carbon steel tool in the tool post, wooden shop lit by daylight from tall windows, overhead leather belts, clean corners",
+   "seed": 101
   },
   {
    "s": 38,
@@ -151,8 +152,9 @@
   },
   {
    "s": 43,
-   "type": "photo",
-   "file": "shop-5.jpg"
+   "type": "illus",
+   "prompt": "A close-up of a carbon steel lathe tool edge turning dull and soft from its own heat, a thin curl of steel chip, belt-driven lathe in an 1880s shop, oil lamp light",
+   "move": "in"
   },
   {
    "s": 44,
@@ -161,21 +163,22 @@
   },
   {
    "s": 45,
-   "type": "photo",
-   "file": "lathe-5.jpg",
-   "move": "in"
+   "type": "illus",
+   "move": "in",
+   "prompt": "A machinist in an apron at a belt-driven lathe taking a slow gentle cut, a thin pale curl of steel chip, calm unhurried pose, overhead line shaft and leather belts, daylight from tall windows, clean corners, plain bare wall without sockets or pipes",
+   "seed": 102
   },
   {
    "s": 49,
    "type": "illus",
-   "prompt": "A crowded 1890s machine shop with rows of belt-driven lathes under long line shafts, workers glancing at their tool edges, oil lamps and smoky window light, no electric bulbs",
+   "prompt": "A crowded 1890s machine shop with rows of belt-driven lathes under long line shafts, workers glancing at their tool edges, daylight from tall windows and a glass roof, no lamps",
    "move": "out"
   },
   {
    "s": 50,
-   "type": "photo",
-   "file": "lathe-3.jpg",
-   "move": "right"
+   "type": "illus",
+   "move": "right",
+   "prompt": "A worn dark carbon steel tool bit lying alone on a lathe's tool rest, dull and finished beside a bright steel chip, empty shop, daylight from tall windows, no people, clean corners"
   },
   {
    "s": 52,
@@ -189,8 +192,7 @@
   {
    "s": 53,
    "type": "photo",
-   "file": "mushet-1.jpg",
-   "label": "1868",
+   "file": "mushet-3.jpg",
    "move": "in"
   },
   {
@@ -211,31 +213,31 @@
   },
   {
    "s": 60,
-   "type": "photo",
-   "file": "lathe-4.jpg",
-   "move": "left"
+   "type": "illus",
+   "move": "in",
+   "prompt": "A carbon steel lathe tool pushed too hard in a fast-turning belt-driven lathe, its edge glowing dull red and drooping, a thin blue chip flying, 1880s wooden shop, daylight from tall windows, clean corners"
   },
   {
    "s": 62,
    "type": "illus",
-   "prompt": "A Pennsylvania steelworks shop floor of the 1890s, a group of men in work clothes gathered at a lathe and a furnace, one shaking his head, dissatisfied, smoke and furnace light, oil lamps"
+   "prompt": "A Pennsylvania steelworks shop floor of the 1890s, a group of men in work clothes gathered at a lathe, one shaking his head, dissatisfied, furnace glow in the background, daylight from tall windows, no hanging lamps"
   },
   {
    "s": 63,
    "type": "illus",
-   "prompt": "A foreman scratching his head and staring at a furnace with tool steel bars, seen from behind, strange idea, dim warm light"
+   "prompt": "A foreman in a flat cap with a plain shirt, no logos, scratching his head and staring at a furnace with tool steel bars, seen from behind, strange idea, dim warm light",
+   "seed": 103
   },
   {
    "s": 64,
    "type": "photo",
-   "file": "taylor-1.jpg",
-   "label": "Bethlehem Steel, 1899–1900"
+   "file": "taylor-1.jpg"
   },
   {
    "s": 65,
-   "type": "photo",
-   "file": "taylor-2.png",
-   "move": "in"
+   "type": "illus",
+   "move": "in",
+   "prompt": "A smith in a leather apron holding a steel bar in tongs in a coal forge fire, the bar glowing cherry red, checking its colour, 1890s forge, dim daylight from a high window, clean corners"
   },
   {
    "s": 66,
@@ -244,9 +246,8 @@
   },
   {
    "s": 67,
-   "type": "photo",
-   "file": "taylor-5.jpg",
-   "move": "in"
+   "type": "illus",
+   "prompt": "A pair of 1899 engineers in bowler hats and waistcoats stand at a steelworks furnace, discussing a bar of tool steel held in tongs, warm furnace light, seen from three-quarters behind"
   },
   {
    "s": 69,
@@ -280,13 +281,12 @@
    "s": 73,
    "type": "photo",
    "file": "paris-3.jpg",
-   "label": "Paris, 1900",
    "move": "out"
   },
   {
    "s": 74,
-   "type": "photo",
-   "file": "paris-7.jpg",
+   "type": "illus",
+   "prompt": "A close-up of a lathe tool nose glowing dull red while cutting steel, a bright chip curling away, 1900 machine shop, dark background",
    "move": "in"
   },
   {
@@ -298,13 +298,13 @@
   {
    "s": 76,
    "type": "illus",
-   "prompt": "Bars of tungsten and molybdenum high-speed tool steel stacked in a tool store, a grinder throwing sparks in the background, 1920s"
+   "prompt": "Stacked square bars of dark tool steel on wooden racks in a 1920s tool store, a grinding wheel throwing sparks in the background, tall windows, no coins, no gold, no clock, no signs, no writing"
   },
   {
    "s": 77,
-   "type": "photo",
-   "file": "shop-5.jpg",
-   "move": "in"
+   "type": "illus",
+   "prompt": "Three blocky square-section steel lathe tool bits of different greys standing in a row in a wooden block on a bench, flat chisel-shaped tops, one top faintly glowing red, window light, no markings, not pens",
+   "seed": 7
   },
   {
    "s": 78,
@@ -366,13 +366,12 @@
   {
    "s": 91,
    "type": "photo",
-   "file": "haynes-1.png",
-   "label": "Elwood Haynes"
+   "file": "haynes-1.png"
   },
   {
    "s": 92,
    "type": "photo",
-   "file": "haynes-7.jpg",
+   "file": "haynes-5.jpg",
    "move": "in"
   },
   {
@@ -397,9 +396,9 @@
   },
   {
    "s": 97,
-   "type": "photo",
-   "file": "lathe-5.jpg",
-   "move": "left"
+   "type": "illus",
+   "prompt": "A dark steel alloy tool bit under a lamp on a bench, a small lathe behind, a faint dull red glow on its tip, 1920s workshop, quiet wonder",
+   "move": "in"
   },
   {
    "s": 100,
@@ -460,9 +459,9 @@
   },
   {
    "s": 112,
-   "type": "photo",
-   "file": "haynes-8.jpg",
-   "move": "left"
+   "type": "illus",
+   "prompt": "A 1920s machinist at a belt-driven lathe calmly watching a tool nose glow dull red while a bright chip curls away, no fear, workshop window light",
+   "move": "in"
   },
   {
    "s": 113,
@@ -504,20 +503,19 @@
   },
   {
    "s": 122,
-   "type": "photo",
-   "file": "carbide-3.jpg",
+   "type": "illus",
+   "prompt": "A cutaway of a carbide lathe tool: hard dark grains held in a metal binder, glowing hot at the edge yet staying solid, cutting steel, ink linework",
    "move": "in"
   },
   {
    "s": 124,
-   "type": "photo",
-   "file": "toolbit-2.jpg",
-   "move": "left"
+   "type": "illus",
+   "prompt": "A single dark cobalt alloy lathe tool bit with its tip glowing bright orange as it cuts a spinning steel bar, a thin bright chip, 1920s workshop, dark background, no gauges, no dials"
   },
   {
    "s": 126,
    "type": "photo",
-   "file": "carbide-6.jpg",
+   "file": "carbide-5.jpg",
    "move": "in"
   },
   {
@@ -566,9 +564,9 @@
    "s": 137,
    "type": "words",
    "lines": [
-    "No source gives one",
-    "clean red-hardness",
-    "number for ceramic"
+    "Here the papers",
+    "get careful,",
+    "and so should we."
    ]
   },
   {
@@ -605,7 +603,7 @@
   {
    "s": 144,
    "type": "illus",
-   "prompt": "A test setup in a research laboratory with a whisker-reinforced alumina tool turning a test bar, instruments and a stack of worn tool tips on a tray, modern lab"
+   "prompt": "A researcher in a lab coat watching a whisker-reinforced alumina tool turn a test bar on a modern lathe, a tray of worn white tool tips on the bench, clean modern lab, no screens, clean corners"
   },
   {
    "s": 145,
@@ -623,8 +621,8 @@
    "type": "words",
    "lines": [
     "Ceramic is more",
-    "fragile than carbide",
-    "Alumina is brittle"
+    "fragile than",
+    "sintered carbide."
    ]
   },
   {
@@ -641,7 +639,7 @@
   {
    "s": 153,
    "type": "illus",
-   "prompt": "A close-up of the hot chip edge meeting the tool at the depth of cut line, a notch forming at that line in the glowing tool, cutaway view, ink linework"
+   "prompt": "A close-up of a glowing hot chip meeting a ceramic lathe tool at the depth of cut line, a small notch forming in the tool edge, cutaway view, ink linework, clean corners"
   },
   {
    "s": 154,
@@ -653,12 +651,12 @@
   {
    "s": 155,
    "type": "illus",
-   "prompt": "Extreme close-up of a chip pressed tight against the face of a ceramic tool with no gap, nothing able to get between them, cutaway, orange glow"
+   "prompt": "Extreme close-up of a steel chip pressed tight against the face of a white ceramic tool, no gap, cutaway, orange glow, clean frame"
   },
   {
    "s": 156,
    "type": "illus",
-   "prompt": "A sudden jet of coolant hitting a glowing ceramic cutting tip, steam bursting and a crack running through the tool, dramatic close-up",
+   "prompt": "A thin stream of cooling liquid from a plain pipe nozzle hitting a glowing white ceramic cutting tip on a lathe, steam bursting and a crack running through the tip, dramatic close-up",
    "move": "in"
   },
   {
@@ -687,8 +685,8 @@
   {
    "s": 163,
    "type": "illus",
-   "prompt": "A 1880s machinist at a slow belt-driven lathe taking a gentle cut with a carbon steel tool, a thin cool chip, oil lamp light, calm and careful",
-   "move": "in"
+   "move": "in",
+   "prompt": "A 1880s machinist at a slow belt-driven lathe taking a gentle cut with a carbon steel tool, a thin cool chip, calm and careful, wooden shop lit by daylight from tall windows"
   },
   {
    "s": 164,
@@ -700,10 +698,9 @@
    "s": 166,
    "type": "words",
    "lines": [
-    "The chip takes",
-    "much of the heat.",
-    "The glow is the cost",
-    "of cutting fast."
+    "At speed, the chip",
+    "takes much of",
+    "the heat with it."
    ]
   },
   {
@@ -750,7 +747,7 @@
   {
    "s": 179,
    "type": "photo",
-   "file": "toolbit-9.jpg",
+   "file": "carbide-6.jpg",
    "move": "in"
   },
   {
@@ -762,7 +759,7 @@
   {
    "s": 182,
    "type": "photo",
-   "file": "carbide-6.jpg",
+   "file": "carbide-8.jpg",
    "move": "in"
   },
   {
@@ -787,8 +784,8 @@
   {
    "s": 187,
    "type": "illus",
-   "prompt": "A ceramic-tipped tool turning a cast iron brake drum dry, a continuous cut with a bright orange chip, no coolant, modern machine shop",
-   "move": "in"
+   "move": "in",
+   "prompt": "A white ceramic-tipped tool turning a cast iron brake drum dry on a lathe, a continuous cut with a bright orange chip, modern machine shop, plain machine body with no lettering, clean corners"
   },
   {
    "s": 188,
@@ -811,17 +808,14 @@
   },
   {
    "s": 192,
-   "type": "words",
-   "lines": [
-    "The scorecard:",
-    "carbon steel",
-    "loses on heat."
-   ]
+   "type": "photo",
+   "file": "lathe-4.jpg",
+   "move": "in"
   },
   {
    "s": 194,
    "type": "photo",
-   "file": "taylor-8.jpg",
+   "file": "mushet-3.jpg",
    "move": "in"
   },
   {
@@ -833,7 +827,7 @@
   {
    "s": 198,
    "type": "illus",
-   "prompt": "A white ceramic cutting tip spinning in a milling cutter at blazing speed, an edge visibly chipping, bright orange chips, modern lab",
+   "prompt": "A white ceramic cutting insert on a milling cutter spinning fast, a small corner of the insert chipping off in a flash, bright orange chips, modern lab, clean frame",
    "move": "in"
   },
   {
@@ -864,8 +858,8 @@
   {
    "s": 204,
    "type": "photo",
-   "file": "paris-5.jpg",
-   "move": "in"
+   "move": "in",
+   "file": "lathe-3.jpg"
   },
   {
    "s": 206,

@@ -64,3 +64,15 @@
 - Check shots-report.json against the current shot list; it can be stale.
 - Cards must only repeat facts spoken in that very sentence (no "almost platinum" extras).
 - Neighbouring lathe-turning illustrations look identical; vary framing (chip close-up vs whole machine).
+- Do not use a portrait of one person under a line about another person or a material.
+- Exhibition-building photos under lines that are not about the building read as filler; use an illustration.
+- Say "oil lamps, no electric bulbs or fluorescent tubes" in prompts for pre-1900 interiors.
+- Keep tools in prompts unmistakably tools; avoid shapes that read as guns, pens or coins.
+- A tight "cutaway/close-up" prompt often leaves stray corner text; add "clean corners" and check.
+- Pre-1900 shop prompts still get electric bulbs even with "no electric bulbs"; drop lamps and write "daylight from tall windows".
+- Lathe tool bits drift into pens; describe blocky square-section bits with flat chisel tops.
+- Two portraits of the same person in neighbouring shots read as a repeat; use one.
+- Do not let a card add words the sentence does not say (e.g. "No source gives..."); quote the sentence.
+- Keep the illustration cap in mind before swapping photos for illustrations; swap photo for photo first.
+- Wall sockets and logos sneak into worker/lathe illustrations; add "plain bare wall" and "no logos".
+- Coolant/torch prompts draw gun-like nozzles; say "plain pipe nozzle".
