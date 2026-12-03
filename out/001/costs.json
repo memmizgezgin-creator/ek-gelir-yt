@@ -494,7 +494,17 @@
       "what": "test-compare thumbnail 3",
       "service": "deepinfra",
       "usd_estimate": 0.009
+    },
+    {
+      "what": "test-compare thumbnail 2",
+      "service": "deepinfra",
+      "usd_estimate": 0.009
+    },
+    {
+      "what": "test-compare thumbnail 3",
+      "service": "deepinfra",
+      "usd_estimate": 0.009
     }
   ],
-  "total_usd_estimate": 0.891
+  "total_usd_estimate": 0.909
 }
