@@ -18,4 +18,13 @@ average percentage viewed (long and Shorts), traffic sources %, new / returning 
 - Long videos: average view duration 4:30. Mushet 5:41 average (124 views, 7.59 h).
 - Top Short "The alloy that stayed hard when steel went soft" (54 s): 560 views, 59.7% stayed to watch (viewers leave around 30 s).
 - Studio advice: concrete curiosity promises in long-video titles and thumbnails (e.g. "cutting tool that cost twice the price of gold"), Related video on Shorts, steady publishing rhythm.
-- Applied: Shorts 22 to 36 s (was 28 to 55), title/thumb concrete-promise rule in script-gen.
+- Applied: title/thumb concrete-promise rule in script-gen. (Shorts were cut to 22 to 36 s here, reverted the same day, see next entry.)
+
+## 2026-12-03 (per-Short data, first 8 h normalized, pasted by Murat)
+| Short | Length | Avg viewed | Stayed to watch |
+|---|---|---|---|
+| The alloy that stayed hard when steel went soft | 55 s | 66.87% | 50.86% (202 views, best) |
+| The cutting tool that cost twice the price of gold | 50 s | 72.38% | 34.67% |
+| The steel that hardened itself in plain air | 40 s | 59.54% | 38.19% |
+- Retention flattens after about 20 s; the longer Shorts hold better. "Stayed to watch" (first seconds) drives reach.
+- Decision: Shorts back to 40 to 55 s; first sentence = strongest fact/paradox in under 3 s.
