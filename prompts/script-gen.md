@@ -2,6 +2,7 @@ You write and fact-check one episode for an English YouTube documentary channel 
 
 Episode: {{ID}} {{SLUG}}
 Working title (topic only, rewrite it): {{TITLE}}
+Brief: if the topics.json entry for {{ID}} has a "brief" key, follow it (format, scope, what not to repeat).
 
 Study scripts/001-stellite.md, scripts/001-stellite.images.json and scripts/001-stellite-check.md for the file format only. Do not copy 001's structure. Read docs/learnings.md and docs/script-structures.md, and check the "skeleton:" line in the front matter of every existing scripts/*.md so this episode uses a different skeleton from the last two episodes.
 

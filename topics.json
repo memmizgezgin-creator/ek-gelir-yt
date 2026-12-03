@@ -371,6 +371,33 @@
       "series": "hardness-race"
     },
     {
+      "id": "059",
+      "slug": "red-hot-cutting-alloys",
+      "group": "R",
+      "title": "The Tools That Kept Cutting While Glowing Red",
+      "status": "todo",
+      "why": "YouTube Studio idea 2026-12-03, Murat's pick 1: our top Short is the Stellite red-hot one (e9c3P3I8EVw), long Stellite has the best CTR 2.76%.",
+      "brief": "Standalone comparison, not a Hardness Race part: carbon steel, Mushet/high-speed steel, Stellite, cemented carbide and ceramic side by side on one question, how hot can the edge get before it goes soft (red hardness), with real shop numbers (cutting speeds, temperatures) from sources. Structure it as a contest with a clear winner per round. Do not retell the series episodes; one or two lines per material history at most, link the series in the outro."
+    },
+    {
+      "id": "060",
+      "slug": "secret-alloy-formulas",
+      "group": "R",
+      "title": "The Secret Metal Recipes That Changed Industry",
+      "status": "todo",
+      "why": "YouTube Studio idea 2026-12-03, Murat's pick 2: Mushet secret-recipe angle and the keep-secret-or-patent comment question.",
+      "brief": "Standalone: three or four real tool steel or alloy recipes kept as trade secrets or lost (e.g. crucible steel of Huntsman, Wootz/Damascus, Mushet's own, others only if sources confirm). Each story: who guarded it, how, how it leaked or was lost, what it cost them. Mushet gets one short segment linking his video."
+    },
+    {
+      "id": "061",
+      "slug": "expensive-tool-materials",
+      "group": "R",
+      "title": "The Cutting Tool Materials That Cost More Than Gold",
+      "status": "todo",
+      "why": "YouTube Studio idea 2026-12-03, Murat's pick 3: 'cost more than gold' angle of Widia long and Short.",
+      "brief": "Standalone: tool materials that were priced above gold or a fortune at launch (early Widia carbide, synthetic diamond, CBN, others only if sourced), why they paid off anyway, and how mass production made them cheap. Concrete period prices with sources."
+    },
+    {
       "id": "052",
       "slug": "maudslay-screw-cutting-lathe",
       "group": "R",
