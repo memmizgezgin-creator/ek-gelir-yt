@@ -6,7 +6,7 @@ Write out/{{ID}}/shorts.json: a JSON list of exactly 3 Shorts, each:
 {"first": <index of the first sentence>, "last": <index of the last sentence>, "title": "...", "hook": "..."}
 
 Rules:
-- Each Short is one continuous run of sentences, 28 to 55 seconds long (sentences[last].end - sentences[first].start). Check the numbers.
+- Each Short is one continuous run of sentences, 22 to 36 seconds long (sentences[last].end - sentences[first].start). Check the numbers. Studio 2026-12-03: our best Short (54 s) kept 59.7% viewed, i.e. viewers left around 30 s; shorter clips raise the percentage viewed, which drives Shorts reach. Cut to the single strongest beat: hook, one turn, payoff.
 - The first sentence must grab attention on its own in the first two seconds: a surprising number, a failure, a conflict, a paradox. Never start on "And", "But", "This", "It", "He", "She", "They" or anything that needs earlier context.
 - The run must make sense without the rest of the episode and end on a payoff or on an open question that makes people want the full story.
 - The 3 Shorts cover 3 different moments of the episode and do not overlap.
