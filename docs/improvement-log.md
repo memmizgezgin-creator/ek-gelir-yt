@@ -29,3 +29,9 @@ Rule from Murat (2026-12-03): the channel is never finished; keep checking what 
 - Shorts length: cut to 22 to 36 s on a misread (59.7% was "stayed to watch", not average viewed), reverted the same day after per-Short Studio data: 55 s 66.9% avg viewed / 50.9% stayed, 50 s 72.4% / 34.7%, 40 s 59.5% / 38.2%. Our own channel data beats generic benchmarks.
 - New rule (prompts/shorts-pick.md): 40 to 55 s, first sentence is the clip's strongest fact or paradox in under 3 s. Metric: "stayed to watch" per Short (Studio, weekly entry).
 - Learning: always check which Studio metric a number is before acting; "stayed to watch" = swipe-away rate, "average percentage viewed" = retention.
+
+## 2026-12-03 (Studio AI advice, applied)
+- Descriptions of 001/002/051: first sentence now states the searched topic ("The history of high-speed steel...", "The history of tungsten carbide cutting tools..."); search-phrase tags added. Pushed to YouTube via fix-meta.yml. Metric: YouTube search share (1% on 2026-12-03).
+- script-gen: thumbnail text 2-3 words, never repeating the title, single focal point; titles lead with the surprising problem, name last; keep the forgotten/secret invention angle (Mushet 5:41 avg view).
+- Live titles NOT changed: they already put the name last, and the channel is taking off (1,417 views in 48 h); a retitle now would muddy the CTR baseline. Thumbnail A/B stays a Studio Test & Compare job.
+- Short e9c3P3I8EVw -> Stellite long: Related video set by the nightly Studio task on 2026-12-01.
