@@ -30,4 +30,8 @@ Series: check topics.json. If the entry for {{ID}} has a "series" key, this epis
    - The last 60 to 90 words: first the comment question as usual, then a one or two sentence tease of the next part's material (the limit this episode's material hits next), then the subscribe line. The last part of a series instead closes the whole arc in two sentences.
    - Never repeat the previous part's skeleton, cold open type or title pattern; each part must feel like its own story.
 
+Audience and search (Studio data, 2026-12-03; read docs/audience.md and docs/studio-analytics.md):
+   - The viewers are mostly men over 65, many of them retired machinists and engineers. Write for them: calm, clear narration, no hype words, no slang, no "guys". Do not explain basics they know (what a lathe or a carbide insert is); give the shop-floor detail they would recognise (speeds, feeds, materials, how a tool actually failed).
+   - Search brings almost nothing yet (1%). The summary's first sentence must contain the plain phrase people search for (for example "history of high-speed steel", "who invented tungsten carbide", "how CBN inserts are made"), and tags must include 5 to 8 such phrases, not single words.
+
 Do not touch any other file. Do not loosen anything to pass the quality gate.

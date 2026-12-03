@@ -65,6 +65,34 @@ def overlay_png(hook: str, dst: Path) -> None:
     img.save(dst)
 
 
+def cta_png(vid: str, dst: Path) -> None:
+    """End card for the last seconds of a Short: send viewers to the full episode and ask for the subscribe.
+    Studio data 2026-12-03: Shorts carry the channel but almost nobody moves on to the long video or subscribes."""
+    from series import find
+    s, n, total = find(vid)
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    lines = [("WATCH THE FULL STORY", 92, (255, 200, 40)), ("tap the video link below", 54, (255, 255, 255))]
+    lines.append((f"Part {n} of {total}: {s['title']}" if s else "New machining history every week", 48, (235, 230, 220)))
+    lines.append(("SUBSCRIBE", 70, (255, 255, 255)))
+    y = 1180
+    d.rectangle([40, y - 40, W - 40, y + 470], fill=(15, 12, 10, 225))
+    for text, size, col in lines:
+        f = ImageFont.truetype(BOLD, size)
+        while d.textlength(text, font=f) > W - 140 and size > 30:
+            size -= 4
+            f = ImageFont.truetype(BOLD, size)
+        tw = d.textlength(text, font=f)
+        if text == "SUBSCRIBE":
+            d.rounded_rectangle([(W - tw) / 2 - 40, y - 12, (W + tw) / 2 + 40, y + size + 18], radius=18, fill=(204, 0, 0, 255))
+        d.text(((W - tw) / 2, y), text, font=f, fill=col)
+        y += size + 48
+    img.save(dst)
+
+
+CTA_S = 3.0  # seconds the end card is on screen
+
+
 def ass_time(t: float) -> str:
     t = max(0.0, t)
     h, rem = divmod(t, 3600)
@@ -123,8 +151,9 @@ def render(vid: str, src: Path) -> None:
             continue
         t0, t1 = sents[a]["start"] - 0.15, sents[b]["end"] + 0.45
         dur = t1 - t0
-        png, ass = dst_dir / f"overlay-{n}.png", dst_dir / f"cap-{n}.ass"
+        png, ass, cta = dst_dir / f"overlay-{n}.png", dst_dir / f"cap-{n}.ass", dst_dir / f"cta-{n}.png"
         overlay_png(p["hook"], png)
+        cta_png(vid, cta)
         captions_ass(sents[a:b + 1], t0, ass)
         out = dst_dir / f"{vid}-short-{n}.mp4"
         # both layers come from the top 790 rows, so the long video's own captions never show, not even blurred
@@ -132,10 +161,11 @@ def render(vid: str, src: Path) -> None:
                 f"[a]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
                 f"[b]scale={W}:-2[fg];"
                 f"[bg][fg]overlay=0:{FG_Y}[v1];[v1][1:v]overlay=0:0[v2];"
-                f"[v2]subtitles={ass}[v];"
+                f"[v2]subtitles={ass}[v3];"
+                f"[v3][2:v]overlay=0:0:enable='gte(t,{dur - CTA_S:.2f})'[v];"
                 f"[0:a]afade=t=in:d=0.25,afade=t=out:st={dur - 0.5:.2f}:d=0.5[aud]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", str(src),
-                        "-i", str(png), "-filter_complex", filt, "-map", "[v]", "-map", "[aud]",
+                        "-i", str(png), "-i", str(cta), "-filter_complex", filt, "-map", "[v]", "-map", "[aud]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-r", "30",
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)], check=True)
         log(f"{vid} short {n}: {dur:.1f}s sentences {a}-{b} -> {out.name}")
