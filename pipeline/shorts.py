@@ -27,7 +27,7 @@ W, H = 1080, 1920
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 QUEUE = ROOT / "shorts" / "queue.json"
-MIN_S, MAX_S = 20.0, 58.5
+MIN_S, MAX_S = 20.0, 56.0   # plus the CTA_S end card after the narration
 FG_CROP_W, FG_CROP_H = 1920, 790   # top 790 rows (the long video's own captions sit below), a little trimmed at the sides
 FG_Y = 610               # where the picture sits in the vertical frame
 CAP_MARGIN_V = 500       # captions: bottom margin in the 1920 high frame
@@ -72,7 +72,7 @@ def cta_png(vid: str, dst: Path) -> None:
     s, n, total = find(vid)
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    lines = [("WATCH THE FULL STORY", 92, (255, 200, 40)), ("tap the video link below", 54, (255, 255, 255))]
+    lines = [("WATCH THE FULL STORY", 92, (255, 200, 40)), ("on Lost Tool Archive: tap the channel name", 46, (255, 255, 255))]
     lines.append((f"Part {n} of {total}: {s['title']}" if s else "New machining history every week", 48, (235, 230, 220)))
     lines.append(("SUBSCRIBE", 70, (255, 255, 255)))
     y = 1180
@@ -90,7 +90,7 @@ def cta_png(vid: str, dst: Path) -> None:
     img.save(dst)
 
 
-CTA_S = 3.0  # seconds the end card is on screen
+CTA_S = 3.0  # seconds the end card is held after the narration (frozen last frame), so it never covers captions
 
 
 def ass_time(t: float) -> str:
@@ -162,8 +162,9 @@ def render(vid: str, src: Path) -> None:
                 f"[b]scale={W}:-2[fg];"
                 f"[bg][fg]overlay=0:{FG_Y}[v1];[v1][1:v]overlay=0:0[v2];"
                 f"[v2]subtitles={ass}[v3];"
-                f"[v3][2:v]overlay=0:0:enable='gte(t,{dur - CTA_S:.2f})'[v];"
-                f"[0:a]afade=t=in:d=0.25,afade=t=out:st={dur - 0.5:.2f}:d=0.5[aud]")
+                f"[v3]tpad=stop_mode=clone:stop_duration={CTA_S}[v4];"
+                f"[v4][2:v]overlay=0:0:enable='gte(t,{dur:.2f})'[v];"
+                f"[0:a]afade=t=in:d=0.25,afade=t=out:st={dur - 0.5:.2f}:d=0.5,apad=pad_dur={CTA_S}[aud]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", str(src),
                         "-i", str(png), "-i", str(cta), "-filter_complex", filt, "-map", "[v]", "-map", "[aud]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-r", "30",
