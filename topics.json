@@ -1,5 +1,5 @@
 {
-  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday.",
+  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday. Topics with a \"series\" key (config/series.json) go first, in series order, so a series finishes within about a week.",
   "topics": [
     {
       "id": "001",
@@ -9,7 +9,8 @@
       "status": "done",
       "done": "2026-11-27",
       "url": "https://youtu.be/WDf2hU5lk54",
-      "date": "2026-11-27"
+      "date": "2026-11-27",
+      "series": "hardness-race"
     },
     {
       "id": "002",
@@ -18,14 +19,16 @@
       "title": "What Happened to Mushet Steel? The Self-Hardening Steel That Started the Tool Revolution",
       "status": "done",
       "date": "2026-11-27",
-      "url": "https://youtu.be/U7Ck0FI9NVw"
+      "url": "https://youtu.be/U7Ck0FI9NVw",
+      "series": "hardness-race"
     },
     {
       "id": "003",
       "slug": "taylor-white-process",
       "group": "A",
       "title": "What Happened to the Taylor-White Process? The Heat Treatment That Stunned the 1900 Paris Exposition",
-      "status": "todo"
+      "status": "todo",
+      "series": "hardness-race"
     },
     {
       "id": "004",
@@ -364,7 +367,8 @@
       "status": "done",
       "why": "Consequence-first material story like Dustrialize 'The Invention That Turned Iron Into an Empire' (18.3x), applied to Krupp's Widia tungsten carbide.",
       "date": "2026-11-30",
-      "url": "https://youtu.be/lkEjSrF3w40"
+      "url": "https://youtu.be/lkEjSrF3w40",
+      "series": "hardness-race"
     },
     {
       "id": "052",
@@ -405,6 +409,24 @@
       "title": "The Mill That Put a Machine Shop in Every Garage",
       "status": "todo",
       "why": "Gap topic: 'Inside the Bridgeport Factory' has 88,209 views (fr) vs 1,846,412 top English for tool history; rise-and-fade of one machine pattern like Dustrialize 'The Invention That Turned Iron Into an Empire' (18.1x)."
+    },
+    {
+      "id": "057",
+      "slug": "ceramic-cbn-inserts",
+      "group": "A",
+      "series": "hardness-race",
+      "title": "Ceramic and CBN: The Inserts That Cut Hardened Steel Faster Than Carbide",
+      "status": "todo",
+      "why": "Part 5 of The Hardness Race series (2026-12-03)"
+    },
+    {
+      "id": "058",
+      "slug": "pcd-diamond-tools",
+      "group": "A",
+      "series": "hardness-race",
+      "title": "PCD: How Man-Made Diamond Became a Cutting Tool",
+      "status": "todo",
+      "why": "Part 6 of The Hardness Race series (2026-12-03)"
     }
   ]
 }

@@ -177,7 +177,9 @@ def post_next(count: int) -> None:
         script = parse_script(find_script(q["id"]))
         url = long.get("url", "")
         title = q["title"][:88] + " #Shorts"
-        desc = (f"Full story: {script.meta.get('title', '')}\n{url}\n\n"
+        from series import short_line
+        sl = short_line(q["id"])
+        desc = (f"Full story: {script.meta.get('title', '')}\n{url}\n\n" + (f"{sl}\n\n" if sl else "") +
                 "Lost Tool Archive tells the stories of forgotten cutting tools and the machinists behind them.\n\n"
                 "#Shorts #machining #history #cuttingtools")
         tags = [t.strip() for t in script.meta.get("tags", "").strip("[]").split(",") if t.strip()][:10]
