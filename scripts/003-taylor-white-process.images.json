@@ -1,0 +1,82 @@
+{
+  "_exclude_words": [
+    "exterior",
+    "skyline",
+    "aerial"
+  ],
+  "lathe": [
+    "lathe 1900s machine shop",
+    "engine lathe antique",
+    "metal lathe historic photograph"
+  ],
+  "shop": [
+    "machine shop workers lathes 1900s",
+    "machine shop interior early 20th century photograph",
+    "factory lathes belts line shaft photograph"
+  ],
+  "toolbit": [
+    "lathe tool bit",
+    "lathe cutting tool high speed steel",
+    "lathe tool post cutting"
+  ],
+  "chips": [
+    "steel turning chips lathe",
+    "lathe machining steel chip",
+    "metal chips turning"
+  ],
+  "taylor": [
+    "Frederick Winslow Taylor",
+    "Frederick W. Taylor engineer portrait",
+    "Frederick Taylor scientific management"
+  ],
+  "bethlehem": [
+    "Bethlehem Steel works 1900s",
+    "Bethlehem Steel machine shop",
+    "Bethlehem Steel interior early 20th century"
+  ],
+  "paris": [
+    "Exposition Universelle 1900 Paris",
+    "Paris Exposition 1900 machinery hall",
+    "Paris 1900 exposition Galerie des Machines"
+  ],
+  "patent": [
+    "patent drawing lathe tool 1900",
+    "metal cutting tool patent drawing",
+    "US patent drawing machine tool 1901"
+  ],
+  "court": [
+    "federal courtroom 1900s interior",
+    "judge courtroom early 20th century photograph",
+    "United States courthouse interior historic"
+  ],
+  "furnace": [
+    "forge furnace tool steel hardening",
+    "blacksmith forge heating steel glowing",
+    "heat treating furnace early 20th century"
+  ],
+  "mushet": [
+    "Robert Forester Mushet",
+    "Sheffield steel works 19th century",
+    "crucible steel furnace Sheffield"
+  ],
+  "planer": [
+    "metal planer machine 1900s",
+    "large planer machine tool shop",
+    "heavy machine tool 1900 factory"
+  ],
+  "drill": [
+    "twist drill bit high speed steel",
+    "drill bit",
+    "twist drill machining"
+  ],
+  "hob": [
+    "gear hobbing cutter",
+    "hobbing machine gear",
+    "tap and die set"
+  ],
+  "hss": [
+    "high-speed steel tool bit",
+    "high speed steel end mill",
+    "high speed steel cutting tools"
+  ]
+}
