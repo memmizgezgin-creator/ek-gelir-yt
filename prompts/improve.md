@@ -30,6 +30,7 @@ You may edit only these files:
 
 Hard limits:
 - Never loosen the fact-check, the quality gate, sourcing or the AI disclosure. Never suggest misleading titles or thumbnails; titles must stay true to the check file.
+- Permanent rule (Murat, 2026-12-03): every long-video and Short title is a human-story curiosity title (person, decision or twist first, an open question the video answers, no em dashes; see the title rules in prompts/script-gen.md and prompts/shorts-pick.md). You may refine the wording, examples and patterns from the data, never remove or replace this style.
 - Keep variety between episodes (different skeletons, cold opens, title patterns); templated sameness is a monetization risk.
 - No paid services, no new API keys, no em dashes.
 - Do not touch pipeline code, workflows or any other file. If the best idea needs code, a workflow or a manual YouTube Studio step, do not try it: describe it in out/improve-issue.md (first line = issue title, then the body with evidence and the expected effect) so it is filed as an issue.
