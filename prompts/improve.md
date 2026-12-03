@@ -3,7 +3,9 @@ You run the weekly improvement cycle of Lost Tool Archive, an English faceless d
 Today: {{DATE}}.
 
 ## 1. Read
-- docs/own-stats.md (our numbers this week; views/day, week growth, likes per 1K, comments; no CTR or retention available)
+- docs/own-stats.md (our numbers this week from the API; views/day, week growth, likes per 1K, comments)
+- docs/studio-analytics.md (YouTube Studio numbers the API cannot give: impressions CTR, average percentage viewed, traffic sources, new vs returning viewers, audience age and gender; refreshed weekly by the Studio browser task. Prefer these over the API proxies when they are recent.)
+- docs/audience.md (who watches and how we write for them; you may update it)
 - docs/improvement-log.md (earlier weeks: what was changed, the hypothesis, which metric to check)
 - docs/topic-radar.md (this week's outlier videos on similar channels and the other-languages gaps)
 - docs/learnings.md, docs/script-structures.md, config/series.json, topics.json
@@ -20,7 +22,7 @@ Each change needs: the file, what changed, the evidence (our numbers, an outlier
 
 You may edit only these files:
 - prompts/script-gen.md, prompts/shorts-pick.md, prompts/thumb-b.md, prompts/radar-topics.md
-- docs/script-structures.md, docs/learnings.md
+- docs/script-structures.md, docs/learnings.md, docs/audience.md
 - radar/channels.json (add reference channels or searches; keep the format)
 - topics.json: reorder "todo" entries or add new ones (next free ids, status "todo", a "why" line). Never change entries that are "done" or "rendered".
 - config/series.json: when no series has a "todo" part left, design the next series: 4 to 6 parts that build on each other, mostly from existing "todo" topics plus new ones, a key, title, short tag (max 16 characters), description, "playlist": "" and "episodes" in watch order; add "series": "<key>" to those topics in topics.json. Never reorder or remove parts of a series that already has published parts; only append.

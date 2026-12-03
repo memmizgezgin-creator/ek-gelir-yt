@@ -49,7 +49,7 @@ jobs:
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
       - name: Keep only allowed files, check JSON
         run: |
-          allowed='^(prompts/(script-gen|shorts-pick|thumb-b|radar-topics)\.md|docs/(script-structures|learnings|improvement-log|own-stats)\.md|radar/(channels|own-stats)\.json|topics\.json|config/series\.json)$'
+          allowed='^(prompts/(script-gen|shorts-pick|thumb-b|radar-topics)\.md|docs/(script-structures|learnings|improvement-log|own-stats|audience)\.md|radar/(channels|own-stats)\.json|topics\.json|config/series\.json)$'
           git diff --name-only | grep -Ev "$allowed" | xargs -r git checkout --
           git ls-files --others --exclude-standard | grep -Ev "$allowed" | grep -v '^out/improve-issue.md$' | xargs -r rm -f
           for f in topics.json config/series.json radar/channels.json; do
