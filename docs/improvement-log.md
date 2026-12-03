@@ -24,3 +24,8 @@ Rule from Murat (2026-12-03): the channel is never finished; keep checking what 
   - Search Engine Journal, 2026-10-01: recommendations favour original Shorts and cut reach for re-uploaded clips. Our Shorts are cut from our own episodes, so we are fine as long as each one stands on its own (https://www.searchenginejournal.com/youtube-original-shorts-reposted-clips-reach/591774/).
   - Tubefilter, 2026-11-25: every creator can now set custom Shorts thumbnails in Studio (https://www.tubefilter.com/2026/11/25/youtube-shorts-thumbnails-all-creators/).
 - Needs code or Studio: Related video link from each Short to its episode (out/improve-issue.md).
+
+## 2026-12-03 (correction)
+- Shorts length: cut to 22 to 36 s on a misread (59.7% was "stayed to watch", not average viewed), reverted the same day after per-Short Studio data: 55 s 66.9% avg viewed / 50.9% stayed, 50 s 72.4% / 34.7%, 40 s 59.5% / 38.2%. Our own channel data beats generic benchmarks.
+- New rule (prompts/shorts-pick.md): 40 to 55 s, first sentence is the clip's strongest fact or paradox in under 3 s. Metric: "stayed to watch" per Short (Studio, weekly entry).
+- Learning: always check which Studio metric a number is before acting; "stayed to watch" = swipe-away rate, "average percentage viewed" = retention.
