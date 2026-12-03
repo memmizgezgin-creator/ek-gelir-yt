@@ -1,0 +1,54 @@
+{
+  "_exclude": [],
+  "_exclude_words": ["relief", "skyline", "locomotive"],
+  "lathe": [
+    "lathe 1900s machine shop",
+    "engine lathe antique",
+    "metal lathe historic photograph",
+    "lathe turning steel chips"
+  ],
+  "shop": [
+    "machine shop workers lathes 1910s",
+    "machine shop interior early 20th century photograph",
+    "factory lathes belts line shaft photograph",
+    "machinists at work engine lathes 1900s"
+  ],
+  "toolbit": [
+    "lathe tool bit",
+    "lathe cutting tool high speed steel",
+    "lathe tool post cutting",
+    "turning tool steel chip"
+  ],
+  "mushet": [
+    "Robert Forester Mushet",
+    "crucible steel furnace 19th century",
+    "steel works interior 19th century"
+  ],
+  "taylor": [
+    "Frederick Winslow Taylor",
+    "Bethlehem Steel machine shop 1900s",
+    "Bethlehem Steel works interior"
+  ],
+  "paris": [
+    "Exposition Universelle 1900 Paris",
+    "Paris Exposition 1900 machinery hall",
+    "Galerie des machines 1900"
+  ],
+  "haynes": [
+    "Elwood Haynes",
+    "Elwood Haynes portrait",
+    "Haynes Pioneer automobile"
+  ],
+  "carbide": [
+    "cemented carbide inserts",
+    "tungsten carbide cutting insert",
+    "carbide tipped tool lathe",
+    "tungsten carbide"
+  ],
+  "ceramic": [
+    "ceramic cutting insert",
+    "ceramic insert turning cast iron",
+    "silicon nitride cutting tool",
+    "aluminium oxide ceramic insert"
+  ]
+}
