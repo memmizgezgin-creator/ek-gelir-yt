@@ -25,25 +25,33 @@ def secs(iso: str) -> int:
     return d * 86400 + h * 3600 + mi * 60 + s
 
 
+def get(h: dict, path: str, **params) -> dict:
+    """GET that aborts the run on any HTTP or API error, so an incomplete snapshot is never saved."""
+    r = requests.get(f"{API}/{path}", params=params, headers=h, timeout=30)
+    r.raise_for_status()
+    j = r.json()
+    if "error" in j:
+        raise RuntimeError(f"{path}: {j['error']}")
+    return j
+
+
 def main() -> None:
     h = {"Authorization": f"Bearer {access_token()}"}
-    ch = requests.get(f"{API}/channels", params={"part": "statistics,contentDetails", "mine": "true"},
-                      headers=h, timeout=30).json()["items"][0]
+    ch = get(h, "channels", part="statistics,contentDetails", mine="true")["items"][0]
     up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, page = [], None
     while True:
         p = {"part": "contentDetails", "playlistId": up, "maxResults": 50, **({"pageToken": page} if page else {})}
-        r = requests.get(f"{API}/playlistItems", params=p, headers=h, timeout=30).json()
-        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        r = get(h, "playlistItems", **p)
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
         page = r.get("nextPageToken")
         if not page:
             break
     now = datetime.now(timezone.utc)
     vids = []
     for i in range(0, len(ids), 50):
-        r = requests.get(f"{API}/videos", params={"part": "snippet,statistics,contentDetails,status",
-                         "id": ",".join(ids[i:i + 50])}, headers=h, timeout=30).json()
-        for v in r.get("items", []):
+        r = get(h, "videos", part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50]))
+        for v in r["items"]:
             if v["status"].get("privacyStatus") != "public":
                 continue
             st, sn = v["statistics"], v["snippet"]

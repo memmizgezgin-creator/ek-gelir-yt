@@ -11,13 +11,14 @@ previous/next block in the description.
 """
 from __future__ import annotations
 
+import hashlib
 import subprocess
 import sys
 from pathlib import Path
 
 import requests
 
-from common import OUT, ROOT, SCRIPTS, TOPICS, find_script, load_json, log, parse_script, save_json
+from common import OUT, ROOT, SCRIPTS, TOPICS, fail, find_script, load_json, log, parse_script, save_json
 
 SERIES = ROOT / "config" / "series.json"
 API = "https://www.googleapis.com/youtube/v3"
@@ -36,7 +37,9 @@ def find(vid: str):
 
 
 def url_of(vid: str) -> str:
-    return load_json(OUT / vid / "upload.json", {}).get("url", "")
+    """URL of a PUBLIC upload only; private or unlisted parts are never linked or listed."""
+    up = load_json(OUT / vid / "upload.json", {})
+    return up.get("url", "") if up.get("privacy", "public") == "public" else ""
 
 
 def base_title(vid: str) -> str:
@@ -104,9 +107,10 @@ def short_line(vid: str) -> str:
 def _ensure_playlist(h: dict, s: dict) -> None:
     if s.get("playlist"):
         r = requests.get(f"{API}/playlists", params={"part": "id", "id": s["playlist"]}, headers=h, timeout=30)
-        if r.ok and r.json().get("items"):
+        r.raise_for_status()  # a failed lookup must never replace a playlist that still exists
+        if r.json().get("items"):
             return
-        log(f"series {s['key']}: playlist {s['playlist']} gone, creating a new one")
+        log(f"series {s['key']}: playlist {s['playlist']} confirmed gone, creating a new one")
     body = {"snippet": {"title": s["title"], "description": s["description"], "defaultLanguage": "en"},
             "status": {"privacyStatus": "public"}}
     r = requests.post(f"{API}/playlists", params={"part": "snippet,status"}, json=body, headers=h, timeout=30)
@@ -139,13 +143,15 @@ def _link_comment(h: dict, s: dict, vid: str, nxt: str) -> None:
     cid = up.get("comment_id")
     if not cid or up.get("next_linked") == nxt or not url_of(nxt):
         return
+    marker = f"\n\nNext part of {s['title']} is live: "
     r = requests.get(f"{API}/comments", params={"part": "snippet", "id": cid}, headers=h, timeout=30)
     items = r.json().get("items", []) if r.ok else []
     if not items:
         log(f"series: comment {cid} on {vid} not found")
         return
-    text = items[0]["snippet"]["textOriginal"]
-    text += f"\n\nNext part of {s['title']} is live: {base_title(nxt)} {url_of(nxt)}"
+    # replace an earlier announcement (the next published part can change when a missing part goes live)
+    text = items[0]["snippet"]["textOriginal"].split(marker)[0]
+    text += f"{marker}{base_title(nxt)} {url_of(nxt)}"
     r = requests.put(f"{API}/comments", params={"part": "snippet"}, headers=h, timeout=30,
                      json={"id": cid, "snippet": {"textOriginal": text}})
     log(f"series: comment on {vid} linked to {nxt}: HTTP {r.status_code}")
@@ -154,11 +160,34 @@ def _link_comment(h: dict, s: dict, vid: str, nxt: str) -> None:
         save_json(OUT / vid / "upload.json", up)
 
 
+def _localize(vid: str, failed: list[str]) -> None:
+    """Localized descriptions carry the series links too. Re-run whenever the English description
+    differs from the one last localized successfully, so a failed run is retried next time."""
+    if not (OUT / vid / "localizations.json").exists():
+        return
+    from upload import description
+    script = parse_script(find_script(vid))
+    digest = hashlib.sha1((title(vid, script.meta["title"]) + description(
+        script, load_json(OUT / vid / "credits.json", []))).encode()).hexdigest()
+    up = load_json(OUT / vid / "upload.json", {})
+    if up.get("localized_digest") == digest:
+        return
+    r = subprocess.run([sys.executable, "localize.py", vid], cwd=Path(__file__).resolve().parent)
+    if r.returncode:
+        log(f"series: localize failed for {vid}")
+        failed.append(vid)
+        return
+    up = load_json(OUT / vid / "upload.json", {})
+    up["localized_digest"] = digest
+    save_json(OUT / vid / "upload.json", up)
+
+
 def sync() -> None:
     from set_title import update
     from upload import access_token
     h = {"Authorization": f"Bearer {access_token()}"}
     cfg = _cfg()
+    failed: list[str] = []
     for s in cfg["series"]:
         live = [v for v in s["episodes"] if url_of(v)]
         if not live:
@@ -168,14 +197,16 @@ def sync() -> None:
         _order_playlist(h, s, [load_json(OUT / v / "upload.json")["video_id"] for v in live])
         for v in live:
             try:
-                changed = update(v, h)
+                update(v, h)
             except SystemExit:
                 log(f"series: title/description update failed for {v}")
+                failed.append(v)
                 continue
-            if changed and (OUT / v / "localizations.json").exists():  # localized descriptions carry the links too
-                subprocess.run([sys.executable, "localize.py", v], cwd=Path(__file__).resolve().parent)
+            _localize(v, failed)
         for a, b in zip(live, live[1:]):
             _link_comment(h, s, a, b)
+    if failed:
+        fail(f"series sync incomplete for {', '.join(failed)} (retried on the next run)")
 
 
 if __name__ == "__main__":
