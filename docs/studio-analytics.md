@@ -11,3 +11,11 @@ average percentage viewed (long and Shorts), traffic sources %, new / returning 
 - Top content (views): Short "The alloy that stayed hard when steel went soft" 560, "The Metal That Kept Cutting While Red Hot: Stellite" 173, "The Secret Steel That Led to High-Speed Steel: Mushet" 124.
 - Latest Short "The steel that hardened itself in plain air" 148 views in 8.5 h, 59% average viewed, 2 likes.
 - Not captured yet: impressions CTR, average view duration of long videos.
+
+## 2026-12-03 (27 Nov to 1 Dec, YouTube Studio AI summary pasted by Murat)
+- Views 999, watch time 20.9 h, impressions 6,696, impressions CTR 1.48% (best long: Stellite 2.76%), subscribers +2.
+- Shorts give 64.7% of views (646); long videos give 66.7% of watch time (13.95 h).
+- Long videos: average view duration 4:30. Mushet 5:41 average (124 views, 7.59 h).
+- Top Short "The alloy that stayed hard when steel went soft" (54 s): 560 views, 59.7% stayed to watch (viewers leave around 30 s).
+- Studio advice: concrete curiosity promises in long-video titles and thumbnails (e.g. "cutting tool that cost twice the price of gold"), Related video on Shorts, steady publishing rhythm.
+- Applied: Shorts 22 to 36 s (was 28 to 55), title/thumb concrete-promise rule in script-gen.

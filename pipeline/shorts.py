@@ -27,7 +27,7 @@ W, H = 1080, 1920
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 QUEUE = ROOT / "shorts" / "queue.json"
-MIN_S, MAX_S = 20.0, 56.0   # plus the CTA_S end card after the narration
+MIN_S, MAX_S = 18.0, 38.0   # plus the CTA_S end card; Studio 2026-12-03: viewers left a 54 s Short around 30 s
 FG_CROP_W, FG_CROP_H = 1920, 790   # top 790 rows (the long video's own captions sit below), a little trimmed at the sides
 FG_Y = 610               # where the picture sits in the vertical frame
 CAP_MARGIN_V = 500       # captions: bottom margin in the 1920 high frame
@@ -90,7 +90,7 @@ def cta_png(vid: str, dst: Path) -> None:
     img.save(dst)
 
 
-CTA_S = 3.0  # seconds the end card is held after the narration (frozen last frame), so it never covers captions
+CTA_S = 2.5  # seconds the end card is held after the narration (frozen last frame), so it never covers captions
 
 
 def ass_time(t: float) -> str:
