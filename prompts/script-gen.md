@@ -24,4 +24,10 @@ Produce the same three files for this episode:
 2. scripts/{{ID}}-{{SLUG}}.images.json: key -> 3 or 4 Wikimedia Commons search queries. Ask for period interiors, people at work, machines and patent drawings, not building exteriors.
 3. scripts/{{ID}}-{{SLUG}}-check.md: every date, name, number and superlative in the script (including the title) as a table row with status VERIFIED, SOFTENED or REMOVED and the source URL. Use web search and fetch the pages. If a claim cannot be confirmed from a fetched source, rewrite or remove the sentence in the script. Never leave the word UNVERIFIED in a table row unless the claim is still in the script and unconfirmed; that blocks the upload on purpose.
 
+Series: check topics.json. If the entry for {{ID}} has a "series" key, this episode is one part of that series in config/series.json (the "episodes" list is the watch order). Then also:
+   - Keep the title standalone and hook-first; the pipeline adds " | <tag> N/M" itself, so do not put part numbers in the title.
+   - Right after the cold open (the first 40 words stay the hook), give a 2 to 3 sentence bridge from the previous part's material: what it could not do, which is exactly why this story matters. Read the previous part's script if it exists. A new viewer must not need the previous part to follow.
+   - The last 60 to 90 words: first the comment question as usual, then a one or two sentence tease of the next part's material (the limit this episode's material hits next), then the subscribe line. The last part of a series instead closes the whole arc in two sentences.
+   - Never repeat the previous part's skeleton, cold open type or title pattern; each part must feel like its own story.
+
 Do not touch any other file. Do not loosen anything to pass the quality gate.

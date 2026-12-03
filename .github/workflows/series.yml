@@ -1,0 +1,48 @@
+name: series
+
+# Keeps multi-part series linked (config/series.json): ordered playlist, part tag in titles,
+# previous/next links in descriptions (also localized), next-part line in the first comment.
+# produce.yml runs the same sync after each upload; this weekly run repairs anything that drifted.
+on:
+  schedule:
+    - cron: "53 3 * * 2"   # Tuesday 03:53 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: produce
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Sync
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd pipeline && python series.py sync
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/series.json out/*/upload.json
+          git commit -m "series: sync" || true
+          git pull --rebase --autostash -q origin main
+          git push
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "series sync failed $(date +%F)" --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

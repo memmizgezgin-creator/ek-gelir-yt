@@ -7,7 +7,7 @@ import os
 import sys
 from datetime import date
 
-from common import TOPICS, load_json, save_json, fail
+from common import ROOT, TOPICS, load_json, save_json, fail
 
 
 def main() -> None:
@@ -24,6 +24,10 @@ def main() -> None:
         radar = [t for t in todo if t.get("group") == "R"]
         core = [t for t in todo if t.get("group") != "R"]
         todo = (core + radar) if last_r or not radar else (radar + core)
+        # Series parts first, in watch order (config/series.json), so a series is finished within about a week.
+        order = [v for s in load_json(ROOT / "config" / "series.json", {"series": []})["series"] for v in s["episodes"]]
+        in_series = sorted((t for t in todo if t["id"] in order), key=lambda t: order.index(t["id"]))
+        todo = in_series + [t for t in todo if t["id"] not in order]
         pool = [t for t in data["topics"] if t["id"] == forced] if forced else (
             [t for t in data["topics"] if t["status"] == "rendered"] + todo)
         if not pool:

@@ -1,0 +1,93 @@
+name: improve
+
+# Weekly improvement cycle (Murat 2026-12-03: the channel is never finished).
+# Own stats snapshot -> Claude judges last week's changes, researches what works now on YouTube,
+# applies at most 3 changes to prompts / topics / series config -> docs/improvement-log.md.
+# Code, workflow or Studio ideas become an issue instead of being applied.
+on:
+  schedule:
+    - cron: "17 4 * * 2"   # Tuesday 04:17 UTC, after Monday's radar
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  id-token: write
+
+concurrency:
+  group: improve
+  cancel-in-progress: false
+
+jobs:
+  improve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Own stats snapshot
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: cd pipeline && python stats.py
+      - name: Prompt
+        id: p
+        run: |
+          { echo 'text<<EOP'; sed -e "s/{{DATE}}/$(date -u +%F)/g" prompts/improve.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+      - name: Improvement cycle (Claude, Max subscription)
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.p.outputs.text }}
+          claude_args: >-
+            --model opus
+            --max-turns 80
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+      - name: Keep only allowed files, check JSON
+        run: |
+          allowed='^(prompts/(script-gen|shorts-pick|thumb-b|radar-topics)\.md|docs/(script-structures|learnings|improvement-log|own-stats)\.md|radar/(channels|own-stats)\.json|topics\.json|config/series\.json)$'
+          git diff --name-only | grep -Ev "$allowed" | xargs -r git checkout --
+          git ls-files --others --exclude-standard | grep -Ev "$allowed" | grep -v '^out/improve-issue.md$' | xargs -r rm -f
+          for f in topics.json config/series.json radar/channels.json; do
+            python -c "import json,sys;json.load(open(sys.argv[1]))" "$f" || { echo "::warning::$f broken, restored"; git checkout -- "$f"; }
+          done
+          # published series parts must keep their order
+          python - <<'PY'
+          import json, subprocess
+          old = json.loads(subprocess.run(["git", "show", "HEAD:config/series.json"], capture_output=True, text=True).stdout)
+          new = json.load(open("config/series.json"))
+          done = {t["id"] for t in json.load(open("topics.json"))["topics"] if t["status"] == "done"}
+          olds = {s["key"]: s for s in old["series"]}
+          bad = [s["key"] for s in new["series"] if s["key"] in olds and
+                 [e for e in olds[s["key"]]["episodes"] if e in done] != [e for e in s["episodes"] if e in done]]
+          if bad:
+              print("series order of published parts changed, restoring:", bad)
+              subprocess.run(["git", "checkout", "--", "config/series.json"])
+          PY
+      - name: Commit
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A prompts docs radar topics.json config/series.json
+          git commit -m "improve: weekly cycle $(date -u +%F)" || true
+          git pull --rebase --autostash -q origin main
+          git push
+      - name: Issue for code or Studio ideas
+        if: hashFiles('out/improve-issue.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create improvement --color 0E8A16 2>/dev/null || true
+          gh issue create --label improvement --title "$(head -1 out/improve-issue.md)" --body "$(tail -n +2 out/improve-issue.md)"
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "improve failed $(date +%F)" --body "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

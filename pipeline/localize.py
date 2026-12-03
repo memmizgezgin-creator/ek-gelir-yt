@@ -10,6 +10,7 @@ import requests
 
 from common import OUT, find_script, load_json, log, parse_script, fail
 from upload import access_token, description
+import series
 
 API = "https://www.googleapis.com/youtube/v3/videos"
 
@@ -30,7 +31,7 @@ def main():
         fail(f"{vid}: video not found")
     snip = items[0]["snippet"]
     snip["defaultLanguage"] = "en"
-    locs = {lang: {"title": v["title"][:100], "description": (v["summary"] + "\n" + rest)[:4900]}
+    locs = {lang: {"title": series.title_part(vid, v["title"]), "description": (v["summary"] + "\n" + rest)[:4900]}
             for lang, v in loc.items() if v.get("title") and v.get("summary")}
     body = {"id": up["video_id"],
             "snippet": {k: snip[k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage",

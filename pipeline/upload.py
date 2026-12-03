@@ -16,6 +16,7 @@ import time
 import requests
 
 from common import OUT, ROOT, find_script, load_json, log, parse_script, save_json, fail
+import series
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
@@ -77,6 +78,7 @@ def credits_page(vid: str, title: str, credits: list[dict]) -> None:
 def description(script, credits: list[dict]) -> str:
     srcs = [s.strip() for s in script.meta.get("sources", "").split("|") if s.strip()]
     lines = [script.meta.get("summary", "")]
+    lines += series.block(script.vid)
     if script.meta.get("comment_question"):
         lines += ["", f"Question for you: {script.meta['comment_question']} Tell us in the comments."]
     lines += resources(script)
@@ -148,7 +150,7 @@ def main() -> None:
     credits = load_json(OUT / args.vid / "credits.json", [])
     token = access_token()
     meta = {
-        "snippet": {"title": script.meta["title"][:100], "description": description(script, credits),
+        "snippet": {"title": series.title(args.vid, script.meta["title"]), "description": description(script, credits),
                     "tags": [t.strip() for t in script.meta.get("tags", "").split(",") if t.strip()],
                     "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
