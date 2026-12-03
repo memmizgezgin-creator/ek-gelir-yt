@@ -35,3 +35,7 @@ Rule from Murat (2026-12-03): the channel is never finished; keep checking what 
 - script-gen: thumbnail text 2-3 words, never repeating the title, single focal point; titles lead with the surprising problem, name last; keep the forgotten/secret invention angle (Mushet 5:41 avg view).
 - Live titles NOT changed: they already put the name last, and the channel is taking off (1,417 views in 48 h); a retitle now would muddy the CTR baseline. Thumbnail A/B stays a Studio Test & Compare job.
 - Short e9c3P3I8EVw -> Stellite long: Related video set by the nightly Studio task on 2026-12-01.
+
+## 2026-12-03 (human-story titles, Murat)
+- Murat asked for titles in the style YouTube Studio suggested ("Why He Kept This Revolutionary Steel a Secret", "The Forgotten Inventor Behind Modern Cutting Tools"). script-gen title rule rewritten: person/decision/twist first, open question, name optional and last, concrete fact on the thumbnail when the title is a question, no em dashes.
+- Live test: only 002 Mushet retitled to "Why He Kept This Revolutionary Steel a Secret" (localized titles too). Stellite and Widia keep their titles as the control. Baseline: channel CTR 1.48%, Stellite 2.76% (Studio 2026-12-03). Metric: Mushet impressions CTR in the weekly Studio entries vs its own pre-change CTR and vs the control videos. Revert if Mushet CTR is lower after 2 weekly entries.

@@ -79,3 +79,5 @@ Sources
 | 61 | Final recap: ten thousand experiments, destitute by 1866, first air-hardening tool steel | VERIFIED | S1, S2, S5 |
 
 Result: 0 unverified claims.
+
+Title (2026-12-03): "Why He Kept This Revolutionary Steel a Secret". "Kept secret": rows 31, 56 (never patented, recipe sent via intermediaries with code words; S2 says the process stayed secret). "Revolutionary": first self-hardening tool steel, Taylor measured up to ninety percent faster cutting, led to high-speed steel (rows 1 and S3, S6). VERIFIED.

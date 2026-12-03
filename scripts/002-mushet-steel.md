@@ -4,7 +4,7 @@ slug: mushet-steel
 voice: bm_george
 speed: 0.92
 sources: https://en.wikipedia.org/wiki/Robert_Forester_Mushet | https://en.wikipedia.org/wiki/Mushet_steel | https://en.wikipedia.org/wiki/High-speed_steel | https://en.wikipedia.org/wiki/Bessemer_process | https://en.wikipedia.org/wiki/Henry_Bessemer | https://en.wikipedia.org/wiki/Frederick_Winslow_Taylor | https://en.wikipedia.org/wiki/Spiegeleisen | https://en.wikipedia.org/wiki/Samuel_Osborn_%26_Company | https://collection.sciencemuseumgroup.org.uk/people/cp119855/s-osborn-co-ltd | https://westyorkssteel.com/blog/a-history-of-high-speed-steel
-title: "The Secret Steel That Led to High-Speed Steel: Mushet"
+title: "Why He Kept This Revolutionary Steel a Secret"
 summary: The history of high-speed steel starts with Mushet steel, the first self-hardening tool steel. In 1868 Robert Forester Mushet made a tool steel that hardened by itself in plain air. He never patented it, kept the recipe secret, and Frederick Taylor later measured it cutting up to ninety percent faster than carbon steel. This is how the first self-hardening steel led straight to high-speed steel, and why its maker never got the fortune.
 thumb_text_2: UP TO|90% FASTER
 thumb_prompt_2: An 1890s American machinist in shirt sleeves and suspenders holds a big brass stopwatch up to his face in total shock, eyes huge, while beside him a heavy belt-driven lathe throws a long fast stream of blue steel chips from a small dark tool bit. Sparks and motion lines. The stopwatch and the flying chips are the focal point.
