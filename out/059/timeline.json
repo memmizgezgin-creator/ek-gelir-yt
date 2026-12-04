@@ -1,0 +1,1394 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "A glow that should have meant failure",
+      "images": [
+        "lathe",
+        "toolbit",
+        "shop"
+      ],
+      "start": 1.0,
+      "end": 66.954
+    },
+    {
+      "index": 2,
+      "title": "The clock inside the cut",
+      "images": [
+        "shop",
+        "lathe",
+        "toolbit"
+      ],
+      "start": 66.954,
+      "end": 154.368
+    },
+    {
+      "index": 3,
+      "title": "Round one: carbon steel",
+      "images": [
+        "shop",
+        "toolbit",
+        "lathe"
+      ],
+      "start": 154.368,
+      "end": 230.483
+    },
+    {
+      "index": 4,
+      "title": "Round two: the steel that hardened in air",
+      "images": [
+        "mushet",
+        "shop",
+        "toolbit"
+      ],
+      "start": 230.483,
+      "end": 290.293
+    },
+    {
+      "index": 5,
+      "title": "Round three: heat the steel too hot",
+      "images": [
+        "taylor",
+        "paris",
+        "lathe"
+      ],
+      "start": 290.293,
+      "end": 420.503
+    },
+    {
+      "index": 6,
+      "title": "The clock moves to six hundred",
+      "images": [
+        "haynes",
+        "lathe",
+        "shop"
+      ],
+      "start": 420.503,
+      "end": 507.369
+    },
+    {
+      "index": 7,
+      "title": "Round four: twice as fast",
+      "images": [
+        "haynes",
+        "shop",
+        "toolbit"
+      ],
+      "start": 507.369,
+      "end": 579.573
+    },
+    {
+      "index": 8,
+      "title": "Round five: carbide takes the work",
+      "images": [
+        "carbide",
+        "shop",
+        "lathe"
+      ],
+      "start": 579.573,
+      "end": 681.882
+    },
+    {
+      "index": 9,
+      "title": "Round six: the white inserts",
+      "images": [
+        "ceramic",
+        "carbide",
+        "shop"
+      ],
+      "start": 681.882,
+      "end": 815.587
+    },
+    {
+      "index": 10,
+      "title": "Why the chip matters most",
+      "images": [
+        "lathe",
+        "toolbit",
+        "ceramic"
+      ],
+      "start": 815.587,
+      "end": 885.447
+    },
+    {
+      "index": 11,
+      "title": "Where you see it today",
+      "images": [
+        "shop",
+        "toolbit",
+        "carbide"
+      ],
+      "start": 885.447,
+      "end": 996.083
+    },
+    {
+      "index": 12,
+      "title": "Who really won?",
+      "images": [
+        "shop",
+        "haynes",
+        "carbide"
+      ],
+      "start": 996.083,
+      "end": 1077.233
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 8.659,
+      "text": "At the Paris World Exhibition of 1900, a lathe tool cut steel while its nose glowed dull red."
+    },
+    {
+      "section": 1,
+      "start": 9.009,
+      "end": 10.31,
+      "text": "It kept cutting."
+    },
+    {
+      "section": 1,
+      "start": 10.66,
+      "end": 17.423,
+      "text": "Every machinist who watched had learned that a tool which changes colour is a tool that is finished."
+    },
+    {
+      "section": 1,
+      "start": 18.573,
+      "end": 22.733,
+      "text": "That moment started a long argument with one question in it."
+    },
+    {
+      "section": 1,
+      "start": 23.083,
+      "end": 26.688,
+      "text": "How hot can a cutting edge get before it goes soft?"
+    },
+    {
+      "section": 1,
+      "start": 27.838,
+      "end": 32.531,
+      "text": "Over the next century, five materials gave five different answers."
+    },
+    {
+      "section": 1,
+      "start": 32.881,
+      "end": 34.247,
+      "text": "Carbon steel."
+    },
+    {
+      "section": 1,
+      "start": 34.597,
+      "end": 37.349,
+      "text": "Mushet steel and high-speed steel."
+    },
+    {
+      "section": 1,
+      "start": 37.699,
+      "end": 38.723,
+      "text": "Stellite."
+    },
+    {
+      "section": 1,
+      "start": 39.073,
+      "end": 40.737,
+      "text": "Cemented carbide."
+    },
+    {
+      "section": 1,
+      "start": 41.087,
+      "end": 42.324,
+      "text": "And ceramic."
+    },
+    {
+      "section": 1,
+      "start": 43.474,
+      "end": 50.855,
+      "text": "Today we run all five through the same test, round by round, and we will count the heat upward as we go."
+    },
+    {
+      "section": 1,
+      "start": 51.205,
+      "end": 53.723,
+      "text": "Each one has a number where it quits."
+    },
+    {
+      "section": 1,
+      "start": 54.073,
+      "end": 59.705,
+      "text": "One of them has a weakness that is easy to miss, and it shows up in the last round."
+    },
+    {
+      "section": 1,
+      "start": 60.055,
+      "end": 65.004,
+      "text": "And the winner of the heat contest is not the tool most shops reach for first."
+    },
+    {
+      "section": 2,
+      "start": 66.954,
+      "end": 68.447,
+      "text": "First, the enemy."
+    },
+    {
+      "section": 2,
+      "start": 68.797,
+      "end": 72.573,
+      "text": "The enemy is heat, and it is built into the process."
+    },
+    {
+      "section": 2,
+      "start": 73.723,
+      "end": 76.049,
+      "text": "A tool does not slice metal."
+    },
+    {
+      "section": 2,
+      "start": 76.399,
+      "end": 77.551,
+      "text": "It shears it."
+    },
+    {
+      "section": 2,
+      "start": 77.901,
+      "end": 85.687,
+      "text": "The chip slides across the face of the tool under great pressure, and nearly all the work of that shearing turns into heat."
+    },
+    {
+      "section": 2,
+      "start": 86.037,
+      "end": 90.027,
+      "text": "That heat gathers in a small zone at the cutting edge."
+    },
+    {
+      "section": 2,
+      "start": 90.377,
+      "end": 94.558,
+      "text": "You cannot move it away fast enough, and you cannot argue with it."
+    },
+    {
+      "section": 2,
+      "start": 95.708,
+      "end": 99.42,
+      "text": "So every tool material runs against a clock."
+    },
+    {
+      "section": 2,
+      "start": 99.77,
+      "end": 102.693,
+      "text": "The clock is the temperature of the edge."
+    },
+    {
+      "section": 2,
+      "start": 103.043,
+      "end": 106.712,
+      "text": "Below a certain point the tool stays hard and cuts."
+    },
+    {
+      "section": 2,
+      "start": 107.062,
+      "end": 112.609,
+      "text": "Above it, the tool softens, the edge rounds over, and the cut turns into a rub."
+    },
+    {
+      "section": 2,
+      "start": 113.759,
+      "end": 117.108,
+      "text": "In the old shops the clock could be read by eye."
+    },
+    {
+      "section": 2,
+      "start": 117.458,
+      "end": 120.807,
+      "text": "Steel that is heated shows colour on its surface."
+    },
+    {
+      "section": 2,
+      "start": 121.157,
+      "end": 126.064,
+      "text": "A pale straw colour means about two hundred and five degrees Celsius."
+    },
+    {
+      "section": 2,
+      "start": 126.414,
+      "end": 129.827,
+      "text": "Dark straw is about two hundred and twenty-six."
+    },
+    {
+      "section": 2,
+      "start": 130.177,
+      "end": 133.143,
+      "text": "Dark blue is about three hundred and ten."
+    },
+    {
+      "section": 2,
+      "start": 133.493,
+      "end": 138.826,
+      "text": "A machinist who saw blue on a chip, or on the tool, was looking at a thermometer."
+    },
+    {
+      "section": 2,
+      "start": 139.976,
+      "end": 141.576,
+      "text": "Remember that clock."
+    },
+    {
+      "section": 2,
+      "start": 141.926,
+      "end": 144.678,
+      "text": "The question for each round is simple."
+    },
+    {
+      "section": 2,
+      "start": 145.028,
+      "end": 148.057,
+      "text": "At what temperature does the clock run out?"
+    },
+    {
+      "section": 2,
+      "start": 148.407,
+      "end": 152.418,
+      "text": "The material that keeps cutting at the higher heat takes the round."
+    },
+    {
+      "section": 3,
+      "start": 154.368,
+      "end": 157.525,
+      "text": "Carbon steel is where the clock is shortest."
+    },
+    {
+      "section": 3,
+      "start": 158.675,
+      "end": 162.707,
+      "text": "For most of the nineteenth century this was the cutting tool."
+    },
+    {
+      "section": 3,
+      "start": 163.057,
+      "end": 167.9,
+      "text": "You hardened it by heating it and quenching it, and it came out very hard."
+    },
+    {
+      "section": 3,
+      "start": 168.25,
+      "end": 170.426,
+      "text": "But the hardness was borrowed."
+    },
+    {
+      "section": 3,
+      "start": 170.776,
+      "end": 174.168,
+      "text": "Reheat the steel and the hardness drains away."
+    },
+    {
+      "section": 3,
+      "start": 174.518,
+      "end": 177.953,
+      "text": "That is exactly what tempering does on purpose."
+    },
+    {
+      "section": 3,
+      "start": 178.303,
+      "end": 189.033,
+      "text": "In a tool steel with one and a half percent carbon, hardness begins to fall once the steel is tempered above roughly two hundred and ninety degrees Celsius."
+    },
+    {
+      "section": 3,
+      "start": 190.183,
+      "end": 192.893,
+      "text": "A cutting edge does that to itself."
+    },
+    {
+      "section": 3,
+      "start": 193.243,
+      "end": 200.176,
+      "text": "Push a carbon steel tool fast enough and the edge heats up, over-tempers, and softens while it works."
+    },
+    {
+      "section": 3,
+      "start": 201.326,
+      "end": 204.313,
+      "text": "So the rule in the shop was a gentle one."
+    },
+    {
+      "section": 3,
+      "start": 204.663,
+      "end": 206.007,
+      "text": "Run slowly."
+    },
+    {
+      "section": 3,
+      "start": 206.357,
+      "end": 207.85,
+      "text": "Keep the edge cool."
+    },
+    {
+      "section": 3,
+      "start": 208.2,
+      "end": 209.459,
+      "text": "Watch the colour."
+    },
+    {
+      "section": 3,
+      "start": 209.809,
+      "end": 216.827,
+      "text": "The speed of the whole industrial world was set by how soon a piece of carbon steel would turn blue."
+    },
+    {
+      "section": 3,
+      "start": 217.977,
+      "end": 220.601,
+      "text": "Round one has no real contest."
+    },
+    {
+      "section": 3,
+      "start": 220.951,
+      "end": 224.407,
+      "text": "For slow work carbon steel never went away."
+    },
+    {
+      "section": 3,
+      "start": 224.757,
+      "end": 228.533,
+      "text": "But in a race against heat, it is the first to drop out."
+    },
+    {
+      "section": 4,
+      "start": 230.483,
+      "end": 242.857,
+      "text": "In 1868 a British metallurgist named Robert Forester Mushet made a steel with about two percent carbon, two and a half percent manganese, and seven percent tungsten."
+    },
+    {
+      "section": 4,
+      "start": 243.207,
+      "end": 246.151,
+      "text": "It hardened simply by cooling in air."
+    },
+    {
+      "section": 4,
+      "start": 246.501,
+      "end": 248.378,
+      "text": "No quench was needed."
+    },
+    {
+      "section": 4,
+      "start": 249.528,
+      "end": 251.171,
+      "text": "It was a real step."
+    },
+    {
+      "section": 4,
+      "start": 251.521,
+      "end": 260.161,
+      "text": "One history of the first tool steel says Mushet's steel let cutting tools be operated at much greater speeds than before."
+    },
+    {
+      "section": 4,
+      "start": 260.511,
+      "end": 264.287,
+      "text": "It is generally called the forerunner of high-speed steel."
+    },
+    {
+      "section": 4,
+      "start": 265.437,
+      "end": 269.725,
+      "text": "But it was still steel, and its hardness still came from heat treatment."
+    },
+    {
+      "section": 4,
+      "start": 270.075,
+      "end": 273.381,
+      "text": "Push it hard enough and it, too, ran out of clock."
+    },
+    {
+      "section": 4,
+      "start": 274.531,
+      "end": 278.051,
+      "text": "Round two goes to Mushet over carbon steel."
+    },
+    {
+      "section": 4,
+      "start": 278.401,
+      "end": 288.343,
+      "text": "The next big move was about thirty years away, and it came from a shop floor in Pennsylvania, from men who were not satisfied with the usual way."
+    },
+    {
+      "section": 5,
+      "start": 290.293,
+      "end": 292.405,
+      "text": "The idea was strange."
+    },
+    {
+      "section": 5,
+      "start": 292.755,
+      "end": 302.547,
+      "text": "In 1899 and 1900, Frederick Winslow Taylor and Maunsel White were running experiments at the Bethlehem Steel Company."
+    },
+    {
+      "section": 5,
+      "start": 302.897,
+      "end": 309.873,
+      "text": "Normal hardening heat in those days was about fourteen hundred to sixteen hundred degrees Fahrenheit."
+    },
+    {
+      "section": 5,
+      "start": 310.223,
+      "end": 313.871,
+      "text": "Taylor and White heated their tool steel far hotter."
+    },
+    {
+      "section": 5,
+      "start": 314.221,
+      "end": 318.082,
+      "text": "Hardening at the usual heat was the accepted practice."
+    },
+    {
+      "section": 5,
+      "start": 318.432,
+      "end": 321.504,
+      "text": "With the right steel, going hotter made it better."
+    },
+    {
+      "section": 5,
+      "start": 322.654,
+      "end": 330.099,
+      "text": "The reason, as it is understood now, is that the extra heat dissolves more tungsten carbide into the steel."
+    },
+    {
+      "section": 5,
+      "start": 330.449,
+      "end": 337.34,
+      "text": "That tungsten stays in solution, and it slows the softening when the tool later gets hot in use."
+    },
+    {
+      "section": 5,
+      "start": 338.49,
+      "end": 344.805,
+      "text": "The result was that they tripled the cutting speed, from thirty to ninety surface feet per minute."
+    },
+    {
+      "section": 5,
+      "start": 345.155,
+      "end": 349.229,
+      "text": "At Paris in 1900 it was shown to the world."
+    },
+    {
+      "section": 5,
+      "start": 349.579,
+      "end": 358.731,
+      "text": "One trade account of the show cut gives sixty to eighty metres a minute, with the nose of the tool glowing dull red and still cutting."
+    },
+    {
+      "section": 5,
+      "start": 359.881,
+      "end": 362.591,
+      "text": "That glow gave the steel its name."
+    },
+    {
+      "section": 5,
+      "start": 362.941,
+      "end": 369.341,
+      "text": "High-speed steel was called that because it cut fast and kept its hardness at dull red heat."
+    },
+    {
+      "section": 5,
+      "start": 369.691,
+      "end": 379.717,
+      "text": "Later grades leaned on about ten percent of tungsten and molybdenum combined, which gives the best mix of hardness and toughness at cutting heat."
+    },
+    {
+      "section": 5,
+      "start": 380.867,
+      "end": 384.067,
+      "text": "The ranking continues inside the family."
+    },
+    {
+      "section": 5,
+      "start": 384.417,
+      "end": 393.932,
+      "text": "One grade, M1, lacks some of the red hardness of M2, and M42 is described as having superior red hardness."
+    },
+    {
+      "section": 5,
+      "start": 394.282,
+      "end": 397.461,
+      "text": "So the steel contest never really ended."
+    },
+    {
+      "section": 5,
+      "start": 398.611,
+      "end": 403.027,
+      "text": "Round three goes to high-speed steel, and by a wide margin."
+    },
+    {
+      "section": 5,
+      "start": 403.377,
+      "end": 407.494,
+      "text": "And now a quick question for you, before the contest gets hotter."
+    },
+    {
+      "section": 5,
+      "start": 407.844,
+      "end": 418.553,
+      "text": "A quick question before the heat rises again: do you think the cobalt alloy or the carbide ended up doing more of the real work in shops, and why, in the comments?"
+    },
+    {
+      "section": 6,
+      "start": 420.503,
+      "end": 424.087,
+      "text": "High-speed steel had pushed the clock a long way."
+    },
+    {
+      "section": 6,
+      "start": 424.437,
+      "end": 425.952,
+      "text": "It had not stopped it."
+    },
+    {
+      "section": 6,
+      "start": 427.102,
+      "end": 432.862,
+      "text": "Red hardness, as the name suggests, is the ability to stay hard while glowing."
+    },
+    {
+      "section": 6,
+      "start": 433.212,
+      "end": 434.876,
+      "text": "Steel has a limit."
+    },
+    {
+      "section": 6,
+      "start": 435.226,
+      "end": 441.391,
+      "text": "The court that later examined this question used a blunt phrase for what happens past it."
+    },
+    {
+      "section": 6,
+      "start": 441.741,
+      "end": 444.643,
+      "text": "Steel at that heat becomes red soft."
+    },
+    {
+      "section": 6,
+      "start": 445.793,
+      "end": 449.462,
+      "text": "So the next challenger did not try to improve steel."
+    },
+    {
+      "section": 6,
+      "start": 449.812,
+      "end": 451.561,
+      "text": "It left steel behind."
+    },
+    {
+      "section": 6,
+      "start": 452.711,
+      "end": 461.394,
+      "text": "Elwood Haynes, an American inventor, made a family of cobalt-based alloys with chromium and tungsten, and he called them Stellite."
+    },
+    {
+      "section": 6,
+      "start": 461.744,
+      "end": 468.741,
+      "text": "We have told the whole Haynes story in our Stellite episode, so here we only need what it did to the clock."
+    },
+    {
+      "section": 6,
+      "start": 469.891,
+      "end": 474.222,
+      "text": "A federal appeals court looked at it in 1927."
+    },
+    {
+      "section": 6,
+      "start": 474.572,
+      "end": 479.073,
+      "text": "The judges said the alloy's novel quality was red hardness."
+    },
+    {
+      "section": 6,
+      "start": 479.423,
+      "end": 482.922,
+      "text": "Although red hot, it kept its cutting capacity."
+    },
+    {
+      "section": 6,
+      "start": 483.272,
+      "end": 489.843,
+      "text": "The court placed that quality from about six hundred degrees Celsius up to about one thousand."
+    },
+    {
+      "section": 6,
+      "start": 490.193,
+      "end": 494.63,
+      "text": "And it said this was entirely new among commercial alloys."
+    },
+    {
+      "section": 6,
+      "start": 495.78,
+      "end": 498.148,
+      "text": "Pay attention to that number."
+    },
+    {
+      "section": 6,
+      "start": 498.498,
+      "end": 500.333,
+      "text": "One thousand degrees."
+    },
+    {
+      "section": 6,
+      "start": 500.683,
+      "end": 505.419,
+      "text": "There is a catch in the court's wording, and we will find it in the next round."
+    },
+    {
+      "section": 7,
+      "start": 507.369,
+      "end": 511.379,
+      "text": "What did a thousand degrees of red hardness buy in the shop?"
+    },
+    {
+      "section": 7,
+      "start": 511.729,
+      "end": 513.948,
+      "text": "The court was careful about it."
+    },
+    {
+      "section": 7,
+      "start": 514.298,
+      "end": 521.914,
+      "text": "It said that in suitable applications the alloy permitted double the speed possible with the best high-speed steel."
+    },
+    {
+      "section": 7,
+      "start": 523.064,
+      "end": 524.6,
+      "text": "That is the catch."
+    },
+    {
+      "section": 7,
+      "start": 524.95,
+      "end": 528.193,
+      "text": "Notice the phrase, suitable applications."
+    },
+    {
+      "section": 7,
+      "start": 528.543,
+      "end": 531.551,
+      "text": "Stellite was not a tool for every job."
+    },
+    {
+      "section": 7,
+      "start": 531.901,
+      "end": 535.015,
+      "text": "Its tool blanks had to be ground with care."
+    },
+    {
+      "section": 7,
+      "start": 535.365,
+      "end": 541.573,
+      "text": "A blank was marked at one end, because grinding the wrong end could chip the cutting edge early."
+    },
+    {
+      "section": 7,
+      "start": 541.923,
+      "end": 551.011,
+      "text": "It did well on hard materials such as stainless steel, where it outperformed early carbon steel tools and some high-speed steel tools."
+    },
+    {
+      "section": 7,
+      "start": 552.161,
+      "end": 556.833,
+      "text": "Round four goes to Stellite over high-speed steel, in the right work."
+    },
+    {
+      "section": 7,
+      "start": 557.183,
+      "end": 561.45,
+      "text": "The clock had moved from dull red to a full thousand degrees."
+    },
+    {
+      "section": 7,
+      "start": 561.8,
+      "end": 566.984,
+      "text": "A machinist who had been taught to fear the glow could now watch it and keep cutting."
+    },
+    {
+      "section": 7,
+      "start": 568.134,
+      "end": 571.057,
+      "text": "But there was a rival already in the making."
+    },
+    {
+      "section": 7,
+      "start": 571.407,
+      "end": 574.607,
+      "text": "It came from a company that made light bulbs."
+    },
+    {
+      "section": 7,
+      "start": 574.957,
+      "end": 577.623,
+      "text": "And it did not win by being hotter."
+    },
+    {
+      "section": 8,
+      "start": 579.573,
+      "end": 588.384,
+      "text": "Cemented carbide was developed in Germany in the 1920s by a study society of the lamp maker Osram."
+    },
+    {
+      "section": 8,
+      "start": 588.734,
+      "end": 597.182,
+      "text": "Krupp licensed it at the end of 1925, and in 1926 it went on the market under the name Widia."
+    },
+    {
+      "section": 8,
+      "start": 597.532,
+      "end": 601.137,
+      "text": "The name stands for the German words for like diamond."
+    },
+    {
+      "section": 8,
+      "start": 602.287,
+      "end": 612.847,
+      "text": "Carbide is hard grains of tungsten carbide, or sometimes titanium or tantalum carbide, held together by a metal binder, commonly cobalt."
+    },
+    {
+      "section": 8,
+      "start": 613.197,
+      "end": 615.587,
+      "text": "The binder is the clever part."
+    },
+    {
+      "section": 8,
+      "start": 615.937,
+      "end": 622.678,
+      "text": "The grains are brittle, and the ductile binder offsets that, which gives the composite real toughness."
+    },
+    {
+      "section": 8,
+      "start": 623.828,
+      "end": 629.972,
+      "text": "Carbide can withstand higher temperatures at the cutting interface than high-speed steel."
+    },
+    {
+      "section": 8,
+      "start": 630.322,
+      "end": 633.053,
+      "text": "This round is not about heat alone."
+    },
+    {
+      "section": 8,
+      "start": 633.403,
+      "end": 636.56,
+      "text": "Stellite already had its thousand degrees."
+    },
+    {
+      "section": 8,
+      "start": 636.91,
+      "end": 640.451,
+      "text": "Carbide won on how fast it let the shop run."
+    },
+    {
+      "section": 8,
+      "start": 641.601,
+      "end": 644.268,
+      "text": "In the shop, the figures tell the story."
+    },
+    {
+      "section": 8,
+      "start": 644.618,
+      "end": 654.623,
+      "text": "A handbook rule gives mild steel about one hundred surface feet per minute in high-speed steel, and about two hundred and fifty in carbide."
+    },
+    {
+      "section": 8,
+      "start": 654.973,
+      "end": 659.752,
+      "text": "Free machining stainless goes from about forty to about one hundred."
+    },
+    {
+      "section": 8,
+      "start": 660.102,
+      "end": 665.563,
+      "text": "Carbide wins this round, and tipped tools replaced Stellite for many cutting jobs."
+    },
+    {
+      "section": 8,
+      "start": 665.913,
+      "end": 667.919,
+      "text": "Stellite was not erased."
+    },
+    {
+      "section": 8,
+      "start": 668.269,
+      "end": 669.911,
+      "text": "We will meet it again."
+    },
+    {
+      "section": 8,
+      "start": 671.061,
+      "end": 673.749,
+      "text": "The test so far has gone upward."
+    },
+    {
+      "section": 8,
+      "start": 674.099,
+      "end": 676.51,
+      "text": "Only one material is left."
+    },
+    {
+      "section": 8,
+      "start": 676.86,
+      "end": 679.932,
+      "text": "And it has a flaw that carbide does not."
+    },
+    {
+      "section": 9,
+      "start": 681.882,
+      "end": 684.826,
+      "text": "Ceramic is last on the heat scale."
+    },
+    {
+      "section": 9,
+      "start": 685.176,
+      "end": 690.787,
+      "text": "Common cutting grades are based on alumina, on silicon nitride, and on sialon."
+    },
+    {
+      "section": 9,
+      "start": 691.937,
+      "end": 695.115,
+      "text": "Here the papers get careful, and so should we."
+    },
+    {
+      "section": 9,
+      "start": 695.465,
+      "end": 702.569,
+      "text": "No source I found gives one clean number for the red hardness of ceramic, and I will not invent one."
+    },
+    {
+      "section": 9,
+      "start": 702.919,
+      "end": 709.895,
+      "text": "What the studies do say is that ceramic tools are hard and can keep that hardness at high temperature."
+    },
+    {
+      "section": 9,
+      "start": 710.245,
+      "end": 711.888,
+      "text": "And the speeds show it."
+    },
+    {
+      "section": 9,
+      "start": 712.238,
+      "end": 718.873,
+      "text": "In milling, one study says ceramic typically runs at five to ten times the speed of carbide."
+    },
+    {
+      "section": 9,
+      "start": 719.223,
+      "end": 727.671,
+      "text": "Speeds of four hundred to eight hundred metres a minute are possible in milling, against two hundred to three hundred in turning."
+    },
+    {
+      "section": 9,
+      "start": 728.821,
+      "end": 738.485,
+      "text": "On hard heat-resistant alloy, a sialon tool reached about three hundred metres a minute turning Inconel seven-eighteen in one study."
+    },
+    {
+      "section": 9,
+      "start": 738.835,
+      "end": 748.371,
+      "text": "In the same study a whisker-reinforced alumina tool was tested from one hundred and ninety to three hundred and seventy metres a minute."
+    },
+    {
+      "section": 9,
+      "start": 748.721,
+      "end": 751.963,
+      "text": "At the lower speeds notch wear dominated."
+    },
+    {
+      "section": 9,
+      "start": 752.313,
+      "end": 755.257,
+      "text": "At the top speed, flank wear took over."
+    },
+    {
+      "section": 9,
+      "start": 756.407,
+      "end": 758.989,
+      "text": "So ceramic takes the heat round."
+    },
+    {
+      "section": 9,
+      "start": 759.339,
+      "end": 762.133,
+      "text": "And now the loop closes on the weakness."
+    },
+    {
+      "section": 9,
+      "start": 763.283,
+      "end": 766.995,
+      "text": "Ceramic is more fragile than sintered carbide."
+    },
+    {
+      "section": 9,
+      "start": 767.345,
+      "end": 773.937,
+      "text": "Alumina is brittle, and silicon nitride grades resist thermal shock better than alumina."
+    },
+    {
+      "section": 9,
+      "start": 774.287,
+      "end": 779.877,
+      "text": "Adding silicon carbide whiskers to alumina improves its toughness and strength."
+    },
+    {
+      "section": 9,
+      "start": 780.227,
+      "end": 785.773,
+      "text": "Edge chipping from brittle fracture got worse with speed in one alumina grade."
+    },
+    {
+      "section": 9,
+      "start": 786.123,
+      "end": 791.307,
+      "text": "And the steep temperature gradient at the depth of cut line is where notches start."
+    },
+    {
+      "section": 9,
+      "start": 792.457,
+      "end": 797.748,
+      "text": "Ceramic is normally run dry, and the tests in that study were all dry."
+    },
+    {
+      "section": 9,
+      "start": 798.098,
+      "end": 805.991,
+      "text": "The authors point out that at the chip and tool contact the fit is so tight that no external lubricant can get in."
+    },
+    {
+      "section": 9,
+      "start": 806.341,
+      "end": 813.637,
+      "text": "A sudden stream of coolant on a glowing ceramic edge is exactly the kind of thermal shock that notches it."
+    },
+    {
+      "section": 10,
+      "start": 815.587,
+      "end": 821.689,
+      "text": "There is a detail in that ceramic study that explains why the speeds can go so high."
+    },
+    {
+      "section": 10,
+      "start": 822.839,
+      "end": 828.044,
+      "text": "At high speed, the authors argue, heat is removed mainly by the chip."
+    },
+    {
+      "section": 10,
+      "start": 828.394,
+      "end": 833.727,
+      "text": "The cut moves so fast that the heat has little time to travel into the tool."
+    },
+    {
+      "section": 10,
+      "start": 834.077,
+      "end": 836.616,
+      "text": "The chip leaves, and takes it along."
+    },
+    {
+      "section": 10,
+      "start": 837.766,
+      "end": 840.198,
+      "text": "Machinists will recognise this."
+    },
+    {
+      "section": 10,
+      "start": 840.548,
+      "end": 846.905,
+      "text": "At speed, the hot, coloured chip leaves the cut, and the edge does not have to hold all of the heat."
+    },
+    {
+      "section": 10,
+      "start": 847.255,
+      "end": 855.042,
+      "text": "That fits with the old rule of go slow and keep it cool, which was the only choice open to a carbon steel tool."
+    },
+    {
+      "section": 10,
+      "start": 856.192,
+      "end": 859.989,
+      "text": "It is also why red hardness changed the contest."
+    },
+    {
+      "section": 10,
+      "start": 860.339,
+      "end": 863.689,
+      "text": "A tool that can stand heat can be run fast."
+    },
+    {
+      "section": 10,
+      "start": 864.039,
+      "end": 867.324,
+      "text": "And at speed, the chip takes much of the heat with it."
+    },
+    {
+      "section": 10,
+      "start": 867.674,
+      "end": 869.85,
+      "text": "The glow is not the problem."
+    },
+    {
+      "section": 10,
+      "start": 870.2,
+      "end": 873.208,
+      "text": "The glow is the cost of cutting fast."
+    },
+    {
+      "section": 10,
+      "start": 874.358,
+      "end": 877.814,
+      "text": "That is the answer to the question we opened with."
+    },
+    {
+      "section": 10,
+      "start": 878.164,
+      "end": 883.497,
+      "text": "A glowing edge stopped meaning failure when the tool could stay hard while it glowed."
+    },
+    {
+      "section": 11,
+      "start": 885.447,
+      "end": 889.65,
+      "text": "Here is where each of the five is working on the shop floor now."
+    },
+    {
+      "section": 11,
+      "start": 890.8,
+      "end": 894.384,
+      "text": "Carbon steel is mostly gone from heavy cutting."
+    },
+    {
+      "section": 11,
+      "start": 894.734,
+      "end": 896.953,
+      "text": "High-speed steel is not."
+    },
+    {
+      "section": 11,
+      "start": 897.303,
+      "end": 904.684,
+      "text": "Drills, taps, reamers and many tool bits are still made from it, because it is tough and it takes a sharp edge."
+    },
+    {
+      "section": 11,
+      "start": 905.034,
+      "end": 907.743,
+      "text": "Cobalt grades push the heat limit up."
+    },
+    {
+      "section": 11,
+      "start": 908.093,
+      "end": 911.997,
+      "text": "M35 carries about five percent cobalt."
+    },
+    {
+      "section": 11,
+      "start": 912.347,
+      "end": 915.611,
+      "text": "M42 adds a further eight percent."
+    },
+    {
+      "section": 11,
+      "start": 915.961,
+      "end": 920.079,
+      "text": "Cobalt grades can reach seventy on the Rockwell C scale."
+    },
+    {
+      "section": 11,
+      "start": 920.429,
+      "end": 924.098,
+      "text": "That is still the right tool for a twist drill or a tap."
+    },
+    {
+      "section": 11,
+      "start": 925.248,
+      "end": 928.021,
+      "text": "Stellite is rarely a cutting tool now."
+    },
+    {
+      "section": 11,
+      "start": 928.371,
+      "end": 938.377,
+      "text": "It lives on as hardfacing, saw teeth, valve seat facing and pump parts, where it needs to stay hard and resist wear in heat and corrosion."
+    },
+    {
+      "section": 11,
+      "start": 939.527,
+      "end": 942.215,
+      "text": "Carbide is the everyday workhorse."
+    },
+    {
+      "section": 11,
+      "start": 942.565,
+      "end": 945.21,
+      "text": "Inserts, face mills, end mills."
+    },
+    {
+      "section": 11,
+      "start": 945.56,
+      "end": 952.365,
+      "text": "On mild steel, a handbook rule starts you at two and a half times the high-speed steel surface speed."
+    },
+    {
+      "section": 11,
+      "start": 952.715,
+      "end": 959.009,
+      "text": "That is about two hundred and fifty feet a minute where high-speed steel would run one hundred."
+    },
+    {
+      "section": 11,
+      "start": 960.159,
+      "end": 963.081,
+      "text": "Ceramic belongs to a narrower job."
+    },
+    {
+      "section": 11,
+      "start": 963.431,
+      "end": 970.471,
+      "text": "Cast iron and heat-resistant alloys, run dry, with a continuous cut where you can arrange one."
+    },
+    {
+      "section": 11,
+      "start": 970.821,
+      "end": 974.043,
+      "text": "Interrupted cuts are where the brittleness shows."
+    },
+    {
+      "section": 11,
+      "start": 974.393,
+      "end": 983.566,
+      "text": "In one milling test a coated silicon nitride grade ran at seven hundred metres a minute on austempered ductile iron."
+    },
+    {
+      "section": 11,
+      "start": 984.716,
+      "end": 990.583,
+      "text": "Several of these materials have their own episodes in our series, The Hardness Race."
+    },
+    {
+      "section": 11,
+      "start": 990.933,
+      "end": 994.133,
+      "text": "Start there for the full story of any one of them."
+    },
+    {
+      "section": 12,
+      "start": 996.083,
+      "end": 997.725,
+      "text": "So, the scorecard."
+    },
+    {
+      "section": 12,
+      "start": 998.075,
+      "end": 1000.721,
+      "text": "Carbon steel loses on heat."
+    },
+    {
+      "section": 12,
+      "start": 1001.071,
+      "end": 1002.948,
+      "text": "Mushet steel beats it."
+    },
+    {
+      "section": 12,
+      "start": 1003.298,
+      "end": 1005.709,
+      "text": "High-speed steel beats Mushet."
+    },
+    {
+      "section": 12,
+      "start": 1006.059,
+      "end": 1009.6,
+      "text": "Stellite beats high-speed steel in suitable work."
+    },
+    {
+      "section": 12,
+      "start": 1009.95,
+      "end": 1013.406,
+      "text": "Carbide takes most of the real work from Stellite."
+    },
+    {
+      "section": 12,
+      "start": 1013.756,
+      "end": 1018.663,
+      "text": "And ceramic takes the heat round on speed, but pays for it in toughness."
+    },
+    {
+      "section": 12,
+      "start": 1019.813,
+      "end": 1024.314,
+      "text": "The surprise is that heat alone never decided the contest."
+    },
+    {
+      "section": 12,
+      "start": 1024.664,
+      "end": 1029.144,
+      "text": "Carbide did not win by staying hard at the highest temperature."
+    },
+    {
+      "section": 12,
+      "start": 1029.494,
+      "end": 1037.473,
+      "text": "It won because it ran at roughly two and a half times the speed of high-speed steel, and it is less fragile than ceramic."
+    },
+    {
+      "section": 12,
+      "start": 1038.623,
+      "end": 1042.356,
+      "text": "Speed and toughness counted for as much as degrees."
+    },
+    {
+      "section": 12,
+      "start": 1042.706,
+      "end": 1048.103,
+      "text": "That is also why the older materials never fully disappeared from the shop."
+    },
+    {
+      "section": 12,
+      "start": 1049.253,
+      "end": 1053.328,
+      "text": "A century ago, a glowing edge meant the job was ruined."
+    },
+    {
+      "section": 12,
+      "start": 1053.678,
+      "end": 1056.643,
+      "text": "Now it can mean the job is going well."
+    },
+    {
+      "section": 12,
+      "start": 1057.793,
+      "end": 1061.612,
+      "text": "So here is the question that divides every shop."
+    },
+    {
+      "section": 12,
+      "start": 1061.962,
+      "end": 1069.578,
+      "text": "Would you have picked a tool that stays hard at a glowing heat, or one tough enough to survive a rough, interrupted cut?"
+    },
+    {
+      "section": 12,
+      "start": 1069.928,
+      "end": 1075.283,
+      "text": "Tell us in the comments, hot hardness or toughness, and subscribe for the next story."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 1077.233
+}
