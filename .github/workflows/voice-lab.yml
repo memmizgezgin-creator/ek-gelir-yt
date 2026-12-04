@@ -24,7 +24,8 @@ jobs:
       - name: Install Parler-TTS (CPU torch)
         run: |
           pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-          pip install git+https://github.com/huggingface/parler-tts.git soundfile numpy sentencepiece "protobuf>=5.28"
+          pip install git+https://github.com/huggingface/parler-tts.git soundfile numpy sentencepiece
+          pip install --upgrade "protobuf>=5.28"   # parler pins an old protobuf that the tokenizer stack cannot import
       - name: Render
         run: python tools/voice_lab.py "${{ github.event.inputs.model }}"
       - name: Commit
