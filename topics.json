@@ -382,6 +382,46 @@
       "url": "https://youtu.be/8Vr3nF9TPQM"
     },
     {
+      "id": "062",
+      "slug": "sheffield-grinders",
+      "group": "R",
+      "title": "The History of Sheffield Grinders: The Trade That Sharpened the World and Died at 35",
+      "status": "todo",
+      "brief": "Trade-history format that broke out on other channels (The History of Machinists, 305K; Toolmakers; Welders). The people, not a material: Sheffield dry grinders, grinder's asthma, wheel bursts, unions and the 'rattening' outrages, wet grinding and extraction, the modern CNC tool grinder. Covers the angle of topic 008 (natural grindstones); do not make both. Close on what the trade made possible and on today's tool grinders. Source the life expectancy claims carefully."
+    },
+    {
+      "id": "063",
+      "slug": "file-cutters",
+      "group": "R",
+      "title": "The History of File Cutters: The Trade That Cut Every Tooth by Hand",
+      "status": "todo",
+      "brief": "Trade-history format. Hand file cutting with chisel and hammer on a lead block, the speed of a skilled cutter, lead poisoning, the file-cutting machines that ended the trade, Nicholson and Sheffield. Give named workers where sources allow."
+    },
+    {
+      "id": "064",
+      "slug": "before-carbide-hard-steel",
+      "group": "R",
+      "title": "Before Carbide: How Did Machinists Actually Cut Hardened Steel?",
+      "status": "todo",
+      "brief": "'Before X: how did they actually...' format (Before CNC on another channel: 151K). Carbon steel, grinding instead of cutting, annealing then rehardening, the first HSS and Stellite jobs. Practical shop detail for retired machinists. Do not retell the Hardness Race episodes; link to them."
+    },
+    {
+      "id": "065",
+      "slug": "cutting-oil",
+      "group": "R",
+      "title": "The Fascinating History of Cutting Oil: From Lard to Coolant",
+      "status": "todo",
+      "brief": "Product-history format (WD-40 and Marvel Mystery Oil episodes on another channel: 52K and 103K). Water and soap, lard oil, Taylor's water jet that raised cutting speed, sulphurised oils, soluble oils, the health problems, modern high pressure coolant. Every number from F. W. Taylor must be sourced."
+    },
+    {
+      "id": "066",
+      "slug": "drill-sharpening",
+      "group": "R",
+      "title": "Before Drill Grinders: How Were Twist Drills Actually Sharpened?",
+      "status": "todo",
+      "brief": "'Before X' format. Stephen Morse's twist drill of 1863, hand sharpening by eye, point angles and lip clearance, the first drill grinding fixtures, today's CNC tool grinders. This is the specialist's own trade: the 'Where you see it today' section can go deep."
+    },
+    {
       "id": "060",
       "slug": "secret-alloy-formulas",
       "group": "R",
