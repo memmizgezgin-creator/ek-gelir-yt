@@ -100,5 +100,35 @@
     "hook": "A SECRET THAT FAILED",
     "seconds": 29.3,
     "status": "pending"
+  },
+  {
+    "key": "059-1",
+    "id": "059",
+    "n": 1,
+    "file": "059-short-1.mp4",
+    "title": "Why Hotter Hardening Made Steel Cut Three Times Faster",
+    "hook": "HOTTER MADE IT BETTER",
+    "seconds": 51.5,
+    "status": "pending"
+  },
+  {
+    "key": "059-2",
+    "id": "059",
+    "n": 2,
+    "file": "059-short-2.mp4",
+    "title": "The Alloy a Court Said Kept Cutting Red Hot",
+    "hook": "RED SOFT STEEL, RED HARD ALLOY",
+    "seconds": 53.5,
+    "status": "pending"
+  },
+  {
+    "key": "059-3",
+    "id": "059",
+    "n": 3,
+    "file": "059-short-3.mp4",
+    "title": "What Really Won the Great Cutting Tool Contest",
+    "hook": "HEAT NEVER DECIDED IT",
+    "seconds": 50.4,
+    "status": "pending"
   }
 ]
