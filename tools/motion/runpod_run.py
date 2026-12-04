@@ -26,7 +26,6 @@ IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 REPO_RAW = "https://raw.githubusercontent.com/memmizgezgin-creator/ek-gelir-yt/{ref}/tools/motion/pod_server.py"
 LEDGER = Path("docs/runpod-spend.json")
 KEY = os.environ.get("RUNPOD_API_KEY") or sys.exit("RUNPOD_API_KEY missing")
-H = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
 
 
 def ledger():
@@ -38,17 +37,8 @@ def month_total(led):
     return sum(r["usd"] for r in led["runs"] if r["date"].startswith(m))
 
 
-GQL = "https://api.runpod.io/graphql"
-
-
-def gql(query: str, variables: dict) -> dict:
-    r = requests.post(GQL, params={"api_key": KEY}, headers={"Content-Type": "application/json"},
-                      json={"query": query, "variables": variables}, timeout=90)
-    try:
-        js = r.json()
-    except ValueError:
-        js = {"errors": [{"message": f"HTTP {r.status_code}: {r.text[:200]}"}]}
-    return js
+V2 = "https://api.runpod.io/v2"
+HB = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
 
 
 def create(ref):
@@ -57,39 +47,38 @@ def create(ref):
              f"curl -fsSL {script} -o /pod_server.py; "
              f"(sleep {POD_MAX_MINUTES * 60}; runpodctl remove pod $RUNPOD_POD_ID || runpodctl pod delete $RUNPOD_POD_ID; kill 1) & "
              "python /pod_server.py\n")
-    args = "bash -c 'echo " + base64.b64encode(start.encode()).decode() + " | base64 -d | bash'"
-    q = """mutation($input: PodFindAndDeployOnDemandInput) {
-      podFindAndDeployOnDemand(input: $input) { id costPerHr machine { gpuDisplayName } } }"""
-    me = gql("query { myself { id clientBalance currentSpendPerHr } }", {})
-    if not (me.get("data") or {}).get("myself"):
-        sys.exit(f"RunPod auth/account check failed: {json.dumps(me)[:300]}")
-    print(f"RunPod balance {me['data']['myself']['clientBalance']} USD", flush=True)
+    b64 = base64.b64encode(start.encode()).decode()
     last = None
     for cloud in ("COMMUNITY", "SECURE"):
         for gpu in GPUS:
-            inp = {"cloudType": cloud, "gpuCount": 1, "gpuTypeId": gpu, "name": "ek-gelir-yt-i2v",
-                   "imageName": IMAGE, "dockerArgs": args, "containerDiskInGb": 120, "volumeInGb": 0,
-                   "ports": "8000/http", "env": [{"key": "PYTHONUNBUFFERED", "value": "1"}]}
-            js = gql(q, {"input": inp})
-            pod = (js.get("data") or {}).get("podFindAndDeployOnDemand")
-            if pod and pod.get("id"):
-                print(f"pod {pod['id']} on {gpu} ({cloud}), {pod.get('costPerHr')} USD/h", flush=True)
+            body = {"name": "ek-gelir-yt-i2v", "image": IMAGE, "gpu": {"id": gpu, "count": 1}, "cloud": cloud,
+                    "disk": 120, "ports": ["8000/http"], "env": {"PYTHONUNBUFFERED": "1"},
+                    "entrypoint": ["bash", "-c"], "cmd": [f"echo {b64} | base64 -d | bash"]}
+            r = requests.post(f"{V2}/pods", headers=HB, json=body, timeout=90)
+            if r.status_code in (200, 201):
+                pod = r.json()
+                pod["costPerHr"] = pod.get("cost") or pod.get("costPerHr")
+                print(f"pod {pod['id']} on {gpu} ({cloud}), {pod['costPerHr']} USD/h", flush=True)
                 return pod
-            last = f"{gpu} {cloud}: {json.dumps(js)[:300]}"
-            print("no capacity / refused:", last, flush=True)
+            last = f"{gpu} {cloud}: HTTP {r.status_code} {r.text[:300]}"
+            print("refused:", last, flush=True)
+            if r.status_code in (401, 403):
+                sys.exit("RunPod key rejected (needs Pods read/write): " + last)
     sys.exit(f"could not create a pod: {last}")
 
 
 def delete(pid):
-    q = "mutation($input: PodTerminateInput!) { podTerminate(input: $input) }"
     for _ in range(5):
-        js = gql(q, {"input": {"podId": pid}})
-        if not js.get("errors"):
-            print(f"pod {pid} terminated", flush=True)
-            return True
-        print(f"terminate failed: {str(js['errors'])[:200]}", flush=True)
+        try:
+            r = requests.delete(f"{V2}/pods/{pid}", headers=HB, timeout=60)
+            if r.status_code in (200, 202, 204, 404):
+                print(f"pod {pid} terminated ({r.status_code})", flush=True)
+                return True
+            print(f"terminate: HTTP {r.status_code} {r.text[:200]}", flush=True)
+        except requests.RequestException as e:
+            print(f"terminate failed: {e!r}", flush=True)
         time.sleep(10)
-    print(f"::error::pod {pid} could NOT be terminated, check RunPod console", flush=True)
+    print(f"::error::pod {pid} could NOT be terminated, check the RunPod console", flush=True)
     return False
 
 
