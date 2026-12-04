@@ -4,7 +4,7 @@
 2. Audio and video streams end within 1.5 s of each other (sync).
 3. At least MIN_IMAGES real images, each with a license record in credits.json.
 4. scripts/<id>-check.md has a claims table; every status is VERIFIED, SOFTENED or REMOVED.
-5. Pace: no visual longer than 9.5 s (cards 12 s), average under 8 s, no image used more than twice.
+5. Pace: no visual longer than 6 s (3.5 s in the first 30 s, cards 8 s), average under 5 s, no image used more than twice.
 6. Visual QA (Claude reviewed every frame) scored at least MIN_VISUAL_SCORE out of 10.
 Writes out/<id>/gate.json.
 """
@@ -18,7 +18,7 @@ from common import ASSETS, OUT, SCRIPTS, find_script, load_json, log, save_json
 
 MIN_MINUTES = 12.0
 MIN_IMAGES = 10
-MAX_AVERAGE_SECONDS = 8.0
+MAX_AVERAGE_SECONDS = 5.0
 MIN_VISUAL_SCORE = 7
 MAX_ILLUSTRATIONS = 82      # credit guard, about 0.75 USD per episode at most
 MAX_CARD_SHARE = 0.25       # text cards are a spice, not the meal

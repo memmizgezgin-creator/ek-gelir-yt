@@ -76,3 +76,5 @@
 - Keep the illustration cap in mind before swapping photos for illustrations; swap photo for photo first.
 - Wall sockets and logos sneak into worker/lathe illustrations; add "plain bare wall" and "no logos".
 - Coolant/torch prompts draw gun-like nozzles; say "plain pipe nozzle".
+
+- 2026-12-04 competitor study (docs/competitors.md): breakout industrial-history channels cut every 3 to 4.5 s with real motion, narrate at 150 to 170 wpm, open on a named person + year + danger, and win with trade/people topics. Our Stellite: 7 s shots, 19 s static opening, 131 wpm, abstract hook. Pace, hook and topic rules updated.
