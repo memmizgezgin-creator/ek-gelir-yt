@@ -19,7 +19,7 @@ for name, src in SRC.items():
     for url in ["https://api.deepinfra.com/v1/voices/add", "https://api.deepinfra.com/v1/voices", "https://api.deepinfra.com/v1/voice/add"]:
         with open(src, "rb") as f:
             r = requests.post(url, headers=H, data={"name": f"lta-{name}", "description": "synthetic male narrator, own generated sample"},
-                              files={"audio": (Path(src).name, f, "audio/mpeg")}, timeout=300)
+                              files={"files": (Path(src).name, f, "audio/mpeg")}, timeout=300)
         print("try", url, r.status_code, r.text[:300], flush=True)
         if r.ok:
             break
