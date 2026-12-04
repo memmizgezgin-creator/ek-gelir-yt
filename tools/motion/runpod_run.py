@@ -20,7 +20,8 @@ import requests
 
 MONTHLY_CAP_USD = 20.0
 POD_MAX_MINUTES = 60
-GPUS = ["NVIDIA A40", "NVIDIA L40S", "NVIDIA RTX A6000"]          # 48 GB: room for the 13B model in bf16
+GPUS = ["NVIDIA A40", "NVIDIA RTX A6000", "NVIDIA L40", "NVIDIA L40S", "NVIDIA RTX 6000 Ada Generation",
+        "NVIDIA A100 80GB PCIe"]                                    # 48 GB+: room for the 13B model in bf16
 IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 REPO_RAW = "https://raw.githubusercontent.com/memmizgezgin-creator/ek-gelir-yt/{ref}/tools/motion/pod_server.py"
 LEDGER = Path("docs/runpod-spend.json")
@@ -41,7 +42,8 @@ GQL = "https://api.runpod.io/graphql"
 
 
 def gql(query: str, variables: dict) -> dict:
-    r = requests.post(GQL, headers=H, json={"query": query, "variables": variables}, timeout=90)
+    r = requests.post(GQL, params={"api_key": KEY}, headers={"Content-Type": "application/json"},
+                      json={"query": query, "variables": variables}, timeout=90)
     try:
         js = r.json()
     except ValueError:
@@ -58,6 +60,10 @@ def create(ref):
     args = "bash -c 'echo " + base64.b64encode(start.encode()).decode() + " | base64 -d | bash'"
     q = """mutation($input: PodFindAndDeployOnDemandInput) {
       podFindAndDeployOnDemand(input: $input) { id costPerHr machine { gpuDisplayName } } }"""
+    me = gql("query { myself { id clientBalance currentSpendPerHr } }", {})
+    if not (me.get("data") or {}).get("myself"):
+        sys.exit(f"RunPod auth/account check failed: {json.dumps(me)[:300]}")
+    print(f"RunPod balance {me['data']['myself']['clientBalance']} USD", flush=True)
     last = None
     for cloud in ("COMMUNITY", "SECURE"):
         for gpu in GPUS:
@@ -69,7 +75,7 @@ def create(ref):
             if pod and pod.get("id"):
                 print(f"pod {pod['id']} on {gpu} ({cloud}), {pod.get('costPerHr')} USD/h", flush=True)
                 return pod
-            last = f"{gpu} {cloud}: {str(js.get('errors'))[:200]}"
+            last = f"{gpu} {cloud}: {json.dumps(js)[:300]}"
             print("no capacity / refused:", last, flush=True)
     sys.exit(f"could not create a pod: {last}")
 
@@ -91,7 +97,7 @@ def main(job_dir: str, ref: str) -> None:
     jd = Path(job_dir)
     job = json.loads((jd / "job.json").read_text())
     led = ledger()
-    worst = POD_MAX_MINUTES / 60 * 0.90                      # worst case: the pricier fallback GPU, full time
+    worst = POD_MAX_MINUTES / 60 * 2.20                      # worst case: the pricier fallback GPU, full time
     spent = month_total(led)
     if spent + worst > MONTHLY_CAP_USD:
         sys.exit(f"spend guard: {spent:.2f} USD used this month, this run could add {worst:.2f}, cap {MONTHLY_CAP_USD}")
