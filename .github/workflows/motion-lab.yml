@@ -1,0 +1,133 @@
+name: motion-lab
+
+# Free motion tests (no paid API):
+#  films  - public-domain machining films on archive.org: candidates + contact sheets
+#  i2v    - open-source LTX-Video image-to-video on the CPU runner, timed
+#  sample - 001 section 1 re-rendered with 2.5D parallax (MOTION=parallax), optional film shots
+# Results are uploaded as artifacts (nothing committed).
+on:
+  push:
+    branches: [motion/lab]
+    paths: [.github/workflows/motion-lab.yml, tools/motion/**, pipeline/motion.py, pipeline/shots.py, samples/*.shots.json]
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "comma list: films,i2v,sample"
+        default: "films,i2v,sample"
+      film_ids:
+        description: "archive.org ids to fetch (empty = top public-domain search hits)"
+        default: "Machinis1942 0473_Story_of_Alloys_in_Steel_01_48_21_20 50254-machine-shop-work-vwr-1 27174makingcraftsmenvwr SteelASy1936"
+      shots:
+        description: "shots json for the sample"
+        default: "samples/001-s1.shots.json"
+
+permissions:
+  contents: read
+
+jobs:
+  films:
+    if: contains(github.event.inputs.jobs || 'films,i2v,sample', 'films')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q requests
+      - run: python tools/motion/archive_films.py search | tee out-search.txt
+      - name: Fetch
+        run: |
+          ids="${{ github.event.inputs.film_ids || 'Machinis1942 0473_Story_of_Alloys_in_Steel_01_48_21_20 50254-machine-shop-work-vwr-1 27174makingcraftsmenvwr SteelASy1936' }}"
+          if [ -z "$ids" ]; then
+            ids=$(python -c "import json;r=json.load(open('out/films/candidates.json'));ks=['lathe','machine shop','machinist','machining','grinding','milling','alloys','tool maker','toolmaker'];print(' '.join([x['id'] for x in r if x['pd'] and any(k in (str(x['title'])+x['desc']).lower() for k in ks)][:6]))")
+          fi
+          echo "ids: $ids"
+          python tools/motion/archive_films.py fetch $ids
+          ls -la out/films
+      - uses: actions/upload-artifact@v4
+        with:
+          name: films
+          path: |
+            out/films/*.jpg
+            out/films/*.json
+            out-search.txt
+
+  i2v:
+    if: contains(github.event.inputs.jobs || 'films,i2v,sample', 'i2v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch diffusers transformers accelerate sentencepiece imageio imageio-ffmpeg protobuf
+      - name: Stills from the current sample
+        run: |
+          mkdir -p lab
+          ffmpeg -y -loglevel error -ss 6 -i samples/001-s1-after.mp4 -frames:v 1 lab/a.jpg
+          ffmpeg -y -loglevel error -ss 20 -i samples/001-s1-after.mp4 -frames:v 1 lab/b.jpg
+      - name: LTX-Video 2B, 49 frames 512x288
+        run: |
+          /usr/bin/time -v python tools/motion/ltx_i2v.py lab/b.jpg lab/ltx-b.mp4 "Close-up of a lathe cutting tool glowing red hot as it cuts a spinning steel bar, sparks fly, steady camera, cinematic" 20 2>&1 | tee lab/ltx.log | grep -E "load|generate|Maximum resident|Elapsed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: i2v
+          path: lab/
+
+  sample:
+    if: contains(github.event.inputs.jobs || 'films,i2v,sample', 'sample')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with: {path: models, key: kokoro-v1.0}
+      - run: pipeline/get_models.sh
+      - name: One-section script (same as sample-v2)
+        run: |
+          python - <<'PY'
+          import json, re
+          raw = open("scripts/001-stellite.md").read()
+          fm, body = raw.split("---\n", 2)[1], raw.split("---\n", 2)[2]
+          sec1 = "## " + body.split("## ", 2)[1]
+          keys = ["shop", "lathe", "toolbit", "munitions", "spirit", "carbide", "hardfacing", "valve"]
+          sec1 = re.sub(r"images:.*", "images: " + ", ".join(keys), sec1, count=1)
+          open("scripts/901-sample.md", "w").write("---\n" + fm.replace('id: "001"', 'id: "901"').replace("id: 001", "id: 901") + "---\n\n" + sec1)
+          q = json.load(open("scripts/001-stellite.images.json"))
+          json.dump({k: v for k, v in q.items() if k.startswith("_") or k in keys}, open("scripts/901-sample.images.json", "w"))
+          PY
+      - run: python pipeline/images.py 901
+      - run: python pipeline/tts.py 901
+      - run: python pipeline/music.py fetch && python pipeline/music.py pick 901
+      - name: Films used by the shots file
+        run: |
+          ids=$(python -c "import json;print(' '.join(sorted({s['file'][:-4] for s in json.load(open('${{ github.event.inputs.shots || 'samples/001-s1.shots.json' }}'))['shots'] if s['type']=='film'})))")
+          if [ -n "$ids" ]; then
+            python tools/motion/archive_films.py fetch $ids
+            mkdir -p assets/901/films && cp out/films/*.mp4 assets/901/films/
+          fi
+      - name: Render with parallax
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          MOTION: parallax
+        run: |
+          mkdir -p lab
+          cd pipeline && /usr/bin/time -v python shots.py 901 render ../${{ github.event.inputs.shots || 'samples/001-s1.shots.json' }} --out ../lab/001-s1-motion.mp4 --height 720 2>&1 | tail -30
+      - name: Side by side (before left, after right), first 60 s
+        run: |
+          ffmpeg -y -loglevel error -i samples/001-s1-after.mp4 -i lab/001-s1-motion.mp4 -t 60 -filter_complex "[0:v]scale=960:540[a];[1:v]scale=960:540[b];[a][b]hstack[v]" -map "[v]" -map 1:a -c:v libx264 -crf 23 -c:a aac lab/001-s1-before-after.mp4
+          cp out/films/credits.json lab/ 2>/dev/null || true
+          ls -la lab
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sample
+          path: lab/

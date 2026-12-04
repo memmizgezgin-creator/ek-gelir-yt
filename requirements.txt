@@ -3,3 +3,8 @@ soundfile>=0.12
 numpy>=1.26
 pillow>=10.0
 requests>=2.31
+# motion (2.5D parallax, pipeline/motion.py): CPU-only torch keeps the install small
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+transformers>=4.45
+opencv-python-headless>=4.9

@@ -1,0 +1,84 @@
+name: runpod-i2v
+
+# 10-scene image-to-video test on a RunPod GPU (LTX-Video 13B distilled, 2B fallback).
+# The pod is created by tools/motion/runpod_run.py and ALWAYS deleted at the end (also on failure);
+# the pod also deletes itself after 60 min. Spend ledger + 20 USD/month cap: docs/runpod-spend.json.
+# The RunPod key is the RUNPOD_API_KEY repo secret (Murat 2026-12-04: Bitwarden login failed, use a GitHub secret).
+on:
+  push:
+    branches: [motion/lab]
+    paths: [samples/motion-test/RUN]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: runpod-i2v
+  cancel-in-progress: false
+
+jobs:
+  i2v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check key
+        # Murat saved the RunPod key under the secret name BW_ACCESS_TOKEN (2026-12-04); RUNPOD_API_KEY wins if added later.
+        env:
+          K: ${{ secrets.RUNPOD_API_KEY || secrets.BW_ACCESS_TOKEN }}
+        run: |
+          [ -n "$K" ] || { echo "::error::no RunPod key secret"; exit 1; }
+          case "$K" in rpa_*) echo "RunPod key format OK";; 0.*) echo "::error::this secret looks like a Bitwarden access token, not a RunPod key"; exit 1;; *) echo "::warning::unexpected key format, trying anyway";; esac
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with: {path: models, key: kokoro-v1.0}
+      - run: pipeline/get_models.sh
+      - name: Sample section frames (same as sample-v2)
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, re
+          raw = open("scripts/001-stellite.md").read()
+          fm, body = raw.split("---\n", 2)[1], raw.split("---\n", 2)[2]
+          sec1 = "## " + body.split("## ", 2)[1]
+          keys = ["shop", "lathe", "toolbit", "munitions", "spirit", "carbide", "hardfacing", "valve"]
+          sec1 = re.sub(r"images:.*", "images: " + ", ".join(keys), sec1, count=1)
+          open("scripts/901-sample.md", "w").write("---\n" + fm.replace('id: "001"', 'id: "901"').replace("id: 001", "id: 901") + "---\n\n" + sec1)
+          q = json.load(open("scripts/001-stellite.images.json"))
+          json.dump({k: v for k, v in q.items() if k.startswith("_") or k in keys}, open("scripts/901-sample.images.json", "w"))
+          PY
+          python pipeline/images.py 901
+          python pipeline/tts.py 901
+          cd pipeline && MOTION=kenburns python shots.py 901 frames ../samples/001-s1.shots.json
+          cd .. && python tools/motion/make_job.py samples/001-s1.shots.json lab/job
+      - name: Generate on RunPod (pod always deleted)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY || secrets.BW_ACCESS_TOKEN }}
+        run: python tools/motion/runpod_run.py lab/job ${{ github.ref_name }}
+      - name: Side by side
+        if: always()
+        run: |
+          ls lab/job/out || true
+          tools/motion/compare.sh lab/job ../i2v-compare.mp4 && mv lab/i2v-compare.mp4 lab/job/ || true
+      - name: Commit spend ledger and results (artifact downloads are not reachable from the review session)
+        if: always()
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p samples/motion-test/results
+          cp lab/job/i2v-compare.mp4 lab/job/out/pod-log.txt samples/motion-test/results/ 2>/dev/null || true
+          cp lab/job/out/s0*.mp4 samples/motion-test/results/ 2>/dev/null || true
+          git add docs/runpod-spend.json samples/motion-test/results && git commit -m "runpod spend ledger and i2v test results" && git pull --rebase -q origin ${{ github.ref_name }} && git push || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: runpod-i2v
+          path: |
+            lab/job/out/
+            lab/job/i2v-compare.mp4
+            lab/job/job.json

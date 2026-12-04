@@ -1,4 +1,4 @@
-"""Render v2: shot-based video. A new visual every 5 to 8 seconds, timed to the narration.
+"""Render v2: shot-based video. A new visual every 3 to 5 seconds (under 3.5 s in the opening 30 s), timed to the narration.
 
 Shot types (from <script>.shots.json):
   illus    DeepInfra FLUX illustration (prepaid credit), one consistent style per episode
@@ -6,7 +6,12 @@ Shot types (from <script>.shots.json):
   words    big keyword lines that appear one by one
   compare  two-column comparison card
   title    illustration background with a big title
-Motion: Ken Burns on every still, 0.5 s cross-dissolves, burned-in captions.
+  film     public-domain archive film clip: {"file": "<archive.org id>.mp4", "start": <seconds>} from
+           assets/<id>/films/ (tools/motion/archive_films.py), optional label
+Motion: MOTION=parallax (default) gives illustrations and full-frame photos real 2.5D depth movement
+(pipeline/motion.py, Depth Anything V2 Small on CPU); MOTION=kenburns keeps the old zoom/pan.
+Illustrations use an AI video clip (out/<id>/ai/f<shot>.mp4, made by pipeline/aivideo.py on a RunPod GPU) when one exists.
+Film shots play real footage. 0.5 s cross-dissolves, burned-in captions.
 
 Usage:
   shots.py <id> sentences                 write out/<id>/sentences.txt for the shot director
@@ -201,6 +206,42 @@ MOVES = {
 }
 
 
+MOTION = os.environ.get("MOTION", "parallax")
+
+
+def film_clip(src: str, start: float, seconds: float, dst: Path) -> None:
+    """Real archive footage: cover-crop to 16:9, light grade and grain so mixed sources match."""
+    vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+          f"eq=contrast=1.06:saturation=0.85,noise=alls=6:allf=t,format=yuv420p")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", src, "-t", f"{seconds:.3f}",
+         "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
+
+
+def ai_clip(src: Path, offset: float, seconds: float, dst: Path) -> None:
+    """AI video clip fitted to the shot: slowed up to 1.5x if short, last frame held beyond that."""
+    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                         str(src)], text=True).strip())
+    avail = max(0.5, dur - offset)
+    slow = min(1.5, max(1.0, seconds / avail))
+    vf = (f"setpts={slow:.4f}*PTS,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+          f"tpad=stop_mode=clone:stop_duration={max(0.0, seconds):.2f},format=yuv420p")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{offset:.2f}", "-i", str(src), "-vf", vf, "-t", f"{seconds:.3f}",
+         "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
+
+
+def shot_clip(s: dict, frame: Path, seconds: float, move: str, dst: Path, offset: float = 0.0, vid: str = "") -> None:
+    ai = OUT / vid / "ai" / f"f{s.get('_idx', 0):03d}.mp4" if vid and s.get("type") == "illus" else None
+    if ai is not None and ai.exists():
+        return ai_clip(ai, offset, seconds, dst)
+    if s.get("_film"):
+        film_clip(s["_film"], float(s.get("start", 0)) + offset, seconds, dst)
+    elif MOTION == "parallax" and s.get("_depth") and move != "still":
+        import motion
+        motion.render(str(frame), str(dst), seconds, {"out": "in", "in": "in"}.get(move, move), W, H, FPS)
+    else:
+        clip(frame, seconds, move, dst)
+
+
 def clip(frame: Path, seconds: float, move: str, dst: Path) -> None:
     n = max(2, int(round(seconds * FPS)))
     z, x, y = (m.format(n=n) for m in MOVES.get(move, MOVES["in"]))
@@ -209,8 +250,14 @@ def clip(frame: Path, seconds: float, move: str, dst: Path) -> None:
          "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
 
 
-MAX_SHOT_SECONDS = 9.5      # pace rule: no visual stays longer (cards may hold up to 12 s)
-MAX_CARD_SECONDS = 12.0
+# Pace (competitor study 2026-12-04: breakout channels cut every 3 to 4.5 s, we averaged ~7 s with a
+# 19 s static opening). No visual stays longer than these; the opening hook is cut faster still.
+MAX_SHOT_SECONDS = 6.0
+MAX_CARD_SECONDS = 8.0
+HOOK_SECONDS = 30.0         # the first 30 s of the episode
+HOOK_MAX_SHOT = 3.5         # no picture in the hook stays longer than this
+REFRAME_STEP = 4.5          # long shots are split into punch-in reframes about this long
+HOOK_REFRAME_STEP = 3.0
 MAX_FILE_REUSE = 2
 SEGMENT = 15                # clips cross-dissolved per segment, segments are joined with a cut
 
@@ -240,6 +287,7 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
     if t in ("illus", "title"):
         img = illustration(s["prompt"], spec["style"], illus_path(vid, s["prompt"], seed), seed, costs)
         frames = [cover(img)] if t == "illus" else [title_frame(img, s["text"])]
+        s["_depth"] = t == "illus"
     elif t == "photo":
         if s.get("file"):
             f = ASSETS / vid / s["file"]
@@ -256,6 +304,20 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
             used[s["key"]] = used.get(s["key"], 0) + 1
         frames = [photo_frame(f)]
         s["_file"] = f.name
+        with Image.open(f) as im:
+            w0, h0 = ImageOps.exif_transpose(im).size
+        s["_depth"] = abs(w0 / h0 - W / H) < 0.25      # pillarboxed portraits keep the plain zoom
+    elif t == "film":
+        f = ASSETS / vid / "films" / s["file"]
+        if not f.exists():
+            fail(f"shot {i + 1}: film {s['file']} missing in assets/{vid}/films/")
+        still = OUT / vid / "shots" / f"film-{i + 1:03d}.jpg"
+        still.parent.mkdir(parents=True, exist_ok=True)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(s.get('start', 0)) + 1:.2f}", "-i", str(f),
+             "-frames:v", "1", str(still)])
+        frames = [cover(Image.open(still).convert("RGB"))]
+        s["_film"] = str(f)
+        s["_file"] = f.name
     elif t == "words":
         frames = words_frames(s["lines"])
     elif t == "compare":
@@ -264,6 +326,7 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
         fail(f"shot {i + 1}: unknown shot type {t}")
     if s.get("label"):
         frames = [label(f, s["label"]) for f in frames]
+        s["_depth"] = False                          # a warped lower-third would wobble
     return frames
 
 
@@ -293,7 +356,8 @@ def review_sheets(vid: str, items: list[tuple[int, Path, str, str]]) -> None:
 
 def report(vid: str, plan: list) -> dict:
     long_shots = [i + 1 for i, (s, a, b, _) in enumerate(plan)
-                  if b - a > (MAX_CARD_SECONDS if s["type"] in ("words", "compare", "title") else MAX_SHOT_SECONDS)]
+                  if b - a > (MAX_CARD_SECONDS if s["type"] in ("words", "compare", "title")
+                              else HOOK_MAX_SHOT if a < HOOK_SECONDS else MAX_SHOT_SECONDS) + 0.05]
     files: dict[str, int] = {}
     seen = set()
     for s, _, _, _ in plan:
@@ -343,16 +407,22 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
             p = work / f"f{i + 1:03d}-{j}.jpg"
             fr.save(p, quality=92)
             paths.append(p)
+        s["_idx"], s["_a0"] = i + 1, a
         review.append((i + 1, paths[-1], s["type"], sent_at.get(round(a, 3), sents[0]["text"] if i == 0 else "")))
         plan.append((s, a, b, paths))
     costs["total_usd_estimate"] = round(sum(c["usd_estimate"] for c in costs["items"]), 3)
     save_json(costs_file, costs)
     review_sheets(vid, review)
-    # long photo or illustration shots get punch-in reframes so the picture changes every ~7 s
+    # long photo or illustration shots get punch-in reframes so the picture changes every ~4.5 s
+    # (every ~3 s inside the opening hook)
     expanded = []
     for i, (s, a, b, paths) in enumerate(plan):
-        if s["type"] in ("photo", "illus") and b - a > MAX_SHOT_SECONDS:
-            k = math.ceil((b - a) / 7.0)
+        hook = a < HOOK_SECONDS
+        has_ai = s["type"] == "illus" and (OUT / vid / "ai" / f"f{i + 1:03d}.mp4").exists()
+        if has_ai:                       # the AI clip already moves: no punch-in reframes
+            expanded.append((s, a, b, paths))
+        elif s["type"] in ("photo", "illus") and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
+            k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
             step = (b - a) / k
             for j in range(k):
                 p = paths[0]
@@ -362,7 +432,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                 expanded.append((s, a + j * step, a + (j + 1) * step, [p]))
         elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
             # long cards change view (pull back / push in) so the screen never holds still past the limit
-            k = math.ceil((b - a) / 8.0)
+            k = math.ceil((b - a) / 6.0)
             step = (b - a) / k
             for j in range(k):
                 ps = paths
@@ -398,7 +468,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
             for j, p in enumerate(paths):
                 c = work / f"c{g + k + 1:03d}-{j}.mp4"
                 move = "still" if s["type"] in ("words", "compare") else s.get("move", ["in", "right", "out", "left"][(g + k) % 4])
-                clip(p, length / len(paths), move, c)
+                shot_clip(s, p, length / len(paths), move, c, offset=(a - s.get("_a0", a)) + j * length / len(paths), vid=vid)
                 parts.append(c)
             if len(parts) > 1:
                 lst = work / f"c{g + k + 1:03d}.txt"

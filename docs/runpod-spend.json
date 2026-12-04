@@ -1,0 +1,41 @@
+{
+  "cap_usd": 20.0,
+  "runs": [
+    {
+      "date": "2026-12-04 02:07",
+      "pod": "oglf74ni42fc2z",
+      "minutes": 2.4,
+      "usd_per_h": 0.59,
+      "usd": 0.023,
+      "clips": 10,
+      "ok": false
+    },
+    {
+      "date": "2026-12-04 02:21",
+      "pod": "o54mifs66tk0cv",
+      "minutes": 8.6,
+      "usd_per_h": 0.74,
+      "usd": 0.106,
+      "clips": 10,
+      "ok": true
+    },
+    {
+      "date": "2026-12-04 03:16",
+      "pod": "mv16z864ne2bw0",
+      "minutes": 10.5,
+      "usd_per_h": 0.79,
+      "usd": 0.138,
+      "clips": 10,
+      "ok": true
+    },
+    {
+      "date": "2026-12-04 03:39",
+      "pod": "dcxhst6e8pbjce",
+      "minutes": 4.8,
+      "usd_per_h": 0.59,
+      "usd": 0.047,
+      "clips": 10,
+      "ok": true
+    }
+  ]
+}
