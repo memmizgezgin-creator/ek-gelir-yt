@@ -42,7 +42,7 @@ def main() -> None:
     tok = AutoTokenizer.from_pretrained(MODEL)
     desc_tok = AutoTokenizer.from_pretrained(model.config.text_encoder._name_or_path)
     sr = model.config.sampling_rate
-    out = Path("out/voice-lab") / MODEL.split("/")[-1]
+    out = Path("out/voice-lab") / (MODEL.split("/")[-1] + ("-picked" if ONLY else ""))
     out.mkdir(parents=True, exist_ok=True)
     for n, (name, desc) in enumerate(VOICES, 1):
         if ONLY and name not in ONLY:
