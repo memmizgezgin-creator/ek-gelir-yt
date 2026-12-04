@@ -22,14 +22,18 @@ MODELS = {
     "chatterbox-turbo": ("ResembleAI/chatterbox-turbo", {}),
     "chatterbox": ("ResembleAI/chatterbox", {"exaggeration": 0.6, "cfg_weight": 0.4}),
     "orpheus-leo": ("canopylabs/orpheus-3b-0.1-ft", {"voice": "leo"}),
+    "orpheus-dan": ("canopylabs/orpheus-3b-0.1-ft", {"voice": "dan"}),
     "kokoro-bm-george": ("hexgrad/Kokoro-82M", {"preset_voice": ["bm_george"]}),
 }
 out = Path("out/voice-lab-di")
 out.mkdir(parents=True, exist_ok=True)
+ONLY = sys.argv[1].split(",") if len(sys.argv) > 1 else list(MODELS)
 for name, (model, extra) in MODELS.items():
+    if name not in ONLY:
+        continue
     r = requests.post(f"https://api.deepinfra.com/v1/inference/{model}",
                       headers={"Authorization": f"bearer {KEY}"},
-                      json={"text": speakable(TEXT), "output_format": "mp3", **extra}, timeout=300)
+                      json={"text": speakable(TEXT), "input": speakable(TEXT), "output_format": "mp3", **extra}, timeout=300)
     print(name, r.status_code, r.text[:200] if r.status_code != 200 else "", flush=True)
     if r.status_code != 200:
         continue

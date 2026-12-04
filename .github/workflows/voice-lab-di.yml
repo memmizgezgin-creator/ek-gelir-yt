@@ -17,7 +17,7 @@ jobs:
       - name: Render
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
-        run: python tools/voice_lab_di.py
+        run: python tools/voice_lab_di.py orpheus-leo,orpheus-dan
       - name: Whisper check
         run: python tools/voice_check.py out/voice-lab-di
       - name: Commit
