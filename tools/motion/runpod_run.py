@@ -22,7 +22,7 @@ MONTHLY_CAP_USD = 20.0
 POD_MAX_MINUTES = 60
 GPUS = ["NVIDIA A40", "NVIDIA RTX A6000", "NVIDIA L40", "NVIDIA L40S", "NVIDIA RTX 6000 Ada Generation",
         "NVIDIA A100 80GB PCIe"]                                    # 48 GB+: room for the 13B model in bf16
-IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
+IMAGE = "runpod/pytorch:2.8.0-py3.11-cuda12.8.1-cudnn-devel-ubuntu22.04"
 REPO_RAW = "https://raw.githubusercontent.com/memmizgezgin-creator/ek-gelir-yt/{ref}/tools/motion/pod_server.py"
 LEDGER = Path("docs/runpod-spend.json")
 KEY = os.environ.get("RUNPOD_API_KEY") or sys.exit("RUNPOD_API_KEY missing")
@@ -43,7 +43,7 @@ HB = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
 
 def create(ref):
     script = REPO_RAW.format(ref=ref)
-    start = ("set -e; pip install -q 'diffusers>=0.34' transformers accelerate sentencepiece imageio imageio-ffmpeg protobuf; "
+    start = ("set -e; pip install -q -U 'diffusers>=0.34' 'transformers>=4.51' accelerate sentencepiece imageio imageio-ffmpeg protobuf; "
              f"curl -fsSL {script} -o /pod_server.py; "
              f"(sleep {POD_MAX_MINUTES * 60}; runpodctl remove pod $RUNPOD_POD_ID || runpodctl pod delete $RUNPOD_POD_ID; kill 1) & "
              "python /pod_server.py\n")

@@ -42,6 +42,13 @@ def load():
 
 def _load():
     t = time.time()
+    import importlib
+    for mod in ("torch", "transformers", "diffusers", "sentencepiece"):   # show the real import error, not diffusers' wrapper
+        try:
+            m = importlib.import_module(mod)
+            log(f"{mod} {getattr(m, '__version__', '')}")
+        except Exception as e:
+            raise RuntimeError(f"import {mod} failed: {e!r}")
     try:
         from diffusers import LTXConditionPipeline
         pipe = LTXConditionPipeline.from_pretrained("Lightricks/LTX-Video-0.9.7-distilled", torch_dtype=torch.bfloat16)
