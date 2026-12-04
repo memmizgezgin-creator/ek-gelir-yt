@@ -10,6 +10,7 @@ Shot types (from <script>.shots.json):
            assets/<id>/films/ (tools/motion/archive_films.py), optional label
 Motion: MOTION=parallax (default) gives illustrations and full-frame photos real 2.5D depth movement
 (pipeline/motion.py, Depth Anything V2 Small on CPU); MOTION=kenburns keeps the old zoom/pan.
+Illustrations use an AI video clip (out/<id>/ai/f<shot>.mp4, made by pipeline/aivideo.py on a RunPod GPU) when one exists.
 Film shots play real footage. 0.5 s cross-dissolves, burned-in captions.
 
 Usage:
@@ -216,7 +217,22 @@ def film_clip(src: str, start: float, seconds: float, dst: Path) -> None:
          "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
 
 
-def shot_clip(s: dict, frame: Path, seconds: float, move: str, dst: Path, offset: float = 0.0) -> None:
+def ai_clip(src: Path, offset: float, seconds: float, dst: Path) -> None:
+    """AI video clip fitted to the shot: slowed up to 1.5x if short, last frame held beyond that."""
+    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                         str(src)], text=True).strip())
+    avail = max(0.5, dur - offset)
+    slow = min(1.5, max(1.0, seconds / avail))
+    vf = (f"setpts={slow:.4f}*PTS,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+          f"tpad=stop_mode=clone:stop_duration={max(0.0, seconds):.2f},format=yuv420p")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{offset:.2f}", "-i", str(src), "-vf", vf, "-t", f"{seconds:.3f}",
+         "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
+
+
+def shot_clip(s: dict, frame: Path, seconds: float, move: str, dst: Path, offset: float = 0.0, vid: str = "") -> None:
+    ai = OUT / vid / "ai" / f"f{s.get('_idx', 0):03d}.mp4" if vid and s.get("type") == "illus" else None
+    if ai is not None and ai.exists():
+        return ai_clip(ai, offset, seconds, dst)
     if s.get("_film"):
         film_clip(s["_film"], float(s.get("start", 0)) + offset, seconds, dst)
     elif MOTION == "parallax" and s.get("_depth") and move != "still":
@@ -391,6 +407,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
             p = work / f"f{i + 1:03d}-{j}.jpg"
             fr.save(p, quality=92)
             paths.append(p)
+        s["_idx"], s["_a0"] = i + 1, a
         review.append((i + 1, paths[-1], s["type"], sent_at.get(round(a, 3), sents[0]["text"] if i == 0 else "")))
         plan.append((s, a, b, paths))
     costs["total_usd_estimate"] = round(sum(c["usd_estimate"] for c in costs["items"]), 3)
@@ -401,7 +418,10 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
     expanded = []
     for i, (s, a, b, paths) in enumerate(plan):
         hook = a < HOOK_SECONDS
-        if s["type"] in ("photo", "illus") and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
+        has_ai = s["type"] == "illus" and (OUT / vid / "ai" / f"f{i + 1:03d}.mp4").exists()
+        if has_ai:                       # the AI clip already moves: no punch-in reframes
+            expanded.append((s, a, b, paths))
+        elif s["type"] in ("photo", "illus") and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
             k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
             step = (b - a) / k
             for j in range(k):
@@ -448,7 +468,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
             for j, p in enumerate(paths):
                 c = work / f"c{g + k + 1:03d}-{j}.mp4"
                 move = "still" if s["type"] in ("words", "compare") else s.get("move", ["in", "right", "out", "left"][(g + k) % 4])
-                shot_clip(s, p, length / len(paths), move, c, offset=j * length / len(paths))
+                shot_clip(s, p, length / len(paths), move, c, offset=(a - s.get("_a0", a)) + j * length / len(paths), vid=vid)
                 parts.append(c)
             if len(parts) > 1:
                 lst = work / f"c{g + k + 1:03d}.txt"

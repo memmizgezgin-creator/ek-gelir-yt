@@ -19,7 +19,7 @@ from pathlib import Path
 import requests
 
 MONTHLY_CAP_USD = 20.0
-POD_MAX_MINUTES = 60
+POD_MAX_MINUTES = 60          # default; main() sizes it from the job: 12 min load + 0.35 min per clip, max 150
 GPUS = ["NVIDIA A40", "NVIDIA RTX A6000", "NVIDIA L40", "NVIDIA L40S", "NVIDIA RTX 6000 Ada Generation",
         "NVIDIA A100 80GB PCIe"]                                    # 48 GB+: room for the 13B model in bf16
 IMAGE = "runpod/pytorch:2.8.0-py3.11-cuda12.8.1-cudnn-devel-ubuntu22.04"
@@ -41,11 +41,11 @@ V2 = "https://api.runpod.io/v2"
 HB = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
 
 
-def create(ref):
+def create(ref, max_min):
     script = REPO_RAW.format(ref=ref)
     start = ("set -e; pip install -q -U 'diffusers>=0.34' 'transformers>=4.51' accelerate sentencepiece imageio imageio-ffmpeg protobuf; "
              f"curl -fsSL {script} -o /pod_server.py; "
-             f"(sleep {POD_MAX_MINUTES * 60}; runpodctl remove pod $RUNPOD_POD_ID || runpodctl pod delete $RUNPOD_POD_ID; kill 1) & "
+             f"(sleep {max_min * 60}; runpodctl remove pod $RUNPOD_POD_ID || runpodctl pod delete $RUNPOD_POD_ID; kill 1) & "
              "python /pod_server.py\n")
     b64 = base64.b64encode(start.encode()).decode()
     last = None
@@ -86,17 +86,18 @@ def main(job_dir: str, ref: str) -> None:
     jd = Path(job_dir)
     job = json.loads((jd / "job.json").read_text())
     led = ledger()
-    worst = POD_MAX_MINUTES / 60 * 2.20                      # worst case: the pricier fallback GPU, full time
+    max_min = min(150, max(POD_MAX_MINUTES, round(12 + 0.35 * len(job["items"]))))
+    worst = max_min / 60 * 2.20                      # worst case: the pricier fallback GPU, full time
     spent = month_total(led)
     if spent + worst > MONTHLY_CAP_USD:
         sys.exit(f"spend guard: {spent:.2f} USD used this month, this run could add {worst:.2f}, cap {MONTHLY_CAP_USD}")
-    pod = create(ref)
+    pod = create(ref, max_min)
     pid, rate = pod["id"], float(pod.get("costPerHr") or pod.get("adjustedCostPerHr") or 0.9)
     t0 = time.time()
     base = f"https://{pid}-8000.proxy.runpod.net"
     ok = False
     try:
-        deadline = t0 + (POD_MAX_MINUTES - 5) * 60
+        deadline = t0 + (max_min - 5) * 60
         while time.time() < deadline:                        # wait for the model to load
             try:
                 s = requests.get(f"{base}/health", timeout=20).json()

@@ -1,0 +1,50 @@
+name: runpod-style
+
+# Photoreal sepia style test: 10 FLUX stills (about 0.09 USD) + RunPod image-to-video (about 0.15 USD),
+# side by side with the illustration clips from the first test. Pod is always deleted (tools/motion/runpod_run.py).
+# Trigger: change samples/motion-test/RUN_STYLE on motion/lab, or dispatch.
+on:
+  push:
+    branches: [motion/lab]
+    paths: [samples/motion-test/RUN_STYLE]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: runpod-i2v
+  cancel-in-progress: false
+
+jobs:
+  style:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q requests pillow
+      - name: Photoreal stills + job
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+        run: python tools/motion/style_test.py lab/style
+      - name: Generate on RunPod (pod always deleted)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY || secrets.BW_ACCESS_TOKEN }}
+        run: python tools/motion/runpod_run.py lab/style ${{ github.ref_name }}
+      - name: Side by side
+        if: always()
+        run: tools/motion/style_compare.sh lab/style "$PWD/samples/motion-test/results" "$PWD/lab/style/style-compare.mp4" || true
+      - name: Commit ledger and results
+        if: always()
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p samples/motion-test/style
+          cp lab/style/style-compare.mp4 lab/style/out/pod-log.txt samples/motion-test/style/ 2>/dev/null || true
+          cp lab/style/p*.jpg samples/motion-test/style/ 2>/dev/null || true
+          git add docs/runpod-spend.json samples/motion-test/style && git commit -m "runpod style test results and ledger" && git pull --rebase -q origin ${{ github.ref_name }} && git push || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: runpod-style
+          path: lab/style/
