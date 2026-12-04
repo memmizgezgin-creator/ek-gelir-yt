@@ -1,0 +1,37 @@
+name: voice-lab
+
+# Five described narrator characters (Parler-TTS, open source, CPU). Commits out/voice-lab/*.mp3 for listening.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "parler-tts/parler-tts-mini-v1.1 (fast) or parler-tts/parler-tts-large-v1 (better, slower)"
+        default: "parler-tts/parler-tts-large-v1"
+
+permissions:
+  contents: write
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Parler-TTS (CPU torch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install git+https://github.com/huggingface/parler-tts.git soundfile numpy
+      - name: Render
+        run: python tools/voice_lab.py "${{ github.event.inputs.model }}"
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/voice-lab
+          git commit -m "voice lab: ${{ github.event.inputs.model }}" || true
+          git pull --rebase --autostash -q origin main
+          git push

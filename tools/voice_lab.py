@@ -1,0 +1,62 @@
+"""Voice lab: the same opening read by five described narrator characters (Parler-TTS, Apache 2.0, runs on CPU).
+
+No cloning: each voice comes from a text description, not from a real person's recording.
+Writes out/voice-lab/<n>-<name>.mp3. Run on GitHub Actions (voice-lab.yml).
+"""
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+import torch
+from parler_tts import ParlerTTSForConditionalGeneration
+from transformers import AutoTokenizer
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+from common import speakable, split_sentences  # noqa: E402
+
+TEXT = ("In January of 1929, Time magazine reported a price that sounded like a misprint. "
+        "A new material for cutting tools was selling for five hundred dollars a pound. Almost the price of platinum. "
+        "And yet, the machinists who tried it did not complain. "
+        "Because this grey, unremarkable little tip could cut steel four times faster than anything they had ever held. "
+        "It came from a lamp factory in Germany, and it was born from a problem with light bulbs.")
+
+CLEAR = "The recording is very clear and close up, with almost no background noise."
+VOICES = [
+    ("old-engineer", f"Gary speaks in a deep, gravelly, slightly rough older male voice with a British accent, slowly and deliberately, like a retired engineer remembering. {CLEAR}"),
+    ("warm-storyteller", f"Jon speaks in a warm, soft, low-pitched older male voice with a British accent, gently and slowly, full of wonder, like a fireside storyteller. {CLEAR}"),
+    ("dramatic-documentary", f"Mike speaks in a rich, resonant, deep male voice with a British accent, with dramatic, expressive intonation and measured pauses, like a documentary narrator. {CLEAR}"),
+    ("dry-historian", f"Gary speaks in a calm, dry, low male voice with a British accent, at a moderate pace with a quiet, wry tone, like a museum historian. {CLEAR}"),
+    ("bright-presenter", f"Jon speaks in a clear, energetic, medium-pitched male voice with a British accent, quite fast and lively, like a television presenter. {CLEAR}"),
+]
+MODEL = sys.argv[1] if len(sys.argv) > 1 else "parler-tts/parler-tts-mini-v1.1"
+
+
+def main() -> None:
+    torch.manual_seed(7)
+    model = ParlerTTSForConditionalGeneration.from_pretrained(MODEL)
+    tok = AutoTokenizer.from_pretrained(MODEL)
+    desc_tok = AutoTokenizer.from_pretrained(model.config.text_encoder._name_or_path)
+    sr = model.config.sampling_rate
+    out = Path("out/voice-lab")
+    out.mkdir(parents=True, exist_ok=True)
+    for n, (name, desc) in enumerate(VOICES, 1):
+        parts = []
+        d = desc_tok(desc, return_tensors="pt")
+        for s in split_sentences(TEXT):
+            torch.manual_seed(100 + n)          # same seed per voice keeps the character steady across sentences
+            p = tok(speakable(s), return_tensors="pt")
+            audio = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
+                                   prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
+            parts += [audio.cpu().numpy().squeeze().astype(np.float32), np.zeros(int(0.55 * sr), dtype=np.float32)]
+            print(name, s[:40], flush=True)
+        wav = out / f"{n}-{name}.wav"
+        sf.write(wav, np.concatenate(parts), sr)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5",
+                        "-ar", "44100", "-b:a", "160k", str(wav.with_suffix(".mp3"))], check=True)
+        wav.unlink()
+
+
+if __name__ == "__main__":
+    main()
