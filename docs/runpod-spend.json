@@ -18,6 +18,15 @@
       "usd": 0.106,
       "clips": 10,
       "ok": true
+    },
+    {
+      "date": "2026-12-04 03:16",
+      "pod": "mv16z864ne2bw0",
+      "minutes": 10.5,
+      "usd_per_h": 0.79,
+      "usd": 0.138,
+      "clips": 10,
+      "ok": true
     }
   ]
 }
