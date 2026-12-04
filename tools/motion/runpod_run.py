@@ -23,8 +23,6 @@ POD_MAX_MINUTES = 60
 GPUS = ["NVIDIA A40", "NVIDIA L40S", "NVIDIA RTX A6000"]          # 48 GB: room for the 13B model in bf16
 IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 REPO_RAW = "https://raw.githubusercontent.com/memmizgezgin-creator/ek-gelir-yt/{ref}/tools/motion/pod_server.py"
-V1 = "https://rest.runpod.io/v1"
-V2 = "https://api.runpod.io/v2"
 LEDGER = Path("docs/runpod-spend.json")
 KEY = os.environ.get("RUNPOD_API_KEY") or sys.exit("RUNPOD_API_KEY missing")
 H = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
@@ -39,39 +37,53 @@ def month_total(led):
     return sum(r["usd"] for r in led["runs"] if r["date"].startswith(m))
 
 
+GQL = "https://api.runpod.io/graphql"
+
+
+def gql(query: str, variables: dict) -> dict:
+    r = requests.post(GQL, headers=H, json={"query": query, "variables": variables}, timeout=90)
+    try:
+        js = r.json()
+    except ValueError:
+        js = {"errors": [{"message": f"HTTP {r.status_code}: {r.text[:200]}"}]}
+    return js
+
+
 def create(ref):
     script = REPO_RAW.format(ref=ref)
     start = ("set -e; pip install -q 'diffusers>=0.34' transformers accelerate sentencepiece imageio imageio-ffmpeg protobuf; "
              f"curl -fsSL {script} -o /pod_server.py; "
              f"(sleep {POD_MAX_MINUTES * 60}; runpodctl remove pod $RUNPOD_POD_ID || runpodctl pod delete $RUNPOD_POD_ID; kill 1) & "
-             "python /pod_server.py")
+             "python /pod_server.py\n")
+    args = "bash -c 'echo " + base64.b64encode(start.encode()).decode() + " | base64 -d | bash'"
+    q = """mutation($input: PodFindAndDeployOnDemandInput) {
+      podFindAndDeployOnDemand(input: $input) { id costPerHr machine { gpuDisplayName } } }"""
     last = None
     for cloud in ("COMMUNITY", "SECURE"):
         for gpu in GPUS:
-            body = {"name": "ek-gelir-yt-i2v", "imageName": IMAGE, "gpuTypeIds": [gpu], "gpuCount": 1,
-                    "cloudType": cloud, "containerDiskInGb": 120, "volumeInGb": 0, "ports": ["8000/http"],
-                    "dockerStartCmd": ["bash", "-c", start], "env": {"HF_HUB_ENABLE_HF_TRANSFER": "0"},
-                    "interruptible": False}
-            r = requests.post(f"{V1}/pods", headers=H, json=body, timeout=60)
-            if r.status_code in (200, 201):
-                pod = r.json()
+            inp = {"cloudType": cloud, "gpuCount": 1, "gpuTypeId": gpu, "name": "ek-gelir-yt-i2v",
+                   "imageName": IMAGE, "dockerArgs": args, "containerDiskInGb": 120, "volumeInGb": 0,
+                   "ports": "8000/http", "env": [{"key": "PYTHONUNBUFFERED", "value": "1"}]}
+            js = gql(q, {"input": inp})
+            pod = (js.get("data") or {}).get("podFindAndDeployOnDemand")
+            if pod and pod.get("id"):
                 print(f"pod {pod['id']} on {gpu} ({cloud}), {pod.get('costPerHr')} USD/h", flush=True)
                 return pod
-            last = f"{gpu} {cloud}: {r.status_code} {r.text[:200]}"
+            last = f"{gpu} {cloud}: {str(js.get('errors'))[:200]}"
             print("no capacity / refused:", last, flush=True)
     sys.exit(f"could not create a pod: {last}")
 
 
 def delete(pid):
-    for url in (f"{V1}/pods/{pid}", f"{V2}/pods/{pid}"):
-        try:
-            r = requests.delete(url, headers=H, timeout=60)
-            if r.status_code in (200, 202, 204, 404):
-                print(f"pod {pid} deleted ({r.status_code})", flush=True)
-                return True
-            print(f"delete via {url}: {r.status_code} {r.text[:200]}", flush=True)
-        except Exception as e:
-            print(f"delete via {url} failed: {e!r}", flush=True)
+    q = "mutation($input: PodTerminateInput!) { podTerminate(input: $input) }"
+    for _ in range(5):
+        js = gql(q, {"input": {"podId": pid}})
+        if not js.get("errors"):
+            print(f"pod {pid} terminated", flush=True)
+            return True
+        print(f"terminate failed: {str(js['errors'])[:200]}", flush=True)
+        time.sleep(10)
+    print(f"::error::pod {pid} could NOT be terminated, check RunPod console", flush=True)
     return False
 
 
