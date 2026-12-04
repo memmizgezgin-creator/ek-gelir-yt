@@ -1,0 +1,122 @@
+{
+  "parler-tts-large-v1/1-old-engineer.mp3": {
+    "wer": 1.0,
+    "words": 0,
+    "seconds": 27.7,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "",
+    "ok": false
+  },
+  "parler-tts-large-v1/2-warm-storyteller.mp3": {
+    "wer": 1.0,
+    "words": 0,
+    "seconds": 32.5,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "",
+    "ok": false
+  },
+  "parler-tts-large-v1/3-dramatic-documentary.mp3": {
+    "wer": 1.0,
+    "words": 0,
+    "seconds": 30.6,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "",
+    "ok": false
+  },
+  "parler-tts-large-v1/4-dry-historian.mp3": {
+    "wer": 1.0,
+    "words": 0,
+    "seconds": 29.2,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "",
+    "ok": false
+  },
+  "parler-tts-large-v1/5-bright-presenter.mp3": {
+    "wer": 1.0,
+    "words": 10,
+    "seconds": 24.8,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 6,
+    "transcript": "I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry.",
+    "ok": false
+  },
+  "parler-tts-large-v1-picked/2-warm-storyteller.mp3": {
+    "wer": 1.0,
+    "words": 0,
+    "seconds": 31.0,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "",
+    "ok": false
+  },
+  "parler-tts-large-v1-picked/5-storyteller-gravel.mp3": {
+    "wer": 1.0,
+    "words": 0,
+    "seconds": 31.3,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "",
+    "ok": false
+  },
+  "parler-tts-mini-v1.1/1-old-engineer.mp3": {
+    "wer": 0.086,
+    "words": 75,
+    "seconds": 31.2,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound. Almost the price of platinum. And yet, the machinists who tried it did not complain. Because this gray unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "parler-tts-mini-v1.1/2-warm-storyteller.mp3": {
+    "wer": 0.235,
+    "words": 64,
+    "seconds": 26.3,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1920, a new material for cutting tools was selling for $500 a pound, almost the price of platinum. And yet, the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany, and it was born from a problem with lightbulb.",
+    "ok": false
+  },
+  "parler-tts-mini-v1.1/3-dramatic-documentary.mp3": {
+    "wer": 0.086,
+    "words": 75,
+    "seconds": 29.9,
+    "longest_silence_s": 0.4,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound. Almost the price of platinum. And yet the machinists who tried it did not complain. Because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany, and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "parler-tts-mini-v1.1/4-dry-historian.mp3": {
+    "wer": 0.086,
+    "words": 75,
+    "seconds": 30.5,
+    "longest_silence_s": 0.4,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound. Almost the price of platinum, and yet the machinists who tried it, did not complain. Because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany, and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "parler-tts-mini-v1.1/5-bright-presenter.mp3": {
+    "wer": 0.111,
+    "words": 75,
+    "seconds": 25.1,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound. Almost the price of platinum. And yet, the machinists who tried it did not complain. Because this grey, unremarkable little tape could cut steel, forked, times faster than anything it had ever held. It came from a lamp factory in Germany, and it was born from a problem with light bulbs.",
+    "ok": true
+  }
+}
