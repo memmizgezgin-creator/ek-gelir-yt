@@ -6,8 +6,13 @@ Every sentence is synthesized separately so subtitle timings are exact.
 from __future__ import annotations
 
 import argparse
+import base64
+import io
+import os
+import time
 
 import numpy as np
+import requests
 import soundfile as sf
 
 from common import MODELS, OUT, find_script, log, parse_script, save_json, speakable, split_sentences, fail
@@ -17,6 +22,49 @@ PAUSE_SENT = 0.35
 PAUSE_PAR = 0.8
 PAUSE_SECTION = 1.6
 LEAD_IN = 1.0
+
+
+DI_VOICE_ID = os.environ.get("DI_VOICE_ID", "ajzg7ev6da8zgmz2ckd8")   # "lta-engineer": our own synthetic male reference (Chatterbox)
+DI_EXAGGERATION = float(os.environ.get("DI_EXAGGERATION", "0.3"))
+
+
+class DeepInfraDown(Exception):
+    pass
+
+
+def di_sentence(text: str) -> np.ndarray:
+    """One sentence with Chatterbox on DeepInfra. Re-rolls implausible reads (silence, babble); raises DeepInfraDown on failure."""
+    key = os.environ.get("DEEPINFRA_API_KEY")
+    if not key:
+        raise DeepInfraDown("no DEEPINFRA_API_KEY")
+    words = max(1, len(text.split()))
+    last = ""
+    for attempt in range(4):
+        try:
+            r = requests.post("https://api.deepinfra.com/v1/inference/ResembleAI/chatterbox",
+                              headers={"Authorization": f"bearer {key}"}, timeout=180,
+                              json={"text": text, "voice_id": DI_VOICE_ID, "response_format": "wav",
+                                    "exaggeration": DI_EXAGGERATION, "cfg": 0.4, "seed": 1000 + attempt})
+            if not r.ok:
+                last = f"{r.status_code} {r.text[:150]}"
+                time.sleep(3 * (attempt + 1))
+                continue
+            a = r.json().get("audio", "")
+            a = a.split(",", 1)[1] if a.startswith("data:") else a
+            audio, sr = sf.read(io.BytesIO(base64.b64decode(a)), dtype="float32")
+            if audio.ndim > 1:
+                audio = audio.mean(axis=1)
+            if sr != SR:
+                audio = np.interp(np.linspace(0, len(audio), int(len(audio) * SR / sr), endpoint=False),
+                                  np.arange(len(audio)), audio).astype(np.float32)
+            wps = words / (len(audio) / SR)
+            if 1.3 <= wps <= 4.2:          # 80-250 wpm; outside that it is a dropped or babbled read
+                return audio.astype(np.float32)
+            last = f"implausible pace {wps * 60:.0f} wpm"
+        except (requests.RequestException, ValueError, RuntimeError) as e:
+            last = str(e)[:150]
+            time.sleep(3)
+    raise DeepInfraDown(last)
 
 
 def srt_time(t: float) -> str:
@@ -45,18 +93,26 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
     args = ap.parse_args()
+    if os.environ.get("TTS_ENGINE", "chatterbox") == "chatterbox":
+        try:
+            return build(args.vid, True)
+        except DeepInfraDown as e:
+            log(f"DeepInfra Chatterbox failed ({e}); whole episode falls back to Kokoro so the voice stays consistent")
+    build(args.vid, False)
 
+
+def build(vid: str, use_di: bool) -> None:
     from kokoro_onnx import Kokoro
 
-    script = parse_script(find_script(args.vid))
+    script = parse_script(find_script(vid))
     voice = script.meta.get("voice", "bm_george")
     speed = float(script.meta.get("speed", 0.92))
     lang = "en-gb" if voice.startswith("b") else "en-us"
     model = MODELS / "kokoro-v1.0.onnx"
     voices = MODELS / "voices-v1.0.bin"
-    if not model.exists() or not voices.exists():
+    if not use_di and (not model.exists() or not voices.exists()):
         fail("Kokoro model files missing in models/ (run pipeline/get_models.sh)")
-    kokoro = Kokoro(str(model), str(voices))
+    kokoro = Kokoro(str(model), str(voices)) if not use_di else None
 
     out_dir = OUT / script.vid
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -69,7 +125,10 @@ def main() -> None:
         sec_start = t
         for pi, par in enumerate(sec.paragraphs):
             for sent in split_sentences(par):
-                audio, sr = kokoro.create(speakable(sent), voice=voice, speed=speed, lang=lang)
+                if use_di:
+                    audio, sr = di_sentence(speakable(sent)), SR
+                else:
+                    audio, sr = kokoro.create(speakable(sent), voice=voice, speed=speed, lang=lang)
                 if sr != SR:
                     fail(f"unexpected sample rate {sr}")
                 audio = audio.astype(np.float32)
