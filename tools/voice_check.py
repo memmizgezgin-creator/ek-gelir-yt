@@ -46,7 +46,7 @@ def main() -> None:
     model = WhisperModel("small.en", device="cpu", compute_type="int8")
     report = {}
     for f in sorted(root.rglob("*.mp3")):
-        segs, _ = model.transcribe(str(f), beam_size=5)
+        segs, _ = model.transcribe(str(f), beam_size=5, vad_filter=True, condition_on_previous_text=False)
         text = " ".join(s.text.strip() for s in segs)
         hyp = words(text)
         a = pcm(f)
