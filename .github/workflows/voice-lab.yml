@@ -7,6 +7,9 @@ on:
       model:
         description: "parler-tts/parler-tts-mini-v1.1 (fast) or parler-tts/parler-tts-large-v1 (better, slower)"
         default: "parler-tts/parler-tts-large-v1"
+      only:
+        description: "Comma-separated voice names (empty = all)"
+        default: ""
 
 permissions:
   contents: write
@@ -27,7 +30,7 @@ jobs:
           pip install git+https://github.com/huggingface/parler-tts.git soundfile numpy sentencepiece
           pip install --upgrade "protobuf>=5.28"   # parler pins an old protobuf that the tokenizer stack cannot import
       - name: Render
-        run: python tools/voice_lab.py "${{ github.event.inputs.model }}"
+        run: python tools/voice_lab.py "${{ github.event.inputs.model }}" "${{ github.event.inputs.only }}"
       - name: Commit
         run: |
           git config user.name "ek-gelir-yt bot"

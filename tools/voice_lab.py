@@ -28,9 +28,12 @@ VOICES = [
     ("warm-storyteller", f"Jon speaks in a warm, soft, low-pitched older male voice with a British accent, gently and slowly, full of wonder, like a fireside storyteller. {CLEAR}"),
     ("dramatic-documentary", f"Mike speaks in a rich, resonant, deep male voice with a British accent, with dramatic, expressive intonation and measured pauses, like a documentary narrator. {CLEAR}"),
     ("dry-historian", f"Gary speaks in a calm, dry, low male voice with a British accent, at a moderate pace with a quiet, wry tone, like a museum historian. {CLEAR}"),
+    ("storyteller-gravel", f"Gary speaks in a warm, low-pitched older male voice with a slightly gravelly, rough texture and a British accent, gently and calmly, full of wonder, like a retired engineer telling a story by the fire. {CLEAR}"),
     ("bright-presenter", f"Jon speaks in a clear, energetic, medium-pitched male voice with a British accent, quite fast and lively, like a television presenter. {CLEAR}"),
 ]
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "parler-tts/parler-tts-mini-v1.1"
+ONLY = sys.argv[2].split(",") if len(sys.argv) > 2 and sys.argv[2] else []   # e.g. "warm-storyteller,storyteller-gravel"
+MAX_WPM, TARGET_WPM = 165, 158   # competitors narrate at 153-169 wpm
 
 
 def main() -> None:
@@ -42,6 +45,8 @@ def main() -> None:
     out = Path("out/voice-lab") / MODEL.split("/")[-1]
     out.mkdir(parents=True, exist_ok=True)
     for n, (name, desc) in enumerate(VOICES, 1):
+        if ONLY and name not in ONLY:
+            continue
         parts = []
         d = desc_tok(desc, return_tensors="pt")
         for s in split_sentences(TEXT):
@@ -52,8 +57,12 @@ def main() -> None:
             parts += [audio.cpu().numpy().squeeze().astype(np.float32), np.zeros(int(0.35 * sr), dtype=np.float32)]
             print(name, s[:40], flush=True)
         wav = out / f"{n}-{name}.wav"
-        sf.write(wav, np.concatenate(parts), sr)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5",
+        full = np.concatenate(parts)
+        sf.write(wav, full, sr)
+        wpm = len(speakable(TEXT).split()) / (len(full) / sr) * 60
+        tempo = TARGET_WPM / wpm if wpm > MAX_WPM else 1.0   # slow a rushed read down, pitch unchanged
+        print(f"{name}: {wpm:.0f} wpm, tempo {tempo:.2f}", flush=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", f"atempo={tempo:.3f},loudnorm=I=-16:TP=-1.5",
                         "-ar", "44100", "-b:a", "160k", str(wav.with_suffix(".mp3"))], check=True)
         wav.unlink()
 
