@@ -57,10 +57,14 @@ def di_sentence(text: str) -> np.ndarray:
             if sr != SR:
                 audio = np.interp(np.linspace(0, len(audio), int(len(audio) * SR / sr), endpoint=False),
                                   np.arange(len(audio)), audio).astype(np.float32)
+            loud = np.where(np.abs(audio) > 0.01)[0]       # trim the model's own leading/trailing silence
+            if len(loud):
+                audio = audio[max(0, loud[0] - int(0.05 * SR)):loud[-1] + int(0.15 * SR)]
             wps = words / (len(audio) / SR)
-            if 1.3 <= wps <= 4.2:          # 80-250 wpm; outside that it is a dropped or babbled read
+            lo = 1.1 if words >= 6 else 0.5            # short sentences read slower per word; below this it is a dropped or babbled read
+            if lo <= wps <= 4.5:
                 return audio.astype(np.float32)
-            last = f"implausible pace {wps * 60:.0f} wpm"
+            last = f"implausible pace {wps * 60:.0f} wpm for {words} words"
         except (requests.RequestException, ValueError, RuntimeError) as e:
             last = str(e)[:150]
             time.sleep(3)
