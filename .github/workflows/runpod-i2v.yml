@@ -65,12 +65,15 @@ jobs:
         run: |
           ls lab/job/out || true
           tools/motion/compare.sh lab/job ../i2v-compare.mp4 && mv lab/i2v-compare.mp4 lab/job/ || true
-      - name: Commit spend ledger
+      - name: Commit spend ledger and results (artifact downloads are not reachable from the review session)
         if: always()
         run: |
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/runpod-spend.json && git commit -m "runpod spend ledger" && git push || true
+          mkdir -p samples/motion-test/results
+          cp lab/job/i2v-compare.mp4 lab/job/out/pod-log.txt samples/motion-test/results/ 2>/dev/null || true
+          cp lab/job/out/s0*.mp4 samples/motion-test/results/ 2>/dev/null || true
+          git add docs/runpod-spend.json samples/motion-test/results && git commit -m "runpod spend ledger and i2v test results" && git pull --rebase -q origin ${{ github.ref_name }} && git push || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
