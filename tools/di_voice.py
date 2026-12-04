@@ -15,11 +15,14 @@ SRC = {"engineer": "out/voice-lab/parler-tts-mini-v1.1-picked/1-old-engineer.mp3
        "gravel": "out/voice-lab/parler-tts-mini-v1.1-picked/5-storyteller-gravel.mp3"}
 out = Path("out/voice-lab-di2"); out.mkdir(parents=True, exist_ok=True)
 for name, src in SRC.items():
-    with open(src, "rb") as f:
-        r = requests.post("https://api.deepinfra.com/v1/voices", headers=H,
-                          data={"name": f"lta-{name}", "description": "synthetic male narrator, own generated sample"},
-                          files={"files": (Path(src).name, f, "audio/mpeg")}, timeout=300)
-    print("voice", name, r.status_code, r.text[:300], flush=True)
+    r = None
+    for url in ["https://api.deepinfra.com/v1/voices/add", "https://api.deepinfra.com/v1/voices", "https://api.deepinfra.com/v1/voice/add"]:
+        with open(src, "rb") as f:
+            r = requests.post(url, headers=H, data={"name": f"lta-{name}", "description": "synthetic male narrator, own generated sample"},
+                              files={"audio": (Path(src).name, f, "audio/mpeg")}, timeout=300)
+        print("try", url, r.status_code, r.text[:300], flush=True)
+        if r.ok:
+            break
     if not r.ok:
         continue
     vid = r.json().get("voice_id") or r.json().get("id")
