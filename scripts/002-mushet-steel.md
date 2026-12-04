@@ -1,4 +1,6 @@
 ---
+thumb_sepia_word: "MUSHET|STEEL"
+thumb_sepia_prompt: "A forge worker's hands holding a bar of tool steel with long tongs over an anvil in an 1860s Sheffield steelworks, sparks in the air, a brick furnace behind."
 id: 002
 slug: mushet-steel
 voice: bm_george

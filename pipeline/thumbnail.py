@@ -281,6 +281,83 @@ def style_b(vid: str, script, out: Path) -> None:
     sheet.save(dst / "compare.jpg", quality=88)
 
 
+SERIF_IT = "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf"
+SERIF_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
+SEPIA_STYLE = ("Photorealistic archival photograph from the early 1900s, monochrome, film grain, soft window "
+               "light, shallow depth of field, the worker seen from the side or behind, face turned away or out "
+               "of frame, nobody looking at the camera, the machine and the hands large in the left two thirds "
+               "of the frame, darker empty wall in the top right. Absolutely no text, letters, numbers or logos.")
+
+
+def sepia_tone(img: Image.Image) -> Image.Image:
+    g = ImageEnhance.Contrast(ImageOps.grayscale(img)).enhance(1.12)
+    return ImageOps.colorize(g, black=(28, 20, 12), white=(238, 222, 190), mid=(150, 118, 80))
+
+
+def sepia_title(img: Image.Image, word: str, small: str = "History of") -> Image.Image:
+    """Genre template (docs/competitors.md): small italic serif line over one big bold condensed serif word,
+    top right, cream on a soft dark vignette, no color accents."""
+    img = img.copy()
+    shade = Image.new("L", (TW, TH), 0)
+    ds = ImageDraw.Draw(shade)
+    for i in range(260):
+        ds.rectangle([TW - 760 + i, 0, TW, 300 - i // 2], fill=int(150 * i / 260))
+    shade = shade.filter(ImageFilter.GaussianBlur(60))
+    img = Image.composite(Image.new("RGB", (TW, TH), (14, 10, 6)), img, shade)
+    cream, margin, top = (244, 232, 206), 56, 46
+    d = ImageDraw.Draw(img)
+    fs = ImageFont.truetype(SERIF_IT, 54)
+    # big word: render wide, then squeeze horizontally to a condensed look
+    lines = word.upper().split("|")
+    size = 170
+    while True:
+        fb = ImageFont.truetype(SERIF_BOLD, size)
+        widths = [d.textlength(l, font=fb) * 0.74 for l in lines]
+        if max(widths) <= 640 or size <= 70:
+            break
+        size -= 6
+    y = top + 62
+    d.text((TW - margin - d.textlength(small, font=fs), top), small, font=fs, fill=cream)
+    for l in lines:
+        w = int(d.textlength(l, font=fb)) + 20
+        layer = Image.new("RGBA", (w, int(size * 1.25)), (0, 0, 0, 0))
+        ImageDraw.Draw(layer).text((10, 0), l, font=fb, fill=cream + (255,), stroke_width=2, stroke_fill=(20, 14, 8, 255))
+        layer = layer.resize((int(layer.width * 0.74), layer.height), Image.LANCZOS)
+        img.paste(layer, (TW - margin - layer.width, y), layer)
+        y += int(size * 0.98)
+    return img
+
+
+def sepia_variant(vid: str, script, out: Path, costs: dict) -> None:
+    """One genre-template thumbnail for Test & Compare: out/<id>/test-compare/sepia.jpg.
+    Front matter: thumb_sepia_prompt (scene), thumb_sepia_word (1-2 words, | for a second line)."""
+    scene = script.meta.get("thumb_sepia_prompt") or script.meta.get("thumb_prompt", "")
+    word = script.meta.get("thumb_sepia_word") or script.meta["title"].split(":")[-1].split("|")[0].strip()
+    key = os.environ.get("DEEPINFRA_API_KEY")
+    img = None
+    if key:
+        r = requests.post("https://api.deepinfra.com/v1/inference/black-forest-labs/FLUX-1-dev",
+                          headers={"Authorization": f"Bearer {key}"},
+                          json={"prompt": f"{scene} {SEPIA_STYLE}", "width": 1344, "height": 768,
+                                "num_inference_steps": 28, "seed": 3101}, timeout=180)
+        if r.ok and (r.json().get("images") or [None])[0]:
+            b = r.json()["images"][0]
+            img = Image.open(io.BytesIO(base64.b64decode(b.split(",", 1)[-1]))).convert("RGB")
+            costs["items"].append({"what": "sepia template thumbnail", "service": "deepinfra",
+                                   "usd_estimate": COST_PER_IMAGE["deepinfra"]})
+        else:
+            log(f"sepia: deepinfra {r.status_code} {r.text[:200]}")
+    if img is None:
+        img = archive_base(vid, script)
+    img = sepia_tone(ImageOps.fit(img, (TW, TH), Image.LANCZOS))
+    dst = out / "test-compare"
+    dst.mkdir(parents=True, exist_ok=True)
+    sepia_title(img, word).save(dst / "sepia.jpg", quality=92)
+    costs["total_usd_estimate"] = round(sum(c["usd_estimate"] for c in costs["items"]), 3)
+    save_json(out / "costs.json", costs)
+    log(f"sepia template thumbnail: {dst / 'sepia.jpg'}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
@@ -294,6 +371,9 @@ def main() -> None:
     costs = load_json(out / "costs.json", {"items": []})
     if os.environ.get("THUMB_STYLE") == "contact":
         contact_sheets(args.vid, out)
+        return
+    if os.environ.get("THUMB_STYLE") == "sepia":
+        sepia_variant(args.vid, script, out, costs)
         return
     if os.environ.get("THUMB_STYLE") == "b":
         style_b(args.vid, script, out)

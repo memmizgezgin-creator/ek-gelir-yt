@@ -1,4 +1,6 @@
 ---
+thumb_sepia_word: "WIDIA"
+thumb_sepia_prompt: "A machinist's hands clamping a small cutting tool with a tiny tip into the tool post of a large 1920s lathe, a thick steel workpiece and fresh chips in the foreground."
 id: "051"
 slug: widia-carbide
 title: "The Carbide That Cost More Than Gold: Widia"

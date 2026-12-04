@@ -20,6 +20,10 @@ on:
         description: "Make 3 archive-photo thumbnails (style B) plus a side-by-side compare sheet, free"
         type: boolean
         default: false
+      sepia:
+        description: "Make one genre-template thumbnail (sepia photo, 'History of' serif title) in test-compare/sepia.jpg"
+        type: boolean
+        default: false
       set_title:
         description: "Also update the title and description on YouTube from the script"
         type: boolean
@@ -60,7 +64,7 @@ jobs:
             --allowedTools "Read,Write,Glob"
       - name: Thumbnail
         env:
-          THUMB_STYLE: ${{ github.event.inputs.style_b == 'true' && 'b' || '' }}
+          THUMB_STYLE: ${{ github.event.inputs.sepia == 'true' && 'sepia' || (github.event.inputs.style_b == 'true' && 'b' || '') }}
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
           THUMB_REGEN: ${{ github.event.inputs.set_on_youtube != 'true' && '1' || '' }}

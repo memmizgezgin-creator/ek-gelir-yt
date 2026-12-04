@@ -1,4 +1,6 @@
 ---
+thumb_sepia_word: "STELLITE"
+thumb_sepia_prompt: "A machinist's hands in leather gloves guiding the tool post of a heavy belt-driven lathe in a 1910s machine shop, a long curling chip peeling off a thick steel shaft."
 id: "001"
 slug: stellite
 title: "The Metal That Kept Cutting While Red Hot: Stellite"
