@@ -1,4 +1,4 @@
-"""Render v2: shot-based video. A new visual every 5 to 8 seconds, timed to the narration.
+"""Render v2: shot-based video. A new visual every 3 to 5 seconds (under 3.5 s in the opening 30 s), timed to the narration.
 
 Shot types (from <script>.shots.json):
   illus    DeepInfra FLUX illustration (prepaid credit), one consistent style per episode
@@ -209,8 +209,14 @@ def clip(frame: Path, seconds: float, move: str, dst: Path) -> None:
          "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
 
 
-MAX_SHOT_SECONDS = 9.5      # pace rule: no visual stays longer (cards may hold up to 12 s)
-MAX_CARD_SECONDS = 12.0
+# Pace (competitor study 2026-12-04: breakout channels cut every 3 to 4.5 s, we averaged ~7 s with a
+# 19 s static opening). No visual stays longer than these; the opening hook is cut faster still.
+MAX_SHOT_SECONDS = 6.0
+MAX_CARD_SECONDS = 8.0
+HOOK_SECONDS = 30.0         # the first 30 s of the episode
+HOOK_MAX_SHOT = 3.5         # no picture in the hook stays longer than this
+REFRAME_STEP = 4.5          # long shots are split into punch-in reframes about this long
+HOOK_REFRAME_STEP = 3.0
 MAX_FILE_REUSE = 2
 SEGMENT = 15                # clips cross-dissolved per segment, segments are joined with a cut
 
@@ -293,7 +299,8 @@ def review_sheets(vid: str, items: list[tuple[int, Path, str, str]]) -> None:
 
 def report(vid: str, plan: list) -> dict:
     long_shots = [i + 1 for i, (s, a, b, _) in enumerate(plan)
-                  if b - a > (MAX_CARD_SECONDS if s["type"] in ("words", "compare", "title") else MAX_SHOT_SECONDS)]
+                  if b - a > (MAX_CARD_SECONDS if s["type"] in ("words", "compare", "title")
+                              else HOOK_MAX_SHOT if a < HOOK_SECONDS else MAX_SHOT_SECONDS) + 0.05]
     files: dict[str, int] = {}
     seen = set()
     for s, _, _, _ in plan:
@@ -348,11 +355,13 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
     costs["total_usd_estimate"] = round(sum(c["usd_estimate"] for c in costs["items"]), 3)
     save_json(costs_file, costs)
     review_sheets(vid, review)
-    # long photo or illustration shots get punch-in reframes so the picture changes every ~7 s
+    # long photo or illustration shots get punch-in reframes so the picture changes every ~4.5 s
+    # (every ~3 s inside the opening hook)
     expanded = []
     for i, (s, a, b, paths) in enumerate(plan):
-        if s["type"] in ("photo", "illus") and b - a > MAX_SHOT_SECONDS:
-            k = math.ceil((b - a) / 7.0)
+        hook = a < HOOK_SECONDS
+        if s["type"] in ("photo", "illus") and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
+            k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
             step = (b - a) / k
             for j in range(k):
                 p = paths[0]
@@ -362,7 +371,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                 expanded.append((s, a + j * step, a + (j + 1) * step, [p]))
         elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
             # long cards change view (pull back / push in) so the screen never holds still past the limit
-            k = math.ceil((b - a) / 8.0)
+            k = math.ceil((b - a) / 6.0)
             step = (b - a) / k
             for j in range(k):
                 ps = paths
