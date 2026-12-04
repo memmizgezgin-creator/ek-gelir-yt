@@ -3,16 +3,12 @@ name: runpod-i2v
 # 10-scene image-to-video test on a RunPod GPU (LTX-Video 13B distilled, 2B fallback).
 # The pod is created by tools/motion/runpod_run.py and ALWAYS deleted at the end (also on failure);
 # the pod also deletes itself after 60 min. Spend ledger + 20 USD/month cap: docs/runpod-spend.json.
-# The RunPod key comes from Bitwarden EU (project GITHUB-ACTIONS) via BW_ACCESS_TOKEN.
+# The RunPod key is the RUNPOD_API_KEY repo secret (Murat 2026-12-04: Bitwarden login failed, use a GitHub secret).
 on:
   push:
     branches: [motion/lab]
     paths: [samples/motion-test/RUN]
   workflow_dispatch:
-    inputs:
-      secret_id:
-        description: "Bitwarden secret UUID of RUNPOD_API_KEY"
-        required: true
 
 permissions:
   contents: write
@@ -27,21 +23,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - name: Secret id
-        id: sid
-        run: |
-          id="${{ github.event.inputs.secret_id }}"
-          [ -z "$id" ] && id=$(tr -d ' \n' < samples/motion-test/RUN)
-          [[ "$id" =~ ^[0-9a-f-]{36}$ ]] || { echo "::error::no valid Bitwarden secret UUID"; exit 1; }
-          echo "id=$id" >> "$GITHUB_OUTPUT"
-          [ -n "${{ secrets.BW_ACCESS_TOKEN }}" ] || { echo "::error::BW_ACCESS_TOKEN repo secret missing in ek-gelir-yt"; exit 1; }
-      - name: RunPod key from Bitwarden EU
-        uses: bitwarden/sm-action@1238aae8fc64b212641190a9227c8a734ab1a793 # v3.0.1
-        with:
-          access_token: ${{ secrets.BW_ACCESS_TOKEN }}
-          cloud_region: eu
-          secrets: |
-            ${{ steps.sid.outputs.id }} > RUNPOD_API_KEY
+      - name: Check key
+        run: '[ -n "${{ secrets.RUNPOD_API_KEY }}" ] || { echo "::error::RUNPOD_API_KEY repo secret missing"; exit 1; }'
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
@@ -69,6 +52,8 @@ jobs:
           cd pipeline && MOTION=kenburns python shots.py 901 frames ../samples/001-s1.shots.json
           cd .. && python tools/motion/make_job.py samples/001-s1.shots.json lab/job
       - name: Generate on RunPod (pod always deleted)
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY }}
         run: python tools/motion/runpod_run.py lab/job ${{ github.ref_name }}
       - name: Side by side
         if: always()
