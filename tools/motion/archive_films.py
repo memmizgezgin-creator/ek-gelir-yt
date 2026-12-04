@@ -25,14 +25,15 @@ QUERIES = [
     '(title:("tool steel") OR title:("metal cutting") OR title:(foundry) OR title:(forging)) AND mediatype:movies',
 ]
 GOV = ("office of education", "u.s. army", "us army", "war department", "u.s. navy", "navy department",
-       "bureau of mines", "department of", "united states", "u.s. office", "army air", "signal corps")
+       "bureau of mines", "u.s. office", "army air", "signal corps", "national archives", "niosh")
 
 
 def pd_ok(md: dict) -> tuple[bool, str]:
     lic = (md.get("licenseurl") or "").lower()
     if "publicdomain" in lic or "/zero/" in lic:
         return True, lic
-    blob = " ".join(str(md.get(k, "")) for k in ("creator", "sponsor", "publisher", "description", "title")).lower()
+    # only who made it counts (a description that merely mentions "United States" does not)
+    blob = " ".join(str(md.get(k, "")) for k in ("creator", "sponsor", "publisher")).lower()
     if md.get("collection") and "prelinger" in json.dumps(md.get("collection")).lower():
         return True, "Prelinger Archives (public domain)"
     if any(g in blob for g in GOV):

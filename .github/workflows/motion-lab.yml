@@ -16,7 +16,7 @@ on:
         default: "films,i2v,sample"
       film_ids:
         description: "archive.org ids to fetch (empty = top public-domain search hits)"
-        default: ""
+        default: "Machinis1942 0473_Story_of_Alloys_in_Steel_01_48_21_20 50254-machine-shop-work-vwr-1 27174makingcraftsmenvwr SteelASy1936"
       shots:
         description: "shots json for the sample"
         default: "samples/001-s1.shots.json"
@@ -37,9 +37,9 @@ jobs:
       - run: python tools/motion/archive_films.py search | tee out-search.txt
       - name: Fetch
         run: |
-          ids="${{ github.event.inputs.film_ids }}"
+          ids="${{ github.event.inputs.film_ids || 'Machinis1942 0473_Story_of_Alloys_in_Steel_01_48_21_20 50254-machine-shop-work-vwr-1 27174makingcraftsmenvwr SteelASy1936' }}"
           if [ -z "$ids" ]; then
-            ids=$(python -c "import json;r=json.load(open('out/films/candidates.json'));print(' '.join(x['id'] for x in r if x['pd'] and any(k in (str(x['title'])+x['desc']).lower() for k in ['lathe','machine shop','machining','cutting','grinding','milling','drill','tool','steel']))[:6]))")
+            ids=$(python -c "import json;r=json.load(open('out/films/candidates.json'));ks=['lathe','machine shop','machinist','machining','grinding','milling','alloys','tool maker','toolmaker'];print(' '.join([x['id'] for x in r if x['pd'] and any(k in (str(x['title'])+x['desc']).lower() for k in ks)][:6]))")
           fi
           echo "ids: $ids"
           python tools/motion/archive_films.py fetch $ids
