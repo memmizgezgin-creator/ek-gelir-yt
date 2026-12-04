@@ -1,0 +1,14 @@
+{
+  "cap_usd": 20.0,
+  "runs": [
+    {
+      "date": "2026-12-04 02:07",
+      "pod": "oglf74ni42fc2z",
+      "minutes": 2.4,
+      "usd_per_h": 0.59,
+      "usd": 0.023,
+      "clips": 10,
+      "ok": false
+    }
+  ]
+}
