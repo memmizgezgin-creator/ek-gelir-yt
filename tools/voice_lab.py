@@ -49,7 +49,7 @@ def main() -> None:
             p = tok(speakable(s), return_tensors="pt")
             audio = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
                                    prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
-            parts += [audio.cpu().numpy().squeeze().astype(np.float32), np.zeros(int(0.55 * sr), dtype=np.float32)]
+            parts += [audio.cpu().numpy().squeeze().astype(np.float32), np.zeros(int(0.35 * sr), dtype=np.float32)]
             print(name, s[:40], flush=True)
         wav = out / f"{n}-{name}.wav"
         sf.write(wav, np.concatenate(parts), sr)
