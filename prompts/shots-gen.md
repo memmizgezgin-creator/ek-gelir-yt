@@ -27,7 +27,7 @@ Rules:
 3. A photo file may be used at most twice in the whole episode, never twice in a row.
 4. Illustrations show what the archive cannot: people at work, the moment of a discovery, what happens at the cutting edge, a factory at its peak. Be concrete about machines (for a lathe say "a metal lathe with a long bed, a chuck holding a spinning steel bar, the tool post and cutting tool", not just "machine"). No famous real person's face in an illustration; show them from behind or at a distance, and use their real photo when the narration names them.
 5. Labels and cards may only state facts that are in the narration.
-6. Keep the style line in the spirit of: detailed graphic novel illustration, cinematic lighting, muted warm palette, fine ink linework, period accurate, 16:9, no text.
+6. Use this style line (photoreal, decided by Murat 2026-12-04): Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text. Prompts describe a real scene a camera could have captured; no drawings, no illustration words.
 
 Write only scripts/{{ID}}.shots.json. Do not touch any other file.
 
