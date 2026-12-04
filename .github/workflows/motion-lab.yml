@@ -6,6 +6,9 @@ name: motion-lab
 #  sample - 001 section 1 re-rendered with 2.5D parallax (MOTION=parallax), optional film shots
 # Results are uploaded as artifacts (nothing committed).
 on:
+  push:
+    branches: [motion/lab]
+    paths: [.github/workflows/motion-lab.yml, tools/motion/**, pipeline/motion.py, pipeline/shots.py, samples/*.shots.json]
   workflow_dispatch:
     inputs:
       jobs:
@@ -23,7 +26,7 @@ permissions:
 
 jobs:
   films:
-    if: contains(github.event.inputs.jobs, 'films')
+    if: contains(github.event.inputs.jobs || 'films,i2v,sample', 'films')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -50,7 +53,7 @@ jobs:
             out-search.txt
 
   i2v:
-    if: contains(github.event.inputs.jobs, 'i2v')
+    if: contains(github.event.inputs.jobs || 'films,i2v,sample', 'i2v')
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -76,7 +79,7 @@ jobs:
           path: lab/
 
   sample:
-    if: contains(github.event.inputs.jobs, 'sample')
+    if: contains(github.event.inputs.jobs || 'films,i2v,sample', 'sample')
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -106,7 +109,7 @@ jobs:
       - run: python pipeline/music.py fetch && python pipeline/music.py pick 901
       - name: Films used by the shots file
         run: |
-          ids=$(python -c "import json;print(' '.join(sorted({s['file'][:-4] for s in json.load(open('${{ github.event.inputs.shots }}'))['shots'] if s['type']=='film'})))")
+          ids=$(python -c "import json;print(' '.join(sorted({s['file'][:-4] for s in json.load(open('${{ github.event.inputs.shots || 'samples/001-s1.shots.json' }}'))['shots'] if s['type']=='film'})))")
           if [ -n "$ids" ]; then
             python tools/motion/archive_films.py fetch $ids
             mkdir -p assets/901/films && cp out/films/*.mp4 assets/901/films/
@@ -117,7 +120,7 @@ jobs:
           MOTION: parallax
         run: |
           mkdir -p lab
-          cd pipeline && /usr/bin/time -v python shots.py 901 render ../${{ github.event.inputs.shots }} --out ../lab/001-s1-motion.mp4 --height 720 2>&1 | tail -30
+          cd pipeline && /usr/bin/time -v python shots.py 901 render ../${{ github.event.inputs.shots || 'samples/001-s1.shots.json' }} --out ../lab/001-s1-motion.mp4 --height 720 2>&1 | tail -30
       - name: Side by side (before left, after right), first 60 s
         run: |
           ffmpeg -y -loglevel error -i samples/001-s1-after.mp4 -i lab/001-s1-motion.mp4 -t 60 -filter_complex "[0:v]scale=960:540[a];[1:v]scale=960:540[b];[a][b]hstack[v]" -map "[v]" -map 1:a -c:v libx264 -crf 23 -c:a aac lab/001-s1-before-after.mp4
