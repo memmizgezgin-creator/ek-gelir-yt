@@ -899,7 +899,12 @@
       "what": "illustration bff991862c7b.jpg",
       "service": "deepinfra",
       "usd_estimate": 0.009
+    },
+    {
+      "what": "sepia template thumbnail",
+      "service": "deepinfra",
+      "usd_estimate": 0.009
     }
   ],
-  "total_usd_estimate": 1.62
+  "total_usd_estimate": 1.629
 }
