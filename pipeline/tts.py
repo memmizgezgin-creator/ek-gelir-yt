@@ -110,7 +110,7 @@ def build(vid: str, use_di: bool) -> None:
 
     script = parse_script(find_script(vid))
     voice = script.meta.get("voice", "bm_george")
-    speed = float(script.meta.get("speed", 0.92))
+    speed = float(script.meta.get("speed", 1.0))
     lang = "en-gb" if voice.startswith("b") else "en-us"
     model = MODELS / "kokoro-v1.0.onnx"
     voices = MODELS / "voices-v1.0.bin"
