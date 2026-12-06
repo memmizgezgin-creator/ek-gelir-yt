@@ -249,6 +249,20 @@ jobs:
           git pull --rebase --autostash -q origin main
           git push
 
+      - name: AI video for the illustration shots (RunPod GPU, never fatal)
+        # Illustrations become 4 s AI video clips (LTX-Video 13B distilled), about 0.2 to 0.3 USD per episode.
+        # Real archive photos stay photos (the model warps them). Any failure here just means the stills are used.
+        # Cost guard 20 USD/month and pod deletion: tools/motion/runpod_run.py. Key: RUNPOD_API_KEY secret
+        # (BW_ACCESS_TOKEN until Murat re-saves it under the right name).
+        continue-on-error: true
+        env:
+          RUNPOD_API_KEY: ${{ secrets.RUNPOD_API_KEY || secrets.BW_ACCESS_TOKEN }}
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          python pipeline/aivideo.py $id scripts/$id.shots.json
+          git add docs/runpod-spend.json 2>/dev/null || true
+          git commit -m "runpod spend ledger ($id)" || true
+
       - name: Render (v2 shots, music, captions)
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}

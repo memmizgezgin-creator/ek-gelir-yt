@@ -1,0 +1,15 @@
+03:06:51 torch 2.8.0.dev20250319+cu128
+03:06:51 transformers 5.26.0
+03:06:52 diffusers 0.43.0
+03:06:52 sentencepiece 0.2.3
+03:13:57 model 0.9.7-distilled-13B ready in 427s
+03:14:28 s01-illus: 13s
+03:14:40 s02-photo: 12s
+03:14:52 s03-photo: 12s
+03:15:04 s04-illus: 12s
+03:15:16 s05-illus: 12s
+03:15:28 s06-illus: 12s
+03:15:40 s09-illus: 12s
+03:15:52 s10-photo: 12s
+03:16:05 s11-photo: 13s
+03:16:17 s12-photo: 12s
