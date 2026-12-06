@@ -7,6 +7,9 @@ on:
       model:
         description: "parler-tts/parler-tts-mini-v1.1 (fast) or parler-tts/parler-tts-large-v1 (better, slower)"
         default: "parler-tts/parler-tts-large-v1"
+      only:
+        description: "Comma-separated voice names (empty = all)"
+        default: ""
 
 permissions:
   contents: write
@@ -24,9 +27,12 @@ jobs:
       - name: Install Parler-TTS (CPU torch)
         run: |
           pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-          pip install git+https://github.com/huggingface/parler-tts.git soundfile numpy
+          pip install git+https://github.com/huggingface/parler-tts.git soundfile numpy sentencepiece faster-whisper
+          pip install --upgrade "protobuf>=5.28"   # parler pins an old protobuf that the tokenizer stack cannot import
       - name: Render
-        run: python tools/voice_lab.py "${{ github.event.inputs.model }}"
+        run: python tools/voice_lab.py "${{ github.event.inputs.model }}" "${{ github.event.inputs.only }}"
+      - name: Whisper check of the finished files
+        run: python tools/voice_check.py "out/voice-lab/$(ls -t out/voice-lab | head -1)"
       - name: Commit
         run: |
           git config user.name "ek-gelir-yt bot"

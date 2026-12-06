@@ -1,0 +1,62 @@
+{
+  "engineer-chatterbox-0.3.mp3": {
+    "wer": 0.099,
+    "words": 75,
+    "seconds": 28.0,
+    "longest_silence_s": 0.4,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound\u2014almost the price of platinum. And yet the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factor in Germany, and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "engineer-chatterbox-0.6.mp3": {
+    "wer": 0.049,
+    "words": 78,
+    "seconds": 28.1,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929 Time Magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for five hundred dollars a pound, almost the price of platinum. And yet the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "engineer-chatterbox-turbo-0.5.mp3": {
+    "wer": 0.099,
+    "words": 75,
+    "seconds": 27.8,
+    "longest_silence_s": 0.5,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint, and new material for cutting tools was selling for $500 a pound\u2014almost the price of platinum. And yet the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "gravel-chatterbox-0.3.mp3": {
+    "wer": 0.099,
+    "words": 74,
+    "seconds": 27.9,
+    "longest_silence_s": 0.4,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound, almost the price of platinum. And yet, the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. came from a lamp factory in Germany and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "gravel-chatterbox-0.6.mp3": {
+    "wer": 0.086,
+    "words": 75,
+    "seconds": 27.9,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for $500 a pound, almost the price of platinum. And yet, the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany, and it was born from a problem with light bulbs.",
+    "ok": true
+  },
+  "gravel-chatterbox-turbo-0.5.mp3": {
+    "wer": 0.062,
+    "words": 78,
+    "seconds": 27.4,
+    "longest_silence_s": 0.3,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 0,
+    "transcript": "In January of 1929, Time magazine reported a price that sounded like a misprint. A new material for cutting tools was selling for five hundred dollars a pound, almost a price of platinum, and yet the machinists who tried it did not complain, because this gray, unremarkable little tip could cut steel four times faster than anything they had ever held. It came from a lamp factory in Germany, and it was born from a problem with light bulbs.",
+    "ok": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sample.mp3": {
+    "wer": 2.309,
+    "words": 202,
+    "seconds": 75.0,
+    "longest_silence_s": 1.9,
+    "clipped_pct": 0.0,
+    "repeated_trigrams": 1,
+    "transcript": "On the 29th of January, 1909, a federal judge in New Jersey ruled on the two patents behind high-speed steel. He wrote three words. Both are invalid. Nine years earlier, the same two men had stunned the engineers of Paris. At stake was who owned a heap treatment. Frederick Winslow Taylor and Mountsel White had found a way to make tool steel cut three times faster. employer, Bethlehem Steel, sued a company called Niles Bement pond over it, and the court said the two men had invented nothing. This is the second part of a story about the race for harder-cutting tools. The first part was Robert Machet, who steel hardened by itself in plain air. It was an important tool, steel of its day. But it still obeyed the old rule of the shop floor, never let the edge get hot. Taylor and White broke that rule on purpose, and that is is exactly why this story matters. So here's the question. How could a court say that after Paris, and did a third man find the secret before either of them? Every machinist of 1898 knew the rule. A tool that glows has failed. The edge turns color, chip turn.",
+    "ok": false
+  }
+}

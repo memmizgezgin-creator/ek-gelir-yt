@@ -1,0 +1,30 @@
+name: voice-lab-di
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install requests numpy faster-whisper
+      - name: Render
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+        run: python tools/voice_lab_di.py orpheus-leo,orpheus-dan
+      - name: Whisper check
+        run: python tools/voice_check.py out/voice-lab-di
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/voice-lab-di
+          git commit -m "voice lab di" || true
+          git pull --rebase --autostash -q origin main
+          git push

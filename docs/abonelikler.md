@@ -7,7 +7,8 @@ Rule: no paid service beyond the Claude Max subscription. Remaining prepaid cred
 | Claude Max (existing) | Script writing and fact check in GitHub Actions via `CLAUDE_CODE_OAUTH_TOKEN` | Included in Max | Active once the token secret is set |
 | GitHub (existing account) | Public repo, Actions runs, issues as failure alerts | Free: Actions minutes are unlimited on public repos | Production |
 | Hetzner server (existing) | Not used: IPv6-only, cannot reach github.com; IPv4 would cost about 0.50 EUR/month | 0 | Off |
-| Kokoro TTS | Narration | Free, open source (Apache-2.0), runs on the Actions runner | Active |
+| Kokoro TTS | Narration fallback | Free, open source (Apache-2.0), runs on the Actions runner | Fallback only |
+| DeepInfra Chatterbox TTS | Narration (default since 2026-12-04) | Pay per character, about 0.02-0.05 USD per episode, paid from the existing DeepInfra balance, no auto top-up. Voice = our own synthetic male reference (voice_id ajzg7ev6da8zgmz2ckd8) | Active |
 | Wikimedia Commons API | Images with license records | Free | Active |
 | YouTube Data API v3 | Upload, thumbnail, captions | Free quota (10,000 units a day, one upload is about 1,600 + 50 + 400) | Needs one-time OAuth |
 | Google Cloud project | Only to hold the OAuth client for YouTube | Free. No billing account needed for the YouTube Data API | Needs creation |

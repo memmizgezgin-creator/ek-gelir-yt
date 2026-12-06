@@ -110,7 +110,9 @@ jobs:
           python pipeline/images.py ${{ steps.topic.outputs.id }}
           python pipeline/preview_assets.py ${{ steps.topic.outputs.id }}
 
-      - name: Narration (Kokoro)
+      - name: Narration (Chatterbox on DeepInfra, Kokoro fallback)
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
         run: |
           python pipeline/tts.py ${{ steps.topic.outputs.id }}
           cd pipeline && python shots.py ${{ steps.topic.outputs.id }} sentences
