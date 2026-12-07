@@ -496,6 +496,30 @@
       "title": "PCD: How Man-Made Diamond Became a Cutting Tool",
       "status": "todo",
       "why": "Part 6 of The Hardness Race series (2026-12-03)"
+    },
+    {
+      "id": "067",
+      "slug": "allied-screw-thread-standard",
+      "group": "R",
+      "title": "The Screw Thread That Almost Cost the Allies the War",
+      "status": "todo",
+      "why": "Gap: Japanese screw-history video 474,734 views (ja) while the top English result for our lathe/machining searches is a general 3M-view history, nothing on thread incompatibility; pattern of Dustrialize 'The Invention That Turned Iron Into an Empire' (17.6x)."
+    },
+    {
+      "id": "068",
+      "slug": "gear-hobbing-machine",
+      "group": "R",
+      "title": "The Machine That Cut Every Gear in Your Car, and Almost Nobody Knows Its Name",
+      "status": "todo",
+      "why": "Machine Thinking 'The 1751 Machine that Made Everything' (9.7x, 6.1M views): one unsung machine behind everything, applied to the gear hobber."
+    },
+    {
+      "id": "069",
+      "slug": "wolfram-smuggling-tungsten",
+      "group": "R",
+      "title": "The Metal Smuggled Through Portugal That Kept Both Armies Cutting Steel",
+      "status": "todo",
+      "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (12.7x) and Bessemer (17.6x): wartime industrial conflict around one material, applied to tungsten for high speed steel and carbide."
     }
   ]
 }
