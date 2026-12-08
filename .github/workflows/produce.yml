@@ -48,8 +48,8 @@ jobs:
           path: models
           key: kokoro-v1.0
 
-      - name: Cache AI illustrations (a rebuild never pays for the same picture twice)
-        uses: actions/cache@v4
+      - name: Restore AI illustrations (a rebuild never pays for the same picture twice)
+        uses: actions/cache/restore@v4
         with:
           path: assets/*/illus
           key: illus-${{ github.run_id }}
@@ -443,3 +443,10 @@ jobs:
           from: ek-gelir-yt
           subject: "ek-gelir-yt pipeline failed"
           body: "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Save AI illustrations (also after a failed gate, so a rerun never re-buys them)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: assets/*/illus
+          key: illus-${{ github.run_id }}-${{ github.run_attempt }}
