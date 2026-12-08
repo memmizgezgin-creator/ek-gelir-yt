@@ -70,12 +70,25 @@ def illustration(prompt: str, style: str, path: Path, seed: int, costs: list) ->
                       headers={"Authorization": f"Bearer {key}"},
                       json={"prompt": f"{prompt}. {style}", "width": 1344, "height": 768,
                             "num_inference_steps": 28, "seed": seed}, timeout=180)
-    if not r.ok:
-        fail(f"deepinfra {r.status_code}: {r.text[:200]}")
-    img = Image.open(io.BytesIO(base64.b64decode(r.json()["images"][0].split(",", 1)[-1]))).convert("RGB")
+    service, usd = "deepinfra", COST_PER_IMAGE
+    if r.ok:
+        img = Image.open(io.BytesIO(base64.b64decode(r.json()["images"][0].split(",", 1)[-1]))).convert("RGB")
+    else:
+        fal_key = os.environ.get("FAL_KEY")
+        if r.status_code != 402 or not fal_key:
+            fail(f"deepinfra {r.status_code}: {r.text[:200]}")
+        # DeepInfra balance is empty: use the remaining prepaid fal.ai credit (FLUX dev, about 0.025 USD per image)
+        log("deepinfra balance empty, illustrations via fal.ai")
+        fr = requests.post("https://fal.run/fal-ai/flux/dev", headers={"Authorization": f"Key {fal_key}"},
+                           json={"prompt": f"{prompt}. {style}", "image_size": {"width": 1344, "height": 768},
+                                 "num_inference_steps": 28, "seed": seed, "num_images": 1}, timeout=180)
+        if not fr.ok:
+            fail(f"fal {fr.status_code}: {fr.text[:200]}")
+        img = Image.open(io.BytesIO(requests.get(fr.json()["images"][0]["url"], timeout=60).content)).convert("RGB")
+        service, usd = "fal", 0.025
     path.parent.mkdir(parents=True, exist_ok=True)
     img.save(path, quality=93)
-    costs.append({"what": f"illustration {path.name}", "service": "deepinfra", "usd_estimate": COST_PER_IMAGE})
+    costs.append({"what": f"illustration {path.name}", "service": service, "usd_estimate": usd})
     return img
 
 

@@ -161,6 +161,7 @@ jobs:
       - name: Frames (pass 1)
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Visual check (pass 1, Claude)
@@ -176,6 +177,7 @@ jobs:
       - name: Frames (pass 2, only changed shots cost credit)
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Visual check (pass 2, Claude, final score)
@@ -196,6 +198,7 @@ jobs:
         if: steps.score.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Visual check (pass 3, Claude)
@@ -213,6 +216,7 @@ jobs:
         if: steps.score.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Score after pass 3
@@ -234,6 +238,7 @@ jobs:
         if: steps.score3.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Save shot list and visual check right away
