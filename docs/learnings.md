@@ -92,3 +92,8 @@
 - Thumbnail rules: text must not repeat the title, no flat empty black left panel, show the impossible test big (glowing edge cutting steel, sparks), one consistent semi-realistic style, no calm smiling face in fire. Picks from Studio's suggestions are in thumbs-picks/.
 - Shorts: viewers leave at 4 to 8 s; keep the payoff for the last 10 s; link every Short to its long video.
 - Long videos: about 16 % lost at 11 to 22 s; cut the intro summary.
+
+## 2026-12-08 subscriber analysis (Murat, Studio)
+- 10 subs: 7 from 5 videos, 2 from the channel page, 1 from search. Best conversion per 1,000 views: Mushet long (6.76, "Hardness Race 1/6" in title), air-hardening Short (4.9), "hard on the bench, soft in the cut" Short (2.6). War-history Short (1,360 views) converted worst (0.74). Subscribers come from metallurgical paradoxes and series labels, not from war stories.
+- 65+ viewers = 44.3 % of watch time. Search terms seen: tungsten, stellite, widia.
+- Topic order decided: finish Hardness Race (003 Taylor-White 2/6, 057 "Why diamond cannot cut steel" 5/6, 058 PCD 6/6), then a workshop mini-series starting with Johansson gage blocks (070). Prefer paradox angles in titles and Shorts.

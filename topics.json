@@ -484,9 +484,10 @@
       "slug": "ceramic-cbn-inserts",
       "group": "A",
       "series": "hardness-race",
-      "title": "Ceramic and CBN: The Inserts That Cut Hardened Steel Faster Than Carbide",
+      "title": "Why Diamond Cannot Cut Steel: The Inserts That Took Over Where It Failed",
       "status": "todo",
-      "why": "Part 5 of The Hardness Race series (2026-12-03)"
+      "why": "Part 5 of The Hardness Race series (2026-12-03)",
+      "brief": "Physical-paradox angle (Studio data 2026-12-08: paradox topics win subscribers). The hardest material cannot machine steel: at cutting heat diamond reacts with iron and wears away. Cubic boron nitride and ceramics solved it. Concrete temperatures and speeds from sources; ceramic then CBN story, people named where sources allow. Series part 5/6; end tease PCD."
     },
     {
       "id": "058",
@@ -495,7 +496,8 @@
       "series": "hardness-race",
       "title": "PCD: How Man-Made Diamond Became a Cutting Tool",
       "status": "todo",
-      "why": "Part 6 of The Hardness Race series (2026-12-03)"
+      "why": "Part 6 of The Hardness Race series (2026-12-03)",
+      "brief": "Series part 6/6. PCD cuts aluminium and composites superbly but not steel, closing the loop on the paradox of part 5. Real shop numbers on tool life vs carbide."
     },
     {
       "id": "067",
@@ -520,6 +522,15 @@
       "title": "The Metal Smuggled Through Portugal That Kept Both Armies Cutting Steel",
       "status": "todo",
       "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (12.7x) and Bessemer (17.6x): wartime industrial conflict around one material, applied to tungsten for high speed steel and carbide."
+    },
+    {
+      "id": "070",
+      "slug": "johansson-gage-blocks",
+      "group": "R",
+      "title": "The Blocks That Stick Together Without Glue: Johansson and the Birth of Exact Measurement",
+      "status": "todo",
+      "why": "Murat/coordinator 2026-12-08: after the Hardness Race, a workshop mini-series. Physical-paradox hook (wringing: flat blocks cling with no glue), a named inventor (Carl Edvard Johansson), a decision/twist (Ford deal), and the audience is the trade.",
+      "brief": "Carl Edvard Johansson, the gauge blocks, wringing and why they stick, how he made them accurate to a millionth of an inch, Ford and the Cadillac demonstration, how they underpin every modern measurement. Sourced numbers only. Open with the paradox or a named person in the first 15 s."
     }
   ]
 }
