@@ -12,7 +12,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
     vid = ap.parse_args().vid
-    files = sorted(p for p in (ASSETS / vid).glob("*") if p.is_file() and p.suffix.lower() in (".jpg", ".jpeg", ".png"))
+    files = []
+    for p in sorted((ASSETS / vid).glob("*")):
+        if p.is_file() and p.suffix.lower() in (".jpg", ".jpeg", ".png"):
+            try:
+                Image.open(p).load()
+                files.append(p)
+            except Exception:
+                print(f"[ek-gelir-yt] unreadable image removed: {p.name}")
+                p.unlink()
     rows = (len(files) + COLS - 1) // COLS or 1
     sheet = Image.new("RGB", (COLS * TW, rows * TH), (20, 20, 20))
     d = ImageDraw.Draw(sheet)
