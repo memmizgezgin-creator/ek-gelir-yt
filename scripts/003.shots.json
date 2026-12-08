@@ -20,7 +20,6 @@
    "s": 3,
    "type": "photo",
    "file": "paris-3.jpg",
-   "label": "Paris, 1900",
    "move": "out"
   },
   {
@@ -33,14 +32,12 @@
    "s": 5,
    "type": "photo",
    "file": "taylor-2.png",
-   "label": "Frederick Winslow Taylor",
    "move": "in"
   },
   {
    "s": 6,
    "type": "photo",
    "file": "bethlehem-1.jpg",
-   "label": "Bethlehem Steel",
    "move": "right"
   },
   {
@@ -73,7 +70,7 @@
   {
    "s": 11,
    "type": "illus",
-   "prompt": "Extreme close-up of a lathe tool edge at the point of cutting, the tip glowing orange from heat, a worried machinist's face blurred behind it",
+   "prompt": "Extreme close-up of a lathe cutting tool tip glowing orange as it cuts a steel bar, a worried machinist's face softly blurred far behind, no hands in frame, 1898 shop, daylight from tall windows",
    "move": "out"
   },
   {
@@ -93,8 +90,7 @@
   {
    "s": 14,
    "type": "photo",
-   "file": "paris-6.jpg",
-   "label": "Paris, 1900",
+   "file": "paris-4.jpg",
    "move": "right"
   },
   {
@@ -132,26 +128,26 @@
   },
   {
    "s": 20,
-   "type": "photo",
-   "file": "lathe-6.jpg",
+   "type": "illus",
+   "prompt": "A veteran machinist in an apron explaining a rule to a young apprentice beside a lathe, pointing at a worn tool bit, 1898 machine shop, belts overhead, plain bare walls, daylight from tall windows, no signs, no text",
    "move": "left"
   },
   {
    "s": 22,
-   "type": "photo",
-   "file": "lathe-5.jpg",
+   "type": "illus",
+   "prompt": "Wide view of an 1898 machine shop, a single lathe cutting carbon steel with a pale curling chip, tool edge dark and cool, a machinist calmly watching, belts overhead, daylight from tall windows, no signs, no text",
    "move": "in"
   },
   {
    "s": 23,
-   "type": "photo",
-   "file": "bethlehem-8.jpg",
+   "type": "illus",
+   "prompt": "An 1898 machine shop with long rows of belt-driven lathes under overhead line shafting, one lathe cutting slowly while workers stand waiting beside idle machines, daylight from tall windows, no signs, no text",
    "move": "right"
   },
   {
    "s": 24,
-   "type": "photo",
-   "file": "bethlehem-6.jpg",
+   "type": "illus",
+   "prompt": "Close-up of a toolmaker's face lit orange, squinting at a cherry-red steel bar held in tongs in a dim forge, judging the heat by color, 1890s, no text",
    "move": "out"
   },
   {
@@ -185,19 +181,18 @@
    "s": 32,
    "type": "photo",
    "file": "taylor-1.jpg",
-   "label": "Bethlehem Steel, 1898",
    "move": "left"
   },
   {
    "s": 33,
-   "type": "photo",
-   "file": "bethlehem-5.jpg",
+   "type": "illus",
+   "prompt": "A crowded 1898 locomotive works machine shop floor, a tall stack of unfinished steel castings waiting beside lathes, a manager in a bowler hat looking over the backlog, daylight from tall windows, no signs, no text",
    "move": "in"
   },
   {
    "s": 34,
-   "type": "photo",
-   "file": "lathe-7.jpg",
+   "type": "illus",
+   "prompt": "Close view of a single heavy lathe taking a slow cut, a cart stacked with unfinished steel shafts waiting beside it, an impatient foreman in a bowler hat, 1898, daylight from tall windows, no signs, no text",
    "move": "right"
   },
   {
@@ -208,8 +203,8 @@
   },
   {
    "s": 36,
-   "type": "photo",
-   "file": "shop-4.jpg",
+   "type": "illus",
+   "prompt": "A patient engineer in rolled sleeves measuring a steel test bar with calipers at a plain wooden bench, rows of identical test bars beside him, 1899, daylight from tall windows, no papers, no text",
    "move": "left"
   },
   {
@@ -230,17 +225,17 @@
    "title": "THE SAME STEEL, TWO HEATS",
    "left": [
     "HARDENED AT",
-    "1470 °F"
+    "1470 \u00b0F"
    ],
    "right": [
     "TAKEN TO",
-    "2190 °F"
+    "2190 \u00b0F"
    ]
   },
   {
    "s": 41,
-   "type": "photo",
-   "file": "hob-4.jpg",
+   "type": "illus",
+   "prompt": "A hand holding a freshly broken steel bar showing a fine grey crystalline fracture surface, a workbench and window light behind, close-up, clean corners, no text",
    "move": "left"
   },
   {
@@ -251,8 +246,8 @@
   },
   {
    "s": 44,
-   "type": "photo",
-   "file": "lathe-8.jpg",
+   "type": "illus",
+   "prompt": "A plain carbon steel tool bit cutting slowly at moderate speed, a thin cool grey chip curling away, calm machinist beside an old belt-driven lathe, 1898, daylight from tall windows, no text",
    "move": "right"
   },
   {
@@ -297,8 +292,8 @@
   },
   {
    "s": 53,
-   "type": "photo",
-   "file": "taylor-8.jpg",
+   "type": "illus",
+   "prompt": "A heat treater with rolled sleeves squinting at a glowing tool bit held in tongs beside a furnace, 1900 forge, orange glow, plain bare walls",
    "move": "in"
   },
   {
@@ -371,15 +366,13 @@
   {
    "s": 68,
    "type": "photo",
-   "file": "paris-6.jpg",
-   "label": "Paris, 1900",
+   "file": "paris-1.jpg",
    "move": "left"
   },
   {
    "s": 69,
    "type": "photo",
    "file": "paris-5.jpg",
-   "label": "Paris Exposition, 1900",
    "move": "in"
   },
   {
@@ -424,7 +417,7 @@
   {
    "s": 78,
    "type": "illus",
-   "prompt": "A steel chip curling off a lathe tool at dull red heat, the tool edge staying sharp, macro close-up, shallow depth of field",
+   "prompt": "A thick blue steel chip flying off a fast-turning lathe, the tool nose glowing dull red, motion blur on the steel bar, wide shot with a worker standing back, 1900 shop, daylight from tall windows, no signs, no text",
    "move": "left"
   },
   {
@@ -502,9 +495,11 @@
   },
   {
    "s": 99,
-   "type": "photo",
-   "file": "bethlehem-7.jpg",
-   "move": "left"
+   "type": "words",
+   "lines": [
+    "A GIFT TO SOME,",
+    "A BILL TO OTHERS"
+   ]
   },
   {
    "s": 100,
@@ -514,8 +509,8 @@
   },
   {
    "s": 101,
-   "type": "photo",
-   "file": "taylor-6.jpg",
+   "type": "illus",
+   "prompt": "A businessman in a frock coat counting bundles of banknotes tied with string beside a sealed blank envelope with a red wax seal, office desk, 1901, window light, no text",
    "move": "right"
   },
   {
@@ -534,7 +529,6 @@
    "s": 105,
    "type": "photo",
    "file": "bethlehem-1.jpg",
-   "label": "Bethlehem Steel",
    "move": "in"
   },
   {
@@ -548,8 +542,8 @@
   },
   {
    "s": 107,
-   "type": "photo",
-   "file": "court-5.jpg",
+   "type": "illus",
+   "prompt": "A stone American federal courthouse of 1909 with tall columns and wide steps, a few men in dark coats and bowler hats climbing the steps, overcast morning light, no signs, no text",
    "move": "out"
   },
   {
@@ -586,8 +580,8 @@
   },
   {
    "s": 117,
-   "type": "photo",
-   "file": "court-6.jpg",
+   "type": "illus",
+   "prompt": "A judge in a black robe writing with a pen at his bench, seen from the side, papers stacked, a bar of tool steel used as a paperweight, tall windows, 1909, no text on papers",
    "move": "in"
   },
   {
@@ -604,8 +598,8 @@
   },
   {
    "s": 121,
-   "type": "photo",
-   "file": "court-7.jpg",
+   "type": "illus",
+   "prompt": "A tall brick furnace and a rack of five steel bars glowing from cherry red to white, a heat treater calmly checking them, nothing crumbling, 1900 shop, daylight from tall windows, no signs, no text",
    "move": "left"
   },
   {
@@ -616,8 +610,8 @@
   },
   {
    "s": 124,
-   "type": "photo",
-   "file": "court-1.jpg",
+   "type": "illus",
+   "prompt": "A lawyer in a frock coat standing at a courtroom table with one hand resting on a small block of tool steel, facing the judge's bench, seen from the side, spectators seated behind, dramatic window light, 1908",
    "move": "right"
   },
   {
@@ -642,8 +636,8 @@
   },
   {
    "s": 131,
-   "type": "photo",
-   "file": "taylor-4.jpg",
+   "type": "illus",
+   "prompt": "A young engineer in a waistcoat standing beside a bright glowing tool steel bar on a bench at an 1898 steelworks, stern, an older workman looking away, daylight from tall windows, no signs, no text",
    "move": "right"
   },
   {
@@ -662,8 +656,8 @@
   },
   {
    "s": 134,
-   "type": "photo",
-   "file": "bethlehem-6.jpg",
+   "type": "illus",
+   "prompt": "A worker at an 1898 steelworks stopping beside a lathe tool that glows red yet is still cutting, face lit by the glow, startled, a second worker beside him, daylight from tall windows, no signs, no text",
    "move": "in"
   },
   {
@@ -686,15 +680,14 @@
   },
   {
    "s": 140,
-   "type": "photo",
-   "file": "court-5.jpg",
+   "type": "illus",
+   "prompt": "Two lawyers in frock coats sitting at a long oak table in a 1909 courtroom, listening, seen from behind, a witness stand ahead, tall window light",
    "move": "in"
   },
   {
    "s": 141,
-   "type": "photo",
-   "file": "court-6.jpg",
-   "label": "29 January 1909",
+   "type": "illus",
+   "prompt": "A court clerk in a dark suit carrying a bound ruling down a marble corridor of a 1909 federal courthouse, seen from behind, tall wooden doors, daylight from windows",
    "move": "right"
   },
   {
@@ -706,7 +699,7 @@
   {
    "s": 143,
    "type": "photo",
-   "file": "lathe-7.jpg",
+   "file": "mushet-2.jpg",
    "move": "left"
   },
   {
@@ -720,7 +713,7 @@
   {
    "s": 146,
    "type": "photo",
-   "file": "shop-4.jpg",
+   "file": "mushet-4.jpg",
    "move": "right"
   },
   {
@@ -740,8 +733,8 @@
   },
   {
    "s": 150,
-   "type": "photo",
-   "file": "court-7.jpg",
+   "type": "illus",
+   "prompt": "A clerk's hands closing a thick leather case file on a courtroom desk, a brass inkwell and a blank sheet beside it, 1909, tall window light",
    "move": "in"
   },
   {
@@ -760,9 +753,8 @@
   },
   {
    "s": 154,
-   "type": "photo",
-   "file": "paris-3.jpg",
-   "label": "Paris, 1900",
+   "type": "illus",
+   "prompt": "Rows of empty oak seats in a hushed 1909 courtroom, a single sealed ruling on the judge's bench, long shadows from tall windows, no people",
    "move": "left"
   },
   {
@@ -804,15 +796,14 @@
   },
   {
    "s": 163,
-   "type": "photo",
-   "file": "hob-4.jpg",
+   "type": "illus",
+   "prompt": "A blank torn sheet of paper with a broken red wax seal lying on a polished desk beside a bar of tool steel, 1909, window light, no writing",
    "move": "right"
   },
   {
    "s": 164,
    "type": "photo",
    "file": "taylor-2.png",
-   "label": "1906",
    "move": "out"
   },
   {
@@ -840,7 +831,6 @@
    "s": 171,
    "type": "photo",
    "file": "lathe-6.jpg",
-   "label": "1910",
    "move": "out"
   },
   {
@@ -851,9 +841,11 @@
   },
   {
    "s": 175,
-   "type": "photo",
-   "file": "bethlehem-5.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "THE PATENTS DIED.",
+    "THE IDEA DID NOT."
+   ]
   },
   {
    "s": 177,
@@ -942,7 +934,6 @@
    "s": 192,
    "type": "photo",
    "file": "paris-7.jpg",
-   "label": "1900",
    "move": "right"
   },
   {
@@ -953,8 +944,8 @@
   },
   {
    "s": 195,
-   "type": "photo",
-   "file": "taylor-6.jpg",
+   "type": "illus",
+   "prompt": "A machinist in safety glasses choosing between two tool bits at a bench, one dark steel and one with a brass-coloured tip, a modern CNC lathe behind him, clean shop, no logos",
    "move": "left"
   },
   {
@@ -980,8 +971,8 @@
   },
   {
    "s": 200,
-   "type": "photo",
-   "file": "bethlehem-8.jpg",
+   "type": "illus",
+   "prompt": "A long 1900 machine shop where each lathe has a small furnace beside it, workers all using the same heating method, many workers, daylight from tall windows, no signs, no text",
    "move": "left"
   },
   {
@@ -994,13 +985,12 @@
    "s": 203,
    "type": "photo",
    "file": "paris-2.jpg",
-   "label": "Paris, 1900",
    "move": "right"
   },
   {
    "s": 204,
-   "type": "photo",
-   "file": "bethlehem-7.jpg",
+   "type": "illus",
+   "prompt": "Workers lowering a heavy rebuilt lathe bed onto a stone floor with a chain hoist, a thick new casting, 1901 machine shop, daylight from tall windows, no signs, no text",
    "move": "out"
   },
   {

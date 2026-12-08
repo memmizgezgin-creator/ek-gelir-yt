@@ -78,3 +78,10 @@
 - Coolant/torch prompts draw gun-like nozzles; say "plain pipe nozzle".
 
 - 2026-12-04 competitor study (docs/competitors.md): breakout industrial-history channels cut every 3 to 4.5 s with real motion, narrate at 150 to 170 wpm, open on a named person + year + danger, and win with trade/people topics. Our Stellite: 7 s shots, 19 s static opening, 131 wpm, abstract hook. Pace, hook and topic rules updated.
+- Courthouse photos on Commons are modern halls, doors and lobbies; illustrate court lines instead.
+- Abandoned-factory HAER interiors (debris, ruins) read as generic; never use them for working-shop lines.
+- Keep portraits to about 1 in 15 shots and only where the person is named in the line.
+- White-frame HAER scans (lathes, corridors) read as dull and cheap; keep at most 3 per episode and use illustrations elsewhere.
+- Engravings with printed captions (e.g. "New steel cutting saw 1860") mislead; do not reuse one under unrelated lines.
+- Count illustrations before QA swaps: with 74 of 80 used, only 6 net photo-to-illustration swaps fit; plan spare slots.
+- Avoid long rods in a lawyer's or judge's hand in prompts; they read as guns. Use a small steel block.
