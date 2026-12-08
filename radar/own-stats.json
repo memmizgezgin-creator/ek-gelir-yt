@@ -78,6 +78,205 @@
           "views_week": null
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "subscribers": 10,
+      "channel_views": 6669,
+      "videos": [
+        {
+          "id": "cfrROAUUu5w",
+          "title": "What Really Won the Great Cutting Tool Contest #Shorts",
+          "published": "2026-12-06",
+          "short": true,
+          "views": 193,
+          "likes": 1,
+          "comments": 1,
+          "age_days": 1.7,
+          "views_per_day": 111.4,
+          "views_week": null
+        },
+        {
+          "id": "b3AswkYFy9E",
+          "title": "The Alloy a Court Said Kept Cutting Red Hot #Shorts",
+          "published": "2026-12-06",
+          "short": true,
+          "views": 311,
+          "likes": 2,
+          "comments": 1,
+          "age_days": 2.1,
+          "views_per_day": 149.9,
+          "views_week": null
+        },
+        {
+          "id": "PlEO6DwmijA",
+          "title": "Why Hotter Hardening Made Steel Cut Three Times Faster #Shorts",
+          "published": "2026-12-06",
+          "short": true,
+          "views": 228,
+          "likes": 2,
+          "comments": 1,
+          "age_days": 2.5,
+          "views_per_day": 90.9,
+          "views_week": null
+        },
+        {
+          "id": "CRuJmxXD58Q",
+          "title": "Why keeping a secret never made him rich #Shorts",
+          "published": "2026-12-05",
+          "short": true,
+          "views": 120,
+          "likes": 3,
+          "comments": 1,
+          "age_days": 2.7,
+          "views_per_day": 43.9,
+          "views_week": null
+        },
+        {
+          "id": "SapjXU_nX7Y",
+          "title": "The country that ran out of tungsten in a war #Shorts",
+          "published": "2026-12-05",
+          "short": true,
+          "views": 1356,
+          "likes": 18,
+          "comments": 1,
+          "age_days": 3.1,
+          "views_per_day": 439.6,
+          "views_week": null
+        },
+        {
+          "id": "N_ToE69F6pg",
+          "title": "The irony that killed Stellite #Shorts",
+          "published": "2026-12-05",
+          "short": true,
+          "views": 1122,
+          "likes": 6,
+          "comments": 1,
+          "age_days": 3.5,
+          "views_per_day": 316.7,
+          "views_week": null
+        },
+        {
+          "id": "mPFz5dnNMUQ",
+          "title": "Ninety percent faster with no new machine #Shorts",
+          "published": "2026-12-04",
+          "short": true,
+          "views": 307,
+          "likes": 4,
+          "comments": 1,
+          "age_days": 3.8,
+          "views_per_day": 79.8,
+          "views_week": null
+        },
+        {
+          "id": "i3et7vSlzw4",
+          "title": "How much faster than steel? A crowd saw the answer #Shorts",
+          "published": "2026-12-04",
+          "short": true,
+          "views": 157,
+          "likes": 2,
+          "comments": 1,
+          "age_days": 4.2,
+          "views_per_day": 37.0,
+          "views_week": null
+        },
+        {
+          "id": "8Vr3nF9TPQM",
+          "title": "Why a Red-Hot Cutting Edge Stopped Meaning Failure",
+          "published": "2026-12-04",
+          "short": false,
+          "views": 233,
+          "likes": 4,
+          "comments": 1,
+          "age_days": 4.6,
+          "views_per_day": 50.1,
+          "views_week": null
+        },
+        {
+          "id": "Cj3oU3qIbbk",
+          "title": "Hard on the bench, soft in the cut: the tool problem #Shorts",
+          "published": "2026-12-03",
+          "short": true,
+          "views": 380,
+          "likes": 4,
+          "comments": 1,
+          "age_days": 4.9,
+          "views_per_day": 77.8,
+          "views_week": null
+        },
+        {
+          "id": "COO6fy2ifso",
+          "title": "The steel that hardened itself in plain air #Shorts",
+          "published": "2026-12-02",
+          "short": true,
+          "views": 408,
+          "likes": 7,
+          "comments": 1,
+          "age_days": 6.0,
+          "views_per_day": 68.3,
+          "views_week": 260
+        },
+        {
+          "id": "OKYmxBINKYk",
+          "title": "The cutting tool that cost twice the price of gold #Shorts",
+          "published": "2026-12-01",
+          "short": true,
+          "views": 157,
+          "likes": 3,
+          "comments": 1,
+          "age_days": 6.8,
+          "views_per_day": 23.0,
+          "views_week": 20
+        },
+        {
+          "id": "e9c3P3I8EVw",
+          "title": "The alloy that stayed hard when steel went soft #Shorts",
+          "published": "2026-12-01",
+          "short": true,
+          "views": 1167,
+          "likes": 23,
+          "comments": 1,
+          "age_days": 7.0,
+          "views_per_day": 166.0,
+          "views_week": 159
+        },
+        {
+          "id": "lkEjSrF3w40",
+          "title": "The Carbide That Cost More Than Gold: Widia | Hardness Race 4/6",
+          "published": "2026-11-30",
+          "short": false,
+          "views": 122,
+          "likes": 3,
+          "comments": 1,
+          "age_days": 8.0,
+          "views_per_day": 15.2,
+          "views_week": 74
+        },
+        {
+          "id": "U7Ck0FI9NVw",
+          "title": "Why He Kept This Revolutionary Steel a Secret | Hardness Race 1/6",
+          "published": "2026-11-27",
+          "short": false,
+          "views": 164,
+          "likes": 4,
+          "comments": 2,
+          "age_days": 10.7,
+          "views_per_day": 15.3,
+          "views_week": 41
+        },
+        {
+          "id": "WDf2hU5lk54",
+          "title": "The Metal That Kept Cutting While Red Hot: Stellite | Hardness Race 3/6",
+          "published": "2026-11-27",
+          "short": false,
+          "views": 338,
+          "likes": 4,
+          "comments": 1,
+          "age_days": 10.7,
+          "views_per_day": 31.5,
+          "views_week": 165
+        }
+      ]
     }
   ]
 }

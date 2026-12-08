@@ -21,3 +21,6 @@ Follow one physical object (a single tool bit, a valve, a saw blade) from ore to
 - 001 Stellite: cold-open-crisis (written before this list, closest match)
 - 002 Mushet steel: cold-open-crisis (written before this list, closest match)
 - 051 Widia carbide: investigation
+- 059 Red-hot cutting alloys: countdown
+- 003 Taylor-White process: rivalry
+- Next (057 diamond, Hardness Race 5/6): not rivalry or countdown (the last two). life-of-an-object is still unused and fits (one insert from powder to worn edge); otherwise investigation.

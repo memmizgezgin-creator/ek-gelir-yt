@@ -39,3 +39,21 @@ Rule from Murat (2026-12-03): the channel is never finished; keep checking what 
 ## 2026-12-03 (human-story titles, Murat)
 - Murat asked for titles in the style YouTube Studio suggested ("Why He Kept This Revolutionary Steel a Secret", "The Forgotten Inventor Behind Modern Cutting Tools"). script-gen title rule rewritten: person/decision/twist first, open question, name optional and last, concrete fact on the thumbnail when the title is a question, no em dashes.
 - Live test: only 002 Mushet retitled to "Why He Kept This Revolutionary Steel a Secret" (localized titles too). Stellite and Widia keep their titles as the control. Baseline: channel CTR 1.48%, Stellite 2.76% (Studio 2026-12-03). Metric: Mushet impressions CTR in the weekly Studio entries vs its own pre-change CTR and vs the control videos. Revert if Mushet CTR is lower after 2 weekly entries.
+
+## 2026-12-08
+- Numbers: 10 subscribers (+7 since 2026-12-03), 6,669 channel views; Studio 27 Nov to 6 Dec: CTR 1.85% (was 1.48%), Shorts 87.5% of views, long 62.4% of watch time. Best long: "Why a Red-Hot Cutting Edge Stopped Meaning Failure" (059) 50.1 views/day at day 5, best ever; worst: Mushet 15.3 and Widia 15.2. Best Short: "The country that ran out of tungsten in a war" 440 views/day (1,356 in 3 days); worst: "cost twice the price of gold" 23.
+- Last week's changes:
+  - Paradox titles (script-gen): kept. Red-Hot 059 50.1 views/day and Stellite 3.20% CTR lead; the secret title (Mushet) has the lowest CTR.
+  - Mushet retitle test: kept for one more week. Mushet CTR 1.14% (4,211 impressions), lowest of 4, but this is the first weekly entry, there is no pre-change per-video CTR, and Mushet converts subscribers best (6.76 per 1,000). Revert via fix-meta if it is still lowest on 2026-12-15.
+  - Shorts paradox-first order: kept, not proven. The only episode posted under it (059) had its paradox Short lowest (91 vs 150 and 111 views/day), and the two biggest Shorts open on stakes/irony. One week only, and newer Shorts have inflated views/day; refined below instead of undone.
+  - Series bridge/labels: kept. Series parts 15 to 32 views/day vs non-series 059 at 50, but the series-labelled Mushet converts best. 003 is the first part written with the bridge (not live yet).
+  - Skeleton rotation: kept, worked (003 rivalry, 059 countdown).
+- This week's changes:
+  - prompts/shorts-pick.md: every episode's 3 Shorts must include one physical paradox and one big-stakes/irony opener, never a price opener when either exists. Hypothesis: stakes bring reach, paradox brings subscribers, so each episode gets both. Metric: per episode, best Short views at day 3 and subs per 1,000 views (Studio).
+  - prompts/script-gen.md: CTR data refreshed (1.85%, per-video CTRs) and rule to put the physical word inside the human-story "Why" title, Red-Hot 059 as the model. Hypothesis: question + physical word beats question alone. Metric: CTR and views/day at day 5 of 003 and 057 vs 1.85% and 059's 50.
+  - docs/script-structures.md + docs/audience.md (records only): 059 countdown, 003 rivalry logged, 057 steered to life-of-an-object or investigation; audience refreshed with 2026-12-08 Studio data. Metric: skeleton line of 057.
+- Outside:
+  - PPC Land, 2026-11-14: Studio Analytics is now Insights, Trends is now Research, with outlier scores and a "Watched by my viewers" filter (https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/).
+  - Shorts series (seasons, episodes, sequential playback), launched 2026-09-23, is for YPP creators per Tubefilter and MediaPost (https://www.tubefilter.com/2026/09/24/made-on-youtube-shorts-series-microdramas/amp/); not for us until YPP, same as Shows.
+  - AIR Media-Tech tracker, updated 2026-12-04: no recommendation change in Nov; Shorts feed favours original content since 2026-10-01 (https://air.io/en/trending/youtube-algorithm-in-2026-month-by-month-changes-that-affect-your-views). Our Shorts are original cuts, no action.
+- Needs code or Studio: weekly capture of the Research tab "Watched by my viewers" outliers and Short views at 48 h (out/improve-issue.md).
