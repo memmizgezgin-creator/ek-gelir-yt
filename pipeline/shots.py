@@ -243,7 +243,7 @@ def ai_clip(src: Path, offset: float, seconds: float, dst: Path) -> None:
 
 
 def shot_clip(s: dict, frame: Path, seconds: float, move: str, dst: Path, offset: float = 0.0, vid: str = "") -> None:
-    ai = OUT / vid / "ai" / f"f{s.get('_idx', 0):03d}.mp4" if vid and s.get("type") == "illus" else None
+    ai = OUT / vid / "ai" / f"f{s.get('_idx', 0):03d}.mp4" if vid and s.get("type") == "illus" and not s.get("_noai") else None
     if ai is not None and ai.exists():
         return ai_clip(ai, offset, seconds, dst)
     if s.get("_film"):
@@ -432,8 +432,20 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
     for i, (s, a, b, paths) in enumerate(plan):
         hook = a < HOOK_SECONDS
         has_ai = s["type"] == "illus" and (OUT / vid / "ai" / f"f{i + 1:03d}.mp4").exists()
-        if has_ai:                       # the AI clip already moves: no punch-in reframes
-            expanded.append((s, a, b, paths))
+        if has_ai and b - a <= (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
+            expanded.append((s, a, b, paths))   # short AI clip: it already moves
+        elif has_ai:
+            # long AI shot: first piece plays the AI clip, later pieces are punch-in reframes of its still
+            # (a held last frame would count as a static picture and fail the pace gate)
+            k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
+            step = (b - a) / k
+            for j in range(k):
+                if j == 0:
+                    expanded.append((s, a, a + step, paths))
+                else:
+                    p = work / f"f{i + 1:03d}-r{j}.jpg"
+                    reframe(paths[0], j, p)
+                    expanded.append(({**s, "_noai": True}, a + j * step, a + (j + 1) * step, [p]))
         elif s["type"] in ("photo", "illus") and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
             k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
             step = (b - a) / k
