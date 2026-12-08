@@ -48,8 +48,8 @@ jobs:
           path: models
           key: kokoro-v1.0
 
-      - name: Cache AI illustrations (a rebuild never pays for the same picture twice)
-        uses: actions/cache@v4
+      - name: Restore AI illustrations (a rebuild never pays for the same picture twice)
+        uses: actions/cache/restore@v4
         with:
           path: assets/*/illus
           key: illus-${{ github.run_id }}
@@ -161,6 +161,7 @@ jobs:
       - name: Frames (pass 1)
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Visual check (pass 1, Claude)
@@ -176,6 +177,7 @@ jobs:
       - name: Frames (pass 2, only changed shots cost credit)
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Visual check (pass 2, Claude, final score)
@@ -196,6 +198,7 @@ jobs:
         if: steps.score.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Visual check (pass 3, Claude)
@@ -213,6 +216,7 @@ jobs:
         if: steps.score.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Score after pass 3
@@ -234,6 +238,7 @@ jobs:
         if: steps.score3.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Save shot list and visual check right away
@@ -438,3 +443,10 @@ jobs:
           from: ek-gelir-yt
           subject: "ek-gelir-yt pipeline failed"
           body: "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Save AI illustrations (also after a failed gate, so a rerun never re-buys them)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: assets/*/illus
+          key: illus-${{ github.run_id }}-${{ github.run_attempt }}
