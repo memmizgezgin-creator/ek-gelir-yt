@@ -130,6 +130,13 @@ def main() -> None:
                     log(f"download failed {title}: {getattr(r, 'status_code', 'no response')}")
                     continue
                 fname = f"{key}-{got + 1}.jpg" if "jpeg" in r.headers.get("content-type", "jpeg") else f"{key}-{got + 1}.png"
+                try:
+                    from PIL import Image
+                    import io
+                    Image.open(io.BytesIO(r.content)).load()
+                except Exception as exc:
+                    log(f"not a valid image, skipped {title}: {exc}")
+                    continue
                 (dest / fname).write_bytes(r.content)
                 used_titles.add(title)
                 credits.append({
