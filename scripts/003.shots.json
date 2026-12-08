@@ -1,0 +1,1040 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "shots": [
+  {
+   "s": 0,
+   "type": "illus",
+   "prompt": "A 1909 American federal courtroom, a judge in a black robe seen from behind at a high wooden bench, signing a ruling, tall windows, wood paneling, dust in the light",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "words",
+   "lines": [
+    "HE WROTE",
+    "THREE WORDS:",
+    "BOTH ARE INVALID"
+   ]
+  },
+  {
+   "s": 3,
+   "type": "photo",
+   "file": "paris-3.jpg",
+   "label": "Paris, 1900",
+   "move": "out"
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "A blacksmith's forge in an 1890s steel works, a tool steel bar glowing orange in coals, tongs and a quenching tank, a heat treater watching the color",
+   "move": "left"
+  },
+  {
+   "s": 5,
+   "type": "photo",
+   "file": "taylor-2.png",
+   "label": "Frederick Winslow Taylor",
+   "move": "in"
+  },
+  {
+   "s": 6,
+   "type": "photo",
+   "file": "bethlehem-1.jpg",
+   "label": "Bethlehem Steel",
+   "move": "right"
+  },
+  {
+   "s": 7,
+   "type": "words",
+   "lines": [
+    "THE COURT SAID",
+    "THEY INVENTED",
+    "NOTHING"
+   ]
+  },
+  {
+   "s": 8,
+   "type": "illus",
+   "prompt": "Close-up of a metal lathe cutting tool taking a heavy cut from a spinning steel bar, curling steel chip, oil sheen, dark workshop",
+   "move": "left"
+  },
+  {
+   "s": 9,
+   "type": "photo",
+   "file": "mushet-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 10,
+   "type": "photo",
+   "file": "lathe-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 11,
+   "type": "illus",
+   "prompt": "Extreme close-up of a lathe tool edge at the point of cutting, the tip glowing orange from heat, a worried machinist's face blurred behind it",
+   "move": "out"
+  },
+  {
+   "s": 12,
+   "type": "photo",
+   "file": "taylor-5.jpg",
+   "move": "left"
+  },
+  {
+   "s": 13,
+   "type": "words",
+   "lines": [
+    "SO HERE IS",
+    "THE QUESTION"
+   ]
+  },
+  {
+   "s": 14,
+   "type": "photo",
+   "file": "paris-6.jpg",
+   "label": "Paris, 1900",
+   "move": "right"
+  },
+  {
+   "s": 15,
+   "type": "title",
+   "text": "WHAT HAPPENED TO TAYLOR AND WHITE?",
+   "prompt": "A 1900 machine shop at Bethlehem, a lathe cutting steel with its tool tip glowing dull red, two engineers in bowler hats watching from behind, dramatic window light",
+   "move": "out"
+  },
+  {
+   "s": 16,
+   "type": "photo",
+   "file": "lathe-2.jpg",
+   "move": "left"
+  },
+  {
+   "s": 17,
+   "type": "words",
+   "lines": [
+    "A TOOL THAT GLOWS",
+    "HAS FAILED"
+   ]
+  },
+  {
+   "s": 18,
+   "type": "illus",
+   "prompt": "Close-up of a lathe tool cutting steel, the edge turned straw and blue, a blue-tinted steel chip curling away, sparks, 1898",
+   "move": "right"
+  },
+  {
+   "s": 19,
+   "type": "illus",
+   "prompt": "A tired machinist in a flat cap and leather apron stopping a lathe and walking toward a large grinding wheel on the far wall, 1898 machine shop, belts overhead",
+   "move": "out"
+  },
+  {
+   "s": 20,
+   "type": "photo",
+   "file": "lathe-6.jpg",
+   "move": "left"
+  },
+  {
+   "s": 22,
+   "type": "photo",
+   "file": "lathe-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 23,
+   "type": "photo",
+   "file": "bethlehem-8.jpg",
+   "move": "right"
+  },
+  {
+   "s": 24,
+   "type": "photo",
+   "file": "bethlehem-6.jpg",
+   "move": "out"
+  },
+  {
+   "s": 25,
+   "type": "illus",
+   "prompt": "A heat treater in a leather apron lifting a glowing tool steel bar from a furnace with long tongs, orange light on his face, narrow heating range judged by eye, 1890s forge",
+   "move": "left"
+  },
+  {
+   "s": 26,
+   "type": "words",
+   "lines": [
+    "GO HOTTER AND YOU",
+    "RISKED RUINING",
+    "THE STEEL"
+   ]
+  },
+  {
+   "s": 29,
+   "type": "photo",
+   "file": "taylor-7.jpg",
+   "move": "right"
+  },
+  {
+   "s": 30,
+   "type": "illus",
+   "prompt": "Two engineers in 1898 suits and bowler hats standing at a lathe in a large machine shop, a freshly cut hot steel chip curling off a cutting tool with a red glow, astonished posture, seen from behind",
+   "move": "out"
+  },
+  {
+   "s": 32,
+   "type": "photo",
+   "file": "taylor-1.jpg",
+   "label": "Bethlehem Steel, 1898",
+   "move": "left"
+  },
+  {
+   "s": 33,
+   "type": "photo",
+   "file": "bethlehem-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 34,
+   "type": "photo",
+   "file": "lathe-7.jpg",
+   "move": "right"
+  },
+  {
+   "s": 35,
+   "type": "illus",
+   "prompt": "A small team of engineers in rolled sleeves and waistcoats around a test lathe, one holding a stopwatch, steel bars of different kinds laid out on a bench, 1899",
+   "move": "out"
+  },
+  {
+   "s": 36,
+   "type": "photo",
+   "file": "shop-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 37,
+   "type": "illus",
+   "prompt": "An assistant in sleeve garters writing in a thick ledger with blank pages beside a hardening furnace, rows of numbered steel test bars on a rack, 1899",
+   "move": "in"
+  },
+  {
+   "s": 39,
+   "type": "illus",
+   "prompt": "Tool steel bars heated white-hot in a roaring furnace, the furnace door open, an engineer in a bowler hat shielding his face from the glare, a worker with long tongs",
+   "move": "right"
+  },
+  {
+   "s": 40,
+   "type": "compare",
+   "title": "THE SAME STEEL, TWO HEATS",
+   "left": [
+    "HARDENED AT",
+    "1470 °F"
+   ],
+   "right": [
+    "TAKEN TO",
+    "2190 °F"
+   ]
+  },
+  {
+   "s": 41,
+   "type": "photo",
+   "file": "hob-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 43,
+   "type": "illus",
+   "prompt": "Close-up of a lathe tool cutting steel, its nose glowing dull red but the edge still sharp, a long chip pouring away, dramatic dark shop",
+   "move": "in"
+  },
+  {
+   "s": 44,
+   "type": "photo",
+   "file": "lathe-8.jpg",
+   "move": "right"
+  },
+  {
+   "s": 46,
+   "type": "photo",
+   "file": "taylor-4.jpg",
+   "move": "out"
+  },
+  {
+   "s": 47,
+   "type": "illus",
+   "prompt": "A man in a waistcoat writing carefully at a roll-top desk by a window, sealed papers and a brass lamp, a small tool steel bar on the blotter",
+   "move": "left"
+  },
+  {
+   "s": 48,
+   "type": "words",
+   "lines": [
+    "PATENT 668,269",
+    "PATENT 668,270"
+   ]
+  },
+  {
+   "s": 49,
+   "type": "illus",
+   "prompt": "A patent attorney's wooden desk by a tall window, sealed envelopes with wax seals, a brass inkwell, a steel tool bit resting on a blank sheet, February 1901 light",
+   "move": "right"
+  },
+  {
+   "s": 51,
+   "type": "words",
+   "lines": [
+    "GRANTED",
+    "19 FEBRUARY 1901"
+   ]
+  },
+  {
+   "s": 52,
+   "type": "photo",
+   "file": "lathe-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 53,
+   "type": "photo",
+   "file": "taylor-8.jpg",
+   "move": "in"
+  },
+  {
+   "s": 54,
+   "type": "words",
+   "lines": [
+    "AT LEAST",
+    "3% CHROMIUM",
+    "6% TUNGSTEN"
+   ]
+  },
+  {
+   "s": 55,
+   "type": "illus",
+   "prompt": "Ingots and bars of alloy steel on a workbench beside brass weights and a balance scale, a metallurgist's hands adjusting the scale, window light",
+   "move": "out"
+  },
+  {
+   "s": 57,
+   "type": "illus",
+   "prompt": "A tool bit being heated in a furnace to a brilliant near-white glow, a worker watching through the open door, sparks drifting",
+   "move": "left"
+  },
+  {
+   "s": 58,
+   "type": "illus",
+   "prompt": "A glowing tool bit being plunged into a cooling bath, steam rising, a worker's gloved hands, dark shop",
+   "move": "in"
+  },
+  {
+   "s": 59,
+   "type": "illus",
+   "prompt": "A tool bit reheated to a dull cherry color on a gas ring, a toolmaker watching the color change, side light",
+   "move": "right"
+  },
+  {
+   "s": 61,
+   "type": "illus",
+   "prompt": "A toolmaker touching a glowing steel bar with a long iron rod, the heated end crumbling softly at the touch, sparks, forge glow",
+   "move": "out"
+  },
+  {
+   "s": 62,
+   "type": "illus",
+   "prompt": "A toolmaker holding a glowing tool steel bar at the very edge of ruin, a stern look, about to stop, forge background",
+   "move": "left"
+  },
+  {
+   "s": 64,
+   "type": "words",
+   "lines": [
+    "COARSER, MORE",
+    "CRYSTALLINE GRAIN"
+   ]
+  },
+  {
+   "s": 65,
+   "type": "illus",
+   "prompt": "An old toolmaker holding a rough dull-grained steel bar and frowning at it in doubt, a workbench with files and tongs, window light",
+   "move": "right"
+  },
+  {
+   "s": 66,
+   "type": "words",
+   "lines": [
+    "DID IT WORK",
+    "IN A REAL CUT?"
+   ]
+  },
+  {
+   "s": 68,
+   "type": "photo",
+   "file": "paris-6.jpg",
+   "label": "Paris, 1900",
+   "move": "left"
+  },
+  {
+   "s": 69,
+   "type": "photo",
+   "file": "paris-5.jpg",
+   "label": "Paris Exposition, 1900",
+   "move": "in"
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "A heavy lathe at a world's fair hall in 1900, cutting a large steel forging at speed, a crowd of men in top hats and ladies in long dresses watching from a railing",
+   "move": "right"
+  },
+  {
+   "s": 71,
+   "type": "illus",
+   "prompt": "Close-up of a lathe tool nose glowing dull red while cutting, a spiral of blue steel chip pouring off, dark background",
+   "move": "out"
+  },
+  {
+   "s": 74,
+   "type": "illus",
+   "prompt": "Spectators in 1900 suits leaning in around a lathe, the tool tip glowing dull red and still making chips, an operator beside it, surprised faces",
+   "move": "left"
+  },
+  {
+   "s": 75,
+   "type": "photo",
+   "file": "paris-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 76,
+   "type": "photo",
+   "file": "paris-2.jpg",
+   "move": "right"
+  },
+  {
+   "s": 77,
+   "type": "words",
+   "lines": [
+    "1.85% CARBON",
+    "3.8% CHROMIUM",
+    "8% TUNGSTEN"
+   ]
+  },
+  {
+   "s": 78,
+   "type": "illus",
+   "prompt": "A steel chip curling off a lathe tool at dull red heat, the tool edge staying sharp, macro close-up, shallow depth of field",
+   "move": "left"
+  },
+  {
+   "s": 81,
+   "type": "illus",
+   "prompt": "A trade journalist in a bowler hat with a notebook watching a demonstration cut on a lathe at a fair, the machine running fast, an engineer beside him",
+   "move": "in"
+  },
+  {
+   "s": 83,
+   "type": "compare",
+   "title": "CUTTING SPEED",
+   "left": [
+    "BEFORE",
+    "30 FT/MIN"
+   ],
+   "right": [
+    "AFTER",
+    "90 FT/MIN"
+   ]
+  },
+  {
+   "s": 84,
+   "type": "photo",
+   "file": "lathe-1.png",
+   "move": "out"
+  },
+  {
+   "s": 87,
+   "type": "illus",
+   "prompt": "A row of old light belt-driven lathes in a 1900 machine shop, a worker looking at a new heavy steel tool bit in his hand, doubtful, window light",
+   "move": "left"
+  },
+  {
+   "s": 88,
+   "type": "photo",
+   "file": "lathe-8.jpg",
+   "move": "in"
+  },
+  {
+   "s": 91,
+   "type": "photo",
+   "file": "lathe-5.jpg",
+   "move": "right"
+  },
+  {
+   "s": 92,
+   "type": "illus",
+   "prompt": "Close-up of an old lathe headstock, spindle, gears and the tool post, a heavy chip pouring off the cutting tool, oil and steel dust",
+   "move": "out"
+  },
+  {
+   "s": 94,
+   "type": "illus",
+   "prompt": "A thick heavy steel chip coming off a lathe tool at speed, the tool post straining, close-up, hot blue chip",
+   "move": "left"
+  },
+  {
+   "s": 95,
+   "type": "illus",
+   "prompt": "A belt-driven lathe in a 1900 shop, a leather belt slipping on the pulley, a worker at the machine wincing at the chatter, steel bar shuddering",
+   "move": "in"
+  },
+  {
+   "s": 96,
+   "type": "photo",
+   "file": "lathe-2.jpg",
+   "move": "right"
+  },
+  {
+   "s": 98,
+   "type": "illus",
+   "prompt": "Workmen using a chain hoist to remove an old light lathe from a 1900s machine shop, a heavier new lathe waiting on timbers, men in caps and aprons",
+   "move": "out"
+  },
+  {
+   "s": 99,
+   "type": "photo",
+   "file": "bethlehem-7.jpg",
+   "move": "left"
+  },
+  {
+   "s": 100,
+   "type": "illus",
+   "prompt": "A shop owner in a suit and watch chain looking at a large new lathe, a clerk beside him holding a closed folder, a sealed envelope on the bench",
+   "move": "in"
+  },
+  {
+   "s": 101,
+   "type": "photo",
+   "file": "taylor-6.jpg",
+   "move": "right"
+  },
+  {
+   "s": 103,
+   "type": "photo",
+   "file": "taylor-1.jpg",
+   "move": "out"
+  },
+  {
+   "s": 104,
+   "type": "illus",
+   "prompt": "Directors in dark suits standing in a big machine tool works, rows of lathes behind them, one man pointing at a lathe, seen at a distance",
+   "move": "left"
+  },
+  {
+   "s": 105,
+   "type": "photo",
+   "file": "bethlehem-1.jpg",
+   "label": "Bethlehem Steel",
+   "move": "in"
+  },
+  {
+   "s": 106,
+   "type": "words",
+   "lines": [
+    "BETHLEHEM STEEL",
+    "AGAINST",
+    "NILES-BEMENT-POND"
+   ]
+  },
+  {
+   "s": 107,
+   "type": "photo",
+   "file": "court-5.jpg",
+   "move": "out"
+  },
+  {
+   "s": 108,
+   "type": "illus",
+   "prompt": "A federal judge in a black robe reading papers at his bench, seen from behind, exhibits of steel on a table in front, tall windows, 1908",
+   "move": "left"
+  },
+  {
+   "s": 110,
+   "type": "words",
+   "lines": [
+    "WAS THIS HEAT",
+    "TREATMENT NEW?"
+   ]
+  },
+  {
+   "s": 112,
+   "type": "illus",
+   "prompt": "A witness in a dark suit on the stand in a 1908 courtroom, a lawyer standing before him, seen from behind, wood paneling",
+   "move": "right"
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "A lawyer in a frock coat questioning an old machinist witness on the stand, a jury box in the background, afternoon light",
+   "move": "out"
+  },
+  {
+   "s": 116,
+   "type": "photo",
+   "file": "mushet-5.jpg",
+   "move": "left"
+  },
+  {
+   "s": 117,
+   "type": "photo",
+   "file": "court-6.jpg",
+   "move": "in"
+  },
+  {
+   "s": 118,
+   "type": "illus",
+   "prompt": "A worker heating a known alloy steel bar in a forge and cooling it in water, a master toolmaker beside him nodding, old practice, 1890s",
+   "move": "right"
+  },
+  {
+   "s": 119,
+   "type": "illus",
+   "prompt": "A steel bar glowing white hot and crumbling at the end when touched, close-up, sparks",
+   "move": "out"
+  },
+  {
+   "s": 121,
+   "type": "photo",
+   "file": "court-7.jpg",
+   "move": "left"
+  },
+  {
+   "s": 122,
+   "type": "illus",
+   "prompt": "A group of elderly metallurgists in frock coats standing in a foundry, shaking their heads, steel pouring behind them",
+   "move": "in"
+  },
+  {
+   "s": 124,
+   "type": "photo",
+   "file": "court-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 126,
+   "type": "words",
+   "lines": [
+    "WAS TAYLOR REALLY",
+    "THE ONE?"
+   ]
+  },
+  {
+   "s": 128,
+   "type": "illus",
+   "prompt": "A quiet university library reading room with long wooden tables and stacks of bound journals on shelves, a lone reader at a table, afternoon light",
+   "move": "left"
+  },
+  {
+   "s": 129,
+   "type": "illus",
+   "prompt": "A man in a mill coat walking between glowing furnaces at an 1898 iron works, seen from behind, blast furnace glow, October light",
+   "move": "in"
+  },
+  {
+   "s": 131,
+   "type": "photo",
+   "file": "taylor-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 132,
+   "type": "illus",
+   "prompt": "A man in a suit leaving an office at a steel works carrying his hat, an empty desk behind him, other managers watching from behind a glass door",
+   "move": "out"
+  },
+  {
+   "s": 133,
+   "type": "words",
+   "lines": [
+    "WREGE AND",
+    "GREENWOOD, 1994"
+   ]
+  },
+  {
+   "s": 134,
+   "type": "photo",
+   "file": "bethlehem-6.jpg",
+   "move": "in"
+  },
+  {
+   "s": 137,
+   "type": "photo",
+   "file": "taylor-7.jpg",
+   "move": "right"
+  },
+  {
+   "s": 138,
+   "type": "illus",
+   "prompt": "A crowd of machinists, furnace men and engineers all working together around a lathe and a furnace, shop floor 1899, many hands",
+   "move": "out"
+  },
+  {
+   "s": 139,
+   "type": "illus",
+   "prompt": "Machinists in silhouette watching a lathe tool glow dull red at dusk, a long chip curling, the shop dim around them",
+   "move": "left"
+  },
+  {
+   "s": 140,
+   "type": "photo",
+   "file": "court-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 141,
+   "type": "photo",
+   "file": "court-6.jpg",
+   "label": "29 January 1909",
+   "move": "right"
+  },
+  {
+   "s": 142,
+   "type": "illus",
+   "prompt": "Alloy steel bars heated in a large furnace to a bright yellow glow in a busy steel works, workers in caps with long tongs, heat shimmer",
+   "move": "out"
+  },
+  {
+   "s": 143,
+   "type": "photo",
+   "file": "lathe-7.jpg",
+   "move": "left"
+  },
+  {
+   "s": 144,
+   "type": "words",
+   "lines": [
+    "HE ACCEPTED A",
+    "\"PUBLIC USE\""
+   ]
+  },
+  {
+   "s": 146,
+   "type": "photo",
+   "file": "shop-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 147,
+   "type": "illus",
+   "prompt": "Workers testing small steel bars across a row of furnaces at different heats, a worker noting results on a slate, tool bits lined up to compare",
+   "move": "out"
+  },
+  {
+   "s": 148,
+   "type": "words",
+   "lines": [
+    "DID ONLY WHAT",
+    "A MULTITUDE OF",
+    "OTHERS WERE DOING"
+   ]
+  },
+  {
+   "s": 150,
+   "type": "photo",
+   "file": "court-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 151,
+   "type": "illus",
+   "prompt": "Three judges in black robes at a long bench in an appeals court, seen from behind, high ceilings, July 1909 light",
+   "move": "right"
+  },
+  {
+   "s": 153,
+   "type": "words",
+   "lines": [
+    "FURTHER DISCUSSION",
+    "WAS UNNECESSARY"
+   ]
+  },
+  {
+   "s": 154,
+   "type": "photo",
+   "file": "paris-3.jpg",
+   "label": "Paris, 1900",
+   "move": "left"
+  },
+  {
+   "s": 157,
+   "type": "illus",
+   "prompt": "A foreman in a bowler hat watching two furnaces with bars cooling in oil tubs, workers trying different heats, 1900s shop",
+   "move": "in"
+  },
+  {
+   "s": 158,
+   "type": "words",
+   "lines": [
+    "THE RESULT",
+    "WAS REAL.",
+    "THE OWNERSHIP",
+    "WAS NOT."
+   ]
+  },
+  {
+   "s": 160,
+   "type": "photo",
+   "file": "taylor-5.jpg",
+   "move": "out"
+  },
+  {
+   "s": 161,
+   "type": "illus",
+   "prompt": "A man in a suit walking out through the gates of a big steel works carrying a bag, seen from behind, 1901 light, smokestacks ahead",
+   "move": "left"
+  },
+  {
+   "s": 162,
+   "type": "words",
+   "lines": [
+    "$100,000",
+    "FOR THE ENGLISH",
+    "PATENTS ALONE"
+   ]
+  },
+  {
+   "s": 163,
+   "type": "photo",
+   "file": "hob-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 164,
+   "type": "photo",
+   "file": "taylor-2.png",
+   "label": "1906",
+   "move": "out"
+  },
+  {
+   "s": 165,
+   "type": "photo",
+   "file": "mushet-5.jpg",
+   "move": "left"
+  },
+  {
+   "s": 167,
+   "type": "photo",
+   "file": "toolbit-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 168,
+   "type": "words",
+   "lines": [
+    "1905: J. A. MATHEWS",
+    "CRUCIBLE STEEL",
+    "1% VANADIUM ADDED"
+   ]
+  },
+  {
+   "s": 171,
+   "type": "photo",
+   "file": "lathe-6.jpg",
+   "label": "1910",
+   "move": "out"
+  },
+  {
+   "s": 173,
+   "type": "illus",
+   "prompt": "A wartime 1940s steelworks, workers in overalls pouring a new steel alloy from a ladle, shortage of tungsten, furnace glow",
+   "move": "left"
+  },
+  {
+   "s": 175,
+   "type": "photo",
+   "file": "bethlehem-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 177,
+   "type": "illus",
+   "prompt": "A tool bit glowing in a furnace, plunged into a cooling bath, reheated, and finally cutting steel on a lathe with a glowing edge that stays sharp, four stages shown as separate workbench scenes",
+   "move": "right"
+  },
+  {
+   "s": 178,
+   "type": "photo",
+   "file": "drill-2.jpg",
+   "move": "out"
+  },
+  {
+   "s": 179,
+   "type": "illus",
+   "prompt": "A machinist in an apron at his bench with one hand on a lathe handwheel, seen from behind, tools on a rack, quiet shop, window light",
+   "move": "left"
+  },
+  {
+   "s": 181,
+   "type": "photo",
+   "file": "hob-5.jpg",
+   "move": "in"
+  },
+  {
+   "s": 182,
+   "type": "photo",
+   "file": "hob-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 183,
+   "type": "words",
+   "lines": [
+    "6% TUNGSTEN",
+    "5% MOLYBDENUM",
+    "4% CHROMIUM",
+    "2% VANADIUM"
+   ]
+  },
+  {
+   "s": 184,
+   "type": "photo",
+   "file": "chips-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 185,
+   "type": "photo",
+   "file": "hob-6.jpg",
+   "move": "in"
+  },
+  {
+   "s": 186,
+   "type": "photo",
+   "file": "drill-3.jpg",
+   "move": "right"
+  },
+  {
+   "s": 188,
+   "type": "illus",
+   "prompt": "A lathe running at high speed, a long red-hot chip flying off a tool bit, a determined machinist at the controls",
+   "move": "out"
+  },
+  {
+   "s": 189,
+   "type": "compare",
+   "title": "ROCKWELL C",
+   "left": [
+    "MOLYBDENUM GRADES",
+    "63-65 HRC"
+   ],
+   "right": [
+    "COBALT GRADES",
+    "UP TO 70 HRC"
+   ]
+  },
+  {
+   "s": 190,
+   "type": "photo",
+   "file": "lathe-1.png",
+   "move": "in"
+  },
+  {
+   "s": 192,
+   "type": "photo",
+   "file": "paris-7.jpg",
+   "label": "1900",
+   "move": "right"
+  },
+  {
+   "s": 193,
+   "type": "photo",
+   "file": "toolbit-2.jpg",
+   "move": "out"
+  },
+  {
+   "s": 195,
+   "type": "photo",
+   "file": "taylor-6.jpg",
+   "move": "left"
+  },
+  {
+   "s": 196,
+   "type": "illus",
+   "prompt": "A worn old lathe with a long thin steel shaft held between centers, a tool taking a light cut, a machinist's hand steadying the rest, gentle cut",
+   "move": "in"
+  },
+  {
+   "s": 197,
+   "type": "photo",
+   "file": "chips-9.jpg",
+   "move": "right"
+  },
+  {
+   "s": 198,
+   "type": "words",
+   "lines": [
+    "SO WHO WON?",
+    "IN COURT, NILES-",
+    "BEMENT-POND WON"
+   ]
+  },
+  {
+   "s": 200,
+   "type": "photo",
+   "file": "bethlehem-8.jpg",
+   "move": "left"
+  },
+  {
+   "s": 202,
+   "type": "photo",
+   "file": "taylor-8.jpg",
+   "move": "in"
+  },
+  {
+   "s": 203,
+   "type": "photo",
+   "file": "paris-2.jpg",
+   "label": "Paris, 1900",
+   "move": "right"
+  },
+  {
+   "s": 204,
+   "type": "photo",
+   "file": "bethlehem-7.jpg",
+   "move": "out"
+  },
+  {
+   "s": 206,
+   "type": "photo",
+   "file": "paris-5.jpg",
+   "move": "left"
+  },
+  {
+   "s": 207,
+   "type": "compare",
+   "title": "YOUR VERDICT",
+   "left": [
+    "VOTE",
+    "COURT WAS RIGHT"
+   ],
+   "right": [
+    "VOTE",
+    "THEY EARNED IT"
+   ]
+  },
+  {
+   "s": 209,
+   "type": "illus",
+   "prompt": "A man seen from behind at a small Indiana workshop furnace pouring a bright cobalt alloy into a mold, a cutting tool blank on the bench, 1900s",
+   "move": "right"
+  },
+  {
+   "s": 210,
+   "type": "words",
+   "lines": [
+    "SUBSCRIBE",
+    "FOR THE NEXT PART"
+   ]
+  }
+ ]
+}
