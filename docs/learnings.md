@@ -85,3 +85,10 @@
 - Engravings with printed captions (e.g. "New steel cutting saw 1860") mislead; do not reuse one under unrelated lines.
 - Count illustrations before QA swaps: with 74 of 80 used, only 6 net photo-to-illustration swaps fit; plan spare slots.
 - Avoid long rods in a lawyer's or judge's hand in prompts; they read as guns. Use a small steel block.
+
+## 2026-12-08 Studio AI analysis (Murat), thumbnails and retention
+- Channel 27 Nov to 6 Dec: 6,510 views, 75 h, +10 subs, 9,447 impressions, CTR 1.85 %. Shorts 87.5 % of views, 37.8 % of watch time; long videos 12.6 % of views, 62.4 % of watch time (avg view 7 to 8 min). 85.5 % of views come from the Shorts feed.
+- Long-video CTR: Stellite 3.20 %, Red-Hot 2.38 %, Widia 1.81 %, Mushet 1.14 % (4,211 impressions). Browse CTR about 4 to 5 % for all. Physical-limit thumbnails ("RED HOT STILL CUTTING") got about 2x the CTR of story thumbnails ("HE NEVER PATENTED IT").
+- Thumbnail rules: text must not repeat the title, no flat empty black left panel, show the impossible test big (glowing edge cutting steel, sparks), one consistent semi-realistic style, no calm smiling face in fire. Picks from Studio's suggestions are in thumbs-picks/.
+- Shorts: viewers leave at 4 to 8 s; keep the payoff for the last 10 s; link every Short to its long video.
+- Long videos: about 16 % lost at 11 to 22 s; cut the intro summary.

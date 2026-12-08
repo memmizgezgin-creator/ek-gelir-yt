@@ -16,3 +16,10 @@ Rules:
 - hook: 2 to 5 words shown in large letters at the top of the vertical video (for example "COST MORE THAN GOLD"). Uppercase.
 {{LEGACY}}
 Do not touch any other file.
+
+
+## Retention rules from Studio analysis (2026-12-08)
+- Our Shorts lose most viewers between seconds 4 and 8. Seconds 4 to 8 must add a second hook or visual tension (a number, a stake, a physical event), never an abstract definition or a general-problem sentence.
+- Never give the payoff early. Hold the twist for the last 10 seconds.
+- Put the concrete physical scene (a tool glowing red and still cutting) by second 15 at the latest; the viewer stops leaving once the concrete scene starts.
+- Every Short links the matching long video (Related video, set in Studio) and its description starts with "Full story:" plus the long video URL.
