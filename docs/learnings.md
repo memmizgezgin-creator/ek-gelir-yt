@@ -107,3 +107,17 @@
 - Locomotives, food, wood shavings, modern interiors and street scenes must never fill steel or court lines.
 - Zero-cost photo pool of about 35 usable images cannot meet a 30-shot no-repeat rule over 155 shots; fetch 60+ period photos or plan 40+ illustrations before the QA pass.
 - Check illustrations for garbled letters and modern objects after generation; QA of this pass only saw photos, not the new pictures.
+- Court lines need illustrated period courtrooms; never fill them with modern courthouse or cabin photos.
+- Reuse photos only 30+ shots apart; cap similar shop interiors at 3 per episode.
+
+## 2026-12-09 QA of episode 003
+- Shot type for generated pictures is "illus"; "illustration" is not a valid type.
+- Reject video-player screenshots (YouTube bar), labelled charts, tiny bits on wood and magnet-field pictures at fetch time.
+- A generic shop pool covers about 50 photo slots; plan 20 illustrations for court, furnace, quench and discovery scenes up front.
+- Modern tool photos (drills, hobs, inserts) belong only after the story reaches today; never under 1900 lines.
+- Derelict or ruined HAER interiors and exteriors read as "abandoned"; do not use them for working-shop lines.
+- Do not use courthouse, staircase or garden photos for legal lines; use period courtroom illustrations.
+- Plan the 20 illustrations around lines with no usable photo (furnace, quench, court, patent desk) before filling with photos.
+- Fetch period photos by action (forging, pouring steel, hardening), not by company or place; place names return derelict buildings.
+- Plan illustration slots for the middle of the story; few usable photos otherwise means repeated portraits and empty sheds.
+- Reject photos with modern vehicles, tourists or visible stamped text, and thin letterbox strips of drills.

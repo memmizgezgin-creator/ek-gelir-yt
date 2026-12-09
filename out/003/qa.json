@@ -1,1 +1,42 @@
-{"score": 6, "fixed": [1,4,16,18,21,23,25,27,30,31,32,33,36,37,39,45,48,49,50,54,55,59,64,69,78,79,81,83,86,87,89,90,94,99,114,127,128,130,134,141,145,148,151,154], "notes": "Replaced off-topic or generic photos: modern courthouse and cabin interiors, locomotives, a wok, banana chips, wood shavings, a lathe drawing blank diagram, an empty shed, scale-bar drill scans and a dumpster of swarf. Added 20 illustrations (judge, courtroom, witness, appeals panel, forge, quench, glowing tool tip, coarse fracture, Paris demo, heavy lathe install, ledger). Card share stays at 0.16 to 0.19. Remaining problems: the free photo pool is only about 35 images, so the same HAER shop interiors, Paris views and lathes still repeat 4 to 5 times, some within 30 shots (shots 33 to 77). The new illustrations were not seen before this score and may carry garbled text or odd machinery. Score is below the upload bar on purpose until more topical photos or illustrations are added.", "lessons": ["Zero-cost photo pool of about 35 usable images cannot meet a 30-shot no-repeat rule over 155 shots; fetch 60+ period photos or plan 40+ illustrations first.", "Check illustrations for garbled letters and modern objects after generation; QA cannot judge pictures that do not exist yet.", "Never leave locomotives, food, wood shavings, modern interiors or empty sheds as filler for steel or court lines."]}
+{
+ "score": 6,
+ "fixed": [
+  4,
+  6,
+  23,
+  24,
+  25,
+  29,
+  33,
+  34,
+  36,
+  38,
+  44,
+  54,
+  55,
+  59,
+  60,
+  71,
+  72,
+  73,
+  77,
+  83,
+  86,
+  107,
+  108,
+  111,
+  119,
+  124,
+  125,
+  128,
+  130,
+  134,
+  142
+ ],
+ "notes": "Many shots were generic or wrong: white diagrams/copy-lathe drawing, empty shed exteriors and ruins, a locomotive photo for 'records', a modern courthouse with tourists, a wooden plane for a red-hot tool, a Greek-lettered emblem, modern street with a van, a gear cutter with stamped text, drill-strip images too thin, a scrap bin by a road, and one belt-shop photo repeated six times. Replaced 20 with new illustrations (cap reached) and the rest with other photos. Left unfixed because the illustration cap was used: repeated Taylor portraits, several derelict HAER sheds (45/47/89/90/93), a patent-drawing-free but photo-poor middle section. New illustrations are unseen, so score is capped at 6 until checked; card_share stays at 0.20.",
+ "lessons": [
+  "Fetch many more period shop interiors and process photos per episode; this one had few usable ones and fell back to derelict sheds and Taylor portraits.",
+  "When a subject has few photos, plan illustration slots for the middle of the story, not only the intro.",
+  "Search for photos by action (pouring steel, forging, hardening) not by place names, which return buildings."
+ ]
+}

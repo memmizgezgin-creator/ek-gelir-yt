@@ -18,27 +18,27 @@
     },
     {
       "s": 3,
+      "move": "out",
       "type": "photo",
-      "file": "paris-1.jpg",
-      "move": "out"
+      "file": "paris-1.jpg"
     },
     {
       "s": 4,
       "move": "in",
       "type": "photo",
-      "file": "toolbit-1.png"
+      "file": "shop-1.jpg"
     },
     {
       "s": 5,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-5.jpg",
-      "move": "in"
+      "file": "taylor-5.jpg"
     },
     {
       "s": 6,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-2.jpg",
-      "move": "right"
+      "file": "bethlehem-11.jpg"
     },
     {
       "s": 7,
@@ -57,39 +57,39 @@
     },
     {
       "s": 9,
+      "move": "in",
       "type": "photo",
-      "file": "mushet-5.jpg",
-      "move": "in"
+      "file": "mushet-5.jpg"
     },
     {
       "s": 10,
+      "move": "right",
       "type": "photo",
-      "file": "lathe-1.png",
-      "move": "right"
+      "file": "lathe-1.png"
     },
     {
       "s": 11,
+      "move": "left",
       "type": "photo",
-      "file": "chips-9.jpg",
-      "move": "left"
+      "file": "chips-9.jpg"
     },
     {
       "s": 12,
+      "move": "left",
       "type": "photo",
-      "file": "lathe-4.jpg",
-      "move": "left"
+      "file": "lathe-4.jpg"
     },
     {
       "s": 13,
+      "move": "in",
       "type": "photo",
-      "file": "paris-2.jpg",
-      "move": "in"
+      "file": "paris-2.jpg"
     },
     {
       "s": 14,
+      "move": "right",
       "type": "photo",
-      "file": "paris-3.jpg",
-      "move": "right"
+      "file": "paris-3.jpg"
     },
     {
       "s": 15,
@@ -103,7 +103,7 @@
       "s": 16,
       "move": "in",
       "type": "photo",
-      "file": "lathe-3.jpg"
+      "file": "lathe-8.jpg"
     },
     {
       "s": 17,
@@ -123,19 +123,19 @@
       "s": 19,
       "move": "out",
       "type": "photo",
-      "file": "lathe-8.jpg"
+      "file": "shop-15.jpg"
     },
     {
       "s": 20,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-5.jpg",
-      "move": "in"
+      "file": "lathe-5.jpg"
     },
     {
       "s": 22,
       "move": "in",
       "type": "photo",
-      "file": "shop-1.jpg"
+      "file": "chips-14.png"
     },
     {
       "s": 23,
@@ -147,25 +147,25 @@
       "s": 24,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-5.jpg"
+      "file": "shop-10.jpg"
     },
     {
       "s": 25,
-      "move": "left",
+      "move": "in",
       "type": "photo",
-      "file": "lathe-7.jpg"
+      "file": "shop-11.jpg"
     },
     {
       "s": 26,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-2.jpg"
+      "file": "chips-10.jpg"
     },
     {
       "s": 29,
+      "move": "right",
       "type": "photo",
-      "file": "bethlehem-6.jpg",
-      "move": "right"
+      "file": "taylor-1.jpg"
     },
     {
       "s": 30,
@@ -175,27 +175,27 @@
     },
     {
       "s": 32,
+      "move": "left",
       "type": "photo",
-      "file": "taylor-1.jpg",
-      "move": "left"
+      "file": "lathe-2.jpg"
     },
     {
       "s": 33,
+      "move": "in",
       "type": "photo",
-      "file": "shop-4.jpg",
-      "move": "in"
+      "file": "taylor-15.jpg"
     },
     {
       "s": 34,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-9.jpg"
+      "file": "chips-13.jpg"
     },
     {
       "s": 35,
       "move": "left",
       "type": "photo",
-      "file": "bethlehem-7.jpg"
+      "file": "taylor-2.jpg"
     },
     {
       "s": 36,
@@ -207,13 +207,13 @@
       "s": 37,
       "move": "in",
       "type": "photo",
-      "file": "lathe-2.jpg"
+      "file": "bethlehem-12.jpg"
     },
     {
       "s": 39,
+      "move": "in",
       "type": "photo",
-      "file": "bethlehem-1.jpg",
-      "move": "right"
+      "file": "toolbit-1.png"
     },
     {
       "s": 40,
@@ -230,33 +230,36 @@
     },
     {
       "s": 41,
+      "move": "left",
       "type": "photo",
-      "file": "mushet-5.jpg",
-      "move": "left"
+      "file": "chips-15.jpg"
     },
     {
       "s": 43,
-      "type": "photo",
-      "file": "lathe-1.png",
-      "move": "in"
+      "type": "words",
+      "lines": [
+        "AT HIGHER HEAT,",
+        "MORE TUNGSTEN CARBIDE",
+        "DISSOLVES"
+      ]
     },
     {
       "s": 44,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-4.jpg",
-      "move": "in"
+      "file": "toolbit-10.jpg"
     },
     {
       "s": 46,
       "move": "in",
       "type": "photo",
-      "file": "chips-2.jpg"
+      "file": "taylor-4.jpg"
     },
     {
       "s": 47,
       "move": "left",
       "type": "photo",
-      "file": "lathe-8.jpg"
+      "file": "mushet-5.jpg"
     },
     {
       "s": 48,
@@ -268,9 +271,12 @@
     },
     {
       "s": 49,
-      "move": "right",
-      "type": "photo",
-      "file": "lathe-5.jpg"
+      "type": "words",
+      "lines": [
+        "FILED:",
+        "20 OCTOBER 1899",
+        "10 AUGUST 1900"
+      ]
     },
     {
       "s": 51,
@@ -282,15 +288,15 @@
     },
     {
       "s": 52,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-6.jpg",
-      "move": "left"
+      "file": "toolbit-12.jpg"
     },
     {
       "s": 53,
+      "move": "in",
       "type": "photo",
-      "file": "bethlehem-5.jpg",
-      "move": "in"
+      "file": "shop-12.jpg"
     },
     {
       "s": 54,
@@ -305,37 +311,37 @@
       "s": 55,
       "move": "out",
       "type": "photo",
-      "file": "lathe-7.jpg"
+      "file": "shop-13.jpg"
     },
     {
       "s": 57,
+      "move": "left",
       "type": "photo",
-      "file": "bethlehem-6.jpg",
-      "move": "left"
+      "file": "shop-4.jpg"
     },
     {
       "s": 58,
+      "move": "in",
       "type": "photo",
-      "file": "shop-4.jpg",
-      "move": "in"
+      "file": "toolbit-11.jpg"
     },
     {
       "s": 59,
+      "move": "right",
       "type": "photo",
-      "file": "bethlehem-9.jpg",
-      "move": "right"
+      "file": "lathe-8.jpg"
     },
     {
       "s": 61,
       "move": "out",
       "type": "photo",
-      "file": "bethlehem-7.jpg"
+      "file": "chips-14.png"
     },
     {
       "s": 62,
+      "move": "in",
       "type": "photo",
-      "file": "chips-9.jpg",
-      "move": "in"
+      "file": "taylor-7.jpg"
     },
     {
       "s": 64,
@@ -349,49 +355,49 @@
       "s": 65,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-3.jpg"
+      "file": "toolbit-15.jpg"
     },
     {
       "s": 66,
       "move": "in",
       "type": "photo",
-      "file": "toolbit-3.jpg"
+      "file": "shop-14.jpg"
     },
     {
       "s": 68,
+      "move": "left",
       "type": "photo",
-      "file": "paris-1.jpg",
-      "move": "left"
+      "file": "paris-1.jpg"
     },
     {
       "s": 69,
+      "move": "in",
       "type": "photo",
-      "file": "paris-2.jpg",
-      "move": "in"
+      "file": "paris-5.jpg"
     },
     {
       "s": 70,
       "move": "right",
       "type": "photo",
-      "file": "mushet-3.jpg"
+      "file": "bethlehem-8.jpg"
     },
     {
       "s": 71,
       "move": "in",
       "type": "photo",
-      "file": "lathe-9.png"
+      "file": "chips-11.jpg"
     },
     {
       "s": 74,
+      "move": "left",
       "type": "photo",
-      "file": "lathe-2.jpg",
-      "move": "left"
+      "file": "chips-12.jpg"
     },
     {
       "s": 75,
+      "move": "in",
       "type": "photo",
-      "file": "paris-3.jpg",
-      "move": "in"
+      "file": "paris-3.jpg"
     },
     {
       "s": 76,
@@ -412,13 +418,13 @@
       "s": 78,
       "move": "in",
       "type": "photo",
-      "file": "chips-3.jpg"
+      "file": "lathe-1.png"
     },
     {
       "s": 81,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-1.jpg"
+      "file": "lathe-2.jpg"
     },
     {
       "s": 83,
@@ -435,57 +441,57 @@
     },
     {
       "s": 84,
+      "move": "out",
       "type": "photo",
-      "file": "mushet-5.jpg",
-      "move": "out"
+      "file": "lathe-4.jpg"
     },
     {
       "s": 87,
       "move": "left",
       "type": "photo",
-      "file": "lathe-1.png"
+      "file": "lathe-5.jpg"
     },
     {
       "s": 88,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-4.jpg",
-      "move": "in"
+      "file": "lathe-6.jpg"
     },
     {
       "s": 91,
+      "move": "right",
       "type": "photo",
-      "file": "lathe-8.jpg",
-      "move": "right"
+      "file": "shop-15.jpg"
     },
     {
       "s": 92,
+      "move": "left",
       "type": "photo",
-      "file": "lathe-5.jpg",
-      "move": "left"
+      "file": "lathe-10.jpg"
     },
     {
       "s": 94,
+      "move": "in",
       "type": "photo",
-      "file": "drill-2.jpg",
-      "move": "in"
+      "file": "chips-13.jpg"
     },
     {
       "s": 95,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-6.jpg",
-      "move": "in"
+      "file": "lathe-5.jpg"
     },
     {
       "s": 96,
+      "move": "right",
       "type": "photo",
-      "file": "bethlehem-5.jpg",
-      "move": "right"
+      "file": "bethlehem-10.jpg"
     },
     {
       "s": 98,
       "move": "in",
       "type": "photo",
-      "file": "lathe-7.jpg"
+      "file": "mushet-5.jpg"
     },
     {
       "s": 99,
@@ -499,31 +505,31 @@
       "s": 100,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-6.jpg"
+      "file": "lathe-3.jpg"
     },
     {
       "s": 101,
       "move": "in",
       "type": "photo",
-      "file": "patent-1.jpg"
+      "file": "mushet-3.jpg"
     },
     {
       "s": 103,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-4.jpg"
+      "file": "taylor-5.jpg"
     },
     {
       "s": 104,
       "move": "left",
       "type": "photo",
-      "file": "shop-4.jpg"
+      "file": "bethlehem-1.jpg"
     },
     {
       "s": 105,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-9.jpg"
+      "file": "court-10.jpg"
     },
     {
       "s": 106,
@@ -538,13 +544,13 @@
       "s": 107,
       "move": "in",
       "type": "photo",
-      "file": "court-2.jpg"
+      "file": "court-11.jpg"
     },
     {
       "s": 108,
       "move": "left",
       "type": "photo",
-      "file": "bethlehem-7.jpg"
+      "file": "taylor-3.png"
     },
     {
       "s": 110,
@@ -558,85 +564,87 @@
       "s": 112,
       "move": "in",
       "type": "photo",
-      "file": "court-3.jpg"
+      "file": "court-12.jpg"
     },
     {
       "s": 113,
       "move": "in",
       "type": "photo",
-      "file": "court-4.jpg"
+      "file": "court-13.jpg"
     },
     {
       "s": 116,
-      "type": "photo",
-      "file": "mushet-3.jpg",
-      "move": "left"
+      "type": "words",
+      "lines": [
+        "NO NEW STEEL",
+        "CLAIMED"
+      ]
     },
     {
       "s": 117,
       "move": "in",
       "type": "photo",
-      "file": "lathe-2.jpg"
+      "file": "shop-12.jpg"
     },
     {
       "s": 118,
       "move": "in",
       "type": "photo",
-      "file": "lathe-3.jpg"
+      "file": "shop-13.jpg"
     },
     {
       "s": 119,
       "move": "out",
       "type": "photo",
-      "file": "paris-1.jpg"
+      "file": "shop-4.jpg"
     },
     {
       "s": 121,
       "move": "left",
       "type": "photo",
-      "file": "paris-2.jpg"
+      "file": "bethlehem-5.jpg"
     },
     {
       "s": 122,
       "move": "in",
       "type": "photo",
-      "file": "paris-3.jpg"
+      "file": "bethlehem-6.jpg"
     },
     {
       "s": 124,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-8.jpg"
+      "file": "lathe-1.png"
     },
     {
       "s": 126,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-7.jpg",
-      "move": "in"
+      "file": "taylor-7.jpg"
     },
     {
       "s": 128,
+      "move": "in",
       "type": "photo",
-      "file": "bethlehem-1.jpg",
-      "move": "in"
+      "file": "lathe-2.jpg"
     },
     {
       "s": 129,
       "move": "in",
       "type": "photo",
-      "file": "mushet-5.jpg"
+      "file": "lathe-4.jpg"
     },
     {
       "s": 131,
       "move": "right",
       "type": "photo",
-      "file": "lathe-1.png"
+      "file": "taylor-8.jpg"
     },
     {
       "s": 132,
       "move": "in",
       "type": "photo",
-      "file": "shop-2.jpg"
+      "file": "taylor-1.jpg"
     },
     {
       "s": 133,
@@ -648,33 +656,33 @@
     },
     {
       "s": 134,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-6.jpg",
-      "move": "in"
+      "file": "taylor-6.jpg"
     },
     {
       "s": 137,
+      "move": "right",
       "type": "photo",
-      "file": "lathe-4.jpg",
-      "move": "right"
+      "file": "taylor-4.jpg"
     },
     {
       "s": 138,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-8.jpg",
-      "move": "in"
+      "file": "taylor-2.jpg"
     },
     {
       "s": 139,
+      "move": "left",
       "type": "photo",
-      "file": "taylor-2.jpg",
-      "move": "left"
+      "file": "bethlehem-10.jpg"
     },
     {
       "s": 140,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-8.jpg",
-      "move": "in"
+      "file": "lathe-5.jpg"
     },
     {
       "s": 141,
@@ -686,15 +694,15 @@
     },
     {
       "s": 142,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-5.jpg",
-      "move": "in"
+      "file": "chips-14.png"
     },
     {
       "s": 143,
+      "move": "left",
       "type": "photo",
-      "file": "lathe-6.jpg",
-      "move": "left"
+      "file": "bethlehem-13.jpg"
     },
     {
       "s": 144,
@@ -706,15 +714,15 @@
     },
     {
       "s": 146,
+      "move": "right",
       "type": "photo",
-      "file": "bethlehem-5.jpg",
-      "move": "right"
+      "file": "chips-14.png"
     },
     {
       "s": 147,
       "move": "out",
       "type": "photo",
-      "file": "lathe-7.jpg"
+      "file": "lathe-2.jpg"
     },
     {
       "s": 148,
@@ -738,7 +746,7 @@
       "s": 151,
       "move": "in",
       "type": "photo",
-      "file": "court-5.jpg"
+      "file": "shop-15.jpg"
     },
     {
       "s": 153,
@@ -750,15 +758,15 @@
     },
     {
       "s": 154,
+      "move": "left",
       "type": "photo",
-      "file": "shop-4.jpg",
-      "move": "left"
+      "file": "chips-13.jpg"
     },
     {
       "s": 157,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-6.jpg"
+      "file": "lathe-8.jpg"
     },
     {
       "s": 158,
@@ -772,15 +780,15 @@
     },
     {
       "s": 160,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-5.jpg",
-      "move": "out"
+      "file": "bethlehem-14.jpg"
     },
     {
       "s": 161,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-3.png",
-      "move": "in"
+      "file": "taylor-3.png"
     },
     {
       "s": 162,
@@ -795,25 +803,25 @@
       "s": 163,
       "move": "right",
       "type": "photo",
-      "file": "bethlehem-9.jpg"
+      "file": "drill-5.jpg"
     },
     {
       "s": 164,
+      "move": "out",
       "type": "photo",
-      "file": "taylor-4.jpg",
-      "move": "out"
+      "file": "mushet-3.jpg"
     },
     {
       "s": 165,
+      "move": "in",
       "type": "photo",
-      "file": "hob-2.jpg",
-      "move": "left"
+      "file": "bethlehem-15.jpg"
     },
     {
       "s": 167,
+      "move": "in",
       "type": "photo",
-      "file": "bethlehem-7.jpg",
-      "move": "in"
+      "file": "hob-5.jpg"
     },
     {
       "s": 168,
@@ -826,15 +834,15 @@
     },
     {
       "s": 171,
+      "move": "out",
       "type": "photo",
-      "file": "mushet-3.jpg",
-      "move": "out"
+      "file": "drill-11.jpg"
     },
     {
       "s": 173,
+      "move": "out",
       "type": "photo",
-      "file": "lathe-2.jpg",
-      "move": "out"
+      "file": "drill-14.jpg"
     },
     {
       "s": 175,
@@ -848,31 +856,31 @@
       "s": 177,
       "move": "right",
       "type": "photo",
-      "file": "drill-1.jpg"
+      "file": "drill-5.jpg"
     },
     {
       "s": 178,
+      "move": "out",
       "type": "photo",
-      "file": "drill-2.jpg",
-      "move": "out"
+      "file": "drill-2.jpg"
     },
     {
       "s": 179,
+      "move": "in",
       "type": "photo",
-      "file": "hob-4.jpg",
-      "move": "in"
+      "file": "hob-4.jpg"
     },
     {
       "s": 181,
+      "move": "in",
       "type": "photo",
-      "file": "hob-1.jpg",
-      "move": "in"
+      "file": "hob-1.jpg"
     },
     {
       "s": 182,
+      "move": "right",
       "type": "photo",
-      "file": "bethlehem-1.jpg",
-      "move": "right"
+      "file": "drill-1.jpg"
     },
     {
       "s": 183,
@@ -886,21 +894,21 @@
     },
     {
       "s": 184,
+      "move": "left",
       "type": "photo",
-      "file": "chips-4.jpg",
-      "move": "left"
+      "file": "chips-4.jpg"
     },
     {
       "s": 185,
+      "move": "in",
       "type": "photo",
-      "file": "hob-6.jpg",
-      "move": "in"
+      "file": "hob-6.jpg"
     },
     {
       "s": 186,
+      "move": "right",
       "type": "photo",
-      "file": "drill-3.jpg",
-      "move": "right"
+      "file": "drill-3.jpg"
     },
     {
       "s": 188,
@@ -923,39 +931,39 @@
     },
     {
       "s": 190,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-8.jpg",
-      "move": "in"
+      "file": "toolbit-13.jpg"
     },
     {
       "s": 192,
+      "move": "right",
       "type": "photo",
-      "file": "lathe-1.png",
-      "move": "right"
+      "file": "chips-4.jpg"
     },
     {
       "s": 193,
+      "move": "out",
       "type": "photo",
-      "file": "toolbit-2.jpg",
-      "move": "out"
+      "file": "toolbit-2.jpg"
     },
     {
       "s": 195,
       "move": "left",
       "type": "photo",
-      "file": "mushet-5.jpg"
+      "file": "toolbit-14.jpg"
     },
     {
       "s": 196,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-4.jpg",
-      "move": "in"
+      "file": "hob-7.jpg"
     },
     {
       "s": 197,
+      "move": "right",
       "type": "photo",
-      "file": "chips-9.jpg",
-      "move": "right"
+      "file": "chips-9.jpg"
     },
     {
       "s": 198,
@@ -968,33 +976,33 @@
     },
     {
       "s": 200,
+      "move": "in",
       "type": "photo",
-      "file": "lathe-5.jpg",
-      "move": "in"
+      "file": "shop-15.jpg"
     },
     {
       "s": 202,
+      "move": "in",
       "type": "photo",
-      "file": "taylor-7.jpg",
-      "move": "in"
+      "file": "taylor-7.jpg"
     },
     {
       "s": 203,
+      "move": "right",
       "type": "photo",
-      "file": "paris-2.jpg",
-      "move": "right"
+      "file": "paris-2.jpg"
     },
     {
       "s": 204,
       "move": "out",
       "type": "photo",
-      "file": "lathe-6.jpg"
+      "file": "paris-14.jpg"
     },
     {
       "s": 206,
+      "move": "left",
       "type": "photo",
-      "file": "paris-3.jpg",
-      "move": "left"
+      "file": "paris-4.jpg"
     },
     {
       "s": 207,
@@ -1011,9 +1019,9 @@
     },
     {
       "s": 209,
+      "move": "right",
       "type": "photo",
-      "file": "lathe-7.jpg",
-      "move": "right"
+      "file": "drill-5.jpg"
     },
     {
       "s": 210,

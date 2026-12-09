@@ -1,34 +1,27 @@
 {
-  "shots": 280,
-  "average_seconds": 3.92,
+  "shots": 278,
+  "average_seconds": 3.95,
   "longest_seconds": 7.86,
   "too_long": [],
   "reused_too_often": {
-    "paris-1.jpg": 3,
-    "lathe-2.jpg": 5,
-    "bethlehem-1.jpg": 5,
-    "mushet-5.jpg": 5,
-    "lathe-1.png": 5,
-    "chips-9.jpg": 3,
-    "lathe-4.jpg": 5,
-    "paris-2.jpg": 4,
-    "paris-3.jpg": 4,
-    "lathe-8.jpg": 5,
-    "lathe-5.jpg": 5,
-    "lathe-6.jpg": 5,
-    "bethlehem-5.jpg": 4,
-    "lathe-7.jpg": 5,
-    "bethlehem-6.jpg": 4,
-    "shop-4.jpg": 4,
-    "bethlehem-9.jpg": 4,
-    "bethlehem-7.jpg": 4,
-    "mushet-3.jpg": 4
+    "mushet-5.jpg": 3,
+    "lathe-1.png": 3,
+    "lathe-4.jpg": 3,
+    "lathe-8.jpg": 3,
+    "shop-15.jpg": 4,
+    "lathe-5.jpg": 4,
+    "chips-14.png": 4,
+    "lathe-2.jpg": 4,
+    "chips-13.jpg": 3,
+    "mushet-3.jpg": 3,
+    "taylor-7.jpg": 3,
+    "drill-5.jpg": 3
   },
   "types": {
-    "photo": 126,
-    "words": 24,
+    "photo": 123,
+    "words": 27,
     "title": 1,
     "compare": 4
   },
-  "card_share": 0.18
+  "card_share": 0.2
 }
