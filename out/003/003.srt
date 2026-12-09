@@ -1,0 +1,1203 @@
+1
+00:00:01,000 --> 00:00:07,562
+On the twenty-ninth of January, 1909, a
+federal judge in New Jersey ruled on the
+
+2
+00:00:07,562 --> 00:00:10,515
+two patents behind high-speed steel.
+
+3
+00:00:10,865 --> 00:00:12,486
+He wrote three words.
+
+4
+00:00:12,836 --> 00:00:14,521
+Both are invalid.
+
+5
+00:00:14,871 --> 00:00:19,863
+Nine years earlier, the same two men had
+stunned the engineers of Paris.
+
+6
+00:00:21,013 --> 00:00:23,701
+At stake was who owned a heat treatment.
+
+7
+00:00:24,051 --> 00:00:29,944
+Frederick Winslow Taylor and Maunsel White
+had found a way to make tool steel cut
+
+8
+00:00:29,944 --> 00:00:31,326
+three times faster.
+
+9
+00:00:31,676 --> 00:00:37,436
+Their employer, Bethlehem Steel, sued a
+company called Niles-Bement-Pond over it.
+
+10
+00:00:37,786 --> 00:00:40,986
+And the court said the two men had
+invented nothing.
+
+11
+00:00:42,136 --> 00:00:47,192
+This is the second part of a story about
+the race for harder cutting tools.
+
+12
+00:00:47,542 --> 00:00:53,046
+The first part was Robert Mushet, whose
+steel hardened by itself in plain air.
+
+13
+00:00:53,396 --> 00:00:56,425
+It was an important tool steel of its day.
+
+14
+00:00:56,775 --> 00:01:01,853
+But it still obeyed the old rule of the
+shop floor: never let the edge get hot.
+
+15
+00:01:02,203 --> 00:01:07,179
+Taylor and White broke that rule on
+purpose, and that is exactly why this
+
+16
+00:01:07,179 --> 00:01:08,133
+story matters.
+
+17
+00:01:09,283 --> 00:01:11,395
+So here is the question.
+
+18
+00:01:11,745 --> 00:01:14,540
+How could a court say that after Paris?
+
+19
+00:01:14,890 --> 00:01:18,730
+And did a third man find the secret before
+either of them?
+
+20
+00:01:20,680 --> 00:01:24,499
+Every machinist of 1898 knew the rule.
+
+21
+00:01:24,849 --> 00:01:27,174
+A tool that glows has failed.
+
+22
+00:01:27,524 --> 00:01:33,113
+The edge turns color, the chip turns blue,
+and a few minutes later the tool is dull.
+
+23
+00:01:33,463 --> 00:01:37,261
+You stop the lathe, you walk to the
+grinder, you start again.
+
+24
+00:01:38,411 --> 00:01:40,587
+That rule was not a habit.
+
+25
+00:01:40,937 --> 00:01:42,238
+It was physics.
+
+26
+00:01:42,588 --> 00:01:48,387
+Carbon steel gets its hardness from heat
+treatment, and it loses that hardness when
+
+27
+00:01:48,387 --> 00:01:50,204
+the cutting edge runs hot.
+
+28
+00:01:50,554 --> 00:01:56,380
+So the shop ran slow, and the speed of the
+whole factory was set by how much heat one
+
+29
+00:01:56,380 --> 00:01:57,957
+small tool could stand.
+
+30
+00:01:59,107 --> 00:02:02,200
+Toolmakers had a rule for the furnace too.
+
+31
+00:02:02,550 --> 00:02:08,016
+Before Taylor and White, tool steel was
+heated for hardening in a fairly narrow
+
+32
+00:02:08,016 --> 00:02:12,790
+range, around fourteen hundred to sixteen
+hundred degrees Fahrenheit.
+
+33
+00:02:13,140 --> 00:02:16,575
+Go hotter and you risked ruining the
+steel.
+
+34
+00:02:16,925 --> 00:02:18,610
+Everyone knew that.
+
+35
+00:02:18,960 --> 00:02:22,864
+It was the first thing an apprentice
+learned about the fire.
+
+36
+00:02:24,014 --> 00:02:29,433
+Taylor and White decided to find out what
+happened if you went much, much hotter.
+
+37
+00:02:29,783 --> 00:02:31,767
+The answer surprised them.
+
+38
+00:02:32,117 --> 00:02:35,871
+But before we get to the numbers, we need
+to see where they worked.
+
+39
+00:02:37,821 --> 00:02:44,456
+Frederick Taylor joined the Bethlehem
+Steel Company in Pennsylvania in 1898.
+
+40
+00:02:44,806 --> 00:02:49,265
+He came to solve an expensive machine-shop
+capacity problem.
+
+41
+00:02:49,615 --> 00:02:53,263
+In plain terms, the shop could not turn
+out enough work.
+
+42
+00:02:54,413 --> 00:03:01,346
+Between 1898 and 1900 he worked with
+Maunsel White and a team of assistants on
+
+43
+00:03:01,346 --> 00:03:02,413
+tool steels.
+
+44
+00:03:02,763 --> 00:03:05,771
+Their method was patient and unglamorous.
+
+45
+00:03:06,121 --> 00:03:11,635
+They tested many combinations of steel and
+heat, and they kept detailed records of
+
+46
+00:03:11,635 --> 00:03:12,307
+every one.
+
+47
+00:03:12,657 --> 00:03:17,393
+One account says they worked with no
+regard for conventional wisdom.
+
+48
+00:03:18,543 --> 00:03:23,534
+They took good tool steels, including
+Mushet steel, and heated them to much
+
+49
+00:03:23,534 --> 00:03:27,461
+higher temperatures than the industry
+considered desirable.
+
+50
+00:03:27,811 --> 00:03:33,374
+A modern metallurgist, writing about this
+work, sets a tungsten steel hardened at
+
+51
+00:03:33,374 --> 00:03:38,593
+fourteen hundred and seventy degrees
+against the same kind of steel taken to
+
+52
+00:03:38,593 --> 00:03:40,653
+twenty-one hundred and ninety.
+
+53
+00:03:41,803 --> 00:03:45,409
+The reason it works is now fairly well
+understood.
+
+54
+00:03:45,759 --> 00:03:50,708
+At the higher heat, more of the tungsten
+carbide dissolves into the steel.
+
+55
+00:03:51,058 --> 00:03:56,753
+That leaves tungsten in solution, and it
+slows the softening when the tool later
+
+56
+00:03:56,753 --> 00:03:57,394
+runs hot.
+
+57
+00:03:57,744 --> 00:04:01,136
+The old rule was not wrong for carbon
+steel.
+
+58
+00:04:01,486 --> 00:04:04,046
+It was wrong for these new alloys.
+
+59
+00:04:05,196 --> 00:04:09,036
+Taylor and White had found a steel that
+could take the heat.
+
+60
+00:04:09,386 --> 00:04:14,079
+Now they had to write down exactly how,
+because they wanted a patent.
+
+61
+00:04:16,029 --> 00:04:21,501
+The two patents are numbered six hundred
+sixty-eight, two hundred sixty-nine, and
+
+62
+00:04:21,501 --> 00:04:24,541
+six hundred sixty-eight, two hundred
+seventy.
+
+63
+00:04:24,891 --> 00:04:29,691
+The first was filed on the twentieth of
+October, 1899.
+
+64
+00:04:30,041 --> 00:04:34,351
+The second was filed on the tenth of
+August, 1900.
+
+65
+00:04:34,701 --> 00:04:39,245
+Both were granted on the nineteenth of
+February, 1901.
+
+66
+00:04:39,595 --> 00:04:44,288
+The title was plain: metal-cutting tool
+and method of making same.
+
+67
+00:04:45,438 --> 00:04:48,361
+Read the second one like a heat treater.
+
+68
+00:04:48,711 --> 00:04:53,786
+The steel must contain at least three
+percent chromium and at least six percent
+
+69
+00:04:53,786 --> 00:04:54,364
+tungsten.
+
+70
+00:04:54,714 --> 00:04:59,846
+The example in the patent has about three
+point eight percent chromium, eight
+
+71
+00:04:59,846 --> 00:05:04,378
+percent tungsten, and one and eighty-five
+hundredths percent carbon.
+
+72
+00:05:05,528 --> 00:05:07,320
+Then come three steps.
+
+73
+00:05:07,670 --> 00:05:12,533
+First, heat the tool to at least seventeen
+hundred and twenty-five degrees
+
+74
+00:05:12,533 --> 00:05:16,673
+Fahrenheit, or in a narrower claim,
+eighteen hundred and fifty.
+
+75
+00:05:17,023 --> 00:05:21,332
+Second, cool it rapidly to below fifteen
+hundred and fifty.
+
+76
+00:05:21,682 --> 00:05:27,015
+Third, reheat it to above seven hundred
+and below twelve hundred and sixty.
+
+77
+00:05:28,165 --> 00:05:31,344
+In the first patent, one claim goes
+further.
+
+78
+00:05:31,694 --> 00:05:37,179
+It tells the toolmaker to heat the steel
+up to the temperature at which it softens
+
+79
+00:05:37,179 --> 00:05:39,587
+or crumbles when touched with a rod.
+
+80
+00:05:39,937 --> 00:05:41,303
+Think about that.
+
+81
+00:05:41,653 --> 00:05:46,474
+The instruction is to heat the tool to the
+edge of ruin, and then stop.
+
+82
+00:05:47,624 --> 00:05:53,448
+The patent also says that treated tools
+show a coarser, more crystalline grain
+
+83
+00:05:53,448 --> 00:05:54,941
+than untreated ones.
+
+84
+00:05:55,291 --> 00:06:00,539
+To a toolmaker raised on carbon steel,
+that would look like a spoiled bar.
+
+85
+00:06:00,889 --> 00:06:03,919
+It was the sign that the treatment had
+worked.
+
+86
+00:06:05,069 --> 00:06:07,543
+So did it work in a real cut?
+
+87
+00:06:07,893 --> 00:06:10,837
+In 1900, Paris got to see.
+
+88
+00:06:12,787 --> 00:06:18,611
+At the Paris Exposition of 1900, Taylor
+and White showed their new cutting tool.
+
+89
+00:06:18,961 --> 00:06:23,015
+By one account, it cut at sixty to eighty
+metres a minute.
+
+90
+00:06:23,365 --> 00:06:27,055
+And as it cut, the nose of the tool glowed
+dull red.
+
+91
+00:06:28,205 --> 00:06:29,955
+Stop and picture that.
+
+92
+00:06:30,305 --> 00:06:35,041
+Every machinist had been taught that a
+glowing tool was a dead tool.
+
+93
+00:06:35,391 --> 00:06:40,745
+Here was one at dull red heat, still
+holding its edge and still making chips.
+
+94
+00:06:41,095 --> 00:06:45,831
+Taylor and White had first put their
+results in front of the public here.
+
+95
+00:06:46,181 --> 00:06:50,149
+A demonstration of the new tools caused a
+sensation.
+
+96
+00:06:51,299 --> 00:06:56,302
+The steel on show had about one and
+eighty-five hundredths percent carbon,
+
+97
+00:06:56,302 --> 00:07:00,494
+three point eight percent chromium and
+eight percent tungsten.
+
+98
+00:07:00,844 --> 00:07:04,833
+It cut quickly, and it held its hardness
+at dull red heat.
+
+99
+00:07:05,183 --> 00:07:07,445
+That is where the name comes from.
+
+100
+00:07:07,795 --> 00:07:10,653
+It became known as high-speed steel.
+
+101
+00:07:11,803 --> 00:07:13,126
+One caution.
+
+102
+00:07:13,476 --> 00:07:18,941
+Those metre figures come from a trade
+account of a show cut, and a show cut is
+
+103
+00:07:18,941 --> 00:07:20,623
+not a day of production.
+
+104
+00:07:20,973 --> 00:07:26,242
+The figure usually given for the gain is
+that cutting speed tripled, from thirty
+
+105
+00:07:26,242 --> 00:07:28,482
+surface feet per minute to ninety.
+
+106
+00:07:28,832 --> 00:07:31,669
+That is the number a shop could hope for.
+
+107
+00:07:32,819 --> 00:07:35,891
+Here is a quick question before we go on.
+
+108
+00:07:36,241 --> 00:07:40,828
+Do you think a court would call this an
+invention, or just good experiment?
+
+109
+00:07:41,978 --> 00:07:46,607
+Before we answer that, there was a more
+practical problem waiting back home.
+
+110
+00:07:46,957 --> 00:07:48,771
+The tool was ready.
+
+111
+00:07:49,121 --> 00:07:50,891
+The lathes were not.
+
+112
+00:07:52,841 --> 00:07:57,044
+Think about what three times the cutting
+speed does to a machine.
+
+113
+00:07:57,394 --> 00:08:02,520
+A lathe built to push a tool at thirty
+feet a minute was built around that
+
+114
+00:08:02,520 --> 00:08:03,005
+figure.
+
+115
+00:08:03,355 --> 00:08:08,069
+Its drive, its spindle, its bed and its
+tool post all assumed it.
+
+116
+00:08:09,219 --> 00:08:13,102
+Triple the speed and you triple the
+demands on all of them.
+
+117
+00:08:13,452 --> 00:08:18,913
+The chip comes off faster and heavier, and
+the load on the tool post rises with it.
+
+118
+00:08:19,263 --> 00:08:23,786
+Belts slip, gears take shock, and a light
+machine starts to chatter.
+
+119
+00:08:24,936 --> 00:08:27,069
+The sources say it plainly.
+
+120
+00:08:27,419 --> 00:08:31,281
+The process called for heavier, more rigid
+machine tools.
+
+121
+00:08:31,631 --> 00:08:37,611
+That prompted redesigns, and it led to the
+replacement of machinery already installed
+
+122
+00:08:37,611 --> 00:08:38,244
+in shops.
+
+123
+00:08:39,394 --> 00:08:43,405
+So the new steel was a gift to some and a
+bill to others.
+
+124
+00:08:43,755 --> 00:08:48,107
+A shop that wanted the speed also had to
+buy heavier machines.
+
+125
+00:08:48,457 --> 00:08:52,915
+Add a patent fee on top, and you can see
+why someone would fight it.
+
+126
+00:08:54,065 --> 00:08:56,796
+This is where the rivalry begins.
+
+127
+00:08:57,146 --> 00:09:00,346
+On one side stood the men who held the
+patents.
+
+128
+00:09:00,696 --> 00:09:05,769
+On the other stood a company that wanted
+to use the heat treatment without owning
+
+129
+00:09:05,769 --> 00:09:06,520
+their claim.
+
+130
+00:09:08,470 --> 00:09:13,441
+Bethlehem Steel took Niles-Bement-Pond to
+court over the two patents.
+
+131
+00:09:13,791 --> 00:09:19,209
+The case is Bethlehem Steel Company
+against Niles-Bement-Pond Company.
+
+132
+00:09:19,559 --> 00:09:24,850
+It was heard in the federal court in New
+Jersey, and the judge was named Cross.
+
+133
+00:09:26,000 --> 00:09:30,501
+The judge said at the start that the
+issues were largely of fact.
+
+134
+00:09:30,851 --> 00:09:33,454
+So the case came down to evidence.
+
+135
+00:09:33,804 --> 00:09:35,852
+Was this heat treatment new?
+
+136
+00:09:36,202 --> 00:09:38,698
+Or had people already been doing it?
+
+137
+00:09:39,848 --> 00:09:44,633
+The court found that it was not new, and
+the evidence was painful for the
+
+138
+00:09:44,633 --> 00:09:45,288
+patentees.
+
+139
+00:09:45,638 --> 00:09:50,907
+One question put to a witness asked
+whether the novelty lay in the method or
+
+140
+00:09:50,907 --> 00:09:51,739
+the process.
+
+141
+00:09:52,089 --> 00:09:54,308
+The answer was one word.
+
+142
+00:09:54,658 --> 00:09:55,853
+Entirely.
+
+143
+00:09:57,003 --> 00:09:59,776
+The patents did not claim a new steel.
+
+144
+00:10:00,126 --> 00:10:06,678
+The judge wrote that the patentees did not
+invent any new composition or any improved
+
+145
+00:10:06,678 --> 00:10:08,297
+composition of steel.
+
+146
+00:10:08,647 --> 00:10:13,319
+Whatever they had, it was a way of heating
+and cooling known alloys.
+
+147
+00:10:14,469 --> 00:10:16,517
+Then came the second blow.
+
+148
+00:10:16,867 --> 00:10:20,451
+The patents spoke of a point where the
+steel breaks down.
+
+149
+00:10:20,801 --> 00:10:26,435
+The court found that, in the trade, there
+was no such thing as a breaking-down point
+
+150
+00:10:26,435 --> 00:10:28,715
+of the kind the patents described.
+
+151
+00:10:29,065 --> 00:10:31,817
+Experts said they had never heard of it.
+
+152
+00:10:32,967 --> 00:10:35,378
+So what had other people been doing?
+
+153
+00:10:35,728 --> 00:10:37,819
+That is where the case turned.
+
+154
+00:10:38,169 --> 00:10:42,713
+But first, there is a stranger question,
+one the court never heard.
+
+155
+00:10:44,663 --> 00:10:47,500
+Was Taylor really the one who found it?
+
+156
+00:10:47,850 --> 00:10:49,663
+Not everyone agrees.
+
+157
+00:10:50,813 --> 00:10:56,659
+A 1998 letter to the Journal of Management
+History makes a different claim.
+
+158
+00:10:57,009 --> 00:11:02,470
+It says the discovery was made by accident
+by a man named Edmund B.
+
+159
+00:11:02,820 --> 00:11:09,028
+Lewis, of the Bethlehem Iron Company, on
+the thirty-first of October, 1898.
+
+160
+00:11:09,378 --> 00:11:15,038
+It says Taylor and White did not make the
+original discovery of the benefit of the
+
+161
+00:11:15,038 --> 00:11:16,418
+high-heat treatment.
+
+162
+00:11:16,768 --> 00:11:22,092
+And it says that Taylor later pushed Lewis
+to resign, so that Taylor and White could
+
+163
+00:11:22,092 --> 00:11:23,360
+claim the discovery.
+
+164
+00:11:24,510 --> 00:11:29,673
+The letter rests on a 1994 paper by Wrege
+and Greenwood.
+
+165
+00:11:30,023 --> 00:11:34,865
+Its title asks whether the discovery at
+Bethlehem was an accident.
+
+166
+00:11:36,015 --> 00:11:37,722
+I should be careful here.
+
+167
+00:11:38,072 --> 00:11:43,085
+This is one researcher's account, in a
+letter, and I cannot show it settled.
+
+168
+00:11:43,435 --> 00:11:46,614
+But Taylor himself wrote something that
+fits it.
+
+169
+00:11:46,964 --> 00:11:52,453
+He said that hardly a step had been taken
+which could be said to have originated
+
+170
+00:11:52,453 --> 00:11:53,620
+with any one man.
+
+171
+00:11:54,770 --> 00:12:00,887
+So the honest answer is that nobody knows
+exactly who first saw a tool survive that
+
+172
+00:12:00,887 --> 00:12:01,255
+heat.
+
+173
+00:12:01,605 --> 00:12:06,149
+What we do know is that the court heard a
+version of the same idea.
+
+174
+00:12:08,099 --> 00:12:13,518
+On the twenty-ninth of January, 1909,
+Judge Cross gave his ruling.
+
+175
+00:12:13,868 --> 00:12:19,329
+He found that it was common practice in
+the trade to heat alloy steels like these
+
+176
+00:12:19,329 --> 00:12:23,105
+to temperatures above the so-called
+breaking-down point.
+
+177
+00:12:23,455 --> 00:12:29,207
+He found that temperatures as high as any
+in the patents, or higher, were used in
+
+178
+00:12:29,207 --> 00:12:32,757
+ordinary practice, and not just in
+isolated cases.
+
+179
+00:12:33,907 --> 00:12:37,299
+He also accepted what he called a public
+use.
+
+180
+00:12:37,649 --> 00:12:42,827
+Chrome-tungsten steel had been treated at
+temperatures that exceeded even the
+
+181
+00:12:42,827 --> 00:12:43,835
+patent's limit.
+
+182
+00:12:44,185 --> 00:12:47,919
+The trade, he wrote, followed a
+try-it-and-see method.
+
+183
+00:12:48,269 --> 00:12:53,730
+Workers tested new steels across a range
+of heats to find the best result.
+
+184
+00:12:54,880 --> 00:12:57,845
+Then came the line that ended the case.
+
+185
+00:12:58,195 --> 00:13:02,974
+The patentees, he wrote, did only what a
+multitude of others were doing.
+
+186
+00:13:03,324 --> 00:13:08,444
+Both patents were invalid, and the bill of
+complaint was dismissed with costs.
+
+187
+00:13:09,594 --> 00:13:11,471
+Bethlehem appealed.
+
+188
+00:13:11,821 --> 00:13:17,965
+On the twenty-first of July, 1909, the
+Third Circuit Court of Appeals affirmed.
+
+189
+00:13:18,315 --> 00:13:24,396
+It said the opinion below had so clearly
+stated the reasons that further discussion
+
+190
+00:13:24,396 --> 00:13:25,569
+was unnecessary.
+
+191
+00:13:26,719 --> 00:13:29,364
+Notice what the court did not say.
+
+192
+00:13:29,714 --> 00:13:32,530
+It did not say the tool failed in Paris.
+
+193
+00:13:32,880 --> 00:13:35,781
+It did not say the cutting speed was a
+trick.
+
+194
+00:13:36,131 --> 00:13:41,170
+It said that heating these steels hot, and
+trying different heats, was what many
+
+195
+00:13:41,170 --> 00:13:42,745
+shops were already doing.
+
+196
+00:13:43,095 --> 00:13:45,015
+The result was real.
+
+197
+00:13:45,365 --> 00:13:47,242
+The ownership was not.
+
+198
+00:13:49,192 --> 00:13:51,453
+Taylor did not wait for the court.
+
+199
+00:13:51,803 --> 00:13:58,182
+He was forced to leave Bethlehem Steel in
+1901 after discord with other managers.
+
+200
+00:13:58,532 --> 00:14:03,944
+By one account, he and White received one
+hundred thousand dollars for the English
+
+201
+00:14:03,944 --> 00:14:04,868
+patents alone.
+
+202
+00:14:05,218 --> 00:14:08,695
+The American patent, in the end, was
+nullified.
+
+203
+00:14:09,845 --> 00:14:16,626
+In 1906 he gave the engineering world his
+fuller results, in a paper on the art of
+
+204
+00:14:16,626 --> 00:14:17,867
+cutting metals.
+
+205
+00:14:18,217 --> 00:14:20,841
+And the steel itself kept changing.
+
+206
+00:14:21,191 --> 00:14:27,548
+Taylor and White had moved on by 1903 to a
+steel with eighteen percent tungsten.
+
+207
+00:14:27,898 --> 00:14:31,482
+It became the pattern for the grade we
+call T1.
+
+208
+00:14:31,832 --> 00:14:33,944
+In 1905, J.
+
+209
+00:14:34,294 --> 00:14:35,041
+A.
+
+210
+00:14:35,391 --> 00:14:41,067
+Mathews of the Crucible Steel Company
+patented that steel with one percent
+
+211
+00:14:41,067 --> 00:14:42,217
+vanadium added.
+
+212
+00:14:43,367 --> 00:14:48,679
+T1 was formally classified as high-speed
+steel in 1910.
+
+213
+00:14:49,029 --> 00:14:54,000
+At its height it held about eighty percent
+of the high-speed steel market.
+
+214
+00:14:54,350 --> 00:14:59,327
+Then the Second World War brought
+shortages of tungsten, and molybdenum took
+
+215
+00:14:59,327 --> 00:14:59,982
+its place.
+
+216
+00:15:00,332 --> 00:15:02,849
+That change gave us M2.
+
+217
+00:15:03,999 --> 00:15:07,263
+So the patents died, but the idea did not.
+
+218
+00:15:07,613 --> 00:15:10,771
+The lesson that survived the court was
+simple.
+
+219
+00:15:11,121 --> 00:15:16,211
+Heat the right alloy much hotter than
+carbon steel could take, cool it fast,
+
+220
+00:15:16,211 --> 00:15:19,761
+reheat it, and the edge will stay hard
+when it glows.
+
+221
+00:15:20,911 --> 00:15:25,647
+If you pick up a drill today, you hold a
+descendant of that argument.
+
+222
+00:15:27,597 --> 00:15:30,263
+Let me speak as a machinist would.
+
+223
+00:15:30,613 --> 00:15:33,365
+High-speed steel never went away.
+
+224
+00:15:33,715 --> 00:15:39,494
+It lives wherever a tool has to be tough,
+complicated in shape, or sharpened by
+
+225
+00:15:39,494 --> 00:15:39,859
+hand.
+
+226
+00:15:41,009 --> 00:15:45,489
+M2 is the most widely used high-speed
+steel in industry.
+
+227
+00:15:45,839 --> 00:15:51,263
+It carries about six percent tungsten,
+five percent molybdenum, four percent
+
+228
+00:15:51,263 --> 00:15:53,690
+chromium and two percent vanadium.
+
+229
+00:15:54,040 --> 00:15:57,325
+You find it in twist drills, taps and
+reamers.
+
+230
+00:15:57,675 --> 00:16:03,005
+The same family is used for milling
+cutters, lathe tool bits, hobbing cutters,
+
+231
+00:16:03,005 --> 00:16:06,763
+saw blades, planer and jointer blades, and
+router bits.
+
+232
+00:16:07,913 --> 00:16:12,841
+When a job needs more heat resistance, the
+choice is M42.
+
+233
+00:16:13,191 --> 00:16:17,373
+It carries eight percent cobalt, and it
+has better red hardness.
+
+234
+00:16:17,723 --> 00:16:20,219
+That allows higher cutting speeds.
+
+235
+00:16:20,569 --> 00:16:26,683
+Molybdenum grades reach about sixty-three
+to sixty-five on the Rockwell C scale, and
+
+236
+00:16:26,683 --> 00:16:29,230
+cobalt grades can go up to seventy.
+
+237
+00:16:30,380 --> 00:16:31,809
+Now the speeds.
+
+238
+00:16:32,159 --> 00:16:38,497
+A common university table gives one
+hundred surface feet per minute for HSS in
+
+239
+00:16:38,497 --> 00:16:39,391
+mild steel.
+
+240
+00:16:39,741 --> 00:16:45,395
+That is close to the ninety feet per
+minute Taylor and White reached in 1900.
+
+241
+00:16:45,745 --> 00:16:50,417
+For carbide, the same table says to
+multiply by two and a half.
+
+242
+00:16:50,767 --> 00:16:54,351
+Treat any table as a starting point, not a
+rule.
+
+243
+00:16:55,501 --> 00:16:59,277
+Why does a shop still pick HSS over
+carbide?
+
+244
+00:16:59,627 --> 00:17:05,323
+On a worn lathe or a long, thin part, a
+tough edge forgives more than a hard one.
+
+245
+00:17:05,673 --> 00:17:10,773
+And a ground-to-shape bit on a bench
+grinder is still the quickest way to make
+
+246
+00:17:10,773 --> 00:17:12,734
+a form tool you will use once.
+
+247
+00:17:14,684 --> 00:17:15,921
+So who won?
+
+248
+00:17:16,271 --> 00:17:18,895
+In court, Niles-Bement-Pond won.
+
+249
+00:17:19,245 --> 00:17:21,357
+In the shop, everyone did.
+
+250
+00:17:21,707 --> 00:17:26,145
+The treatment spread because it worked,
+and nobody could hold it back.
+
+251
+00:17:27,295 --> 00:17:32,201
+Taylor and White did not own the idea, and
+they may not have been first.
+
+252
+00:17:32,551 --> 00:17:38,295
+But they gave the trade a clear recipe, a
+number to aim for, and a tool that glowed
+
+253
+00:17:38,295 --> 00:17:40,786
+in front of Paris and kept its edge.
+
+254
+00:17:41,136 --> 00:17:44,101
+The machines had to change to match it.
+
+255
+00:17:45,251 --> 00:17:50,030
+The court said the two men did only what a
+multitude of others were doing.
+
+256
+00:17:50,380 --> 00:17:53,772
+Yet their tool was the one that stunned
+Paris.
+
+257
+00:17:54,122 --> 00:17:58,367
+Were the patents rightly thrown out, or
+did the two men earn them?
+
+258
+00:17:58,717 --> 00:18:00,488
+Tell us in the comments.
+
+259
+00:18:01,638 --> 00:18:07,101
+The next story is about a cutting alloy
+with almost no iron in it, made by an
+
+260
+00:18:07,101 --> 00:18:11,217
+inventor in Indiana, that stayed hard
+where steel gave up.
+
+261
+00:18:12,367 --> 00:18:15,417
+Subscribe, and we will see you for the
+next part.
+

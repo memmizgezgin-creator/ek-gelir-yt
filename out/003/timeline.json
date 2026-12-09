@@ -1,0 +1,1406 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Both Are Invalid",
+      "images": [
+        "court",
+        "patent",
+        "lathe"
+      ],
+      "start": 1.0,
+      "end": 80.68
+    },
+    {
+      "index": 2,
+      "title": "The Rule Nobody Broke",
+      "images": [
+        "shop",
+        "toolbit",
+        "furnace"
+      ],
+      "start": 80.68,
+      "end": 157.821
+    },
+    {
+      "index": 3,
+      "title": "Bethlehem, 1898",
+      "images": [
+        "bethlehem",
+        "taylor",
+        "shop"
+      ],
+      "start": 157.821,
+      "end": 256.029
+    },
+    {
+      "index": 4,
+      "title": "What the Patent Said",
+      "images": [
+        "patent",
+        "furnace",
+        "toolbit"
+      ],
+      "start": 256.029,
+      "end": 372.787
+    },
+    {
+      "index": 5,
+      "title": "Paris, 1900",
+      "images": [
+        "paris",
+        "lathe",
+        "chips"
+      ],
+      "start": 372.787,
+      "end": 472.841
+    },
+    {
+      "index": 6,
+      "title": "The Machines Could Not Keep Up",
+      "images": [
+        "planer",
+        "shop",
+        "lathe"
+      ],
+      "start": 472.841,
+      "end": 548.47
+    },
+    {
+      "index": 7,
+      "title": "Bethlehem Sues Niles-Bement-Pond",
+      "images": [
+        "court",
+        "patent",
+        "bethlehem"
+      ],
+      "start": 548.47,
+      "end": 644.663
+    },
+    {
+      "index": 8,
+      "title": "The Man Who May Have Got There First",
+      "images": [
+        "bethlehem",
+        "furnace",
+        "taylor"
+      ],
+      "start": 644.663,
+      "end": 728.099
+    },
+    {
+      "index": 9,
+      "title": "What the Judge Found",
+      "images": [
+        "court",
+        "patent",
+        "shop"
+      ],
+      "start": 728.099,
+      "end": 829.192
+    },
+    {
+      "index": 10,
+      "title": "What Came After the Patent",
+      "images": [
+        "hss",
+        "taylor",
+        "bethlehem"
+      ],
+      "start": 829.192,
+      "end": 927.597
+    },
+    {
+      "index": 11,
+      "title": "Where you see it today",
+      "images": [
+        "drill",
+        "hob",
+        "hss"
+      ],
+      "start": 927.597,
+      "end": 1034.684
+    },
+    {
+      "index": 12,
+      "title": "Who Really Won",
+      "images": [
+        "court",
+        "hss",
+        "mushet"
+      ],
+      "start": 1034.684,
+      "end": 1097.367
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 10.515,
+      "text": "On the twenty-ninth of January, 1909, a federal judge in New Jersey ruled on the two patents behind high-speed steel."
+    },
+    {
+      "section": 1,
+      "start": 10.865,
+      "end": 12.486,
+      "text": "He wrote three words."
+    },
+    {
+      "section": 1,
+      "start": 12.836,
+      "end": 14.521,
+      "text": "Both are invalid."
+    },
+    {
+      "section": 1,
+      "start": 14.871,
+      "end": 19.863,
+      "text": "Nine years earlier, the same two men had stunned the engineers of Paris."
+    },
+    {
+      "section": 1,
+      "start": 21.013,
+      "end": 23.701,
+      "text": "At stake was who owned a heat treatment."
+    },
+    {
+      "section": 1,
+      "start": 24.051,
+      "end": 31.326,
+      "text": "Frederick Winslow Taylor and Maunsel White had found a way to make tool steel cut three times faster."
+    },
+    {
+      "section": 1,
+      "start": 31.676,
+      "end": 37.436,
+      "text": "Their employer, Bethlehem Steel, sued a company called Niles-Bement-Pond over it."
+    },
+    {
+      "section": 1,
+      "start": 37.786,
+      "end": 40.986,
+      "text": "And the court said the two men had invented nothing."
+    },
+    {
+      "section": 1,
+      "start": 42.136,
+      "end": 47.192,
+      "text": "This is the second part of a story about the race for harder cutting tools."
+    },
+    {
+      "section": 1,
+      "start": 47.542,
+      "end": 53.046,
+      "text": "The first part was Robert Mushet, whose steel hardened by itself in plain air."
+    },
+    {
+      "section": 1,
+      "start": 53.396,
+      "end": 56.425,
+      "text": "It was an important tool steel of its day."
+    },
+    {
+      "section": 1,
+      "start": 56.775,
+      "end": 61.853,
+      "text": "But it still obeyed the old rule of the shop floor: never let the edge get hot."
+    },
+    {
+      "section": 1,
+      "start": 62.203,
+      "end": 68.133,
+      "text": "Taylor and White broke that rule on purpose, and that is exactly why this story matters."
+    },
+    {
+      "section": 1,
+      "start": 69.283,
+      "end": 71.395,
+      "text": "So here is the question."
+    },
+    {
+      "section": 1,
+      "start": 71.745,
+      "end": 74.54,
+      "text": "How could a court say that after Paris?"
+    },
+    {
+      "section": 1,
+      "start": 74.89,
+      "end": 78.73,
+      "text": "And did a third man find the secret before either of them?"
+    },
+    {
+      "section": 2,
+      "start": 80.68,
+      "end": 84.499,
+      "text": "Every machinist of 1898 knew the rule."
+    },
+    {
+      "section": 2,
+      "start": 84.849,
+      "end": 87.174,
+      "text": "A tool that glows has failed."
+    },
+    {
+      "section": 2,
+      "start": 87.524,
+      "end": 93.113,
+      "text": "The edge turns color, the chip turns blue, and a few minutes later the tool is dull."
+    },
+    {
+      "section": 2,
+      "start": 93.463,
+      "end": 97.261,
+      "text": "You stop the lathe, you walk to the grinder, you start again."
+    },
+    {
+      "section": 2,
+      "start": 98.411,
+      "end": 100.587,
+      "text": "That rule was not a habit."
+    },
+    {
+      "section": 2,
+      "start": 100.937,
+      "end": 102.238,
+      "text": "It was physics."
+    },
+    {
+      "section": 2,
+      "start": 102.588,
+      "end": 110.204,
+      "text": "Carbon steel gets its hardness from heat treatment, and it loses that hardness when the cutting edge runs hot."
+    },
+    {
+      "section": 2,
+      "start": 110.554,
+      "end": 117.957,
+      "text": "So the shop ran slow, and the speed of the whole factory was set by how much heat one small tool could stand."
+    },
+    {
+      "section": 2,
+      "start": 119.107,
+      "end": 122.2,
+      "text": "Toolmakers had a rule for the furnace too."
+    },
+    {
+      "section": 2,
+      "start": 122.55,
+      "end": 132.79,
+      "text": "Before Taylor and White, tool steel was heated for hardening in a fairly narrow range, around fourteen hundred to sixteen hundred degrees Fahrenheit."
+    },
+    {
+      "section": 2,
+      "start": 133.14,
+      "end": 136.575,
+      "text": "Go hotter and you risked ruining the steel."
+    },
+    {
+      "section": 2,
+      "start": 136.925,
+      "end": 138.61,
+      "text": "Everyone knew that."
+    },
+    {
+      "section": 2,
+      "start": 138.96,
+      "end": 142.864,
+      "text": "It was the first thing an apprentice learned about the fire."
+    },
+    {
+      "section": 2,
+      "start": 144.014,
+      "end": 149.433,
+      "text": "Taylor and White decided to find out what happened if you went much, much hotter."
+    },
+    {
+      "section": 2,
+      "start": 149.783,
+      "end": 151.767,
+      "text": "The answer surprised them."
+    },
+    {
+      "section": 2,
+      "start": 152.117,
+      "end": 155.871,
+      "text": "But before we get to the numbers, we need to see where they worked."
+    },
+    {
+      "section": 3,
+      "start": 157.821,
+      "end": 164.456,
+      "text": "Frederick Taylor joined the Bethlehem Steel Company in Pennsylvania in 1898."
+    },
+    {
+      "section": 3,
+      "start": 164.806,
+      "end": 169.265,
+      "text": "He came to solve an expensive machine-shop capacity problem."
+    },
+    {
+      "section": 3,
+      "start": 169.615,
+      "end": 173.263,
+      "text": "In plain terms, the shop could not turn out enough work."
+    },
+    {
+      "section": 3,
+      "start": 174.413,
+      "end": 182.413,
+      "text": "Between 1898 and 1900 he worked with Maunsel White and a team of assistants on tool steels."
+    },
+    {
+      "section": 3,
+      "start": 182.763,
+      "end": 185.771,
+      "text": "Their method was patient and unglamorous."
+    },
+    {
+      "section": 3,
+      "start": 186.121,
+      "end": 192.307,
+      "text": "They tested many combinations of steel and heat, and they kept detailed records of every one."
+    },
+    {
+      "section": 3,
+      "start": 192.657,
+      "end": 197.393,
+      "text": "One account says they worked with no regard for conventional wisdom."
+    },
+    {
+      "section": 3,
+      "start": 198.543,
+      "end": 207.461,
+      "text": "They took good tool steels, including Mushet steel, and heated them to much higher temperatures than the industry considered desirable."
+    },
+    {
+      "section": 3,
+      "start": 207.811,
+      "end": 220.653,
+      "text": "A modern metallurgist, writing about this work, sets a tungsten steel hardened at fourteen hundred and seventy degrees against the same kind of steel taken to twenty-one hundred and ninety."
+    },
+    {
+      "section": 3,
+      "start": 221.803,
+      "end": 225.409,
+      "text": "The reason it works is now fairly well understood."
+    },
+    {
+      "section": 3,
+      "start": 225.759,
+      "end": 230.708,
+      "text": "At the higher heat, more of the tungsten carbide dissolves into the steel."
+    },
+    {
+      "section": 3,
+      "start": 231.058,
+      "end": 237.394,
+      "text": "That leaves tungsten in solution, and it slows the softening when the tool later runs hot."
+    },
+    {
+      "section": 3,
+      "start": 237.744,
+      "end": 241.136,
+      "text": "The old rule was not wrong for carbon steel."
+    },
+    {
+      "section": 3,
+      "start": 241.486,
+      "end": 244.046,
+      "text": "It was wrong for these new alloys."
+    },
+    {
+      "section": 3,
+      "start": 245.196,
+      "end": 249.036,
+      "text": "Taylor and White had found a steel that could take the heat."
+    },
+    {
+      "section": 3,
+      "start": 249.386,
+      "end": 254.079,
+      "text": "Now they had to write down exactly how, because they wanted a patent."
+    },
+    {
+      "section": 4,
+      "start": 256.029,
+      "end": 264.541,
+      "text": "The two patents are numbered six hundred sixty-eight, two hundred sixty-nine, and six hundred sixty-eight, two hundred seventy."
+    },
+    {
+      "section": 4,
+      "start": 264.891,
+      "end": 269.691,
+      "text": "The first was filed on the twentieth of October, 1899."
+    },
+    {
+      "section": 4,
+      "start": 270.041,
+      "end": 274.351,
+      "text": "The second was filed on the tenth of August, 1900."
+    },
+    {
+      "section": 4,
+      "start": 274.701,
+      "end": 279.245,
+      "text": "Both were granted on the nineteenth of February, 1901."
+    },
+    {
+      "section": 4,
+      "start": 279.595,
+      "end": 284.288,
+      "text": "The title was plain: metal-cutting tool and method of making same."
+    },
+    {
+      "section": 4,
+      "start": 285.438,
+      "end": 288.361,
+      "text": "Read the second one like a heat treater."
+    },
+    {
+      "section": 4,
+      "start": 288.711,
+      "end": 294.364,
+      "text": "The steel must contain at least three percent chromium and at least six percent tungsten."
+    },
+    {
+      "section": 4,
+      "start": 294.714,
+      "end": 304.378,
+      "text": "The example in the patent has about three point eight percent chromium, eight percent tungsten, and one and eighty-five hundredths percent carbon."
+    },
+    {
+      "section": 4,
+      "start": 305.528,
+      "end": 307.32,
+      "text": "Then come three steps."
+    },
+    {
+      "section": 4,
+      "start": 307.67,
+      "end": 316.673,
+      "text": "First, heat the tool to at least seventeen hundred and twenty-five degrees Fahrenheit, or in a narrower claim, eighteen hundred and fifty."
+    },
+    {
+      "section": 4,
+      "start": 317.023,
+      "end": 321.332,
+      "text": "Second, cool it rapidly to below fifteen hundred and fifty."
+    },
+    {
+      "section": 4,
+      "start": 321.682,
+      "end": 327.015,
+      "text": "Third, reheat it to above seven hundred and below twelve hundred and sixty."
+    },
+    {
+      "section": 4,
+      "start": 328.165,
+      "end": 331.344,
+      "text": "In the first patent, one claim goes further."
+    },
+    {
+      "section": 4,
+      "start": 331.694,
+      "end": 339.587,
+      "text": "It tells the toolmaker to heat the steel up to the temperature at which it softens or crumbles when touched with a rod."
+    },
+    {
+      "section": 4,
+      "start": 339.937,
+      "end": 341.303,
+      "text": "Think about that."
+    },
+    {
+      "section": 4,
+      "start": 341.653,
+      "end": 346.474,
+      "text": "The instruction is to heat the tool to the edge of ruin, and then stop."
+    },
+    {
+      "section": 4,
+      "start": 347.624,
+      "end": 354.941,
+      "text": "The patent also says that treated tools show a coarser, more crystalline grain than untreated ones."
+    },
+    {
+      "section": 4,
+      "start": 355.291,
+      "end": 360.539,
+      "text": "To a toolmaker raised on carbon steel, that would look like a spoiled bar."
+    },
+    {
+      "section": 4,
+      "start": 360.889,
+      "end": 363.919,
+      "text": "It was the sign that the treatment had worked."
+    },
+    {
+      "section": 4,
+      "start": 365.069,
+      "end": 367.543,
+      "text": "So did it work in a real cut?"
+    },
+    {
+      "section": 4,
+      "start": 367.893,
+      "end": 370.837,
+      "text": "In 1900, Paris got to see."
+    },
+    {
+      "section": 5,
+      "start": 372.787,
+      "end": 378.611,
+      "text": "At the Paris Exposition of 1900, Taylor and White showed their new cutting tool."
+    },
+    {
+      "section": 5,
+      "start": 378.961,
+      "end": 383.015,
+      "text": "By one account, it cut at sixty to eighty metres a minute."
+    },
+    {
+      "section": 5,
+      "start": 383.365,
+      "end": 387.055,
+      "text": "And as it cut, the nose of the tool glowed dull red."
+    },
+    {
+      "section": 5,
+      "start": 388.205,
+      "end": 389.955,
+      "text": "Stop and picture that."
+    },
+    {
+      "section": 5,
+      "start": 390.305,
+      "end": 395.041,
+      "text": "Every machinist had been taught that a glowing tool was a dead tool."
+    },
+    {
+      "section": 5,
+      "start": 395.391,
+      "end": 400.745,
+      "text": "Here was one at dull red heat, still holding its edge and still making chips."
+    },
+    {
+      "section": 5,
+      "start": 401.095,
+      "end": 405.831,
+      "text": "Taylor and White had first put their results in front of the public here."
+    },
+    {
+      "section": 5,
+      "start": 406.181,
+      "end": 410.149,
+      "text": "A demonstration of the new tools caused a sensation."
+    },
+    {
+      "section": 5,
+      "start": 411.299,
+      "end": 420.494,
+      "text": "The steel on show had about one and eighty-five hundredths percent carbon, three point eight percent chromium and eight percent tungsten."
+    },
+    {
+      "section": 5,
+      "start": 420.844,
+      "end": 424.833,
+      "text": "It cut quickly, and it held its hardness at dull red heat."
+    },
+    {
+      "section": 5,
+      "start": 425.183,
+      "end": 427.445,
+      "text": "That is where the name comes from."
+    },
+    {
+      "section": 5,
+      "start": 427.795,
+      "end": 430.653,
+      "text": "It became known as high-speed steel."
+    },
+    {
+      "section": 5,
+      "start": 431.803,
+      "end": 433.126,
+      "text": "One caution."
+    },
+    {
+      "section": 5,
+      "start": 433.476,
+      "end": 440.623,
+      "text": "Those metre figures come from a trade account of a show cut, and a show cut is not a day of production."
+    },
+    {
+      "section": 5,
+      "start": 440.973,
+      "end": 448.482,
+      "text": "The figure usually given for the gain is that cutting speed tripled, from thirty surface feet per minute to ninety."
+    },
+    {
+      "section": 5,
+      "start": 448.832,
+      "end": 451.669,
+      "text": "That is the number a shop could hope for."
+    },
+    {
+      "section": 5,
+      "start": 452.819,
+      "end": 455.891,
+      "text": "Here is a quick question before we go on."
+    },
+    {
+      "section": 5,
+      "start": 456.241,
+      "end": 460.828,
+      "text": "Do you think a court would call this an invention, or just good experiment?"
+    },
+    {
+      "section": 5,
+      "start": 461.978,
+      "end": 466.607,
+      "text": "Before we answer that, there was a more practical problem waiting back home."
+    },
+    {
+      "section": 5,
+      "start": 466.957,
+      "end": 468.771,
+      "text": "The tool was ready."
+    },
+    {
+      "section": 5,
+      "start": 469.121,
+      "end": 470.891,
+      "text": "The lathes were not."
+    },
+    {
+      "section": 6,
+      "start": 472.841,
+      "end": 477.044,
+      "text": "Think about what three times the cutting speed does to a machine."
+    },
+    {
+      "section": 6,
+      "start": 477.394,
+      "end": 483.005,
+      "text": "A lathe built to push a tool at thirty feet a minute was built around that figure."
+    },
+    {
+      "section": 6,
+      "start": 483.355,
+      "end": 488.069,
+      "text": "Its drive, its spindle, its bed and its tool post all assumed it."
+    },
+    {
+      "section": 6,
+      "start": 489.219,
+      "end": 493.102,
+      "text": "Triple the speed and you triple the demands on all of them."
+    },
+    {
+      "section": 6,
+      "start": 493.452,
+      "end": 498.913,
+      "text": "The chip comes off faster and heavier, and the load on the tool post rises with it."
+    },
+    {
+      "section": 6,
+      "start": 499.263,
+      "end": 503.786,
+      "text": "Belts slip, gears take shock, and a light machine starts to chatter."
+    },
+    {
+      "section": 6,
+      "start": 504.936,
+      "end": 507.069,
+      "text": "The sources say it plainly."
+    },
+    {
+      "section": 6,
+      "start": 507.419,
+      "end": 511.281,
+      "text": "The process called for heavier, more rigid machine tools."
+    },
+    {
+      "section": 6,
+      "start": 511.631,
+      "end": 518.244,
+      "text": "That prompted redesigns, and it led to the replacement of machinery already installed in shops."
+    },
+    {
+      "section": 6,
+      "start": 519.394,
+      "end": 523.405,
+      "text": "So the new steel was a gift to some and a bill to others."
+    },
+    {
+      "section": 6,
+      "start": 523.755,
+      "end": 528.107,
+      "text": "A shop that wanted the speed also had to buy heavier machines."
+    },
+    {
+      "section": 6,
+      "start": 528.457,
+      "end": 532.915,
+      "text": "Add a patent fee on top, and you can see why someone would fight it."
+    },
+    {
+      "section": 6,
+      "start": 534.065,
+      "end": 536.796,
+      "text": "This is where the rivalry begins."
+    },
+    {
+      "section": 6,
+      "start": 537.146,
+      "end": 540.346,
+      "text": "On one side stood the men who held the patents."
+    },
+    {
+      "section": 6,
+      "start": 540.696,
+      "end": 546.52,
+      "text": "On the other stood a company that wanted to use the heat treatment without owning their claim."
+    },
+    {
+      "section": 7,
+      "start": 548.47,
+      "end": 553.441,
+      "text": "Bethlehem Steel took Niles-Bement-Pond to court over the two patents."
+    },
+    {
+      "section": 7,
+      "start": 553.791,
+      "end": 559.209,
+      "text": "The case is Bethlehem Steel Company against Niles-Bement-Pond Company."
+    },
+    {
+      "section": 7,
+      "start": 559.559,
+      "end": 564.85,
+      "text": "It was heard in the federal court in New Jersey, and the judge was named Cross."
+    },
+    {
+      "section": 7,
+      "start": 566.0,
+      "end": 570.501,
+      "text": "The judge said at the start that the issues were largely of fact."
+    },
+    {
+      "section": 7,
+      "start": 570.851,
+      "end": 573.454,
+      "text": "So the case came down to evidence."
+    },
+    {
+      "section": 7,
+      "start": 573.804,
+      "end": 575.852,
+      "text": "Was this heat treatment new?"
+    },
+    {
+      "section": 7,
+      "start": 576.202,
+      "end": 578.698,
+      "text": "Or had people already been doing it?"
+    },
+    {
+      "section": 7,
+      "start": 579.848,
+      "end": 585.288,
+      "text": "The court found that it was not new, and the evidence was painful for the patentees."
+    },
+    {
+      "section": 7,
+      "start": 585.638,
+      "end": 591.739,
+      "text": "One question put to a witness asked whether the novelty lay in the method or the process."
+    },
+    {
+      "section": 7,
+      "start": 592.089,
+      "end": 594.308,
+      "text": "The answer was one word."
+    },
+    {
+      "section": 7,
+      "start": 594.658,
+      "end": 595.853,
+      "text": "Entirely."
+    },
+    {
+      "section": 7,
+      "start": 597.003,
+      "end": 599.776,
+      "text": "The patents did not claim a new steel."
+    },
+    {
+      "section": 7,
+      "start": 600.126,
+      "end": 608.297,
+      "text": "The judge wrote that the patentees did not invent any new composition or any improved composition of steel."
+    },
+    {
+      "section": 7,
+      "start": 608.647,
+      "end": 613.319,
+      "text": "Whatever they had, it was a way of heating and cooling known alloys."
+    },
+    {
+      "section": 7,
+      "start": 614.469,
+      "end": 616.517,
+      "text": "Then came the second blow."
+    },
+    {
+      "section": 7,
+      "start": 616.867,
+      "end": 620.451,
+      "text": "The patents spoke of a point where the steel breaks down."
+    },
+    {
+      "section": 7,
+      "start": 620.801,
+      "end": 628.715,
+      "text": "The court found that, in the trade, there was no such thing as a breaking-down point of the kind the patents described."
+    },
+    {
+      "section": 7,
+      "start": 629.065,
+      "end": 631.817,
+      "text": "Experts said they had never heard of it."
+    },
+    {
+      "section": 7,
+      "start": 632.967,
+      "end": 635.378,
+      "text": "So what had other people been doing?"
+    },
+    {
+      "section": 7,
+      "start": 635.728,
+      "end": 637.819,
+      "text": "That is where the case turned."
+    },
+    {
+      "section": 7,
+      "start": 638.169,
+      "end": 642.713,
+      "text": "But first, there is a stranger question, one the court never heard."
+    },
+    {
+      "section": 8,
+      "start": 644.663,
+      "end": 647.5,
+      "text": "Was Taylor really the one who found it?"
+    },
+    {
+      "section": 8,
+      "start": 647.85,
+      "end": 649.663,
+      "text": "Not everyone agrees."
+    },
+    {
+      "section": 8,
+      "start": 650.813,
+      "end": 656.659,
+      "text": "A 1998 letter to the Journal of Management History makes a different claim."
+    },
+    {
+      "section": 8,
+      "start": 657.009,
+      "end": 662.47,
+      "text": "It says the discovery was made by accident by a man named Edmund B."
+    },
+    {
+      "section": 8,
+      "start": 662.82,
+      "end": 669.028,
+      "text": "Lewis, of the Bethlehem Iron Company, on the thirty-first of October, 1898."
+    },
+    {
+      "section": 8,
+      "start": 669.378,
+      "end": 676.418,
+      "text": "It says Taylor and White did not make the original discovery of the benefit of the high-heat treatment."
+    },
+    {
+      "section": 8,
+      "start": 676.768,
+      "end": 683.36,
+      "text": "And it says that Taylor later pushed Lewis to resign, so that Taylor and White could claim the discovery."
+    },
+    {
+      "section": 8,
+      "start": 684.51,
+      "end": 689.673,
+      "text": "The letter rests on a 1994 paper by Wrege and Greenwood."
+    },
+    {
+      "section": 8,
+      "start": 690.023,
+      "end": 694.865,
+      "text": "Its title asks whether the discovery at Bethlehem was an accident."
+    },
+    {
+      "section": 8,
+      "start": 696.015,
+      "end": 697.722,
+      "text": "I should be careful here."
+    },
+    {
+      "section": 8,
+      "start": 698.072,
+      "end": 703.085,
+      "text": "This is one researcher's account, in a letter, and I cannot show it settled."
+    },
+    {
+      "section": 8,
+      "start": 703.435,
+      "end": 706.614,
+      "text": "But Taylor himself wrote something that fits it."
+    },
+    {
+      "section": 8,
+      "start": 706.964,
+      "end": 713.62,
+      "text": "He said that hardly a step had been taken which could be said to have originated with any one man."
+    },
+    {
+      "section": 8,
+      "start": 714.77,
+      "end": 721.255,
+      "text": "So the honest answer is that nobody knows exactly who first saw a tool survive that heat."
+    },
+    {
+      "section": 8,
+      "start": 721.605,
+      "end": 726.149,
+      "text": "What we do know is that the court heard a version of the same idea."
+    },
+    {
+      "section": 9,
+      "start": 728.099,
+      "end": 733.518,
+      "text": "On the twenty-ninth of January, 1909, Judge Cross gave his ruling."
+    },
+    {
+      "section": 9,
+      "start": 733.868,
+      "end": 743.105,
+      "text": "He found that it was common practice in the trade to heat alloy steels like these to temperatures above the so-called breaking-down point."
+    },
+    {
+      "section": 9,
+      "start": 743.455,
+      "end": 752.757,
+      "text": "He found that temperatures as high as any in the patents, or higher, were used in ordinary practice, and not just in isolated cases."
+    },
+    {
+      "section": 9,
+      "start": 753.907,
+      "end": 757.299,
+      "text": "He also accepted what he called a public use."
+    },
+    {
+      "section": 9,
+      "start": 757.649,
+      "end": 763.835,
+      "text": "Chrome-tungsten steel had been treated at temperatures that exceeded even the patent's limit."
+    },
+    {
+      "section": 9,
+      "start": 764.185,
+      "end": 767.919,
+      "text": "The trade, he wrote, followed a try-it-and-see method."
+    },
+    {
+      "section": 9,
+      "start": 768.269,
+      "end": 773.73,
+      "text": "Workers tested new steels across a range of heats to find the best result."
+    },
+    {
+      "section": 9,
+      "start": 774.88,
+      "end": 777.845,
+      "text": "Then came the line that ended the case."
+    },
+    {
+      "section": 9,
+      "start": 778.195,
+      "end": 782.974,
+      "text": "The patentees, he wrote, did only what a multitude of others were doing."
+    },
+    {
+      "section": 9,
+      "start": 783.324,
+      "end": 788.444,
+      "text": "Both patents were invalid, and the bill of complaint was dismissed with costs."
+    },
+    {
+      "section": 9,
+      "start": 789.594,
+      "end": 791.471,
+      "text": "Bethlehem appealed."
+    },
+    {
+      "section": 9,
+      "start": 791.821,
+      "end": 797.965,
+      "text": "On the twenty-first of July, 1909, the Third Circuit Court of Appeals affirmed."
+    },
+    {
+      "section": 9,
+      "start": 798.315,
+      "end": 805.569,
+      "text": "It said the opinion below had so clearly stated the reasons that further discussion was unnecessary."
+    },
+    {
+      "section": 9,
+      "start": 806.719,
+      "end": 809.364,
+      "text": "Notice what the court did not say."
+    },
+    {
+      "section": 9,
+      "start": 809.714,
+      "end": 812.53,
+      "text": "It did not say the tool failed in Paris."
+    },
+    {
+      "section": 9,
+      "start": 812.88,
+      "end": 815.781,
+      "text": "It did not say the cutting speed was a trick."
+    },
+    {
+      "section": 9,
+      "start": 816.131,
+      "end": 822.745,
+      "text": "It said that heating these steels hot, and trying different heats, was what many shops were already doing."
+    },
+    {
+      "section": 9,
+      "start": 823.095,
+      "end": 825.015,
+      "text": "The result was real."
+    },
+    {
+      "section": 9,
+      "start": 825.365,
+      "end": 827.242,
+      "text": "The ownership was not."
+    },
+    {
+      "section": 10,
+      "start": 829.192,
+      "end": 831.453,
+      "text": "Taylor did not wait for the court."
+    },
+    {
+      "section": 10,
+      "start": 831.803,
+      "end": 838.182,
+      "text": "He was forced to leave Bethlehem Steel in 1901 after discord with other managers."
+    },
+    {
+      "section": 10,
+      "start": 838.532,
+      "end": 844.868,
+      "text": "By one account, he and White received one hundred thousand dollars for the English patents alone."
+    },
+    {
+      "section": 10,
+      "start": 845.218,
+      "end": 848.695,
+      "text": "The American patent, in the end, was nullified."
+    },
+    {
+      "section": 10,
+      "start": 849.845,
+      "end": 857.867,
+      "text": "In 1906 he gave the engineering world his fuller results, in a paper on the art of cutting metals."
+    },
+    {
+      "section": 10,
+      "start": 858.217,
+      "end": 860.841,
+      "text": "And the steel itself kept changing."
+    },
+    {
+      "section": 10,
+      "start": 861.191,
+      "end": 867.548,
+      "text": "Taylor and White had moved on by 1903 to a steel with eighteen percent tungsten."
+    },
+    {
+      "section": 10,
+      "start": 867.898,
+      "end": 871.482,
+      "text": "It became the pattern for the grade we call T1."
+    },
+    {
+      "section": 10,
+      "start": 871.832,
+      "end": 873.944,
+      "text": "In 1905, J."
+    },
+    {
+      "section": 10,
+      "start": 874.294,
+      "end": 875.041,
+      "text": "A."
+    },
+    {
+      "section": 10,
+      "start": 875.391,
+      "end": 882.217,
+      "text": "Mathews of the Crucible Steel Company patented that steel with one percent vanadium added."
+    },
+    {
+      "section": 10,
+      "start": 883.367,
+      "end": 888.679,
+      "text": "T1 was formally classified as high-speed steel in 1910."
+    },
+    {
+      "section": 10,
+      "start": 889.029,
+      "end": 894.0,
+      "text": "At its height it held about eighty percent of the high-speed steel market."
+    },
+    {
+      "section": 10,
+      "start": 894.35,
+      "end": 899.982,
+      "text": "Then the Second World War brought shortages of tungsten, and molybdenum took its place."
+    },
+    {
+      "section": 10,
+      "start": 900.332,
+      "end": 902.849,
+      "text": "That change gave us M2."
+    },
+    {
+      "section": 10,
+      "start": 903.999,
+      "end": 907.263,
+      "text": "So the patents died, but the idea did not."
+    },
+    {
+      "section": 10,
+      "start": 907.613,
+      "end": 910.771,
+      "text": "The lesson that survived the court was simple."
+    },
+    {
+      "section": 10,
+      "start": 911.121,
+      "end": 919.761,
+      "text": "Heat the right alloy much hotter than carbon steel could take, cool it fast, reheat it, and the edge will stay hard when it glows."
+    },
+    {
+      "section": 10,
+      "start": 920.911,
+      "end": 925.647,
+      "text": "If you pick up a drill today, you hold a descendant of that argument."
+    },
+    {
+      "section": 11,
+      "start": 927.597,
+      "end": 930.263,
+      "text": "Let me speak as a machinist would."
+    },
+    {
+      "section": 11,
+      "start": 930.613,
+      "end": 933.365,
+      "text": "High-speed steel never went away."
+    },
+    {
+      "section": 11,
+      "start": 933.715,
+      "end": 939.859,
+      "text": "It lives wherever a tool has to be tough, complicated in shape, or sharpened by hand."
+    },
+    {
+      "section": 11,
+      "start": 941.009,
+      "end": 945.489,
+      "text": "M2 is the most widely used high-speed steel in industry."
+    },
+    {
+      "section": 11,
+      "start": 945.839,
+      "end": 953.69,
+      "text": "It carries about six percent tungsten, five percent molybdenum, four percent chromium and two percent vanadium."
+    },
+    {
+      "section": 11,
+      "start": 954.04,
+      "end": 957.325,
+      "text": "You find it in twist drills, taps and reamers."
+    },
+    {
+      "section": 11,
+      "start": 957.675,
+      "end": 966.763,
+      "text": "The same family is used for milling cutters, lathe tool bits, hobbing cutters, saw blades, planer and jointer blades, and router bits."
+    },
+    {
+      "section": 11,
+      "start": 967.913,
+      "end": 972.841,
+      "text": "When a job needs more heat resistance, the choice is M42."
+    },
+    {
+      "section": 11,
+      "start": 973.191,
+      "end": 977.373,
+      "text": "It carries eight percent cobalt, and it has better red hardness."
+    },
+    {
+      "section": 11,
+      "start": 977.723,
+      "end": 980.219,
+      "text": "That allows higher cutting speeds."
+    },
+    {
+      "section": 11,
+      "start": 980.569,
+      "end": 989.23,
+      "text": "Molybdenum grades reach about sixty-three to sixty-five on the Rockwell C scale, and cobalt grades can go up to seventy."
+    },
+    {
+      "section": 11,
+      "start": 990.38,
+      "end": 991.809,
+      "text": "Now the speeds."
+    },
+    {
+      "section": 11,
+      "start": 992.159,
+      "end": 999.391,
+      "text": "A common university table gives one hundred surface feet per minute for HSS in mild steel."
+    },
+    {
+      "section": 11,
+      "start": 999.741,
+      "end": 1005.395,
+      "text": "That is close to the ninety feet per minute Taylor and White reached in 1900."
+    },
+    {
+      "section": 11,
+      "start": 1005.745,
+      "end": 1010.417,
+      "text": "For carbide, the same table says to multiply by two and a half."
+    },
+    {
+      "section": 11,
+      "start": 1010.767,
+      "end": 1014.351,
+      "text": "Treat any table as a starting point, not a rule."
+    },
+    {
+      "section": 11,
+      "start": 1015.501,
+      "end": 1019.277,
+      "text": "Why does a shop still pick HSS over carbide?"
+    },
+    {
+      "section": 11,
+      "start": 1019.627,
+      "end": 1025.323,
+      "text": "On a worn lathe or a long, thin part, a tough edge forgives more than a hard one."
+    },
+    {
+      "section": 11,
+      "start": 1025.673,
+      "end": 1032.734,
+      "text": "And a ground-to-shape bit on a bench grinder is still the quickest way to make a form tool you will use once."
+    },
+    {
+      "section": 12,
+      "start": 1034.684,
+      "end": 1035.921,
+      "text": "So who won?"
+    },
+    {
+      "section": 12,
+      "start": 1036.271,
+      "end": 1038.895,
+      "text": "In court, Niles-Bement-Pond won."
+    },
+    {
+      "section": 12,
+      "start": 1039.245,
+      "end": 1041.357,
+      "text": "In the shop, everyone did."
+    },
+    {
+      "section": 12,
+      "start": 1041.707,
+      "end": 1046.145,
+      "text": "The treatment spread because it worked, and nobody could hold it back."
+    },
+    {
+      "section": 12,
+      "start": 1047.295,
+      "end": 1052.201,
+      "text": "Taylor and White did not own the idea, and they may not have been first."
+    },
+    {
+      "section": 12,
+      "start": 1052.551,
+      "end": 1060.786,
+      "text": "But they gave the trade a clear recipe, a number to aim for, and a tool that glowed in front of Paris and kept its edge."
+    },
+    {
+      "section": 12,
+      "start": 1061.136,
+      "end": 1064.101,
+      "text": "The machines had to change to match it."
+    },
+    {
+      "section": 12,
+      "start": 1065.251,
+      "end": 1070.03,
+      "text": "The court said the two men did only what a multitude of others were doing."
+    },
+    {
+      "section": 12,
+      "start": 1070.38,
+      "end": 1073.772,
+      "text": "Yet their tool was the one that stunned Paris."
+    },
+    {
+      "section": 12,
+      "start": 1074.122,
+      "end": 1078.367,
+      "text": "Were the patents rightly thrown out, or did the two men earn them?"
+    },
+    {
+      "section": 12,
+      "start": 1078.717,
+      "end": 1080.488,
+      "text": "Tell us in the comments."
+    },
+    {
+      "section": 12,
+      "start": 1081.638,
+      "end": 1091.217,
+      "text": "The next story is about a cutting alloy with almost no iron in it, made by an inventor in Indiana, that stayed hard where steel gave up."
+    },
+    {
+      "section": 12,
+      "start": 1092.367,
+      "end": 1095.417,
+      "text": "Subscribe, and we will see you for the next part."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 1097.367
+}
