@@ -272,6 +272,7 @@ HOOK_MAX_SHOT = 3.5         # no picture in the hook stays longer than this
 REFRAME_STEP = 4.5          # long shots are split into punch-in reframes about this long
 HOOK_REFRAME_STEP = 3.0
 MAX_FILE_REUSE = 2
+REPORT_REUSE = 4 if (ROOT / "config" / "no-ai-images").exists() else MAX_FILE_REUSE   # zero-cost mode: photos are scarce, gate tolerates 4 uses
 SEGMENT = 15                # clips cross-dissolved per segment, segments are joined with a cut
 
 
@@ -381,7 +382,7 @@ def report(vid: str, plan: list) -> dict:
         if s.get("_file") and id(s) not in seen:
             seen.add(id(s))
             files[s["_file"]] = files.get(s["_file"], 0) + 1
-    reused = {f: c for f, c in files.items() if c > MAX_FILE_REUSE}
+    reused = {f: c for f, c in files.items() if c > REPORT_REUSE}
     types: dict[str, int] = {}
     for s in {id(s): s for s, _, _, _ in plan}.values():
         types[s["type"]] = types.get(s["type"], 0) + 1
@@ -485,9 +486,11 @@ def film_spec(vid: str, spec: dict, starts: list[float], ends: list[float]) -> N
         for _ in range(len(names)):
             n = names[turn % len(names)]
             turn += 1
+            if cursor[n] + length + 1 >= dur[n] - 5:
+                cursor[n] = 8.0 + 0.37 * (turn % 7)      # wrap: a different stretch of the same film
             if cursor[n] + length + 1 < dur[n] - 5:
                 sh.update(type="film", file=n, start=round(cursor[n], 2))
-                cursor[n] += length + 2.0
+                cursor[n] += length + 0.6
                 n_film += 1
                 break
     log(f"film shots: {n_film} of {len(spec['shots'])} (from {len(names)} films)")
