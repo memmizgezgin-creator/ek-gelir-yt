@@ -34,7 +34,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
-from common import ASSETS, OUT, load_json, log, save_json, fail
+from common import ASSETS, OUT, ROOT, load_json, log, save_json, fail
 
 W, H, FPS = 1920, 1080, 25
 XF = 0.5
@@ -297,7 +297,11 @@ def timing(spec: dict, sents: list[dict], duration: float) -> tuple[list[float],
 def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -> list[Image.Image]:
     t = s["type"]
     seed = int(s.get("seed", 2000 + i))
-    if t in ("illus", "title"):
+    if t == "title" and s.get("bg_file"):
+        img = Image.open(ASSETS / vid / s["bg_file"]).convert("RGB")
+        frames = [title_frame(cover(img), s["text"])]
+        s["_depth"] = False
+    elif t in ("illus", "title"):
         img = illustration(s["prompt"], spec["style"], illus_path(vid, s["prompt"], seed), seed, costs)
         frames = [cover(img)] if t == "illus" else [title_frame(img, s["text"])]
         s["_depth"] = t == "illus"
@@ -399,8 +403,55 @@ def write_sentences(vid: str) -> None:
     log(f"{len(lines)} sentences, {tl['duration'] / 60:.1f} min -> out/{vid}/sentences.txt")
 
 
+NO_AI_FLAG = ROOT / "config" / "no-ai-images"   # file present = zero-cost mode: no paid image generation
+
+
+def no_ai_spec(vid: str, spec: dict, spec_path: Path) -> dict:
+    """Zero-cost mode: every illustration shot that is not already generated becomes a licensed photo shot
+    (best keyword match between the prompt and the image keys, least-used file first). Written back to the spec
+    so frames and render agree. Idempotent."""
+    import re
+    files = sorted(p.name for p in (ASSETS / vid).glob("*") if p.is_file() and p.suffix.lower() in (".jpg", ".jpeg", ".png"))
+    if not files:
+        fail(f"no licensed images in assets/{vid} for zero-cost mode")
+    usage = {f: 0 for f in files}
+    for sh in spec["shots"]:
+        if sh["type"] == "photo" and sh.get("file") in usage:
+            usage[sh["file"]] += 1
+    changed = 0
+    for i, sh in enumerate(spec["shots"]):
+        if sh["type"] not in ("illus", "title") or sh.get("bg_file"):
+            continue
+        seed = int(sh.get("seed", 2000 + i))
+        if illus_path(vid, sh["prompt"], seed).exists():
+            continue
+        words = [w for w in re.findall(r"[a-z]+", sh["prompt"].lower()) if len(w) > 3]
+
+        def score(f: str) -> tuple:
+            key = f.rsplit("-", 1)[0]
+            hit = any(w.startswith(key[:5]) or key.startswith(w[:5]) for w in words)
+            return (usage[f] >= MAX_FILE_REUSE, not hit, usage[f], f)
+
+        f = min(files, key=score)
+        usage[f] += 1
+        changed += 1
+        if sh["type"] == "title":
+            sh["bg_file"] = f
+        else:
+            new = {k: v for k, v in sh.items() if k in ("s", "at", "move")}
+            new.update(type="photo", file=f)
+            sh.clear()
+            sh.update(new)
+    if changed:
+        save_json(spec_path, spec)
+        log(f"zero-cost mode: {changed} illustration shots replaced by licensed photos")
+    return spec
+
+
 def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int) -> None:
     spec = load_json(spec_path)
+    if NO_AI_FLAG.exists():
+        spec = no_ai_spec(vid, spec, spec_path)
     tl = load_json(OUT / vid / "timeline.json")
     sents = tl.get("sentences") or fail("timeline has no sentence timings (rerun tts.py)")
     duration = tl["duration"]
