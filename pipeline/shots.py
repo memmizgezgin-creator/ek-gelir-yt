@@ -334,7 +334,7 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
              "-frames:v", "1", str(still)])
         frames = [cover(Image.open(still).convert("RGB"))]
         s["_film"] = str(f)
-        s["_file"] = f.name
+        s["_file"] = f"{f.name}@{int(float(s.get('start', 0)))}"
     elif t == "words":
         frames = words_frames(s["lines"])
     elif t == "compare":
@@ -448,6 +448,51 @@ def no_ai_spec(vid: str, spec: dict, spec_path: Path) -> dict:
     return spec
 
 
+def film_spec(vid: str, spec: dict, starts: list[float], ends: list[float]) -> None:
+    """Moving footage fallback: photo shots that would repeat a picture too often, plus every 4th photo shot,
+    become film shots cut from assets/<id>/films/ (distinct segments, round robin). In memory only, deterministic.
+    No films on disk = nothing changes (Ken Burns stills)."""
+    fdir = ASSETS / vid / "films"
+    films = sorted(p for p in fdir.glob("*") if p.is_file()) if fdir.exists() else []
+    if not films:
+        return
+    dur = {}
+    for f in films:
+        try:
+            d = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                               "-of", "csv=p=0", str(f)], text=True).strip())
+        except Exception:
+            continue
+        if d > 20:
+            dur[f.name] = d
+    if not dur:
+        return
+    names = sorted(dur)
+    cursor = {n: min(12.0, dur[n] * 0.1) for n in names}   # skip leaders
+    seen: dict[str, int] = {}
+    n_film, k, turn = 0, 0, 0
+    for i, sh in enumerate(spec["shots"]):
+        if sh["type"] != "photo" or not sh.get("file"):
+            continue
+        length = ends[i] - starts[i]
+        hook = starts[i] < HOOK_SECONDS
+        if length > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS) or length < 1.5:
+            continue
+        seen[sh["file"]] = seen.get(sh["file"], 0) + 1
+        k += 1
+        if seen[sh["file"]] <= MAX_FILE_REUSE and k % 4:
+            continue
+        for _ in range(len(names)):
+            n = names[turn % len(names)]
+            turn += 1
+            if cursor[n] + length + 1 < dur[n] - 5:
+                sh.update(type="film", file=n, start=round(cursor[n], 2))
+                cursor[n] += length + 2.0
+                n_film += 1
+                break
+    log(f"film shots: {n_film} of {len(spec['shots'])} (from {len(names)} films)")
+
+
 def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int) -> None:
     spec = load_json(spec_path)
     if NO_AI_FLAG.exists():
@@ -456,6 +501,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
     sents = tl.get("sentences") or fail("timeline has no sentence timings (rerun tts.py)")
     duration = tl["duration"]
     starts, ends = timing(spec, sents, duration)
+    film_spec(vid, spec, starts, ends)
     work = OUT / vid / "shots"
     work.mkdir(parents=True, exist_ok=True)
     costs_file = OUT / vid / "costs.json"

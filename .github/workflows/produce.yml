@@ -108,6 +108,7 @@ jobs:
       - name: Images (Wikimedia Commons, licensed only)
         run: |
           python pipeline/images.py ${{ steps.topic.outputs.id }}
+          PIXABAY_API_KEY="${{ secrets.PIXABAY_API_KEY }}" python pipeline/films.py ${{ steps.topic.outputs.id }} || true
           python pipeline/preview_assets.py ${{ steps.topic.outputs.id }}
 
       - name: Narration (Chatterbox on DeepInfra, Kokoro fallback)
