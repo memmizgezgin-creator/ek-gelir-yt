@@ -335,6 +335,11 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
              "-frames:v", "1", str(still)])
         frames = [cover(Image.open(still).convert("RGB"))]
         s["_film"] = str(f)
+        try:
+            s["_dur"] = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                                       "-of", "csv=p=0", str(f)], text=True).strip())
+        except Exception:
+            pass
         s["_file"] = f"{f.name}@{int(float(s.get('start', 0)))}"
     elif t == "words":
         frames = words_frames(s["lines"])
@@ -555,6 +560,14 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                     p = work / f"f{i + 1:03d}-r{j}.jpg"
                     reframe(paths[0], j, p)
                 expanded.append((s, a + j * step, a + (j + 1) * step, [p]))
+        elif s["type"] == "film" and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
+            k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
+            step = (b - a) / k
+            for j in range(k):      # each piece jumps to a different stretch of the film: a real cut, not a continuation
+                room = max(1.0, float(s.get("_dur", 600)) - step - 6.0)
+                piece = {**s, "start": round((float(s.get("start", 0)) + j * 9.0) % room, 2), "_a0": a + j * step}
+                piece["_file"] = f"{Path(s['_film']).name}@{int(piece['start'])}"
+                expanded.append((piece, a + j * step, a + (j + 1) * step, paths))
         elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
             # long cards change view (pull back / push in) so the screen never holds still past the limit
             k = math.ceil((b - a) / 6.0)

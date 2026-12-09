@@ -14,7 +14,7 @@ import argparse
 import json
 import subprocess
 
-from common import ASSETS, OUT, SCRIPTS, find_script, load_json, log, save_json
+from common import ASSETS, OUT, ROOT, SCRIPTS, find_script, load_json, log, save_json
 
 MIN_MINUTES = 12.0
 MIN_IMAGES = 10
