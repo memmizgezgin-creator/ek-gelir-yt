@@ -133,3 +133,15 @@
 - The film fallback replaces every 4th photo shot of 1.5-6 s with a clip that often starts on a title card or car; write explicit film shots with chosen start times.
 - Check the film frames before use: Prelinger clips begin with title cards, road scenes and skylines; steel-mill and heat-treat segments sit later in the files.
 - Court-ruling episodes need period courtroom or newspaper-engraving photos fetched up front; modern courthouse photos always fail.
+- Printed Expo posters and postcards carry tiny text; use the colour Detroit-style Paris gate/palace photos instead.
+- Ruler, dial and glass-rod film clips mislead under unrelated lines; use them only when the line is about measuring.
+- Never use CAD or HAER drawing scans (e.g. copy lathe) as full-screen photos.
+- Abstract lines ("higher speeds") need an illustration, not magnet or lab stock photos.
+- Check archive film clips for modern cars and roads before using them in a 1900s story.
+- Modern courthouse interiors read as wrong for a 1909 case; illustrate a period courtroom.
+- A card must not name people or figures its narration sentence lacks (check split sentences).
+- Recount card share from the real shot list; shots-report.json can be stale.
+- Wood planes, thread gauges, magnet fields and glass rods are off-topic for metal-cutting lines; illustrate the action instead.
+- Locomotive scans (e.g. lathe-3) are not machine-shop photos; reject at fetch time.
+- Check illustrations after rendering; QA fixes are written blind and can still produce garbled or modern details.
+- Furnace film clips repeat quickly; limit them to about one in three shots.

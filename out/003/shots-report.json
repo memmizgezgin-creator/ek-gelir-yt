@@ -1,37 +1,15 @@
 {
-  "shots": 245,
-  "average_seconds": 4.48,
-  "longest_seconds": 12.37,
-  "too_long": [
-    37,
-    51,
-    62,
-    74,
-    91,
-    117,
-    118,
-    121,
-    134,
-    139,
-    140,
-    149,
-    166,
-    170,
-    172,
-    176,
-    177,
-    181,
-    188,
-    189,
-    195
-  ],
+  "shots": 277,
+  "average_seconds": 3.96,
+  "longest_seconds": 7.86,
+  "too_long": [],
   "reused_too_often": {},
   "types": {
-    "words": 24,
-    "photo": 59,
-    "film": 67,
+    "words": 25,
+    "photo": 60,
+    "film": 105,
     "title": 1,
     "compare": 4
   },
-  "card_share": 0.18
+  "card_share": 0.15
 }

@@ -20,7 +20,7 @@
       "s": 3,
       "move": "out",
       "type": "photo",
-      "file": "paris-1.jpg"
+      "file": "paris-11.jpg"
     },
     {
       "s": 4,
@@ -57,9 +57,9 @@
     },
     {
       "s": 9,
-      "type": "film",
-      "file": "ia-ToughFri1938.mp4",
-      "start": 440
+      "move": "in",
+      "type": "photo",
+      "file": "mushet-3.jpg"
     },
     {
       "s": 10,
@@ -77,7 +77,7 @@
       "s": 12,
       "move": "left",
       "type": "photo",
-      "file": "lathe-7.jpg"
+      "file": "lathe-10.jpg"
     },
     {
       "s": 13,
@@ -121,9 +121,9 @@
     },
     {
       "s": 19,
-      "type": "film",
-      "file": "ia-steelrule.mp4",
-      "start": 260
+      "move": "in",
+      "type": "photo",
+      "file": "lathe-3.jpg"
     },
     {
       "s": 20,
@@ -135,7 +135,7 @@
       "s": 22,
       "move": "in",
       "type": "photo",
-      "file": "chips-14.png"
+      "file": "chips-1.jpg"
     },
     {
       "s": 23,
@@ -153,7 +153,7 @@
       "s": 25,
       "move": "left",
       "type": "photo",
-      "file": "lathe-6.jpg"
+      "file": "toolbit-10.jpg"
     },
     {
       "s": 26,
@@ -187,9 +187,9 @@
     },
     {
       "s": 34,
-      "type": "film",
-      "file": "ia-ToughFri1938.mp4",
-      "start": 320
+      "move": "in",
+      "type": "photo",
+      "file": "lathe-6.jpg"
     },
     {
       "s": 35,
@@ -288,9 +288,9 @@
     },
     {
       "s": 52,
-      "type": "film",
-      "file": "ia-steelrule.mp4",
-      "start": 200
+      "move": "in",
+      "type": "photo",
+      "file": "chips-10.jpg"
     },
     {
       "s": 53,
@@ -309,9 +309,9 @@
     },
     {
       "s": 55,
-      "move": "out",
-      "type": "photo",
-      "file": "bethlehem-9.jpg"
+      "type": "film",
+      "file": "ia-ToughFri1938.mp4",
+      "start": 360
     },
     {
       "s": 57,
@@ -331,27 +331,26 @@
       "s": 59,
       "move": "right",
       "type": "photo",
-      "file": "shop-15.jpg"
+      "file": "toolbit-1.png"
     },
     {
       "s": 61,
       "move": "out",
       "type": "photo",
-      "file": "chips-14.png"
+      "file": "shop-1.jpg"
     },
     {
       "s": 62,
       "type": "words",
       "lines": [
-        "HEAT IT TO",
-        "THE EDGE OF RUIN"
+        "THINK ABOUT THAT."
       ]
     },
     {
       "s": 64,
       "move": "in",
       "type": "photo",
-      "file": "lathe-5.jpg"
+      "file": "bethlehem-10.jpg"
     },
     {
       "s": 65,
@@ -363,13 +362,13 @@
       "s": 66,
       "move": "in",
       "type": "photo",
-      "file": "lathe-6.jpg"
+      "file": "chips-11.jpg"
     },
     {
       "s": 68,
       "move": "left",
       "type": "photo",
-      "file": "paris-1.jpg"
+      "file": "paris-11.jpg"
     },
     {
       "s": 69,
@@ -403,9 +402,9 @@
     },
     {
       "s": 76,
-      "type": "film",
-      "file": "ia-steelrule.mp4",
-      "start": 320
+      "move": "in",
+      "type": "photo",
+      "file": "lathe-7.jpg"
     },
     {
       "s": 77,
@@ -426,7 +425,7 @@
       "s": 81,
       "move": "in",
       "type": "photo",
-      "file": "paris-15.jpg"
+      "file": "lathe-9.png"
     },
     {
       "s": 83,
@@ -457,7 +456,7 @@
       "s": 88,
       "move": "in",
       "type": "photo",
-      "file": "shop-4.jpg"
+      "file": "toolbit-11.jpg"
     },
     {
       "s": 91,
@@ -469,13 +468,13 @@
       "s": 92,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-8.jpg"
+      "file": "lathe-10.jpg"
     },
     {
       "s": 94,
-      "type": "film",
-      "file": "ia-ToughFri1938.mp4",
-      "start": 327
+      "move": "in",
+      "type": "photo",
+      "file": "chips-12.jpg"
     },
     {
       "s": 95,
@@ -517,9 +516,9 @@
     },
     {
       "s": 103,
-      "move": "in",
       "type": "photo",
-      "file": "taylor-4.jpg"
+      "file": "taylor-2.jpg",
+      "move": "in"
     },
     {
       "s": 104,
@@ -546,19 +545,21 @@
       "s": 107,
       "move": "in",
       "type": "photo",
-      "file": "bethlehem-8.jpg"
+      "file": "court-1.jpg"
     },
     {
       "s": 108,
       "move": "left",
       "type": "photo",
-      "file": "mushet-4.jpg"
+      "file": "bethlehem-11.jpg"
     },
     {
       "s": 110,
-      "move": "in",
-      "type": "photo",
-      "file": "bethlehem-5.jpg"
+      "type": "words",
+      "lines": [
+        "WAS THIS HEAT",
+        "TREATMENT NEW?"
+      ]
     },
     {
       "s": 112,
@@ -604,9 +605,9 @@
     },
     {
       "s": 122,
-      "move": "in",
-      "type": "photo",
-      "file": "lathe-7.jpg"
+      "type": "film",
+      "file": "ia-SteelASy1936.mp4",
+      "start": 850
     },
     {
       "s": 124,
@@ -634,9 +635,11 @@
     },
     {
       "s": 131,
-      "move": "right",
-      "type": "photo",
-      "file": "taylor-8.jpg"
+      "type": "words",
+      "lines": [
+        "NOT THE ORIGINAL",
+        "DISCOVERY"
+      ]
     },
     {
       "s": 132,
@@ -666,7 +669,7 @@
       "s": 138,
       "move": "in",
       "type": "photo",
-      "file": "taylor-2.jpg"
+      "file": "bethlehem-12.jpg"
     },
     {
       "s": 139,
@@ -676,9 +679,9 @@
     },
     {
       "s": 140,
-      "move": "in",
-      "type": "photo",
-      "file": "bethlehem-9.jpg"
+      "type": "film",
+      "file": "ia-SteelASy1936.mp4",
+      "start": 600
     },
     {
       "s": 141,
@@ -696,9 +699,9 @@
     },
     {
       "s": 143,
-      "move": "left",
-      "type": "photo",
-      "file": "bethlehem-5.jpg"
+      "type": "film",
+      "file": "ia-SteelASy1936.mp4",
+      "start": 780
     },
     {
       "s": 144,
@@ -708,9 +711,9 @@
     },
     {
       "s": 146,
-      "type": "film",
-      "file": "ia-OpenRoadA.mp4",
-      "start": 208
+      "move": "in",
+      "type": "photo",
+      "file": "toolbit-12.jpg"
     },
     {
       "s": 147,
@@ -799,9 +802,9 @@
     },
     {
       "s": 164,
-      "type": "film",
-      "file": "ia-ToughFri1938.mp4",
-      "start": 603
+      "move": "in",
+      "type": "photo",
+      "file": "bethlehem-13.jpg"
     },
     {
       "s": 165,
@@ -817,12 +820,9 @@
     },
     {
       "s": 168,
-      "type": "words",
-      "lines": [
-        "1905: J. A. MATHEWS",
-        "CRUCIBLE STEEL",
-        "1% VANADIUM ADDED"
-      ]
+      "move": "in",
+      "type": "photo",
+      "file": "toolbit-14.jpg"
     },
     {
       "s": 171,
@@ -849,9 +849,9 @@
     },
     {
       "s": 177,
-      "move": "right",
       "type": "photo",
-      "file": "drill-11.jpg"
+      "file": "drill-1.jpg",
+      "move": "in"
     },
     {
       "s": 178,
@@ -889,9 +889,9 @@
     },
     {
       "s": 184,
-      "move": "left",
-      "type": "photo",
-      "file": "drill-1.jpg"
+      "type": "film",
+      "file": "ia-ToughFri1938.mp4",
+      "start": 550
     },
     {
       "s": 185,
@@ -901,15 +901,15 @@
     },
     {
       "s": 186,
-      "move": "right",
-      "type": "photo",
-      "file": "drill-3.jpg"
+      "type": "film",
+      "file": "ia-ToughFri1938.mp4",
+      "start": 500
     },
     {
       "s": 188,
-      "type": "film",
-      "file": "ia-steelrule.mp4",
-      "start": 268
+      "move": "in",
+      "type": "photo",
+      "file": "chips-13.png"
     },
     {
       "s": 189,
@@ -964,16 +964,14 @@
       "s": 198,
       "type": "words",
       "lines": [
-        "SO WHO WON?",
-        "IN COURT, NILES-",
-        "BEMENT-POND WON"
+        "SO WHO WON?"
       ]
     },
     {
       "s": 200,
       "move": "in",
       "type": "photo",
-      "file": "chips-13.jpg"
+      "file": "chips-14.jpg"
     },
     {
       "s": 202,
@@ -985,7 +983,7 @@
       "s": 203,
       "move": "right",
       "type": "photo",
-      "file": "paris-14.jpg"
+      "file": "paris-5.jpg"
     },
     {
       "s": 204,
@@ -995,9 +993,9 @@
     },
     {
       "s": 206,
-      "type": "film",
-      "file": "ia-ToughFri1938.mp4",
-      "start": 328
+      "move": "in",
+      "type": "photo",
+      "file": "paris-7.jpg"
     },
     {
       "s": 207,
@@ -1016,7 +1014,7 @@
       "s": 209,
       "move": "right",
       "type": "photo",
-      "file": "toolbit-12.jpg"
+      "file": "toolbit-3.jpg"
     },
     {
       "s": 210,
