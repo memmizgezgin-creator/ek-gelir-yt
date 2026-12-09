@@ -4,6 +4,8 @@ on:
     branches: [free-lab]
     paths: [tools/freelab/**, .github/workflows/freelab.yml]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -15,3 +17,7 @@ jobs:
       - run: python tools/freelab/probe.py out
       - uses: actions/upload-artifact@v4
         with: {name: freelab, path: out}
+      - run: |
+          mkdir -p freelab-out && cp -r out/* freelab-out/
+          git config user.name github-actions; git config user.email actions@github.com
+          git add freelab-out && git commit -qm "freelab output" && git push
