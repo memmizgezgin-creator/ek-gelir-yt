@@ -1,0 +1,9 @@
+{
+ "pollinations": "ok 74282B 1s image/jpeg",
+ "horde": "FAIL HTTP Error 403: Forbidden",
+ "edge_tts": "ok 29232B",
+ "wikimedia": "ok 200",
+ "archive": "ok 200",
+ "hf": "ok 200",
+ "cf": "ok 200"
+}
