@@ -1,0 +1,17 @@
+name: freelab
+on:
+  push:
+    branches: [free-lab]
+    paths: [tools/freelab/**, .github/workflows/freelab.yml]
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install edge-tts
+      - run: python tools/freelab/probe.py out
+      - uses: actions/upload-artifact@v4
+        with: {name: freelab, path: out}
