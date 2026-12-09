@@ -154,5 +154,35 @@
     "video_id": "cfrROAUUu5w",
     "url": "https://youtube.com/shorts/cfrROAUUu5w",
     "posted_at": "2026-12-06T21:59:36Z"
+  },
+  {
+    "key": "003-1",
+    "id": "003",
+    "n": 1,
+    "file": "003-short-1.mp4",
+    "title": "The Tool That Glowed Red and Kept Cutting",
+    "hook": "GLOWING, STILL CUTTING",
+    "seconds": 50.9,
+    "status": "pending"
+  },
+  {
+    "key": "003-2",
+    "id": "003",
+    "n": 2,
+    "file": "003-short-2.mp4",
+    "title": "The Inventors Who Stunned Paris, Then Lost in Court",
+    "hook": "THE PATENTS DIED",
+    "seconds": 49.6,
+    "status": "pending"
+  },
+  {
+    "key": "003-3",
+    "id": "003",
+    "n": 3,
+    "file": "003-short-3.mp4",
+    "title": "Did Taylor Take Credit for Another Man's Discovery?",
+    "hook": "WHO REALLY FOUND IT",
+    "seconds": 50.8,
+    "status": "pending"
   }
 ]
