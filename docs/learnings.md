@@ -121,3 +121,15 @@
 - Fetch period photos by action (forging, pouring steel, hardening), not by company or place; place names return derelict buildings.
 - Plan illustration slots for the middle of the story; few usable photos otherwise means repeated portraits and empty sheds.
 - Reject photos with modern vehicles, tourists or visible stamped text, and thin letterbox strips of drills.
+- Film clips pulled in automatically can be off-topic (cars, skylines, title cards); check them or keep them out of historical segments.
+- Courthouse photos are modern and rarely usable; plan illustrations for court-ruling sentences.
+- Fetch more period interiors and portraits per topic; a thin photo pool forces 3x repeats and generic scans.
+- Rejected or unreadable scans (drawings, tiny strips) get swapped for random film clips (cars, skylines); check for them before QA.
+- Count usable period photos before writing shots; if there are fewer than half the photo slots, plan more illustrations up front instead of repeating photos.
+- Keep the QA illustration cap for fixes; plan most illustrations at script time.
+- Reject derelict ruins, locomotive scans and magnet-field pictures at fetch time; they fill history lines with off-topic images.
+- Words-card text must repeat only facts in the narration line it plays under.
+- Zero-cost mode turns illustration shots into photos automatically; do not count on illustrations, fetch more period photos instead.
+- The film fallback replaces every 4th photo shot of 1.5-6 s with a clip that often starts on a title card or car; write explicit film shots with chosen start times.
+- Check the film frames before use: Prelinger clips begin with title cards, road scenes and skylines; steel-mill and heat-treat segments sit later in the files.
+- Court-ruling episodes need period courtroom or newspaper-engraving photos fetched up front; modern courthouse photos always fail.

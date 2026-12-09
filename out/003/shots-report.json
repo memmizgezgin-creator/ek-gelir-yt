@@ -1,27 +1,37 @@
 {
-  "shots": 278,
-  "average_seconds": 3.95,
-  "longest_seconds": 7.86,
-  "too_long": [],
-  "reused_too_often": {
-    "mushet-5.jpg": 3,
-    "lathe-1.png": 3,
-    "lathe-4.jpg": 3,
-    "lathe-8.jpg": 3,
-    "shop-15.jpg": 4,
-    "lathe-5.jpg": 4,
-    "chips-14.png": 4,
-    "lathe-2.jpg": 4,
-    "chips-13.jpg": 3,
-    "mushet-3.jpg": 3,
-    "taylor-7.jpg": 3,
-    "drill-5.jpg": 3
-  },
+  "shots": 245,
+  "average_seconds": 4.48,
+  "longest_seconds": 12.37,
+  "too_long": [
+    37,
+    51,
+    62,
+    74,
+    91,
+    117,
+    118,
+    121,
+    134,
+    139,
+    140,
+    149,
+    166,
+    170,
+    172,
+    176,
+    177,
+    181,
+    188,
+    189,
+    195
+  ],
+  "reused_too_often": {},
   "types": {
-    "photo": 123,
-    "words": 27,
+    "words": 24,
+    "photo": 59,
+    "film": 67,
     "title": 1,
     "compare": 4
   },
-  "card_share": 0.2
+  "card_share": 0.18
 }
