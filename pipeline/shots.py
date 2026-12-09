@@ -555,6 +555,11 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                     p = work / f"f{i + 1:03d}-r{j}.jpg"
                     reframe(paths[0], j, p)
                 expanded.append((s, a + j * step, a + (j + 1) * step, [p]))
+        elif s["type"] == "film" and b - a > (HOOK_MAX_SHOT if hook else MAX_SHOT_SECONDS):
+            k = math.ceil((b - a) / (HOOK_REFRAME_STEP if hook else REFRAME_STEP))
+            step = (b - a) / k
+            for j in range(k):      # same film, later stretch each time (shot_clip offsets by a - _a0)
+                expanded.append((s, a + j * step, a + (j + 1) * step, paths))
         elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
             # long cards change view (pull back / push in) so the screen never holds still past the limit
             k = math.ceil((b - a) / 6.0)
