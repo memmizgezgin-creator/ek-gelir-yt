@@ -97,3 +97,13 @@
 - 10 subs: 7 from 5 videos, 2 from the channel page, 1 from search. Best conversion per 1,000 views: Mushet long (6.76, "Hardness Race 1/6" in title), air-hardening Short (4.9), "hard on the bench, soft in the cut" Short (2.6). War-history Short (1,360 views) converted worst (0.74). Subscribers come from metallurgical paradoxes and series labels, not from war stories.
 - 65+ viewers = 44.3 % of watch time. Search terms seen: tungsten, stellite, widia.
 - Topic order decided: finish Hardness Race (003 Taylor-White 2/6, 057 "Why diamond cannot cut steel" 5/6, 058 PCD 6/6), then a workshop mini-series starting with Johansson gage blocks (070). Prefer paradox angles in titles and Shorts.
+- Zero-cost mode keyword matching picks wrong filler (banana chips, wok, locomotives for steel chips); fetch 15+ topical period photos per section or keep illustration budget.
+- Court lines need period courtroom or illustration; modern courthouse and cabin interiors fail.
+- Museum-bit photos on white with scale bars repeat badly; use at most 3 per episode.
+- Before QA, count usable photos against photo slots; if usable x 2 is below the slot count, fetch more topical photos or plan illustrations up front.
+- Wood bits on white scale-bar scans must never stand in for tool steel or lathe tools.
+- Cap each HAER white-frame shop interior at 2 uses; four repeats read as a loop.
+- Reserve illustration budget for courtroom, judge and glowing-tool scenes; free photos of them do not exist.
+- Locomotives, food, wood shavings, modern interiors and street scenes must never fill steel or court lines.
+- Zero-cost photo pool of about 35 usable images cannot meet a 30-shot no-repeat rule over 155 shots; fetch 60+ period photos or plan 40+ illustrations before the QA pass.
+- Check illustrations for garbled letters and modern objects after generation; QA of this pass only saw photos, not the new pictures.
