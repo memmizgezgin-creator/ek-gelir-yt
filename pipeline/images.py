@@ -16,7 +16,7 @@ import time
 
 import requests
 
-from common import ASSETS, OUT, find_script, load_json, log, save_json, fail
+from common import ASSETS, OUT, ROOT, find_script, load_json, log, save_json, fail
 
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "ek-gelir-yt/1.0 (https://github.com/memmizgezgin-creator/ek-gelir-yt; archive documentary pipeline) python-requests"
@@ -24,6 +24,8 @@ THUMB_WIDTH = 1280      # a standard Wikimedia thumbnail step; odd sizes and ori
 API_PAUSE = 1.5
 DL_PAUSE = 2.0
 PER_KEY = 9
+if (ROOT / "config" / "no-ai-images").exists():
+    PER_KEY = 15          # zero-cost mode: photos are the only pictures, so fetch more per key (less repetition)
 MIN_WIDTH = 800
 BAD_WORDS = ("logo", "icon", "map of", "flag of", "coat of arms", "signature")
 
