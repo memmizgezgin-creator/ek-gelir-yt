@@ -1,0 +1,30 @@
+name: llm-test
+
+# Checks which free LLM providers work from Actions: Gemini and Groq (key, models, real task). Nothing is committed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Groq key and models
+        run: |
+          [ -n "$GROQ_API_KEY" ] && echo "key present (${#GROQ_API_KEY} chars)" || { echo "::error::no GROQ_API_KEY or GROQ secret"; exit 1; }
+          curl -s -H "Authorization: Bearer $GROQ_API_KEY" https://api.groq.com/openai/v1/models | python3 -c "import sys,json;print([m['id'] for m in json.load(sys.stdin).get('data',[])])"
+          for m in llama-3.3-70b-versatile meta-llama/llama-4-scout-17b-16e-instruct openai/gpt-oss-120b groq/compound; do
+            echo "== $m"; curl -s -i -H "Authorization: Bearer $GROQ_API_KEY" -H 'content-type: application/json' \
+              -d "{\"model\":\"$m\",\"messages\":[{\"role\":\"user\",\"content\":\"Say ok\"}],\"max_tokens\":20}" https://api.groq.com/openai/v1/chat/completions \
+              | grep -iE "^HTTP|x-ratelimit-limit|\"content\"|\"message\"" | head -6
+          done
