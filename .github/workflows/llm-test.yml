@@ -19,12 +19,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Groq key and models
+      - name: Groq limits per model and a 20k token request
         run: |
-          [ -n "$GROQ_API_KEY" ] && echo "key present (${#GROQ_API_KEY} chars)" || { echo "::error::no GROQ_API_KEY or GROQ secret"; exit 1; }
-          curl -s -H "Authorization: Bearer $GROQ_API_KEY" https://api.groq.com/openai/v1/models | python3 -c "import sys,json;print([m['id'] for m in json.load(sys.stdin).get('data',[])])"
-          for m in llama-3.3-70b-versatile meta-llama/llama-4-scout-17b-16e-instruct openai/gpt-oss-120b groq/compound; do
-            echo "== $m"; curl -s -i -H "Authorization: Bearer $GROQ_API_KEY" -H 'content-type: application/json' \
-              -d "{\"model\":\"$m\",\"messages\":[{\"role\":\"user\",\"content\":\"Say ok\"}],\"max_tokens\":20}" https://api.groq.com/openai/v1/chat/completions \
-              | grep -iE "^HTTP|x-ratelimit-limit|\"content\"|\"message\"" | head -6
-          done
+          python3 - <<'PY'
+          import os,requests
+          k=os.environ["GROQ_API_KEY"]
+          big="The quick brown fox jumps over the lazy dog. "*2000   # about 20k tokens
+          for m in ["qwen/qwen3.8-27b","openai/gpt-oss-20b","openai/gpt-oss-120b","allam-2-7b"]:
+              for label,txt in (("small","Say ok"),("20k-token",big+"\nSay ok")):
+                  r=requests.post("https://api.groq.com/openai/v1/chat/completions",headers={"Authorization":"Bearer "+k},
+                      json={"model":m,"messages":[{"role":"user","content":txt}],"max_tokens":50},timeout=120)
+                  h=r.headers
+                  print(m,label,r.status_code,"TPM limit",h.get("x-ratelimit-limit-tokens"),"RPD",h.get("x-ratelimit-limit-requests"),r.text[:160].replace("\n"," "))
+          PY
