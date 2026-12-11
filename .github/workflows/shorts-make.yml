@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
+      HAS_GEMINI: ${{ secrets.GEMINI_API_KEY != '' && 'true' || 'false' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       SHORTS_NO_YEARS: "001 002"   # these two were voiced before years were spoken properly
     steps:
       - uses: actions/checkout@v4
@@ -62,7 +64,19 @@ jobs:
             echo 'EOP'
           } >> "$GITHUB_OUTPUT"
 
-      - name: Pick moments (Claude, Max subscription)
+      - name: Pick moments (Gemini free tier, tried first)
+        id: gem_pick
+        if: env.HAS_GEMINI == 'true'
+        continue-on-error: true
+        run: |
+          for id in ${{ github.event.inputs.ids }}; do
+            [ -d long/$id ] && [ ! -f out/$id/shorts.json ] || continue
+            legacy=""; case " $SHORTS_NO_YEARS " in *" $id "*) legacy="- This episode's voice reads years badly: use no sentence that contains a year written in digits (like 1818).";; esac
+            SHORTS_LEGACY="$legacy" python pipeline/llm_task.py shorts $id
+          done
+
+      - name: Pick moments (Claude, Max subscription) [fallback]
+        if: env.HAS_GEMINI != 'true' || steps.gem_pick.outcome != 'success'
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

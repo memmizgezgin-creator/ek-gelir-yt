@@ -2,7 +2,7 @@ name: produce
 
 on:
   schedule:
-    - cron: "47 2 * * 1,3,5"   # Mon, Wed, Fri 02:47 UTC; GitHub often starts schedules hours late, odd minute and early hour leave room
+    - cron: "47 2 * * *"   # every day 02:47 UTC (one long video a day); GitHub often starts schedules hours late, odd minute and early hour leave room
   workflow_dispatch:
     inputs:
       id:
@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 180
     env:
       FORCE_ID: ${{ github.event.inputs.id }}
+      HAS_GEMINI: ${{ secrets.GEMINI_API_KEY != '' && 'true' || 'false' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -82,15 +84,21 @@ jobs:
             echo 'EOP'
           } >> "$GITHUB_OUTPUT"
 
-      - name: Write and fact-check script (Claude, Max subscription)
-        if: steps.has.outputs.script == 'no'
+      - name: Write and fact-check script (Gemini free tier, tried first)
+        id: gem_script
+        if: steps.has.outputs.script == 'no' && env.HAS_GEMINI == 'true'
+        continue-on-error: true
+        run: python pipeline/llm_task.py script ${{ steps.topic.outputs.id }} ${{ steps.topic.outputs.slug }} "${{ steps.topic.outputs.title }}"
+
+      - name: Write and fact-check script (Claude, Max subscription) [fallback]
+        if: (steps.has.outputs.script == 'no') && (env.HAS_GEMINI != 'true' || steps.gem_script.outcome != 'success')
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: ${{ steps.prompt.outputs.text }}
           claude_args: >-
             --model sonnet
-            --max-turns 60
+            --max-turns 45
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
 
       - name: Save new script right away (so later failures do not waste it)
@@ -131,15 +139,21 @@ jobs:
             } >> "$GITHUB_OUTPUT"
           done
 
-      - name: Shot list (Claude, Max subscription)
-        if: steps.vprompts.outputs.shots == 'no'
+      - name: Shot list (Gemini free tier, tried first)
+        id: gem_shots
+        if: steps.vprompts.outputs.shots == 'no' && env.HAS_GEMINI == 'true'
+        continue-on-error: true
+        run: python pipeline/llm_task.py shots ${{ steps.topic.outputs.id }}
+
+      - name: Shot list (Claude, Max subscription) [fallback]
+        if: (steps.vprompts.outputs.shots == 'no') && (env.HAS_GEMINI != 'true' || steps.gem_shots.outcome != 'success')
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: ${{ steps.vprompts.outputs.shots_gen }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 50
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Save shot list right away
@@ -165,14 +179,21 @@ jobs:
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
-      - name: Visual check (pass 1, Claude)
+      - name: Visual check (pass 1, Claude) (Gemini free tier, tried first)
+        id: gem_qa1
+        if: env.HAS_GEMINI == 'true'
+        continue-on-error: true
+        run: python pipeline/llm_task.py qa ${{ steps.topic.outputs.id }}
+
+      - name: Visual check (pass 1, Claude) [fallback]
+        if: env.HAS_GEMINI != 'true' || steps.gem_qa1.outcome != 'success'
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: ${{ steps.vprompts.outputs.shots_qa }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 50
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Frames (pass 2, only changed shots cost credit)
@@ -181,14 +202,21 @@ jobs:
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
-      - name: Visual check (pass 2, Claude, final score)
+      - name: Visual check (pass 2, Claude, final score) (Gemini free tier, tried first)
+        id: gem_qa2
+        if: env.HAS_GEMINI == 'true'
+        continue-on-error: true
+        run: python pipeline/llm_task.py qa ${{ steps.topic.outputs.id }}
+
+      - name: Visual check (pass 2, Claude, final score) [fallback]
+        if: env.HAS_GEMINI != 'true' || steps.gem_qa2.outcome != 'success'
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: ${{ steps.vprompts.outputs.shots_qa }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 50
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Score after pass 2
@@ -196,25 +224,31 @@ jobs:
         run: echo "score=$(python -c "import json;print(json.load(open('out/${{ steps.topic.outputs.id }}/qa.json')).get('score',0))" 2>/dev/null || echo 0)" >> "$GITHUB_OUTPUT"
 
       - name: Frames (pass 3, only if the score is below 7)
-        if: steps.score.outputs.score < 7
+        if: steps.score.outputs.score < 6
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
         run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
-      - name: Visual check (pass 3, Claude)
-        if: steps.score.outputs.score < 7
+      - name: Visual check (pass 3, Claude) (Gemini free tier, tried first)
+        id: gem_qa3
+        if: steps.score.outputs.score < 6 && env.HAS_GEMINI == 'true'
+        continue-on-error: true
+        run: python pipeline/llm_task.py qa ${{ steps.topic.outputs.id }}
+
+      - name: Visual check (pass 3, Claude) [fallback]
+        if: (steps.score.outputs.score < 6) && (env.HAS_GEMINI != 'true' || steps.gem_qa3.outcome != 'success')
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: ${{ steps.vprompts.outputs.shots_qa }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 50
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Frames (after pass 3)
-        if: steps.score.outputs.score < 7
+        if: steps.score.outputs.score < 6
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
@@ -223,24 +257,6 @@ jobs:
       - name: Score after pass 3
         id: score3
         run: echo "score=$(python -c "import json;print(json.load(open('out/${{ steps.topic.outputs.id }}/qa.json')).get('score',0))" 2>/dev/null || echo 0)" >> "$GITHUB_OUTPUT"
-
-      - name: Visual check (pass 4, Claude, sees the pass 3 pictures)
-        if: steps.score3.outputs.score < 7
-        uses: anthropics/claude-code-action@v1
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          prompt: ${{ steps.vprompts.outputs.shots_qa }}
-          claude_args: >-
-            --model sonnet
-            --max-turns 80
-            --allowedTools "Read,Write,Edit,Glob,Grep"
-
-      - name: Frames (after pass 4)
-        if: steps.score3.outputs.score < 7
-        env:
-          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
-          FAL_KEY: ${{ secrets.FAL_KEY }}
-        run: cd pipeline && python shots.py ${{ steps.topic.outputs.id }} frames ../scripts/${{ steps.topic.outputs.id }}.shots.json
 
       - name: Save shot list and visual check right away
         run: |
@@ -287,17 +303,6 @@ jobs:
           THUMB_STYLE=contact python pipeline/thumbnail.py ${{ steps.topic.outputs.id }}
           { echo 'text<<EOP'; sed -e "s/{{ID}}/${{ steps.topic.outputs.id }}/g" prompts/thumb-b.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
         id: thumb
-
-      - name: Thumbnail photos for style B (Claude, Max subscription)
-        continue-on-error: true
-        uses: anthropics/claude-code-action@v1
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          prompt: ${{ steps.thumb.outputs.text }}
-          claude_args: >-
-            --model sonnet
-            --max-turns 30
-            --allowedTools "Read,Write,Glob"
 
       - name: Thumbnail style B (archive photo, third variant)
         continue-on-error: true
@@ -349,18 +354,6 @@ jobs:
         if: steps.upload.outcome == 'success'
         run: |
           { echo 'text<<EOP'; sed -e "s/{{ID}}/${{ steps.topic.outputs.id }}/g" prompts/localize.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
-
-      - name: Localized titles (Claude, Max subscription)
-        if: steps.upload.outcome == 'success'
-        continue-on-error: true
-        uses: anthropics/claude-code-action@v1
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          prompt: ${{ steps.lp.outputs.text }}
-          claude_args: >-
-            --model sonnet
-            --max-turns 20
-            --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Localized titles on YouTube
         if: steps.upload.outcome == 'success'
