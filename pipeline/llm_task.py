@@ -164,11 +164,17 @@ def main() -> None:
                        "docs/learnings.md", "docs/script-structures.md"])
         files += f"\n\n##### skeleton lines of all existing scripts\n{front_matter_skeletons()}"
         files += f"\n\n##### topics.json entry for {vid}\n{json.dumps(topic, indent=1)}\n\n##### config/series.json\n{series}"
-        prev = [t for t in json.loads(read("topics.json"))["topics"] if t["status"] == "done"]
-        if prev:
-            p = one(f"scripts/{prev[-1]['id']}-*.md")
-            if p:
-                files += f"\n\n##### previous episode (for the series bridge)\n{read(p)[:9000]}"
+        prev_id = None
+        for ser in json.loads(series)["series"]:
+            if vid in ser["episodes"]:
+                i = ser["episodes"].index(vid)
+                prev_id = ser["episodes"][i - 1] if i > 0 else None
+        if prev_id is None:  # not in a series: most recent finished episode
+            done = [t for t in json.loads(read("topics.json"))["topics"] if t["status"] == "done"]
+            prev_id = done[-1]["id"] if done else None
+        p = one(f"scripts/{prev_id}-*.md") if prev_id else None
+        if p:
+            files += f"\n\n##### previous part/episode {prev_id} (for the series bridge)\n{read(p)[:9000]}"
         note = ("Use Google Search to verify every date, name and number before you write the check table; "
                 "cite the real URLs you found. Remove or soften any claim you cannot confirm.")
     elif task_name == "shots":
@@ -187,19 +193,26 @@ def main() -> None:
         task = sub(read("prompts/shots-qa.md"))
         allowed = [re.compile(rf"scripts/{vid}\.shots\.json"), re.compile(rf"out/{vid}/qa\.json"), re.compile(r"docs/learnings\.md")]
         files = paste([f"scripts/{vid}.shots.json", f"out/{vid}/shots-report.json", f"out/{vid}/assets.txt"])
-        images = images_for(f"out/{vid}/qa/sheet-*.jpg", 10)
+        images = images_for(f"out/{vid}/qa/sheet-*.jpg", 60)  # every sheet: 12 shots each, episodes have 160 to 280 shots
         note = "The contact sheets out/<id>/qa/sheet-*.jpg are attached as images. Output the full corrected shots json."
     else:
         fail(f"unknown task {task_name}")
         return
     prompt = WRAPPER.format(search_note=note, allowed=", ".join(a.pattern for a in allowed), task=task, files=files)
     text = call(models, prompt, images, grounding)
+    if task_name == "script":
+        need = [f"scripts/{vid}-{slug}.md", f"scripts/{vid}-{slug}.images.json", f"scripts/{vid}-{slug}-check.md"]
+        got = {m[0].strip() for m in BLOCK.findall(text)}
+        if not all(n in got for n in need):  # nothing is written, so a rerun does not skip the task
+            fail(f"script answer incomplete, missing {[n for n in need if n not in got]}")
     written = write_blocks(text, allowed)
     log(f"llm: wrote {written}")
     if not written:
         fail("model answered but no allowed file block was found")
-    if task_name == "script" and not any(w.endswith(".md") and not w.endswith("-check.md") for w in written):
-        fail("script missing")
+    if task_name == "qa" and f"out/{vid}/qa.json" not in written:
+        fail("qa.json missing")
+    if task_name == "shots" and f"scripts/{vid}.shots.json" not in written:
+        fail("shots json missing")
 
 
 if __name__ == "__main__":
