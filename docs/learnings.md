@@ -150,3 +150,7 @@
 - Openings (Studio 2026-12-12): winners (Mushet 72%, Widia 71% at 0:34) open on a strange concrete claim plus a plain question. Losers (Taylor-White 41%, Red-Hot 49%) open on a court ruling or a general debate. Concrete first, names and dates after.
 - Shorts (Studio 2026-12-12): 80% of traffic is the Shorts feed but 1 of 1,287 long views came from a Short. Best hook "glowed red and kept cutting" 73% stayed, worst abstract irony 27%. Concrete physical or price claims only. Long-video pointers: end card, description link, pinned comment, Related video (Studio task). A spoken pointer is not built yet.
 - Search is about 1% of traffic, so titles stay curiosity style. Channel average CTR 1.97%, best Stellite 2.89%.
+- Flashback (Studio 2026-12-12): Taylor-White lost 25 points at 0:11 to 0:22 on the jump "nine years earlier". No time jump in the first 30 s.
+- Audience: 98% male, 83% 35+, US 34%, 77% mobile. Peak viewing weekdays 16:00 to 22:00, weekends 17:00 to 21:00 (Amsterdam). Uploads now go public at 15:30 Amsterdam (upload.py publishAt, YT_SCHEDULE=off disables).
+- Rewatch spikes: hard number, exact rule or human setback (blue steel timing, heat-treatment instruction, "never let the edge change color", patent lapsed unpaid, M42 eight percent). Repeat one every 2 to 3 minutes.
+- Best Shorts are 47 to 55 s with a concrete technical paradox (about 64% stayed, most likes).

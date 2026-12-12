@@ -136,6 +136,22 @@ def resumable_upload(token: str, path, meta: dict) -> str:
     return ""
 
 
+def next_publish_slot() -> str | None:
+    """Next 15:30 Europe/Amsterdam at least 30 minutes away, as a UTC ISO string.
+    Studio: viewers are busiest 16:00 to 22:00 (weekends 17:00 to 21:00), so go live just before.
+    YT_SCHEDULE=off publishes immediately."""
+    if os.environ.get("YT_SCHEDULE", "") == "off":
+        return None
+    from datetime import datetime, timedelta, timezone
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Amsterdam")
+    now = datetime.now(tz)
+    slot = now.replace(hour=15, minute=30, second=0, microsecond=0)
+    if slot < now + timedelta(minutes=30):
+        slot += timedelta(days=1)
+    return slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
@@ -146,6 +162,7 @@ def main() -> None:
     if not gate.get("passed"):
         fail("quality gate not passed, refusing to upload")
     privacy = os.environ.get("YT_PRIVACY", "private")
+    publish_at = next_publish_slot() if privacy == "public" else None
     old = load_json(OUT / args.vid / "upload.json", {})
     credits = load_json(OUT / args.vid / "credits.json", [])
     token = access_token()
@@ -153,9 +170,12 @@ def main() -> None:
         "snippet": {"title": series.title(args.vid, script.meta["title"]), "description": description(script, credits),
                     "tags": [t.strip() for t in script.meta.get("tags", "").split(",") if t.strip()],
                     "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
+        "status": {"privacyStatus": "private" if publish_at else privacy, "selfDeclaredMadeForKids": False,
                    "containsSyntheticMedia": True},
     }
+    if publish_at:  # goes public by itself at the audience's busy time (Studio 2026-12-12)
+        meta["status"]["publishAt"] = publish_at
+        log(f"scheduled to go public at {publish_at}")
     mp4 = OUT / f"{script_path.stem}.mp4"
     if not mp4.exists():
         mp4 = next(OUT.glob(f"{args.vid}-*.mp4"))
