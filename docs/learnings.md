@@ -147,3 +147,6 @@
 - Furnace film clips repeat quickly; limit them to about one in three shots.
 - Hook (Studio AI, 2026-12-12, Stellite): 35% left in the first 47 s because of a long backstory intro. Subject plus why it is special in 15 to 20 s, backstory after, cold open under 25 s.
 - Closing (same analysis): drop at the summary ("Stellite lost the race..."). Keep the summary under 40 words and put the end-screen pointer before it.
+- Openings (Studio 2026-12-12): winners (Mushet 72%, Widia 71% at 0:34) open on a strange concrete claim plus a plain question. Losers (Taylor-White 41%, Red-Hot 49%) open on a court ruling or a general debate. Concrete first, names and dates after.
+- Shorts (Studio 2026-12-12): 80% of traffic is the Shorts feed but 1 of 1,287 long views came from a Short. Best hook "glowed red and kept cutting" 73% stayed, worst abstract irony 27%. Concrete physical or price claims only. Long-video pointers: end card, description link, pinned comment, Related video (Studio task). A spoken pointer is not built yet.
+- Search is about 1% of traffic, so titles stay curiosity style. Channel average CTR 1.97%, best Stellite 2.89%.
