@@ -154,3 +154,13 @@
 - Audience: 98% male, 83% 35+, US 34%, 77% mobile. Peak viewing weekdays 16:00 to 22:00, weekends 17:00 to 21:00 (Amsterdam). Uploads now go public at 15:30 Amsterdam (upload.py publishAt, YT_SCHEDULE=off disables).
 - Rewatch spikes: hard number, exact rule or human setback (blue steel timing, heat-treatment instruction, "never let the edge change color", patent lapsed unpaid, M42 eight percent). Repeat one every 2 to 3 minutes.
 - Best Shorts are 47 to 55 s with a concrete technical paradox (about 64% stayed, most likes).
+
+## 2026-12-12 QA of episode 057
+- The film fallback in pipeline/shots.py swaps every 4th photo shot for archive clips (cars, skylines, title cards like "Machine Shop Work"); keep it off for modern-topic episodes or pick clips by hand.
+- Plan the QA illustrations for mechanism lines (hot chip, gas cloud, grinding wheel, hard turning); photo pools never cover them.
+- Fetch period press, patent and grinding-shop photos up front; diamond-on-white and retail insert packaging cannot fill 195 shots.
+- Bad fillers seen again: company building exteriors, modern campus or classroom photos, light bulbs, maps, newspaper scans, CAD drawings.
+- Count photo slots against usable photos before writing the list: about 55 good photos for 175 picture slots forces triple reuse; fetch more or plan more illustrations.
+- Beige carbide tool-holder product photos look identical even with different file names; keep them well apart.
+- Put an illustration slot on every mechanism sentence (chip, dissolving, pressing, sintering, brazing) while writing the list, not at QA.
+- QA pass 2 on 057: a re-run QA starts from the saved list; reassign photos by category with a 30-shot gap check in a script, and never leave a mechanism line on a photo (draw it).

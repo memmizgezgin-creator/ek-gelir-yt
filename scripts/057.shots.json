@@ -1,1284 +1,1296 @@
 {
- "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
- "shots": [
-  {
-   "s": 0,
-   "type": "photo",
-   "file": "diamond-10.jpg",
-   "move": "in"
-  },
-  {
-   "s": 1,
-   "type": "illus",
-   "prompt": "Extreme close-up of a small diamond-tipped lathe tool pressed against a spinning bar of hardened steel, the thin bright tip dulling, tiny sparks, dark shop background",
-   "move": "left"
-  },
-  {
-   "s": 2,
-   "type": "words",
-   "lines": [
-    "HARDEST MATERIAL",
-    "IN THE SHOP",
-    "FAILS ON STEEL"
-   ]
-  },
-  {
-   "s": 3,
-   "type": "illus",
-   "prompt": "A steel lathe insert cutting a spinning steel bar, a ribbon of glowing chip curling away, dark workshop, sparks",
-   "move": "out"
-  },
-  {
-   "s": 4,
-   "type": "title",
-   "text": "WHAT BEAT DIAMOND ON STEEL?",
-   "prompt": "A lone diamond-tipped lathe tool beside a hardened steel bar in a dim 1950s machine shop, a worn tip, soft light from a high window",
-   "move": "right"
-  },
-  {
-   "s": 5,
-   "type": "photo",
-   "file": "portrait-11.jpg",
-   "move": "in"
-  },
-  {
-   "s": 6,
-   "type": "photo",
-   "file": "lab-12.jpg",
-   "move": "left"
-  },
-  {
-   "s": 7,
-   "type": "words",
-   "lines": [
-    "HARDNESS RACE",
-    "PART FIVE"
-   ]
-  },
-  {
-   "s": 8,
-   "type": "photo",
-   "file": "carbide-3.jpg",
-   "move": "out"
-  },
-  {
-   "s": 9,
-   "type": "illus",
-   "prompt": "A carbide-tipped tool cutting a spinning steel shaft on a metal lathe with a long bed, a chuck holding the bar, a blue curling chip, machinist in cap and apron watching",
-   "move": "right"
-  },
-  {
-   "s": 10,
-   "type": "illus",
-   "prompt": "Extreme close-up of a cutting edge glowing dull red from heat against spinning steel, a curl of hot chip, dark background",
-   "move": "in"
-  },
-  {
-   "s": 11,
-   "type": "photo",
-   "file": "lathe-4.jpg",
-   "move": "left"
-  },
-  {
-   "s": 13,
-   "type": "photo",
-   "file": "insert-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 14,
-   "type": "illus",
-   "prompt": "A white ceramic cutting insert clamped in a steel tool holder on a lathe, workshop in soft window light",
-   "move": "right"
-  },
-  {
-   "s": 15,
-   "type": "photo",
-   "file": "lab-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 16,
-   "type": "photo",
-   "file": "diamond-11.jpg",
-   "move": "left"
-  },
-  {
-   "s": 17,
-   "type": "photo",
-   "file": "diamond-3.jpg",
-   "move": "out"
-  },
-  {
-   "s": 18,
-   "type": "illus",
-   "prompt": "A diamond-tipped tool touching a red-hot spinning steel bar at high speed, glowing contact point, dark shop",
-   "move": "right"
-  },
-  {
-   "s": 19,
-   "type": "photo",
-   "file": "diamond-9.jpg",
-   "move": "in"
-  },
-  {
-   "s": 21,
-   "type": "illus",
-   "prompt": "A research engineer in a white coat studying a tiny diamond tool tip through a bench magnifier at a wooden laboratory bench, window light",
-   "move": "left"
-  },
-  {
-   "s": 22,
-   "type": "words",
-   "lines": [
-    "DIAMOND SURFACE",
-    "TURNS TO GRAPHITE"
-   ]
-  },
-  {
-   "s": 24,
-   "type": "photo",
-   "file": "diamond-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 25,
-   "type": "photo",
-   "file": "shop-1.jpg",
-   "move": "right"
-  },
-  {
-   "s": 26,
-   "type": "compare",
-   "title": "Diamond tool wear rate",
-   "left": [
-    "BRASS",
-    "1x"
-   ],
-   "right": [
-    "HARDENED STEEL",
-    "10,000x"
-   ]
-  },
-  {
-   "s": 27,
-   "type": "photo",
-   "file": "lathe-8.jpg",
-   "move": "in"
-  },
-  {
-   "s": 28,
-   "type": "illus",
-   "prompt": "A machinist in an apron holding a worn diamond tool up beside a tiny polished patch on a hardened steel plate, workshop, window light",
-   "move": "left"
-  },
-  {
-   "s": 30,
-   "type": "photo",
-   "file": "grinding-1.jpg",
-   "move": "out"
-  },
-  {
-   "s": 32,
-   "type": "photo",
-   "file": "lathe-5.jpg",
-   "move": "right"
-  },
-  {
-   "s": 33,
-   "type": "words",
-   "lines": [
-    "KEEP DIAMOND",
-    "OFF STEEL"
-   ]
-  },
-  {
-   "s": 34,
-   "type": "illus",
-   "prompt": "A shiny copper bar being turned on a small lathe with a fine tool, bright smooth finish, a curl of copper chip",
-   "move": "in"
-  },
-  {
-   "s": 35,
-   "type": "photo",
-   "file": "press-2.jpg",
-   "move": "left"
-  },
-  {
-   "s": 36,
-   "type": "illus",
-   "prompt": "A researcher seen from behind at a laboratory bench, a plain pipe nozzle blowing gas at a spinning steel disc under a small tool tip, 1980s lab",
-   "move": "out"
-  },
-  {
-   "s": 38,
-   "type": "photo",
-   "file": "lab-3.jpg",
-   "move": "right"
-  },
-  {
-   "s": 39,
-   "type": "illus",
-   "prompt": "A mirror-polished steel disc reflecting window light, held in a lathe chuck, a machinist's hand at the edge of frame",
-   "move": "in"
-  },
-  {
-   "s": 40,
-   "type": "photo",
-   "file": "lab-10.jpg",
-   "move": "left"
-  },
-  {
-   "s": 41,
-   "type": "photo",
-   "file": "lab-7.jpg",
-   "move": "out"
-  },
-  {
-   "s": 42,
-   "type": "photo",
-   "file": "lathe-6.jpg",
-   "move": "right"
-  },
-  {
-   "s": 43,
-   "type": "photo",
-   "file": "carbide-10.jpg",
-   "move": "in"
-  },
-  {
-   "s": 44,
-   "type": "photo",
-   "file": "lab-14.jpg",
-   "move": "left"
-  },
-  {
-   "s": 45,
-   "type": "photo",
-   "file": "lab-1.jpg",
-   "move": "out"
-  },
-  {
-   "s": 46,
-   "type": "photo",
-   "file": "diamond-13.jpg",
-   "move": "right"
-  },
-  {
-   "s": 47,
-   "type": "photo",
-   "file": "portrait-1.jpg",
-   "label": "Tracy Hall",
-   "move": "in"
-  },
-  {
-   "s": 48,
-   "type": "words",
-   "lines": [
-    "DECEMBER 16, 1954",
-    "HALL MAKES",
-    "SYNTHETIC DIAMOND"
-   ]
-  },
-  {
-   "s": 49,
-   "type": "photo",
-   "file": "press-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 50,
-   "type": "illus",
-   "prompt": "A massive steel hydraulic press with a thick banded steel ring around a small central chamber, laboratory workshop, daylight from tall windows",
-   "move": "out"
-  },
-  {
-   "s": 52,
-   "type": "photo",
-   "file": "lab-5.jpg",
-   "move": "right"
-  },
-  {
-   "s": 53,
-   "type": "photo",
-   "file": "lathe-7.jpg",
-   "move": "in"
-  },
-  {
-   "s": 54,
-   "type": "illus",
-   "prompt": "A machinist at a milling machine cutting a hardened steel block late in the evening, a few lamps, long shadows, 1950s workshop",
-   "move": "left"
-  },
-  {
-   "s": 55,
-   "type": "photo",
-   "file": "lathe-6.jpg",
-   "move": "out"
-  },
-  {
-   "s": 56,
-   "type": "photo",
-   "file": "lab-3.jpg",
-   "move": "right"
-  },
-  {
-   "s": 57,
-   "type": "illus",
-   "prompt": "A 1953 Swedish laboratory with a large steel press and a technician in a white coat, window light",
-   "move": "in"
-  },
-  {
-   "s": 58,
-   "type": "photo",
-   "file": "lab-11.jpg",
-   "move": "left"
-  },
-  {
-   "s": 59,
-   "type": "photo",
-   "file": "lab-9.jpg",
-   "move": "out"
-  },
-  {
-   "s": 60,
-   "type": "photo",
-   "file": "portrait-13.jpg",
-   "move": "right"
-  },
-  {
-   "s": 61,
-   "type": "illus",
-   "prompt": "A man in a suit seated behind a plain 1950s office desk, hands folded, a plain sealed envelope in front of him, window light",
-   "move": "in"
-  },
-  {
-   "s": 62,
-   "type": "words",
-   "lines": [
-    "$25",
-    "SAVINGS BOND"
-   ]
-  },
-  {
-   "s": 64,
-   "type": "photo",
-   "file": "carbide-5.jpg",
-   "move": "left"
-  },
-  {
-   "s": 67,
-   "type": "photo",
-   "file": "ge-7.jpg",
-   "label": "Schenectady, New York",
-   "move": "out"
-  },
-  {
-   "s": 68,
-   "type": "photo",
-   "file": "lab-13.jpg",
-   "move": "right"
-  },
-  {
-   "s": 69,
-   "type": "photo",
-   "file": "lab-4.jpg",
-   "move": "in"
-  },
-  {
-   "s": 71,
-   "type": "photo",
-   "file": "lab-5.jpg",
-   "move": "left"
-  },
-  {
-   "s": 73,
-   "type": "photo",
-   "file": "portrait-15.jpg",
-   "move": "out"
-  },
-  {
-   "s": 75,
-   "type": "illus",
-   "prompt": "A researcher's hands lifting a tiny cylinder out of a steel press chamber in a 1957 laboratory, soft window light",
-   "move": "right"
-  },
-  {
-   "s": 76,
-   "type": "photo",
-   "file": "press-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 78,
-   "type": "photo",
-   "file": "press-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 79,
-   "type": "illus",
-   "prompt": "A white-hot furnace chamber seen through a small viewing port, glowing intense orange, steel frame",
-   "move": "out"
-  },
-  {
-   "s": 80,
-   "type": "words",
-   "lines": [
-    "GENERAL ELECTRIC",
-    "CALLED IT",
-    "BORAZON"
-   ]
-  },
-  {
-   "s": 81,
-   "type": "photo",
-   "file": "ge-1.jpg",
-   "label": "1969",
-   "move": "right"
-  },
-  {
-   "s": 82,
-   "type": "photo",
-   "file": "diamond-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 84,
-   "type": "photo",
-   "file": "lab-10.jpg",
-   "move": "left"
-  },
-  {
-   "s": 85,
-   "type": "words",
-   "lines": [
-    "NATIONAL INVENTORS",
-    "HALL OF FAME",
-    "2010"
-   ]
-  },
-  {
-   "s": 86,
-   "type": "photo",
-   "file": "carbide-8.jpg",
-   "move": "out"
-  },
-  {
-   "s": 87,
-   "type": "compare",
-   "title": "On steel",
-   "left": [
-    "HARDEST",
-    "DIAMOND"
-   ],
-   "right": [
-    "SECOND HARDEST",
-    "BETTER ON STEEL"
-   ]
-  },
-  {
-   "s": 88,
-   "type": "illus",
-   "prompt": "A hot steel chip sliding across the pale tip of a cutting tool, tip intact, glowing orange chip, dark background",
-   "move": "right"
-  },
-  {
-   "s": 89,
-   "type": "photo",
-   "file": "carbide-9.jpg",
-   "move": "in"
-  },
-  {
-   "s": 90,
-   "type": "words",
-   "lines": [
-    "CHEMISTRY,",
-    "NOT HARDNESS"
-   ]
-  },
-  {
-   "s": 91,
-   "type": "photo",
-   "file": "carbide-12.jpg",
-   "move": "left"
-  },
-  {
-   "s": 92,
-   "type": "illus",
-   "prompt": "Macro of a pale crystal tool tip sitting in glowing hot air, a faint glassy skin on the surface, dark background",
-   "move": "out"
-  },
-  {
-   "s": 93,
-   "type": "photo",
-   "file": "lab-11.jpg",
-   "move": "right"
-  },
-  {
-   "s": 94,
-   "type": "photo",
-   "file": "carbide-14.jpg",
-   "move": "in"
-  },
-  {
-   "s": 95,
-   "type": "illus",
-   "prompt": "A laboratory tube furnace glowing orange with a small steel argon cylinder beside it on a bench, window light",
-   "move": "left"
-  },
-  {
-   "s": 96,
-   "type": "photo",
-   "file": "insert-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 97,
-   "type": "photo",
-   "file": "carbide-6.jpg",
-   "move": "right"
-  },
-  {
-   "s": 98,
-   "type": "photo",
-   "file": "lathe-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 99,
-   "type": "words",
-   "lines": [
-    "PCBN",
-    "FOR MACHINING",
-    "STEEL"
-   ]
-  },
-  {
-   "s": 100,
-   "type": "photo",
-   "file": "diamond-10.jpg",
-   "move": "left"
-  },
-  {
-   "s": 101,
-   "type": "photo",
-   "file": "lab-2.jpg",
-   "move": "out"
-  },
-  {
-   "s": 103,
-   "type": "photo",
-   "file": "diamond-3.jpg",
-   "move": "right"
-  },
-  {
-   "s": 104,
-   "type": "photo",
-   "file": "diamond-12.jpg",
-   "move": "in"
-  },
-  {
-   "s": 105,
-   "type": "photo",
-   "file": "diamond-9.jpg",
-   "move": "left"
-  },
-  {
-   "s": 106,
-   "type": "illus",
-   "prompt": "A red-hot ribbon of steel chip curling over the edge of a cutting tool, dark background, glowing",
-   "move": "out"
-  },
-  {
-   "s": 107,
-   "type": "compare",
-   "title": "Quick guess",
-   "left": [
-    "LATHE",
-    "TOOLS"
-   ],
-   "right": [
-    "GRINDING",
-    "WHEELS"
-   ]
-  },
-  {
-   "s": 108,
-   "type": "photo",
-   "file": "insert-7.jpg",
-   "move": "right"
-  },
-  {
-   "s": 109,
-   "type": "photo",
-   "file": "grinding-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 110,
-   "type": "illus",
-   "prompt": "A surface grinder with a grinding wheel against a hardened steel block, a shower of sparks, 1960s shop",
-   "move": "left"
-  },
-  {
-   "s": 111,
-   "type": "illus",
-   "prompt": "A grinder hand in goggles and apron standing at a big grinding machine at the end of a long shift, dusty window light",
-   "move": "out"
-  },
-  {
-   "s": 112,
-   "type": "photo",
-   "file": "grinding-2.jpg",
-   "move": "right"
-  },
-  {
-   "s": 113,
-   "type": "photo",
-   "file": "carbide-5.jpg",
-   "move": "in"
-  },
-  {
-   "s": 114,
-   "type": "photo",
-   "file": "insert-2.jpg",
-   "move": "left"
-  },
-  {
-   "s": 115,
-   "type": "photo",
-   "file": "diamond-13.jpg",
-   "move": "out"
-  },
-  {
-   "s": 116,
-   "type": "words",
-   "lines": [
-    "YOU DO NOT CUT",
-    "THE CRYSTAL",
-    "YOU PRESS IT"
-   ]
-  },
-  {
-   "s": 118,
-   "type": "illus",
-   "prompt": "A heavy steel press closing on a small chamber of grey powder, laboratory floor, daylight from tall windows",
-   "move": "right"
-  },
-  {
-   "s": 119,
-   "type": "photo",
-   "file": "lab-4.jpg",
-   "move": "in"
-  },
-  {
-   "s": 120,
-   "type": "photo",
-   "file": "diamond-4.jpg",
-   "move": "left"
-  },
-  {
-   "s": 121,
-   "type": "words",
-   "lines": [
-    "AT LEAST 80%",
-    "CUBIC BORON NITRIDE",
-    "THE REST IS BINDER"
-   ]
-  },
-  {
-   "s": 122,
-   "type": "photo",
-   "file": "portrait-14.jpg",
-   "move": "out"
-  },
-  {
-   "s": 123,
-   "type": "illus",
-   "prompt": "Small steel cups of grey and gold powder being weighed on a laboratory balance, window light",
-   "move": "right"
-  },
-  {
-   "s": 124,
-   "type": "compare",
-   "title": "Titanium binder",
-   "left": [
-    "TOUGHNESS",
-    "LOWER"
-   ],
-   "right": [
-    "CHEMICAL STABILITY",
-    "GREATLY BETTER"
-   ]
-  },
-  {
-   "s": 125,
-   "type": "photo",
-   "file": "carbide-15.jpg",
-   "move": "in"
-  },
-  {
-   "s": 126,
-   "type": "photo",
-   "file": "carbide-12.jpg",
-   "move": "left"
-  },
-  {
-   "s": 127,
-   "type": "photo",
-   "file": "carbide-7.jpg",
-   "move": "out"
-  },
-  {
-   "s": 128,
-   "type": "illus",
-   "prompt": "A toolmaker grinding a small insert on a grinding machine, sparks, goggles, workshop daylight",
-   "move": "right"
-  },
-  {
-   "s": 129,
-   "type": "illus",
-   "prompt": "A thin pale layer sitting on a round carbide disc on a press anvil, close-up, workshop light",
-   "move": "in"
-  },
-  {
-   "s": 130,
-   "type": "illus",
-   "prompt": "A toolmaker brazing a tiny chip onto a steel tool shank with a plain pipe torch, glowing joint, workbench",
-   "move": "left"
-  },
-  {
-   "s": 131,
-   "type": "photo",
-   "file": "carbide-10.jpg",
-   "move": "out"
-  },
-  {
-   "s": 132,
-   "type": "photo",
-   "file": "lathe-8.jpg",
-   "move": "right"
-  },
-  {
-   "s": 133,
-   "type": "photo",
-   "file": "carbide-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 134,
-   "type": "photo",
-   "file": "carbide-2.jpg",
-   "move": "left"
-  },
-  {
-   "s": 135,
-   "type": "photo",
-   "file": "lathe-5.jpg",
-   "move": "out"
-  },
-  {
-   "s": 136,
-   "type": "photo",
-   "file": "diamond-2.jpg",
-   "move": "right"
-  },
-  {
-   "s": 137,
-   "type": "words",
-   "lines": [
-    "SPHERICAL LUMPS",
-    "50 TO 200 MICRONS",
-    "USUALLY ABOUT 100"
-   ]
-  },
-  {
-   "s": 138,
-   "type": "photo",
-   "file": "portrait-15.jpg",
-   "move": "in"
-  },
-  {
-   "s": 139,
-   "type": "photo",
-   "file": "insert-6.jpg",
-   "move": "left"
-  },
-  {
-   "s": 140,
-   "type": "illus",
-   "prompt": "A busy 1950s machine shop with rows of lathes and machinists in caps and aprons, window light",
-   "move": "out"
-  },
-  {
-   "s": 142,
-   "type": "photo",
-   "file": "diamond-11.jpg",
-   "move": "right"
-  },
-  {
-   "s": 144,
-   "type": "photo",
-   "file": "insert-2.jpg",
-   "move": "in"
-  },
-  {
-   "s": 145,
-   "type": "illus",
-   "prompt": "A production lathe making a long clean pass on a steel shaft, a continuous ribbon of dry chip, no coolant, a factory line",
-   "move": "left"
-  },
-  {
-   "s": 146,
-   "type": "photo",
-   "file": "carbide-9.jpg",
-   "move": "out"
-  },
-  {
-   "s": 147,
-   "type": "illus",
-   "prompt": "A ceramic cutting insert with a chipped corner on an interrupted cut of a splined steel shaft, close-up",
-   "move": "right"
-  },
-  {
-   "s": 149,
-   "type": "photo",
-   "file": "lab-9.jpg",
-   "move": "in"
-  },
-  {
-   "s": 150,
-   "type": "photo",
-   "file": "lathe-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 151,
-   "type": "photo",
-   "file": "carbide-14.jpg",
-   "move": "out"
-  },
-  {
-   "s": 153,
-   "type": "photo",
-   "file": "carbide-6.jpg",
-   "move": "right"
-  },
-  {
-   "s": 154,
-   "type": "words",
-   "lines": [
-    "SIALONS",
-    "FIRST REPORTED",
-    "AROUND 1971"
-   ]
-  },
-  {
-   "s": 155,
-   "type": "illus",
-   "prompt": "A dark ceramic insert cutting spinning steel at high temperature, glowing chip and sparks, close-up",
-   "move": "in"
-  },
-  {
-   "s": 156,
-   "type": "illus",
-   "prompt": "A large chilled cast iron roll turned on a big roll lathe, grey chips, factory daylight",
-   "move": "left"
-  },
-  {
-   "s": 157,
-   "type": "photo",
-   "file": "carbide-7.jpg",
-   "move": "out"
-  },
-  {
-   "s": 159,
-   "type": "photo",
-   "file": "lab-15.jpg",
-   "move": "right"
-  },
-  {
-   "s": 160,
-   "type": "illus",
-   "prompt": "A large nickel superalloy turbine disc held in a big lathe chuck being turned with an insert, grey chips",
-   "move": "in"
-  },
-  {
-   "s": 161,
-   "type": "photo",
-   "file": "carbide-8.jpg",
-   "move": "left"
-  },
-  {
-   "s": 162,
-   "type": "photo",
-   "file": "insert-6.jpg",
-   "move": "out"
-  },
-  {
-   "s": 163,
-   "type": "illus",
-   "prompt": "A metal lathe with a long bed, a chuck holding a heat-treated steel part and a new insert in the tool post, ready to cut",
-   "move": "right"
-  },
-  {
-   "s": 164,
-   "type": "illus",
-   "prompt": "A heat-treat furnace door open with a glowing steel part being drawn out with tongs, workshop",
-   "move": "in"
-  },
-  {
-   "s": 165,
-   "type": "words",
-   "lines": [
-    "HARD TURNING",
-    "ABOVE 45",
-    "ROCKWELL C"
-   ]
-  },
-  {
-   "s": 166,
-   "type": "photo",
-   "file": "shop-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 168,
-   "type": "photo",
-   "file": "grinding-2.jpg",
-   "move": "out"
-  },
-  {
-   "s": 169,
-   "type": "illus",
-   "prompt": "Heavy ribbons of steel chip piling up beside a lathe after a deep roughing cut, workshop floor",
-   "move": "right"
-  },
-  {
-   "s": 172,
-   "type": "photo",
-   "file": "lathe-4.jpg",
-   "move": "in"
-  },
-  {
-   "s": 174,
-   "type": "illus",
-   "prompt": "A ribbon of hot chip leaving the cutting edge, behind it a bright finished steel surface, lathe close-up",
-   "move": "left"
-  },
-  {
-   "s": 175,
-   "type": "photo",
-   "file": "diamond-12.jpg",
-   "move": "out"
-  },
-  {
-   "s": 176,
-   "type": "photo",
-   "file": "insert-7.jpg",
-   "move": "right"
-  },
-  {
-   "s": 177,
-   "type": "compare",
-   "title": "Hardened steel",
-   "left": [
-    "CERAMIC",
-    "LISTED"
-   ],
-   "right": [
-    "CBN",
-    "LISTED"
-   ]
-  },
-  {
-   "s": 180,
-   "type": "photo",
-   "file": "portrait-13.jpg",
-   "move": "in"
-  },
-  {
-   "s": 181,
-   "type": "photo",
-   "file": "carbide-15.jpg",
-   "move": "left"
-  },
-  {
-   "s": 183,
-   "type": "photo",
-   "file": "diamond-4.jpg",
-   "move": "out"
-  },
-  {
-   "s": 184,
-   "type": "illus",
-   "prompt": "A ceramic insert with a chip broken off its corner after an interrupted cut, close-up on a workbench",
-   "move": "right"
-  },
-  {
-   "s": 185,
-   "type": "photo",
-   "file": "lab-12.jpg",
-   "move": "in"
-  },
-  {
-   "s": 186,
-   "type": "illus",
-   "prompt": "A modern factory floor with a row of CNC lathes and a machinist checking a finished part, bright daylight",
-   "move": "left"
-  },
-  {
-   "s": 187,
-   "type": "photo",
-   "file": "lab-1.jpg",
-   "move": "out"
-  },
-  {
-   "s": 188,
-   "type": "illus",
-   "prompt": "A cast iron brake drum being turned on a lathe, grey chips falling, factory light",
-   "move": "right"
-  },
-  {
-   "s": 189,
-   "type": "illus",
-   "prompt": "A ceramic insert cutting a steel bar dry on a lathe, no coolant, glowing chip, clean continuous cut",
-   "move": "in"
-  },
-  {
-   "s": 190,
-   "type": "words",
-   "lines": [
-    "INTERRUPTED CUT:",
-    "SILICON NITRIDE",
-    "CHILLED IRON: SIALON"
-   ]
-  },
-  {
-   "s": 192,
-   "type": "illus",
-   "prompt": "A very tough turning job on a heavy alloy bar, a pale ceramic insert, red-hot chips, sparks",
-   "move": "left"
-  },
-  {
-   "s": 193,
-   "type": "words",
-   "lines": [
-    "ON HARDENED STEEL",
-    "THE CHOICE IS PCBN"
-   ]
-  },
-  {
-   "s": 195,
-   "type": "illus",
-   "prompt": "A milling cutter with inserts machining a hardened forging die block on a large milling machine, sparks",
-   "move": "out"
-  },
-  {
-   "s": 197,
-   "type": "words",
-   "lines": [
-    "ALUMINA-ZIRCONIA",
-    "2.5 MINUTES",
-    "AT 200 M/MIN"
-   ]
-  },
-  {
-   "s": 198,
-   "type": "illus",
-   "prompt": "A research lathe testing a ceramic tool on a hardened alloy steel bar, a tester with a stopwatch at the edge of frame, sparks",
-   "move": "right"
-  },
-  {
-   "s": 199,
-   "type": "photo",
-   "file": "lab-14.jpg",
-   "move": "in"
-  },
-  {
-   "s": 200,
-   "type": "illus",
-   "prompt": "A PCBN tool tip with a tiny chipped edge, macro, dark background",
-   "move": "left"
-  },
-  {
-   "s": 201,
-   "type": "words",
-   "lines": [
-    "PCBN CAN FRACTURE",
-    "AND CHIP IN",
-    "INTERRUPTED CUTS"
-   ]
-  },
-  {
-   "s": 202,
-   "type": "photo",
-   "file": "lathe-7.jpg",
-   "move": "out"
-  },
-  {
-   "s": 204,
-   "type": "illus",
-   "prompt": "A keyed steel shaft spinning with a cross hole, the tool edge striking the keyway on each turn, close-up",
-   "move": "right"
-  },
-  {
-   "s": 205,
-   "type": "words",
-   "lines": [
-    "MATCH THE TOOL",
-    "TO THE HEAT, NOT TO",
-    "THE HARDNESS CHART"
-   ]
-  },
-  {
-   "s": 207,
-   "type": "photo",
-   "file": "carbide-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 208,
-   "type": "photo",
-   "file": "carbide-2.jpg",
-   "move": "left"
-  },
-  {
-   "s": 209,
-   "type": "illus",
-   "prompt": "A worn insert with a dull corner held between a machinist's fingers above a scrap bin, workshop light",
-   "move": "out"
-  },
-  {
-   "s": 211,
-   "type": "photo",
-   "file": "portrait-1.jpg",
-   "label": "Tracy Hall",
-   "move": "right"
-  },
-  {
-   "s": 212,
-   "type": "illus",
-   "prompt": "A chemistry professor in a university laboratory seen from behind, a press on the bench, window light",
-   "move": "in"
-  },
-  {
-   "s": 213,
-   "type": "words",
-   "lines": [
-    "CUBIC PRESS",
-    "TECHNOLOGY TO",
-    "CHINA, ABOUT 1960"
-   ]
-  },
-  {
-   "s": 214,
-   "type": "illus",
-   "prompt": "A sintering press and a small tray of pressed polycrystalline diamond blanks in a 1960s workshop, window light",
-   "move": "left"
-  },
-  {
-   "s": 216,
-   "type": "photo",
-   "file": "lab-15.jpg",
-   "move": "out"
-  },
-  {
-   "s": 217,
-   "type": "photo",
-   "file": "portrait-14.jpg",
-   "move": "right"
-  },
-  {
-   "s": 218,
-   "type": "photo",
-   "file": "lab-13.jpg",
-   "move": "in"
-  },
-  {
-   "s": 219,
-   "type": "illus",
-   "prompt": "A tool crib with shelves of boxed tools and a clerk at the counter, window light",
-   "move": "left"
-  },
-  {
-   "s": 220,
-   "type": "words",
-   "lines": [
-    "BUT NOT",
-    "ON STEEL"
-   ]
-  },
-  {
-   "s": 221,
-   "type": "illus",
-   "prompt": "A diamond-tipped tool turning an aluminium bar, bright finish and a long curl of aluminium chip",
-   "move": "out"
-  },
-  {
-   "s": 223,
-   "type": "illus",
-   "prompt": "Machinists at a big lathe finishing a huge hardened steel press ring, a crane overhead, 1950s workshop, window light",
-   "move": "right"
-  },
-  {
-   "s": 224,
-   "type": "photo",
-   "file": "portrait-11.jpg",
-   "move": "in"
-  },
-  {
-   "s": 225,
-   "type": "photo",
-   "file": "lab-7.jpg",
-   "move": "left"
-  },
-  {
-   "s": 226,
-   "type": "photo",
-   "file": "carbide-3.jpg",
-   "move": "out"
-  },
-  {
-   "s": 228,
-   "type": "compare",
-   "title": "Which would you trust?",
-   "left": [
-    "CERAMIC",
-    "INSERT"
-   ],
-   "right": [
-    "CBN",
-    "INSERT"
-   ]
-  },
-  {
-   "s": 230,
-   "type": "photo",
-   "file": "ge-1.jpg",
-   "move": "right"
-  },
-  {
-   "s": 232,
-   "type": "illus",
-   "prompt": "Sintered diamond grains pressed into a tool tip, a small gleaming tool insert on a dark bench, macro",
-   "move": "in"
-  },
-  {
-   "s": 233,
-   "type": "words",
-   "lines": [
-    "SUBSCRIBE",
-    "SO YOU DO NOT",
-    "MISS IT"
-   ]
-  },
-  {
-   "s": 234,
-   "type": "illus",
-   "prompt": "A diamond tool tip against a hot steel chip, carbon haze, macro, dark background",
-   "move": "left"
-  }
- ]
+  "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+  "shots": [
+    {
+      "s": 0,
+      "type": "photo",
+      "file": "diamond-10.jpg",
+      "move": "in"
+    },
+    {
+      "s": 1,
+      "move": "left",
+      "type": "photo",
+      "file": "diamond-1.jpg"
+    },
+    {
+      "s": 2,
+      "type": "words",
+      "lines": [
+        "HARDEST MATERIAL",
+        "IN THE SHOP",
+        "FAILS ON STEEL"
+      ]
+    },
+    {
+      "s": 3,
+      "type": "photo",
+      "file": "insert-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 4,
+      "type": "title",
+      "text": "WHAT BEAT DIAMOND ON STEEL?",
+      "prompt": "A lone diamond-tipped lathe tool beside a hardened steel bar in a dim 1950s machine shop, a worn tip, soft light from a high window",
+      "move": "right",
+      "bg_file": "diamond-9.jpg"
+    },
+    {
+      "s": 5,
+      "type": "photo",
+      "file": "portrait-13.jpg",
+      "move": "in"
+    },
+    {
+      "s": 6,
+      "type": "photo",
+      "file": "lab-3.jpg",
+      "move": "left"
+    },
+    {
+      "s": 7,
+      "type": "words",
+      "lines": [
+        "HARDNESS RACE",
+        "PART FIVE"
+      ]
+    },
+    {
+      "s": 8,
+      "type": "photo",
+      "file": "carbide-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 9,
+      "type": "photo",
+      "file": "carbide-8.jpg",
+      "move": "right"
+    },
+    {
+      "s": 10,
+      "move": "in",
+      "type": "photo",
+      "file": "carbide-13.jpg"
+    },
+    {
+      "s": 11,
+      "type": "photo",
+      "file": "lathe-8.jpg",
+      "move": "left"
+    },
+    {
+      "s": 13,
+      "type": "words",
+      "lines": [
+        "TWO ANSWERS",
+        "CAME"
+      ]
+    },
+    {
+      "s": 14,
+      "move": "right",
+      "type": "photo",
+      "file": "insert-1.jpg"
+    },
+    {
+      "s": 15,
+      "type": "photo",
+      "file": "lab-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 16,
+      "type": "photo",
+      "file": "diamond-11.jpg",
+      "move": "left"
+    },
+    {
+      "s": 17,
+      "type": "photo",
+      "file": "diamond-3.jpg",
+      "move": "out"
+    },
+    {
+      "s": 18,
+      "move": "right",
+      "type": "photo",
+      "file": "diamond-14.jpg"
+    },
+    {
+      "s": 19,
+      "type": "photo",
+      "file": "diamond-12.jpg",
+      "move": "in"
+    },
+    {
+      "s": 21,
+      "move": "left",
+      "type": "photo",
+      "file": "diamond-2.jpg"
+    },
+    {
+      "s": 22,
+      "type": "words",
+      "lines": [
+        "DIAMOND SURFACE",
+        "TURNS TO GRAPHITE"
+      ]
+    },
+    {
+      "s": 24,
+      "type": "photo",
+      "file": "diamond-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 25,
+      "type": "photo",
+      "file": "lathe-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 26,
+      "type": "compare",
+      "title": "Diamond tool wear rate",
+      "left": [
+        "BRASS",
+        "1x"
+      ],
+      "right": [
+        "HARDENED STEEL",
+        "10,000x"
+      ]
+    },
+    {
+      "s": 27,
+      "type": "photo",
+      "file": "lathe-4.jpg",
+      "move": "in"
+    },
+    {
+      "s": 28,
+      "move": "left",
+      "type": "photo",
+      "file": "diamond-15.jpg"
+    },
+    {
+      "s": 30,
+      "type": "words",
+      "lines": [
+        "THAT IS",
+        "NOT A TOOL"
+      ]
+    },
+    {
+      "s": 32,
+      "type": "photo",
+      "file": "lathe-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 33,
+      "type": "words",
+      "lines": [
+        "KEEP DIAMOND",
+        "OFF STEEL"
+      ]
+    },
+    {
+      "s": 34,
+      "type": "photo",
+      "file": "insert-7.jpg",
+      "move": "in"
+    },
+    {
+      "s": 35,
+      "type": "photo",
+      "file": "lathe-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 36,
+      "type": "words",
+      "lines": [
+        "1983",
+        "DEPARTMENT OF ENERGY",
+        "PATENT"
+      ]
+    },
+    {
+      "s": 38,
+      "move": "right",
+      "type": "photo",
+      "file": "lathe-10.jpg"
+    },
+    {
+      "s": 39,
+      "move": "in",
+      "type": "photo",
+      "file": "lathe-2.jpg"
+    },
+    {
+      "s": 40,
+      "type": "photo",
+      "file": "lab-15.jpg",
+      "move": "left"
+    },
+    {
+      "s": 41,
+      "move": "out",
+      "type": "photo",
+      "file": "lathe-3.jpg"
+    },
+    {
+      "s": 42,
+      "type": "photo",
+      "file": "shop-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 43,
+      "type": "photo",
+      "file": "carbide-10.jpg",
+      "move": "in"
+    },
+    {
+      "s": 44,
+      "type": "photo",
+      "file": "lab-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 45,
+      "type": "photo",
+      "file": "lab-10.jpg",
+      "move": "out"
+    },
+    {
+      "s": 46,
+      "type": "photo",
+      "file": "diamond-13.jpg",
+      "move": "right"
+    },
+    {
+      "s": 47,
+      "type": "photo",
+      "file": "portrait-1.jpg",
+      "label": "Tracy Hall",
+      "move": "in"
+    },
+    {
+      "s": 48,
+      "type": "words",
+      "lines": [
+        "DECEMBER 16, 1954",
+        "HALL MAKES",
+        "SYNTHETIC DIAMOND"
+      ]
+    },
+    {
+      "s": 49,
+      "type": "photo",
+      "file": "lab-11.jpg",
+      "move": "left"
+    },
+    {
+      "s": 50,
+      "move": "out",
+      "type": "photo",
+      "file": "diamond-9.jpg"
+    },
+    {
+      "s": 52,
+      "type": "photo",
+      "file": "lab-14.jpg",
+      "move": "right"
+    },
+    {
+      "s": 53,
+      "type": "photo",
+      "file": "lab-12.jpg",
+      "move": "in"
+    },
+    {
+      "s": 54,
+      "move": "left",
+      "type": "photo",
+      "file": "carbide-4.jpg"
+    },
+    {
+      "s": 55,
+      "type": "photo",
+      "file": "press-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 56,
+      "type": "photo",
+      "file": "lab-3.jpg",
+      "move": "right"
+    },
+    {
+      "s": 57,
+      "type": "photo",
+      "file": "lab-7.jpg",
+      "move": "in"
+    },
+    {
+      "s": 58,
+      "type": "words",
+      "lines": [
+        "FEBRUARY 16, 1953",
+        "ASEA, SWEDEN",
+        "MADE DIAMOND"
+      ]
+    },
+    {
+      "s": 59,
+      "type": "photo",
+      "file": "lab-2.jpg",
+      "move": "out"
+    },
+    {
+      "s": 60,
+      "type": "photo",
+      "file": "portrait-13.jpg",
+      "move": "right"
+    },
+    {
+      "s": 61,
+      "type": "photo",
+      "file": "portrait-14.jpg",
+      "move": "in"
+    },
+    {
+      "s": 62,
+      "type": "words",
+      "lines": [
+        "$25",
+        "SAVINGS BOND"
+      ]
+    },
+    {
+      "s": 64,
+      "type": "photo",
+      "file": "insert-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 67,
+      "type": "photo",
+      "file": "lab-9.jpg",
+      "move": "out",
+      "label": "Schenectady, New York"
+    },
+    {
+      "s": 68,
+      "type": "photo",
+      "file": "lab-13.jpg",
+      "move": "right"
+    },
+    {
+      "s": 69,
+      "type": "photo",
+      "file": "lab-4.jpg",
+      "move": "in"
+    },
+    {
+      "s": 71,
+      "move": "left",
+      "type": "photo",
+      "file": "lab-6.jpg"
+    },
+    {
+      "s": 73,
+      "type": "photo",
+      "file": "portrait-15.jpg",
+      "move": "out"
+    },
+    {
+      "s": 75,
+      "type": "words",
+      "lines": [
+        "1957",
+        "CUBIC FORM",
+        "OF BORON NITRIDE"
+      ]
+    },
+    {
+      "s": 76,
+      "type": "photo",
+      "file": "press-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 78,
+      "type": "photo",
+      "file": "lathe-7.jpg",
+      "move": "left"
+    },
+    {
+      "s": 79,
+      "move": "out",
+      "type": "photo",
+      "file": "lab-8.jpg"
+    },
+    {
+      "s": 80,
+      "type": "words",
+      "lines": [
+        "GENERAL ELECTRIC",
+        "CALLED IT",
+        "BORAZON"
+      ]
+    },
+    {
+      "s": 81,
+      "type": "photo",
+      "file": "lab-15.jpg",
+      "move": "right"
+    },
+    {
+      "s": 82,
+      "type": "photo",
+      "file": "diamond-2.jpg",
+      "move": "in"
+    },
+    {
+      "s": 84,
+      "type": "photo",
+      "file": "lab-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 85,
+      "type": "words",
+      "lines": [
+        "NATIONAL INVENTORS",
+        "HALL OF FAME",
+        "2010"
+      ]
+    },
+    {
+      "s": 86,
+      "type": "photo",
+      "file": "carbide-8.jpg",
+      "move": "out"
+    },
+    {
+      "s": 87,
+      "type": "compare",
+      "title": "On steel",
+      "left": [
+        "HARDEST",
+        "DIAMOND"
+      ],
+      "right": [
+        "SECOND HARDEST",
+        "BETTER ON STEEL"
+      ]
+    },
+    {
+      "s": 88,
+      "type": "photo",
+      "file": "carbide-15.jpg",
+      "move": "right"
+    },
+    {
+      "s": 89,
+      "type": "photo",
+      "file": "carbide-9.jpg",
+      "move": "in"
+    },
+    {
+      "s": 90,
+      "type": "words",
+      "lines": [
+        "CHEMISTRY,",
+        "NOT HARDNESS"
+      ]
+    },
+    {
+      "s": 91,
+      "type": "photo",
+      "file": "carbide-12.jpg",
+      "move": "left"
+    },
+    {
+      "s": 92,
+      "type": "words",
+      "lines": [
+        "BORON OXIDE LAYER",
+        "PROTECTS IN AIR"
+      ]
+    },
+    {
+      "s": 93,
+      "type": "photo",
+      "file": "carbide-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 94,
+      "type": "photo",
+      "file": "carbide-14.jpg",
+      "move": "in"
+    },
+    {
+      "s": 95,
+      "type": "photo",
+      "file": "lab-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 96,
+      "type": "photo",
+      "file": "lab-3.jpg",
+      "move": "out"
+    },
+    {
+      "s": 97,
+      "type": "photo",
+      "file": "carbide-6.jpg",
+      "move": "right"
+    },
+    {
+      "s": 98,
+      "type": "photo",
+      "file": "carbide-11.jpg",
+      "move": "in"
+    },
+    {
+      "s": 99,
+      "type": "words",
+      "lines": [
+        "PCBN",
+        "FOR MACHINING",
+        "STEEL"
+      ]
+    },
+    {
+      "s": 100,
+      "type": "photo",
+      "file": "diamond-7.jpg",
+      "move": "left"
+    },
+    {
+      "s": 101,
+      "type": "photo",
+      "file": "lab-2.jpg",
+      "move": "out"
+    },
+    {
+      "s": 103,
+      "type": "photo",
+      "file": "diamond-3.jpg",
+      "move": "right"
+    },
+    {
+      "s": 104,
+      "type": "photo",
+      "file": "diamond-12.jpg",
+      "move": "in"
+    },
+    {
+      "s": 105,
+      "type": "photo",
+      "file": "diamond-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 106,
+      "type": "photo",
+      "file": "carbide-10.jpg",
+      "move": "out"
+    },
+    {
+      "s": 107,
+      "type": "compare",
+      "title": "Quick guess",
+      "left": [
+        "LATHE",
+        "TOOLS"
+      ],
+      "right": [
+        "GRINDING",
+        "WHEELS"
+      ]
+    },
+    {
+      "s": 108,
+      "type": "photo",
+      "file": "lathe-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 109,
+      "type": "photo",
+      "file": "grinding-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 110,
+      "move": "left",
+      "type": "photo",
+      "file": "grinding-2.jpg"
+    },
+    {
+      "s": 111,
+      "type": "photo",
+      "file": "lathe-8.jpg",
+      "move": "out"
+    },
+    {
+      "s": 112,
+      "type": "photo",
+      "file": "lathe-7.jpg",
+      "move": "right"
+    },
+    {
+      "s": 113,
+      "type": "photo",
+      "file": "carbide-7.jpg",
+      "move": "in"
+    },
+    {
+      "s": 114,
+      "type": "photo",
+      "file": "carbide-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 115,
+      "type": "photo",
+      "file": "diamond-10.jpg",
+      "move": "out"
+    },
+    {
+      "s": 116,
+      "type": "words",
+      "lines": [
+        "YOU DO NOT CUT",
+        "THE CRYSTAL",
+        "YOU PRESS IT"
+      ]
+    },
+    {
+      "s": 118,
+      "move": "right",
+      "type": "photo",
+      "file": "press-3.jpg"
+    },
+    {
+      "s": 119,
+      "type": "photo",
+      "file": "lab-12.jpg",
+      "move": "in"
+    },
+    {
+      "s": 120,
+      "type": "photo",
+      "file": "diamond-4.jpg",
+      "move": "left"
+    },
+    {
+      "s": 121,
+      "type": "words",
+      "lines": [
+        "AT LEAST 80%",
+        "CUBIC BORON NITRIDE",
+        "THE REST IS BINDER"
+      ]
+    },
+    {
+      "s": 122,
+      "type": "photo",
+      "file": "portrait-14.jpg",
+      "move": "out"
+    },
+    {
+      "s": 123,
+      "type": "photo",
+      "file": "carbide-8.jpg",
+      "move": "right"
+    },
+    {
+      "s": 124,
+      "type": "compare",
+      "title": "Titanium binder",
+      "left": [
+        "TOUGHNESS",
+        "LOWER"
+      ],
+      "right": [
+        "CHEMICAL STABILITY",
+        "GREATLY BETTER"
+      ]
+    },
+    {
+      "s": 125,
+      "type": "photo",
+      "file": "carbide-15.jpg",
+      "move": "in"
+    },
+    {
+      "s": 126,
+      "type": "photo",
+      "file": "carbide-12.jpg",
+      "move": "left"
+    },
+    {
+      "s": 127,
+      "type": "words",
+      "lines": [
+        "TWO WAYS",
+        "TO MAKE THE TOOL"
+      ]
+    },
+    {
+      "s": 128,
+      "move": "right",
+      "type": "photo",
+      "file": "insert-3.jpg"
+    },
+    {
+      "s": 129,
+      "move": "in",
+      "type": "photo",
+      "file": "carbide-13.jpg"
+    },
+    {
+      "s": 130,
+      "move": "left",
+      "type": "photo",
+      "file": "ge-1.jpg"
+    },
+    {
+      "s": 131,
+      "type": "photo",
+      "file": "carbide-11.jpg",
+      "move": "out"
+    },
+    {
+      "s": 132,
+      "type": "photo",
+      "file": "lathe-4.jpg",
+      "move": "right"
+    },
+    {
+      "s": 133,
+      "type": "photo",
+      "file": "carbide-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 134,
+      "type": "photo",
+      "file": "insert-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 135,
+      "type": "photo",
+      "file": "shop-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 136,
+      "type": "photo",
+      "file": "diamond-2.jpg",
+      "move": "right"
+    },
+    {
+      "s": 137,
+      "type": "words",
+      "lines": [
+        "SPHERICAL LUMPS",
+        "50 TO 200 MICRONS",
+        "USUALLY ABOUT 100"
+      ]
+    },
+    {
+      "s": 138,
+      "type": "photo",
+      "file": "lab-11.jpg",
+      "move": "in"
+    },
+    {
+      "s": 139,
+      "type": "photo",
+      "file": "insert-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 140,
+      "type": "words",
+      "lines": [
+        "CERAMIC INSERTS",
+        "AFTER WORLD WAR II"
+      ]
+    },
+    {
+      "s": 142,
+      "type": "photo",
+      "file": "insert-2.jpg",
+      "move": "right"
+    },
+    {
+      "s": 144,
+      "move": "in",
+      "type": "photo",
+      "file": "carbide-2.jpg"
+    },
+    {
+      "s": 145,
+      "type": "photo",
+      "file": "lathe-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 146,
+      "type": "photo",
+      "file": "carbide-9.jpg",
+      "move": "out"
+    },
+    {
+      "s": 147,
+      "type": "photo",
+      "file": "lathe-7.jpg",
+      "move": "right"
+    },
+    {
+      "s": 149,
+      "type": "photo",
+      "file": "lab-9.jpg",
+      "move": "in"
+    },
+    {
+      "s": 150,
+      "type": "photo",
+      "file": "lathe-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 151,
+      "type": "photo",
+      "file": "carbide-14.jpg",
+      "move": "out"
+    },
+    {
+      "s": 153,
+      "type": "photo",
+      "file": "carbide-6.jpg",
+      "move": "right"
+    },
+    {
+      "s": 154,
+      "type": "words",
+      "lines": [
+        "SIALONS",
+        "FIRST REPORTED",
+        "AROUND 1971"
+      ]
+    },
+    {
+      "s": 155,
+      "type": "photo",
+      "file": "lab-4.jpg",
+      "move": "in"
+    },
+    {
+      "s": 156,
+      "type": "photo",
+      "file": "press-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 157,
+      "type": "photo",
+      "file": "carbide-7.jpg",
+      "move": "out"
+    },
+    {
+      "s": 159,
+      "type": "photo",
+      "file": "portrait-15.jpg",
+      "move": "right"
+    },
+    {
+      "s": 160,
+      "type": "photo",
+      "file": "carbide-8.jpg",
+      "move": "in"
+    },
+    {
+      "s": 161,
+      "type": "photo",
+      "file": "lab-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 162,
+      "type": "photo",
+      "file": "carbide-10.jpg",
+      "move": "out"
+    },
+    {
+      "s": 163,
+      "type": "photo",
+      "file": "press-2.jpg",
+      "move": "right"
+    },
+    {
+      "s": 164,
+      "move": "in",
+      "type": "photo",
+      "file": "shop-2.jpg"
+    },
+    {
+      "s": 165,
+      "type": "words",
+      "lines": [
+        "HARD TURNING",
+        "ABOVE 45",
+        "ROCKWELL C"
+      ]
+    },
+    {
+      "s": 166,
+      "type": "photo",
+      "file": "lathe-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 168,
+      "type": "photo",
+      "file": "grinding-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 169,
+      "type": "photo",
+      "file": "carbide-15.jpg",
+      "move": "right"
+    },
+    {
+      "s": 172,
+      "type": "photo",
+      "file": "lathe-4.jpg",
+      "move": "in"
+    },
+    {
+      "s": 174,
+      "move": "left",
+      "type": "photo",
+      "file": "lathe-9.png"
+    },
+    {
+      "s": 175,
+      "type": "photo",
+      "file": "diamond-11.jpg",
+      "move": "out"
+    },
+    {
+      "s": 176,
+      "type": "photo",
+      "file": "carbide-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 177,
+      "type": "photo",
+      "file": "lathe-8.jpg",
+      "move": "in"
+    },
+    {
+      "s": 180,
+      "type": "photo",
+      "file": "portrait-13.jpg",
+      "move": "in"
+    },
+    {
+      "s": 181,
+      "type": "photo",
+      "file": "insert-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 183,
+      "type": "photo",
+      "file": "diamond-4.jpg",
+      "move": "out"
+    },
+    {
+      "s": 184,
+      "move": "right",
+      "type": "photo",
+      "file": "insert-4.jpg"
+    },
+    {
+      "s": 185,
+      "type": "photo",
+      "file": "lab-12.jpg",
+      "move": "in"
+    },
+    {
+      "s": 186,
+      "type": "photo",
+      "file": "shop-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 187,
+      "type": "photo",
+      "file": "lab-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 188,
+      "type": "photo",
+      "file": "insert-2.jpg",
+      "move": "right"
+    },
+    {
+      "s": 189,
+      "type": "photo",
+      "file": "carbide-9.jpg",
+      "move": "in"
+    },
+    {
+      "s": 190,
+      "type": "words",
+      "lines": [
+        "INTERRUPTED CUT:",
+        "SILICON NITRIDE",
+        "CHILLED IRON: SIALON"
+      ]
+    },
+    {
+      "s": 192,
+      "type": "photo",
+      "file": "carbide-11.jpg",
+      "move": "left"
+    },
+    {
+      "s": 193,
+      "type": "words",
+      "lines": [
+        "ON HARDENED STEEL",
+        "THE CHOICE IS PCBN"
+      ]
+    },
+    {
+      "s": 195,
+      "type": "photo",
+      "file": "insert-7.jpg",
+      "move": "out"
+    },
+    {
+      "s": 197,
+      "type": "words",
+      "lines": [
+        "ALUMINA-ZIRCONIA",
+        "2.5 MINUTES",
+        "AT 200 M/MIN"
+      ]
+    },
+    {
+      "s": 198,
+      "type": "photo",
+      "file": "carbide-12.jpg",
+      "move": "right"
+    },
+    {
+      "s": 199,
+      "type": "photo",
+      "file": "lab-14.jpg",
+      "move": "in"
+    },
+    {
+      "s": 200,
+      "type": "photo",
+      "file": "carbide-14.jpg",
+      "move": "left"
+    },
+    {
+      "s": 201,
+      "type": "words",
+      "lines": [
+        "PCBN CAN FRACTURE",
+        "AND CHIP IN",
+        "INTERRUPTED CUTS"
+      ]
+    },
+    {
+      "s": 202,
+      "type": "photo",
+      "file": "lathe-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 204,
+      "move": "right",
+      "type": "photo",
+      "file": "carbide-2.jpg"
+    },
+    {
+      "s": 205,
+      "type": "words",
+      "lines": [
+        "MATCH THE TOOL",
+        "TO THE HEAT, NOT TO",
+        "THE HARDNESS CHART"
+      ]
+    },
+    {
+      "s": 207,
+      "type": "photo",
+      "file": "insert-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 208,
+      "type": "photo",
+      "file": "carbide-6.jpg",
+      "move": "left"
+    },
+    {
+      "s": 209,
+      "move": "out",
+      "type": "photo",
+      "file": "carbide-3.jpg"
+    },
+    {
+      "s": 211,
+      "type": "photo",
+      "file": "lab-10.jpg",
+      "move": "right",
+      "label": "Tracy Hall"
+    },
+    {
+      "s": 212,
+      "type": "photo",
+      "file": "portrait-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 213,
+      "type": "words",
+      "lines": [
+        "CUBIC PRESS",
+        "TECHNOLOGY TO",
+        "CHINA, ABOUT 1960"
+      ]
+    },
+    {
+      "s": 214,
+      "type": "photo",
+      "file": "lab-4.jpg",
+      "move": "left"
+    },
+    {
+      "s": 216,
+      "type": "photo",
+      "file": "lab-15.jpg",
+      "move": "out"
+    },
+    {
+      "s": 217,
+      "type": "photo",
+      "file": "portrait-14.jpg",
+      "move": "right"
+    },
+    {
+      "s": 218,
+      "type": "photo",
+      "file": "lab-13.jpg",
+      "move": "in"
+    },
+    {
+      "s": 219,
+      "type": "photo",
+      "file": "diamond-8.jpg",
+      "move": "left"
+    },
+    {
+      "s": 220,
+      "type": "words",
+      "lines": [
+        "BUT NOT",
+        "ON STEEL"
+      ]
+    },
+    {
+      "s": 221,
+      "type": "photo",
+      "file": "diamond-6.jpg",
+      "move": "out"
+    },
+    {
+      "s": 223,
+      "type": "photo",
+      "file": "press-2.jpg",
+      "move": "right"
+    },
+    {
+      "s": 224,
+      "type": "photo",
+      "file": "grinding-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 225,
+      "type": "photo",
+      "file": "lab-7.jpg",
+      "move": "left"
+    },
+    {
+      "s": 226,
+      "type": "photo",
+      "file": "carbide-7.jpg",
+      "move": "out"
+    },
+    {
+      "s": 228,
+      "type": "compare",
+      "title": "Which would you trust?",
+      "left": [
+        "CERAMIC",
+        "INSERT"
+      ],
+      "right": [
+        "CBN",
+        "INSERT"
+      ]
+    },
+    {
+      "s": 230,
+      "type": "photo",
+      "file": "insert-6.jpg",
+      "move": "right"
+    },
+    {
+      "s": 232,
+      "type": "photo",
+      "file": "diamond-13.jpg",
+      "move": "in"
+    },
+    {
+      "s": 233,
+      "type": "words",
+      "lines": [
+        "SUBSCRIBE",
+        "SO YOU DO NOT",
+        "MISS IT"
+      ]
+    },
+    {
+      "s": 234,
+      "move": "left",
+      "type": "photo",
+      "file": "diamond-5.jpg"
+    }
+  ]
 }

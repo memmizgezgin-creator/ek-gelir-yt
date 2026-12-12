@@ -1,0 +1,42 @@
+{
+ "score": 5,
+ "fixed": [
+  2,
+  14,
+  18,
+  20,
+  26,
+  30,
+  31,
+  33,
+  34,
+  36,
+  37,
+  45,
+  48,
+  49,
+  57,
+  61,
+  65,
+  66,
+  70,
+  96,
+  102,
+  112,
+  113,
+  114,
+  126,
+  136,
+  142,
+  143,
+  149,
+  152,
+  156,
+  172,
+  176
+ ],
+ "notes": "Wrong or generic pictures: jewellery ring and 4-up diamond grids, locomotive photos under the methane lines, a CAD drawing under 'hot chip' and 'press machined off the books', a modern office tube and a tall floating scan under the press and insert lines, an injection-moulding machine under PCBN sintering, retail insert packaging under 'grind it into an insert', a belt-driven lathe shop under 1700 to 3000 C, and the same lab and tool-holder photos within 30 shots. Replaced 19 shots with new illustrations (mechanism lines: dulling diamond tip, carbon dissolving, methane cloud, Hall's belt press, hot capsule, PCBN pressing, grinding an insert, brazing, thin crystal layer, hot chip ribbon, chipped ceramic corner, keyway cut) and swapped the rest to better photos; no photo repeats within 30 shots; card share 0.19 (a vague CERAMIC LISTED / CBN LISTED card became a photo). Illustrations are unseen until rendered, so garbled detail is still possible. Still weak: the photo pool is only about 85 files for 140 photo slots, so lab and beige tool-holder photos recur, and the render fallback swaps about 22 photo shots for archive film (cars, skylines, title cards) that I cannot see or edit. Score 5 blocks the upload on purpose.",
+ "lessons": [
+  "Never leave a mechanism sentence on a photo: draw it as an illustration."
+ ]
+}
