@@ -16,7 +16,7 @@ def main() -> None:
     if cmd == "pick":
         forced = os.environ.get("FORCE_ID", "").strip()
         # "rendered" = produced but never uploaded (YouTube not connected yet): redo it first
-        todo = [t for t in data["topics"] if t["status"] == "todo"]
+        todo = [t for t in data["topics"] if t["status"] == "todo" and not t.get("hold")]
         # Alternate: a radar-proven topic (group R, demand seen on other channels) every other episode,
         # the core series (group A) in between. Within a group, the list order counts.
         done = sorted((t for t in data["topics"] if t["status"] == "done"), key=lambda t: t.get("date", ""))
