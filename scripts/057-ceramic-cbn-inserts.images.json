@@ -1,0 +1,64 @@
+{
+  "_exclude_words": [
+    "relief",
+    "skyline",
+    "logo",
+    "poster"
+  ],
+  "diamond": [
+    "rough diamond crystal",
+    "synthetic diamond crystals",
+    "diamond cutting tool single crystal",
+    "industrial diamond"
+  ],
+  "lathe": [
+    "lathe 1950s machine shop",
+    "engine lathe turning steel",
+    "metal lathe historic photograph"
+  ],
+  "sparks": [
+    "grinding sparks steel workshop",
+    "steel turning chips lathe",
+    "hot steel chip lathe cutting"
+  ],
+  "carbide": [
+    "cemented carbide tool tip",
+    "carbide cutting insert lathe",
+    "tungsten carbide tools"
+  ],
+  "shop": [
+    "machine shop 1950s interior workers",
+    "machinist at work lathe 1950s",
+    "toolroom interior machinists"
+  ],
+  "lab": [
+    "General Electric research laboratory 1950s scientist",
+    "chemistry laboratory 1950s interior",
+    "high pressure apparatus laboratory"
+  ],
+  "press": [
+    "hydraulic press 1950s interior",
+    "large hydraulic press steel",
+    "belt apparatus high pressure press diamond synthesis"
+  ],
+  "ge": [
+    "General Electric Schenectady works interior",
+    "General Electric Research Laboratory Schenectady",
+    "General Electric 1950s factory workers"
+  ],
+  "portrait": [
+    "Tracy Hall chemist",
+    "Robert Wentorf",
+    "1950s research chemist portrait"
+  ],
+  "grinding": [
+    "cylindrical grinding machine workshop",
+    "grinding wheel steel part machinist",
+    "surface grinder machine shop"
+  ],
+  "insert": [
+    "indexable cutting insert",
+    "ceramic cutting insert",
+    "cubic boron nitride insert PCBN"
+  ]
+}
