@@ -1,0 +1,53 @@
+name: cf-test
+
+# Measures Cloudflare Workers AI FLUX-1-schnell on the free allowance: output size, images per day until the limit. Nothing is committed.
+on:
+  workflow_dispatch:
+    inputs:
+      width:
+        default: "1024"
+      height:
+        default: "576"
+      steps:
+        default: "4"
+      cap:
+        default: "260"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - name: Generate until the free allowance ends
+        run: |
+          python3 - <<'PY'
+          import os,io,base64,time,requests
+          from PIL import Image
+          url=f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT']}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+          h={"Authorization":"Bearer "+os.environ["CF_TOKEN"]}
+          w,hh,st,cap=${{ inputs.width }},${{ inputs.height }},${{ inputs.steps }},${{ inputs.cap }}
+          ok=0
+          for i in range(cap):
+              body={"prompt":"Photorealistic documentary photograph from the early 1900s, sepia, a steel grinder at work in a workshop, 35mm, no text","steps":st,"width":w,"height":hh,"seed":i+1}
+              t=time.time(); r=requests.post(url,headers=h,json=body,timeout=180)
+              if r.status_code!=200:
+                  print("STOP at image",i,"HTTP",r.status_code,r.text[:300]); break
+              j=r.json()
+              if i==0: print("keys",list(j.keys()),list((j.get("result") or {}).keys()),"errors",j.get("errors"))
+              img=(j.get("result") or j).get("image")
+              if not img: print("no image",str(j)[:300]); break
+              im=Image.open(io.BytesIO(base64.b64decode(img)))
+              ok+=1
+              if i<3 or i%40==0: print(i,im.size,f"{time.time()-t:.1f}s")
+          print("IMAGES GENERATED",ok,"settings",w,hh,st)
+          PY
