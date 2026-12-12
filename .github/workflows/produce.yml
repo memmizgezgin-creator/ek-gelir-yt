@@ -29,7 +29,7 @@ jobs:
     timeout-minutes: 180
     env:
       FORCE_ID: ${{ github.event.inputs.id }}
-      HAS_GEMINI: ${{ secrets.GEMINI_API_KEY != '' && 'true' || 'false' }}
+      HAS_GEMINI: 'false'   # Gemini free tier is blocked for this account (HTTP 403, EEA); set back to the secret check if that changes
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
@@ -98,7 +98,7 @@ jobs:
           prompt: ${{ steps.prompt.outputs.text }}
           claude_args: >-
             --model sonnet
-            --max-turns 60
+            --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
 
       - name: Save new script right away (so later failures do not waste it)
@@ -153,7 +153,7 @@ jobs:
           prompt: ${{ steps.vprompts.outputs.shots_gen }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Save shot list right away
@@ -193,7 +193,7 @@ jobs:
           prompt: ${{ steps.vprompts.outputs.shots_qa }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Frames (pass 2, only changed shots cost credit)
@@ -216,7 +216,7 @@ jobs:
           prompt: ${{ steps.vprompts.outputs.shots_qa }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Score after pass 2
@@ -244,7 +244,7 @@ jobs:
           prompt: ${{ steps.vprompts.outputs.shots_qa }}
           claude_args: >-
             --model sonnet
-            --max-turns 80
+            --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Frames (after pass 3)

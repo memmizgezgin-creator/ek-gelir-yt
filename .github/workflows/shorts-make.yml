@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
-      HAS_GEMINI: ${{ secrets.GEMINI_API_KEY != '' && 'true' || 'false' }}
+      HAS_GEMINI: 'false'   # Gemini free tier is blocked for this account (HTTP 403, EEA); set back to the secret check if that changes
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       SHORTS_NO_YEARS: "001 002"   # these two were voiced before years were spoken properly
     steps:
