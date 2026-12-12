@@ -1,15 +1,15 @@
 {
-  "shots": 324,
-  "average_seconds": 3.9,
+  "shots": 323,
+  "average_seconds": 3.91,
   "longest_seconds": 7.82,
   "too_long": [],
   "reused_too_often": {},
   "types": {
-    "photo": 138,
-    "words": 31,
+    "photo": 136,
+    "words": 33,
     "title": 1,
     "film": 20,
     "compare": 5
   },
-  "card_share": 0.18
+  "card_share": 0.19
 }

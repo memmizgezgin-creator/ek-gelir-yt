@@ -164,3 +164,10 @@
 - Beige carbide tool-holder product photos look identical even with different file names; keep them well apart.
 - Put an illustration slot on every mechanism sentence (chip, dissolving, pressing, sintering, brazing) while writing the list, not at QA.
 - QA pass 2 on 057: a re-run QA starts from the saved list; reassign photos by category with a 30-shot gap check in a script, and never leave a mechanism line on a photo (draw it).
+- Film fallback clips are injected after the list is written and cannot be fixed in QA; use only on-topic archive films or disable the fallback (057: car on highway under 'One was a ceramic').
+- QA can add at most 20 illustrations: put mechanism and process lines on illustrations in the first list, not at QA.
+- Never stand in for a process line with a plastics moulder, company building, CAD drawing, pencil or file cabinet photo; tiny tools on beige look broken when zoomed.
+- QA 057 pass 3: config/no-ai-images turns every illustration slot into a photo at render time, so QA cannot add illustrations in that mode; fetch more relevant photos before writing the list.
+- Locomotive, CAD drawing, map and newspaper scan photos from broad searches are never usable as fillers.
+- QA 057 pass 4: with the zero-cost mode on, QA is limited to photo swaps; turn film fallback off and fetch more photos first.
+- Product renders (milling cutter CAD), pencil-and-match scale photos and retail packaging never stand in for a process line.

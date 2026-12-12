@@ -90,7 +90,7 @@
     },
     {
       "s": 14,
-      "move": "right",
+      "move": "left",
       "type": "photo",
       "file": "insert-1.jpg"
     },
@@ -185,9 +185,9 @@
     },
     {
       "s": 32,
+      "move": "left",
       "type": "photo",
-      "file": "lathe-1.jpg",
-      "move": "right"
+      "file": "carbide-10.jpg"
     },
     {
       "s": 33,
@@ -200,7 +200,7 @@
     {
       "s": 34,
       "type": "photo",
-      "file": "insert-7.jpg",
+      "file": "insert-2",
       "move": "in"
     },
     {
@@ -220,15 +220,15 @@
     },
     {
       "s": 38,
-      "move": "right",
+      "move": "in",
       "type": "photo",
-      "file": "lathe-10.jpg"
+      "file": "carbide-3.jpg"
     },
     {
       "s": 39,
-      "move": "in",
+      "move": "left",
       "type": "photo",
-      "file": "lathe-2.jpg"
+      "file": "carbide-14.jpg"
     },
     {
       "s": 40,
@@ -238,9 +238,9 @@
     },
     {
       "s": 41,
-      "move": "out",
+      "move": "left",
       "type": "photo",
-      "file": "lathe-3.jpg"
+      "file": "diamond-9.jpg"
     },
     {
       "s": 42,
@@ -251,7 +251,7 @@
     {
       "s": 43,
       "type": "photo",
-      "file": "carbide-10.jpg",
+      "file": "carbide-11",
       "move": "in"
     },
     {
@@ -296,9 +296,9 @@
     },
     {
       "s": 50,
-      "move": "out",
+      "move": "in",
       "type": "photo",
-      "file": "diamond-9.jpg"
+      "file": "lab-4"
     },
     {
       "s": 52,
@@ -316,12 +316,12 @@
       "s": 54,
       "move": "left",
       "type": "photo",
-      "file": "carbide-4.jpg"
+      "file": "lab-7"
     },
     {
       "s": 55,
       "type": "photo",
-      "file": "press-1.jpg",
+      "file": "shop-1",
       "move": "out"
     },
     {
@@ -374,7 +374,7 @@
     {
       "s": 64,
       "type": "photo",
-      "file": "insert-5.jpg",
+      "file": "carbide-5",
       "move": "left"
     },
     {
@@ -425,15 +425,21 @@
     },
     {
       "s": 78,
-      "type": "photo",
-      "file": "lathe-7.jpg",
-      "move": "left"
+      "type": "words",
+      "lines": [
+        "5 GPA",
+        "ABOUT 50,000",
+        "ATMOSPHERES"
+      ]
     },
     {
       "s": 79,
-      "move": "out",
-      "type": "photo",
-      "file": "lab-8.jpg"
+      "type": "words",
+      "lines": [
+        "1,700 TO 3,000 C",
+        "THE HEAT INSIDE",
+        "THE PRESS"
+      ]
     },
     {
       "s": 80,
@@ -584,7 +590,7 @@
     {
       "s": 103,
       "type": "photo",
-      "file": "diamond-3.jpg",
+      "file": "diamond-8.jpg",
       "move": "right"
     },
     {
@@ -602,7 +608,7 @@
     {
       "s": 106,
       "type": "photo",
-      "file": "carbide-10.jpg",
+      "file": "carbide-6",
       "move": "out"
     },
     {
@@ -677,9 +683,9 @@
     },
     {
       "s": 118,
-      "move": "right",
+      "move": "left",
       "type": "photo",
-      "file": "press-3.jpg"
+      "file": "press-2.jpg"
     },
     {
       "s": 119,
@@ -749,21 +755,21 @@
     },
     {
       "s": 128,
-      "move": "right",
+      "move": "left",
       "type": "photo",
-      "file": "insert-3.jpg"
+      "file": "lab-5"
     },
     {
       "s": 129,
       "move": "in",
       "type": "photo",
-      "file": "carbide-13.jpg"
+      "file": "insert-4"
     },
     {
       "s": 130,
       "move": "left",
       "type": "photo",
-      "file": "ge-1.jpg"
+      "file": "grinding-2"
     },
     {
       "s": 131,
@@ -786,7 +792,7 @@
     {
       "s": 134,
       "type": "photo",
-      "file": "insert-5.jpg",
+      "file": "insert-2",
       "move": "left"
     },
     {
@@ -797,9 +803,9 @@
     },
     {
       "s": 136,
+      "move": "left",
       "type": "photo",
-      "file": "diamond-2.jpg",
-      "move": "right"
+      "file": "portrait-13.jpg"
     },
     {
       "s": 137,
@@ -812,9 +818,9 @@
     },
     {
       "s": 138,
+      "move": "left",
       "type": "photo",
-      "file": "lab-11.jpg",
-      "move": "in"
+      "file": "lab-11.jpg"
     },
     {
       "s": 139,
@@ -838,9 +844,9 @@
     },
     {
       "s": 144,
-      "move": "in",
+      "move": "left",
       "type": "photo",
-      "file": "carbide-2.jpg"
+      "file": "shop-2.jpg"
     },
     {
       "s": 145,
@@ -857,7 +863,7 @@
     {
       "s": 147,
       "type": "photo",
-      "file": "lathe-7.jpg",
+      "file": "carbide-14",
       "move": "right"
     },
     {
@@ -875,7 +881,7 @@
     {
       "s": 151,
       "type": "photo",
-      "file": "carbide-14.jpg",
+      "file": "insert-4",
       "move": "out"
     },
     {
@@ -901,9 +907,9 @@
     },
     {
       "s": 156,
+      "move": "left",
       "type": "photo",
-      "file": "press-1.jpg",
-      "move": "left"
+      "file": "carbide-12"
     },
     {
       "s": 157,
@@ -913,9 +919,9 @@
     },
     {
       "s": 159,
+      "move": "left",
       "type": "photo",
-      "file": "portrait-15.jpg",
-      "move": "right"
+      "file": "carbide-9"
     },
     {
       "s": 160,
@@ -932,20 +938,20 @@
     {
       "s": 162,
       "type": "photo",
-      "file": "carbide-10.jpg",
+      "file": "carbide-3.jpg",
       "move": "out"
     },
     {
       "s": 163,
       "type": "photo",
-      "file": "press-2.jpg",
+      "file": "shop-2.jpg",
       "move": "right"
     },
     {
       "s": 164,
       "move": "in",
       "type": "photo",
-      "file": "shop-2.jpg"
+      "file": "lathe-6"
     },
     {
       "s": 165,
@@ -982,9 +988,9 @@
     },
     {
       "s": 174,
-      "move": "left",
+      "move": "in",
       "type": "photo",
-      "file": "lathe-9.png"
+      "file": "carbide-13.jpg"
     },
     {
       "s": 175,
@@ -1006,9 +1012,9 @@
     },
     {
       "s": 180,
+      "move": "in",
       "type": "photo",
-      "file": "portrait-13.jpg",
-      "move": "in"
+      "file": "insert-3.jpg"
     },
     {
       "s": 181,
@@ -1037,7 +1043,7 @@
     {
       "s": 186,
       "type": "photo",
-      "file": "shop-1.jpg",
+      "file": "lathe-1",
       "move": "left"
     },
     {
@@ -1084,7 +1090,7 @@
     {
       "s": 195,
       "type": "photo",
-      "file": "insert-7.jpg",
+      "file": "insert-7",
       "move": "out"
     },
     {
@@ -1105,7 +1111,7 @@
     {
       "s": 199,
       "type": "photo",
-      "file": "lab-14.jpg",
+      "file": "carbide-6",
       "move": "in"
     },
     {
@@ -1133,7 +1139,7 @@
       "s": 204,
       "move": "right",
       "type": "photo",
-      "file": "carbide-2.jpg"
+      "file": "lathe-6.jpg"
     },
     {
       "s": 205,
@@ -1160,7 +1166,7 @@
       "s": 209,
       "move": "out",
       "type": "photo",
-      "file": "carbide-3.jpg"
+      "file": "grinding-2.jpg"
     },
     {
       "s": 211,
@@ -1192,9 +1198,9 @@
     },
     {
       "s": 216,
+      "move": "in",
       "type": "photo",
-      "file": "lab-15.jpg",
-      "move": "out"
+      "file": "lab-6.jpg"
     },
     {
       "s": 217,
@@ -1225,7 +1231,7 @@
     {
       "s": 221,
       "type": "photo",
-      "file": "diamond-6.jpg",
+      "file": "insert-7",
       "move": "out"
     },
     {
@@ -1268,7 +1274,7 @@
     {
       "s": 230,
       "type": "photo",
-      "file": "insert-6.jpg",
+      "file": "lathe-8",
       "move": "right"
     },
     {
