@@ -38,7 +38,7 @@ jobs:
           w,hh,st,cap=${{ inputs.width }},${{ inputs.height }},${{ inputs.steps }},${{ inputs.cap }}
           ok=0
           for i in range(cap):
-              body={"prompt":"Photorealistic documentary photograph from the early 1900s, sepia, a steel grinder at work in a workshop, 35mm, no text","steps":st,"width":w,"height":hh,"seed":i+1}
+              body={"prompt":"Photorealistic documentary photograph from the early 1900s, sepia, a steel grinder at work in a workshop, 35mm, no text, variant "+str(i),"steps":st}
               t=time.time(); r=requests.post(url,headers=h,json=body,timeout=180)
               if r.status_code!=200:
                   print("STOP at image",i,"HTTP",r.status_code,r.text[:300]); break
