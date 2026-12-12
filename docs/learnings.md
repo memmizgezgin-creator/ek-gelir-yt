@@ -171,3 +171,8 @@
 - Locomotive, CAD drawing, map and newspaper scan photos from broad searches are never usable as fillers.
 - QA 057 pass 4: with the zero-cost mode on, QA is limited to photo swaps; turn film fallback off and fetch more photos first.
 - Product renders (milling cutter CAD), pencil-and-match scale photos and retail packaging never stand in for a process line.
+
+## 2026-12-12 QA of episode 062
+- Check the photo pool before writing the list: book covers, ships in ice and sports teams from broad searches fill nothing; refetch by action (grinding, hull, dust, doctor).
+- Set an explicit "seed" to repeat one illustration 30+ shots apart without paying for a new picture.
+- Plan shot count against the caps: illustrations (80) + good photos + cards (20%) must cover every shot, or the list fills with junk photos.

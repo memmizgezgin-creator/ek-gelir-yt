@@ -1,1318 +1,1319 @@
 {
- "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
- "shots": [
-  {
-   "s": 0,
-   "type": "illus",
-   "prompt": "A doctor in a frock coat and top hat seen from behind, walking into a Sheffield grinding hull in 1843, rows of grinders hunched at stone wheels ahead of him, dusty light",
-   "move": "in"
-  },
-  {
-   "s": 2,
-   "type": "illus",
-   "prompt": "Ninety-seven men in aprons and flat caps, fork grinders, sitting in a long row at sandstone wheels in a dim hull, grey dust in the shafts of light",
-   "move": "right"
-  },
-  {
-   "s": 3,
-   "type": "words",
-   "lines": [
-    "97 FORK GRINDERS",
-    "ONLY 30 REACHED 30"
-   ]
-  },
-  {
-   "s": 4,
-   "type": "illus",
-   "prompt": "A pale young grinder in a leather apron coughing into his fist beside a spinning sandstone wheel, fine dust glowing in a beam of window light",
-   "move": "in"
-  },
-  {
-   "s": 5,
-   "type": "illus",
-   "prompt": "Close portrait of a weary middle-aged Sheffield grinder, dust in his eyebrows and moustache, looking down at the stone with resignation",
-   "move": "in"
-  },
-  {
-   "s": 6,
-   "type": "illus",
-   "prompt": "A grinder in a flat cap sitting down on a wooden horsing seat at a dry stone wheel at dawn, cold light through a grimy window, belts turning overhead",
-   "move": "left"
-  },
-  {
-   "s": 7,
-   "type": "words",
-   "lines": [
-    "WHY KEEP GRINDING",
-    "DRY?"
-   ]
-  },
-  {
-   "s": 8,
-   "type": "illus",
-   "prompt": "A workbench covered with finished Victorian cutlery: table knives, forks, files, saw blades and scissors, window light on the steel",
-   "move": "right"
-  },
-  {
-   "s": 9,
-   "type": "illus",
-   "prompt": "A grinder pressing a knife blade to a spinning sandstone wheel, a fan of orange sparks, hands and apron in sharp focus",
-   "move": "in"
-  },
-  {
-   "s": 10,
-   "type": "illus",
-   "prompt": "A doctor in a frock coat writing in a notebook beside an old grinder in a hull, oil lamp on a shelf, seen from behind the doctor",
-   "move": "left"
-  },
-  {
-   "s": 11,
-   "type": "title",
-   "text": "WHAT HAPPENED TO THE SHEFFIELD GRINDERS?",
-   "prompt": "A Sheffield fork grinder seen from behind sitting over a dry sandstone wheel in a hull, a heavy cloud of fine dust glowing in a beam of light, sparks"
-  },
-  {
-   "s": 12,
-   "type": "illus",
-   "prompt": "Wide interior of a Sheffield grinding wheel building, a long room with a line of stones and shafts overhead, workers small in the distance",
-   "move": "in"
-  },
-  {
-   "s": 13,
-   "type": "illus",
-   "prompt": "A stone water-powered grinding wheel building beside a small brook in a Sheffield valley, a dam and a wooden sluice, 1800s, overcast sky",
-   "move": "right"
-  },
-  {
-   "s": 14,
-   "type": "illus",
-   "prompt": "A narrow room in a grinding wheel, a trough beside each stone, one grinder at each trough, leather belts coming down from a ceiling shaft",
-   "move": "in"
-  },
-  {
-   "s": 15,
-   "type": "illus",
-   "prompt": "A great wooden drum on a shaft turned by a steam engine, leather belts running to many grindstones in a workshop, steam and dust",
-   "move": "left"
-  },
-  {
-   "s": 16,
-   "type": "illus",
-   "prompt": "A small stone cutlers' wheel on a brook with an overshot water wheel, moss on the walls, green valley, 1800s",
-   "move": "in"
-  },
-  {
-   "s": 17,
-   "type": "words",
-   "lines": [
-    "A CUTLER'S WILL",
-    "\"POTAR WHELE\"",
-    "1584"
-   ]
-  },
-  {
-   "s": 18,
-   "type": "illus",
-   "prompt": "A large overshot wooden water wheel eighteen feet across turning beside a stone building, water pouring over the top, brook below",
-   "move": "out"
-  },
-  {
-   "s": 19,
-   "type": "illus",
-   "prompt": "A rough block of yellow sandstone being chiselled round into a grindstone in a stone mason's yard",
-   "move": "in"
-  },
-  {
-   "s": 20,
-   "type": "illus",
-   "prompt": "A huge sandstone grinding wheel six feet across mounted in a hull, a man standing beside it for scale seen from behind, wheel taller than his chest",
-   "move": "out"
-  },
-  {
-   "s": 21,
-   "type": "illus",
-   "prompt": "A grinder lowering himself onto a narrow wooden seat slung over a water trough in front of a big stone wheel",
-   "move": "right"
-  },
-  {
-   "s": 22,
-   "type": "illus",
-   "prompt": "Close side view of a grinder sitting on a horsing, leaning far over the stone, a fork held against the rim, wheel turning away from him, sparks",
-   "move": "in"
-  },
-  {
-   "s": 24,
-   "type": "illus",
-   "prompt": "A row of small rented grinding troughs in a hull, independent self-employed men each working in his own space, no factory boss in sight",
-   "move": "left"
-  },
-  {
-   "s": 25,
-   "type": "illus",
-   "prompt": "A master grinder and a young apprentice boy side by side at neighbouring troughs in a hull, the man showing the boy how to hold a blade",
-   "move": "in"
-  },
-  {
-   "s": 27,
-   "type": "illus",
-   "prompt": "A grinder handing a few coins to a wheel owner in a brown coat at the door of a hull, belts turning in the background",
-   "move": "right"
-  },
-  {
-   "s": 29,
-   "type": "words",
-   "lines": [
-    "THE FIRST QUESTION"
-   ]
-  },
-  {
-   "s": 30,
-   "type": "illus",
-   "prompt": "A wet grinding trough with a sandstone wheel dipping into water, a grinder sitting over it, water glistening on the stone",
-   "move": "in"
-  },
-  {
-   "s": 31,
-   "type": "illus",
-   "prompt": "A grinder at a dry sandstone wheel, a cloud of grey dust rising straight into his face, bright sparks",
-   "move": "in"
-  },
-  {
-   "s": 32,
-   "type": "illus",
-   "prompt": "A pile of coins and a pay packet on a rough wooden table in a Sheffield kitchen, window light",
-   "move": "in"
-  },
-  {
-   "s": 33,
-   "type": "illus",
-   "prompt": "An early 1700s cutler's workshop with a small hand-turned stone and a wet trough, one man working by a window",
-   "move": "left"
-  },
-  {
-   "s": 34,
-   "type": "illus",
-   "prompt": "Grinders carrying bundles of finished forks across a workshop yard to a foreman who inspects them, piece work",
-   "move": "right"
-  },
-  {
-   "s": 36,
-   "type": "illus",
-   "prompt": "A grinder soaked in an apron and wet sleeves at a wet stone, a spray of muddy water thrown from the wheel",
-   "move": "in"
-  },
-  {
-   "s": 37,
-   "type": "illus",
-   "prompt": "A tall brick chimney and boiler house of an early steam engine beside a grinding wheel building, smoke rising",
-   "move": "out"
-  },
-  {
-   "s": 38,
-   "type": "words",
-   "lines": [
-    "FIRST STEAM WHEEL",
-    "IN SHEFFIELD, 1786"
-   ]
-  },
-  {
-   "s": 39,
-   "type": "illus",
-   "prompt": "Hands holding a bundle of rough steel table forks in a workshop, 1830, window light on the metal",
-   "move": "in"
-  },
-  {
-   "s": 40,
-   "type": "illus",
-   "prompt": "A fork grinder bent low over the stone, the tines of a fork pressed to the rim, a haze of dust around his head",
-   "move": "left"
-  },
-  {
-   "s": 41,
-   "type": "illus",
-   "prompt": "A new sandstone wheel being drilled and fitted onto an iron spindle by two workmen in a stone yard",
-   "move": "in"
-  },
-  {
-   "s": 42,
-   "type": "illus",
-   "prompt": "A man holding an iron hacking tool against a new dry sandstone wheel to round it, a thick cloud of dust billowing out around him",
-   "move": "in"
-  },
-  {
-   "s": 44,
-   "type": "illus",
-   "prompt": "Extreme close-up of a clogged, glazed grindstone surface with steel dust, a hand about to clean it",
-   "move": "in"
-  },
-  {
-   "s": 45,
-   "type": "illus",
-   "prompt": "A grinder cleaning the face of a spinning stone with a tool, again and again, dust puffing off the wheel, worn determined face",
-   "move": "right"
-  },
-  {
-   "s": 46,
-   "type": "illus",
-   "prompt": "A Sheffield grinder's family at a kitchen table with bread and tea, the father in his apron tired but content, window light",
-   "move": "left"
-  },
-  {
-   "s": 47,
-   "type": "words",
-   "lines": [
-    "27 TO 35 SHILLINGS",
-    "A WEEK, MID-CENTURY"
-   ]
-  },
-  {
-   "s": 48,
-   "type": "illus",
-   "prompt": "A healthy-looking young grinder laughing with friends in a yard at the end of a shift, no sign of illness, soft evening light",
-   "move": "in"
-  },
-  {
-   "s": 50,
-   "type": "illus",
-   "prompt": "A physician pressing his ear to the chest of a thin grinder sitting shirtless on a wooden chair in a plain surgery",
-   "move": "in"
-  },
-  {
-   "s": 51,
-   "type": "illus",
-   "prompt": "A young working-class couple in Sunday clothes outside a small stone church after their wedding, seen from a distance, the groom a grinder",
-   "move": "out"
-  },
-  {
-   "s": 52,
-   "type": "illus",
-   "prompt": "A man sitting up in bed at night coughing, a candle on the table, his wife watching from beside him, worn blankets",
-   "move": "in"
-  },
-  {
-   "s": 53,
-   "type": "words",
-   "lines": [
-    "WHO FIRST COUNTED",
-    "THE COST?"
-   ]
-  },
-  {
-   "s": 54,
-   "type": "illus",
-   "prompt": "A doctor writing a paper at a desk by a window, 1830, stacks of papers, seen from behind",
-   "move": "right"
-  },
-  {
-   "s": 56,
-   "type": "illus",
-   "prompt": "A doctor in a top hat standing in a hull with a notebook, counting the fork grinders in a row at their stones, seen from behind",
-   "move": "in"
-  },
-  {
-   "s": 59,
-   "type": "words",
-   "lines": [
-    "97 COUNTED",
-    "30 REACHED 30"
-   ]
-  },
-  {
-   "s": 60,
-   "type": "illus",
-   "prompt": "A Victorian hospital ward with iron beds in a long room, a doctor in a frock coat writing notes at a bedside, daylight from tall windows",
-   "move": "in"
-  },
-  {
-   "s": 62,
-   "type": "illus",
-   "prompt": "A ten-year-old boy in a cap and oversized apron standing at the door of a grinding hull, seen from behind, dusty light ahead of him",
-   "move": "in"
-  },
-  {
-   "s": 63,
-   "type": "illus",
-   "prompt": "A hospital doctor tapping the back of a grinder with fingers, notebook on the table, careful examination",
-   "move": "left"
-  },
-  {
-   "s": 64,
-   "type": "words",
-   "lines": [
-    "FORK GRINDERS: 29",
-    "SCISSOR GRINDERS: 32"
-   ]
-  },
-  {
-   "s": 66,
-   "type": "illus",
-   "prompt": "Edge tool grinders and table knife grinders at their stones in two rows, axe heads and knives held to the wheels, dust in the air",
-   "move": "in"
-  },
-  {
-   "s": 68,
-   "type": "words",
-   "lines": [
-    "AVERAGE AGE OF",
-    "THE LIVING,",
-    "NOT AT DEATH"
-   ]
-  },
-  {
-   "s": 70,
-   "type": "illus",
-   "prompt": "A grinding shop at dusk, dim and dusty, men bent over stones, one coughing, lamplight on grey faces",
-   "move": "in"
-  },
-  {
-   "s": 71,
-   "type": "illus",
-   "prompt": "One grey-haired file grinder among young colleagues at a trough, weathered hands, few like him left",
-   "move": "right"
-  },
-  {
-   "s": 72,
-   "type": "illus",
-   "prompt": "A brighter grinding wheel with high windows and tidy troughs, grinders at work at an orderly line of stones, daylight",
-   "move": "in"
-  },
-  {
-   "s": 73,
-   "type": "words",
-   "lines": [
-    "UNION WHEEL",
-    "AGE AT DEATH: 46"
-   ]
-  },
-  {
-   "s": 74,
-   "type": "illus",
-   "prompt": "A grinder at a clean wheel glancing up at a puzzled doctor with a notebook, window light",
-   "move": "left"
-  },
-  {
-   "s": 76,
-   "type": "illus",
-   "prompt": "A group of grinders standing together in their aprons outside the door of a hull, faces dusty, looking at the camera",
-   "move": "in"
-  },
-  {
-   "s": 77,
-   "type": "words",
-   "lines": [
-    "THE NUMBERS",
-    "HIDE FACES"
-   ]
-  },
-  {
-   "s": 78,
-   "type": "illus",
-   "prompt": "Close portrait of a single grinder's face, lined and grey with dust, eyes steady, soft window light",
-   "move": "in"
-  },
-  {
-   "s": 79,
-   "type": "illus",
-   "prompt": "A doctor examining a thirty-three-year-old worker from a carding room, the man sitting upright on a stool, plain consulting room",
-   "move": "in"
-  },
-  {
-   "s": 80,
-   "type": "illus",
-   "prompt": "Ten young men in flat caps standing together at the gate of a grinding wheel on their first day, seen from the back",
-   "move": "right"
-  },
-  {
-   "s": 81,
-   "type": "words",
-   "lines": [
-    "NINE OF TEN DEAD",
-    "AROUND THIRTY"
-   ]
-  },
-  {
-   "s": 82,
-   "type": "illus",
-   "prompt": "A rainy churchyard with a fresh grave and a few mourners in the distance, 1900",
-   "move": "out"
-  },
-  {
-   "s": 83,
-   "type": "illus",
-   "prompt": "A twenty-six-year-old grinder sitting on a stool talking to a doctor, resigned shrug, thin dusty face",
-   "move": "in"
-  },
-  {
-   "s": 84,
-   "type": "illus",
-   "prompt": "A group of grinders joking and smoking clay pipes in a yard between shifts, reckless cheer, grey dust on their clothes",
-   "move": "left"
-  },
-  {
-   "s": 85,
-   "type": "illus",
-   "prompt": "A man leaning on a door frame in the early hours coughing, then pulling on his apron for the next shift, grey dawn",
-   "move": "in"
-  },
-  {
-   "s": 87,
-   "type": "words",
-   "lines": [
-    "NOT ONLY GROWN MEN"
-   ]
-  },
-  {
-   "s": 88,
-   "type": "illus",
-   "prompt": "Boys of seven or eight in rough clothes polishing forks at a bench in a wheel, one boy coughing, short of breath",
-   "move": "in"
-  },
-  {
-   "s": 89,
-   "type": "illus",
-   "prompt": "A grinder standing at the door of the hull at dawn looking in at the stones, hesitating, then stepping in",
-   "move": "right"
-  },
-  {
-   "s": 91,
-   "type": "illus",
-   "prompt": "A grinder's skilled hands finishing a knife blade, a bright edge catching window light, the tool of his living",
-   "move": "in"
-  },
-  {
-   "s": 93,
-   "type": "words",
-   "lines": [
-    "AN ANSWER TO",
-    "THE DUST?",
-    "INVENTED EARLY"
-   ]
-  },
-  {
-   "s": 95,
-   "type": "illus",
-   "prompt": "A needle grinders' workshop in a stone cottage at Hathersage in the 1820s, men bent over small wheels, steel dust in the air",
-   "move": "in"
-  },
-  {
-   "s": 97,
-   "type": "illus",
-   "prompt": "A thoughtful man in a long coat watching needle grinders through a doorway, seen from behind, Derbyshire village outside",
-   "move": "out"
-  },
-  {
-   "s": 98,
-   "type": "illus",
-   "prompt": "Extreme close-up of fine steel dust and sparks flying from a needle pressed to a small grinding wheel",
-   "move": "in"
-  },
-  {
-   "s": 99,
-   "type": "illus",
-   "prompt": "A grinder wearing a canvas screen hung across his mouth and nose with a horseshoe magnet sewn in, bent over a small stone wheel",
-   "move": "in"
-  },
-  {
-   "s": 100,
-   "type": "words",
-   "lines": [
-    "GOLD MEDAL",
-    "SOCIETY OF ARTS",
-    "1822"
-   ]
-  },
-  {
-   "s": 101,
-   "type": "illus",
-   "prompt": "A canvas screen with magnets hanging unused on a nail on the wall of a workshop while grinders work without it, dust in the air",
-   "move": "right"
-  },
-  {
-   "s": 103,
-   "type": "illus",
-   "prompt": "An iron fan casing and a wooden duct leading from a grinding stone out through a wall, fitted in a hull",
-   "move": "in"
-  },
-  {
-   "s": 104,
-   "type": "illus",
-   "prompt": "A well ventilated cutlery works hull, long ducts overhead drawing dust from each stone, clean air, grinders at work",
-   "move": "left"
-  },
-  {
-   "s": 105,
-   "type": "words",
-   "lines": [
-    "REMEMBER",
-    "THE UNION WHEEL"
-   ]
-  },
-  {
-   "s": 107,
-   "type": "illus",
-   "prompt": "A grinder with arms folded refusing a ventilation fan fitted at his trough, shaking his head, a fitter standing by",
-   "move": "in"
-  },
-  {
-   "s": 108,
-   "type": "illus",
-   "prompt": "A grinder counting rent coins into the hand of a wheel owner beside his trough, belts and stones behind",
-   "move": "right"
-  },
-  {
-   "s": 110,
-   "type": "illus",
-   "prompt": "A grinder holding a handful of coins and looking at a new fan and duct at his trough, weighing the cost, piece rates in his pocket",
-   "move": "in"
-  },
-  {
-   "s": 111,
-   "type": "illus",
-   "prompt": "A wheel owner in a top hat and black coat with arms folded, refusing to pay, in the doorway of a hull",
-   "move": "in"
-  },
-  {
-   "s": 112,
-   "type": "illus",
-   "prompt": "A wheel owner and a tenant grinder standing at a stone each pointing at the other, unclear who must pay",
-   "move": "left"
-  },
-  {
-   "s": 113,
-   "type": "illus",
-   "prompt": "A man on a ladder cleaning a clogged iron fan and duct above a trough, dust falling, grinders waiting below",
-   "move": "in"
-  },
-  {
-   "s": 114,
-   "type": "words",
-   "lines": [
-    "NEVER REALLY TOOK",
-    "TO THESE METHODS"
-   ]
-  },
-  {
-   "s": 115,
-   "type": "illus",
-   "prompt": "A grinder in his apron sitting alone on a bench, chin on hand, thinking, window light",
-   "move": "in"
-  },
-  {
-   "s": 116,
-   "type": "words",
-   "lines": [
-    "QUICKLY",
-    "OR SLOWLY?"
-   ]
-  },
-  {
-   "s": 119,
-   "type": "illus",
-   "prompt": "Fine grey dust drifting slowly through a single beam of light in a hull, grinders blurred in the background",
-   "move": "in"
-  },
-  {
-   "s": 121,
-   "type": "illus",
-   "prompt": "A spinning sandstone wheel bursting apart in a hull, stone fragments flying across the room, a grinder throwing up his arm",
-   "move": "in"
-  },
-  {
-   "s": 122,
-   "type": "illus",
-   "prompt": "A bandaged grinder with a cut face and bruised arm sitting on a bench holding a handkerchief to his mouth",
-   "move": "left"
-  },
-  {
-   "s": 123,
-   "type": "illus",
-   "prompt": "A big sandstone wheel spinning at speed, the edge blurred, an iron guard bolted beside it",
-   "move": "in"
-  },
-  {
-   "s": 124,
-   "type": "illus",
-   "prompt": "Close-up of a hairline crack running across the face of a sandstone grinding wheel, dust at the edge",
-   "move": "in"
-  },
-  {
-   "s": 125,
-   "type": "words",
-   "lines": [
-    "DOUBLE THE SPEED",
-    "FOUR TIMES THE LOAD"
-   ]
-  },
-  {
-   "s": 127,
-   "type": "illus",
-   "prompt": "A sandstone wheel clamped crudely between iron flanges with wooden wedges on a spindle, a visible crack in the stone",
-   "move": "right"
-  },
-  {
-   "s": 128,
-   "type": "illus",
-   "prompt": "A giant six-foot sandstone wheel with a grinder sitting right over it, hunched, dust on his shoulders",
-   "move": "in"
-  },
-  {
-   "s": 130,
-   "type": "illus",
-   "prompt": "A poor mounting on a sandstone wheel: loose wedges, a gap at the spindle, a worker's hand pointing at it",
-   "move": "in"
-  },
-  {
-   "s": 131,
-   "type": "words",
-   "lines": [
-    "ONE IN A SECOND",
-    "ONE IN TWENTY YEARS"
-   ]
-  },
-  {
-   "s": 132,
-   "type": "illus",
-   "prompt": "Two grinders in aprons arguing in a dim cobbled Sheffield street at night, lit by a gas lamp, others watching",
-   "move": "in"
-  },
-  {
-   "s": 134,
-   "type": "illus",
-   "prompt": "A union meeting in the back room of a Sheffield pub, men sitting around a table under oil lamps, a leader speaking",
-   "move": "right"
-  },
-  {
-   "s": 136,
-   "type": "illus",
-   "prompt": "A group of union grinders in caps confronting an employer at the gate of a workshop, seen from behind, tense",
-   "move": "in"
-  },
-  {
-   "s": 137,
-   "type": "illus",
-   "prompt": "A union collector taking pennies from a line of grinders at a trough, a tin box held open",
-   "move": "left"
-  },
-  {
-   "s": 138,
-   "type": "words",
-   "lines": [
-    "UNION DUES: THE NATTY",
-    "ABOUT 4 SHILLINGS",
-    "A WEEK"
-   ]
-  },
-  {
-   "s": 139,
-   "type": "illus",
-   "prompt": "A man sneaking at night into an empty hull to carry off a grinder's driving belt, lantern light",
-   "move": "in"
-  },
-  {
-   "s": 140,
-   "type": "illus",
-   "prompt": "A hull the morning after, drive belts cut and hanging, stones smashed, grinders standing in the wreckage",
-   "move": "right"
-  },
-  {
-   "s": 141,
-   "type": "words",
-   "lines": [
-    "SIGNED",
-    "\"MARY ANN\""
-   ]
-  },
-  {
-   "s": 142,
-   "type": "illus",
-   "prompt": "A farmer kneeling beside a horse lying injured in a stable at Dore in 1853, lantern light, shocked",
-   "move": "in"
-  },
-  {
-   "s": 144,
-   "type": "illus",
-   "prompt": "A cottage front door blown off its hinges, splintered wood and soot, a neighbour looking on in dawn light, 1854",
-   "move": "in"
-  },
-  {
-   "s": 145,
-   "type": "illus",
-   "prompt": "A man bandaged in an iron bed in an infirmary ward, a nurse beside him, weeks of recovery",
-   "move": "left"
-  },
-  {
-   "s": 146,
-   "type": "illus",
-   "prompt": "A house with its front blown out by gunpowder, rubble in the road, a crowd gathered at dawn, 25 April 1857",
-   "move": "in"
-  },
-  {
-   "s": 147,
-   "type": "words",
-   "lines": [
-    "NO UNION DUES",
-    "TOO MANY APPRENTICES"
-   ]
-  },
-  {
-   "s": 149,
-   "type": "illus",
-   "prompt": "A dark cellar with smoke and broken barrels after a gunpowder can was thrown in, a lantern held by a man coming down the steps",
-   "move": "in"
-  },
-  {
-   "s": 151,
-   "type": "illus",
-   "prompt": "The front of a Sheffield inn at night on a narrow street, gas lamp over the door, men gathered outside in shock, 1860s",
-   "move": "right"
-  },
-  {
-   "s": 152,
-   "type": "illus",
-   "prompt": "A crowd of onlookers reading broadsheet newspapers in a Victorian street, seen from behind",
-   "move": "in"
-  },
-  {
-   "s": 153,
-   "type": "words",
-   "lines": [
-    "THE SHEFFIELD",
-    "OUTRAGES"
-   ]
-  },
-  {
-   "s": 154,
-   "type": "illus",
-   "prompt": "A silhouette of a man in a cap behind a rain-streaked window, face hidden, a gas lamp outside",
-   "move": "in"
-  },
-  {
-   "s": 156,
-   "type": "illus",
-   "prompt": "A boy in a leather apron learning to grind saws beside his father at a trough in 1820s Sheffield",
-   "move": "left"
-  },
-  {
-   "s": 157,
-   "type": "illus",
-   "prompt": "A union secretary in a dark coat sitting at a table in a meeting room in 1848, papers and an inkwell, seen in profile from behind",
-   "move": "in"
-  },
-  {
-   "s": 158,
-   "type": "illus",
-   "prompt": "Delegates around a long table at a meeting of many trades in 1866, a treasurer counting cash into a box, seen from behind",
-   "move": "right"
-  },
-  {
-   "s": 159,
-   "type": "illus",
-   "prompt": "A working saw grinder in his leather apron stepping onto a platform to speak to a crowd of workers, seen from the back",
-   "move": "in"
-  },
-  {
-   "s": 160,
-   "type": "illus",
-   "prompt": "Two delegations of men in frock coats climbing the steps of a government building in London in November 1866",
-   "move": "in"
-  },
-  {
-   "s": 161,
-   "type": "illus",
-   "prompt": "A commission hearing in May 1867, commissioners seated at a long table in a wood-panelled room, a witness standing, seen from behind",
-   "move": "left"
-  },
-  {
-   "s": 162,
-   "type": "words",
-   "lines": [
-    "IMMUNITY FOR",
-    "THOSE WHO TESTIFIED"
-   ]
-  },
-  {
-   "s": 163,
-   "type": "illus",
-   "prompt": "A witness receiving a folded, sealed paper from a clerk at a table, other men queuing behind him, 1867",
-   "move": "in"
-  },
-  {
-   "s": 164,
-   "type": "illus",
-   "prompt": "A man in a dark coat standing in front of commissioners confessing, head bowed, seen from behind",
-   "move": "in"
-  },
-  {
-   "s": 166,
-   "type": "illus",
-   "prompt": "A pub landlord shaking his head and pointing a man out of the door, a man in a dark coat with his hat in his hand, 1860s",
-   "move": "right"
-  },
-  {
-   "s": 167,
-   "type": "illus",
-   "prompt": "A commentator in a study writing at a desk by a window, books and papers, seen from behind, 1867",
-   "move": "in"
-  },
-  {
-   "s": 169,
-   "type": "words",
-   "lines": [
-    "NO BETTER AND",
-    "NO WORSE THAN ANY",
-    "OTHER MURDER"
-   ]
-  },
-  {
-   "s": 170,
-   "type": "illus",
-   "prompt": "A tense street in a Victorian industrial town, people in groups talking in low voices, police on a corner",
-   "move": "in"
-  },
-  {
-   "s": 172,
-   "type": "illus",
-   "prompt": "Commissioners at a desk writing a minority report by lamplight, papers spread out, a window behind",
-   "move": "left"
-  },
-  {
-   "s": 173,
-   "type": "words",
-   "lines": [
-    "TRADE UNION ACT",
-    "1871",
-    "UNIONS LEGAL"
-   ]
-  },
-  {
-   "s": 174,
-   "type": "illus",
-   "prompt": "Workers in caps gathered outside a hall after the Act, hopeful faces, some shaking hands, 1871",
-   "move": "in"
-  },
-  {
-   "s": 175,
-   "type": "illus",
-   "prompt": "Dust hanging thick in the air of a grinding hull, a lone stone wheel turning, light from a high window",
-   "move": "in"
-  },
-  {
-   "s": 177,
-   "type": "words",
-   "lines": [
-    "THE PACE",
-    "OF THE LAW:",
-    "IT WAS SLOW"
-   ]
-  },
-  {
-   "s": 180,
-   "type": "illus",
-   "prompt": "A factory inspector in a top hat leading small boys out of a grinding hull while grinders look on, 1857",
-   "move": "in"
-  },
-  {
-   "s": 181,
-   "type": "illus",
-   "prompt": "Councillors seated around a table in a Sheffield council chamber, arms folded, refusing to act, 1867",
-   "move": "right"
-  },
-  {
-   "s": 182,
-   "type": "words",
-   "lines": [
-    "FACTORY AND",
-    "WORKSHOP ACT",
-    "1901"
-   ]
-  },
-  {
-   "s": 183,
-   "type": "illus",
-   "prompt": "A hull fitted with a big iron fan and ducts above every stone, an owner inspecting the installation, tidy and bright",
-   "move": "in"
-  },
-  {
-   "s": 184,
-   "type": "illus",
-   "prompt": "A wheel owner in a bowler hat paying a fitter for a new fan and duct over the troughs",
-   "move": "left"
-  },
-  {
-   "s": 185,
-   "type": "illus",
-   "prompt": "Wider spacing between troughs in a new grinding hull, each grinder with room to work, tall windows",
-   "move": "in"
-  },
-  {
-   "s": 186,
-   "type": "words",
-   "lines": [
-    "WHEELS AFTER",
-    "1 JANUARY 1896",
-    "NEED TROUGH SPACING"
-   ]
-  },
-  {
-   "s": 187,
-   "type": "illus",
-   "prompt": "A rank of old gravestones in a Sheffield cemetery with fresh flowers, late afternoon light, seen from a distance",
-   "move": "out"
-  },
-  {
-   "s": 188,
-   "type": "illus",
-   "prompt": "A government official in a dark suit signing a decree at a desk in 1908, seen from behind, brass inkstand",
-   "move": "in"
-  },
-  {
-   "s": 189,
-   "type": "words",
-   "lines": [
-    "11 OCTOBER 1909",
-    "NEW REGULATIONS"
-   ]
-  },
-  {
-   "s": 190,
-   "type": "illus",
-   "prompt": "A dry grinding stone with a sheet-metal hood and duct above it, a worker wearing a respirator racing a stone, dust drawn into the pipe",
-   "move": "in"
-  },
-  {
-   "s": 191,
-   "type": "illus",
-   "prompt": "A clean, airy grinding wheel with open windows and a long row of idle stones in the morning light, empty of people",
-   "move": "right"
-  },
-  {
-   "s": 192,
-   "type": "words",
-   "lines": [
-    "GOOD VENTILATION",
-    "ONLY A GUESS"
-   ]
-  },
-  {
-   "s": 193,
-   "type": "illus",
-   "prompt": "A bitter twist: a grinder at a wet trough looking pleased at the water spray, doctor's notes on a table behind him",
-   "move": "in"
-  },
-  {
-   "s": 194,
-   "type": "illus",
-   "prompt": "A wet grinder soaked at his trough in 1900, water spraying from the stone, coughing into a rag",
-   "move": "left"
-  },
-  {
-   "s": 195,
-   "type": "illus",
-   "prompt": "Two researchers in white coats bending over a microscope in a 1920s laboratory, seen from behind, glass slides on a bench",
-   "move": "in"
-  },
-  {
-   "s": 196,
-   "type": "words",
-   "lines": [
-    "74% HAD FIBROSIS",
-    "7.7% TUBERCULOSIS"
-   ]
-  },
-  {
-   "s": 197,
-   "type": "illus",
-   "prompt": "A tired wet-grinding hand grinder sitting on a stool with chest heaving, damp apron, grey face",
-   "move": "in"
-  },
-  {
-   "s": 199,
-   "type": "words",
-   "lines": [
-    "1927: COMPENSATION",
-    "FOR SILICOSIS"
-   ]
-  },
-  {
-   "s": 200,
-   "type": "illus",
-   "prompt": "A machinist standing at a surface grinder with a wheel guard, workshop with line shafts, 1950s, seen from the side",
-   "move": "in"
-  },
-  {
-   "s": 201,
-   "type": "illus",
-   "prompt": "A bench grinder with a vitrified grinding wheel mounted in a workshop corner, tools on the wall",
-   "move": "right"
-  },
-  {
-   "s": 202,
-   "type": "illus",
-   "prompt": "An old broken sandstone grindstone lying in long grass outside a ruined wheel, evening",
-   "move": "out"
-  },
-  {
-   "s": 203,
-   "type": "illus",
-   "prompt": "A shelf of artificial grinding wheels stacked in a workshop, different sizes and bonds",
-   "move": "in"
-  },
-  {
-   "s": 204,
-   "type": "illus",
-   "prompt": "A vitrified grinding wheel with a crack running through it, held up in two hands, brittle and chipped at the edge",
-   "move": "in"
-  },
-  {
-   "s": 205,
-   "type": "illus",
-   "prompt": "A machinist at a grinder with the wheel guard in place and eye shield, careful stance, sparks",
-   "move": "left"
-  },
-  {
-   "s": 206,
-   "type": "words",
-   "lines": [
-    "NEVER RUN ABOVE",
-    "THE MARKED SPEED"
-   ]
-  },
-  {
-   "s": 207,
-   "type": "illus",
-   "prompt": "A hand-held cut-off wheel biting a steel bar, a fan of sparks, 1950s workshop",
-   "move": "in"
-  },
-  {
-   "s": 209,
-   "type": "illus",
-   "prompt": "A grinding wheel spinning in a test cell with a heavy steel cage, fast blur, no person nearby",
-   "move": "in"
-  },
-  {
-   "s": 210,
-   "type": "illus",
-   "prompt": "A ring test: a grinding wheel hung on a finger through its bore, a hand tapping it lightly with a wooden handle, close up",
-   "move": "in"
-  },
-  {
-   "s": 212,
-   "type": "illus",
-   "prompt": "A sound wheel being held up for the ring test, a listener leaning toward it, quiet workshop",
-   "move": "left"
-  },
-  {
-   "s": 213,
-   "type": "illus",
-   "prompt": "A cracked wheel being dropped into a scrap bin, a worker shaking his head",
-   "move": "in"
-  },
-  {
-   "s": 214,
-   "type": "illus",
-   "prompt": "A worker inspecting a resin grinding wheel closely by eye turning it in daylight",
-   "move": "right"
-  },
-  {
-   "s": 215,
-   "type": "illus",
-   "prompt": "A grinding wheel mounted between undersized steel flanges, a close view of the mounting where stress concentrates",
-   "move": "in"
-  },
-  {
-   "s": 216,
-   "type": "illus",
-   "prompt": "A mechanic fitting matching flanges and paper blotters on a wheel and tightening the nut gently with a spanner",
-   "move": "in"
-  },
-  {
-   "s": 217,
-   "type": "illus",
-   "prompt": "An engineer looking at a grinding wheel in a thick steel test chamber, nervous, concentrating",
-   "move": "in"
-  },
-  {
-   "s": 218,
-   "type": "words",
-   "lines": [
-    "AT 1.4 TIMES",
-    "THE MARKED SPEED:",
-    "DOUBLE THE STRESS"
-   ]
-  },
-  {
-   "s": 219,
-   "type": "illus",
-   "prompt": "A steel burst test rig in a testing laboratory, a wheel in a thick cage, engineers in coats standing back",
-   "move": "left"
-  },
-  {
-   "s": 220,
-   "type": "illus",
-   "prompt": "A proof spin test of a grinding wheel at a factory, a heavy steel enclosure, men watching through a slot",
-   "move": "in"
-  },
-  {
-   "s": 221,
-   "type": "illus",
-   "prompt": "A wet grinding trough with a hand grinder, only a bucket and a cloth, no fan possible",
-   "move": "in"
-  },
-  {
-   "s": 222,
-   "type": "illus",
-   "prompt": "A hull with extra windows and open vents for cross ventilation, a grinder at a wet trough, air moving the dust",
-   "move": "right"
-  },
-  {
-   "s": 223,
-   "type": "illus",
-   "prompt": "Fine silica dust drifting in sunlight in a workshop, a worker breathing it, close view",
-   "move": "in"
-  },
-  {
-   "s": 225,
-   "type": "illus",
-   "prompt": "A worker in a cloth dust mask grinding in a dusty workshop",
-   "move": "in"
-  },
-  {
-   "s": 226,
-   "type": "illus",
-   "prompt": "A closed sliding door of a machine enclosure with a small window, the grinder working inside",
-   "move": "in"
-  },
-  {
-   "s": 228,
-   "type": "illus",
-   "prompt": "A five-axis CNC tool grinder behind a glass door in a dark empty workshop, a diamond wheel grinding a small cutter inside, nobody present, night",
-   "move": "in"
-  },
-  {
-   "s": 229,
-   "type": "illus",
-   "prompt": "A diamond wheel grinding a carbide cutter, a tiny shower of sparks, extreme close-up",
-   "move": "in"
-  },
-  {
-   "s": 230,
-   "type": "words",
-   "lines": [
-    "THE GRINDER'S EYE",
-    "IS NOW A PROGRAM"
-   ]
-  },
-  {
-   "s": 231,
-   "type": "illus",
-   "prompt": "An old abandoned Sheffield grinding hull with a row of silent stones at dusk, light through a broken window, dust motes",
-   "move": "out"
-  },
-  {
-   "s": 232,
-   "type": "illus",
-   "prompt": "A row of cutting tools laid on a bench: a steel bar, a Stellite tip, a carbide insert, a drill, window light",
-   "move": "in"
-  },
-  {
-   "s": 233,
-   "type": "illus",
-   "prompt": "A steel tool bar being ground to a clearance angle on a stone, a grinder checking the edge against the light",
-   "move": "in"
-  },
-  {
-   "s": 234,
-   "type": "illus",
-   "prompt": "A bright new knife edge catching the light after grinding, close up, steel shavings on the bench",
-   "move": "left"
-  },
-  {
-   "s": 235,
-   "type": "illus",
-   "prompt": "Grinders at work with knives, scissors, files and saws, a long hull with sparks flying at each stone, men bent low over the wheels",
-   "move": "in"
-  },
-  {
-   "s": 236,
-   "type": "illus",
-   "prompt": "Close portrait of a Sheffield grinder, dust-lined face, proud eyes looking beyond the camera, window light",
-   "move": "in"
-  },
-  {
-   "s": 237,
-   "type": "words",
-   "lines": [
-    "MINORITY REPORT",
-    "TRADE UNION ACT",
-    "1871"
-   ]
-  },
-  {
-   "s": 238,
-   "type": "illus",
-   "prompt": "Two doctors writing in ledgers at desks, a record of the dead, side by side, seen from behind, oil lamp and window light",
-   "move": "in"
-  },
-  {
-   "s": 239,
-   "type": "illus",
-   "prompt": "A hood and duct fitted over a dry grinding stone at a trough, matching the 1909 rules, a grinder seated at the horsing",
-   "move": "right"
-  },
-  {
-   "s": 240,
-   "type": "illus",
-   "prompt": "An old man in a flat cap and apron showing a grandson a worn grinding stone in a workshop, tender and quiet",
-   "move": "in"
-  },
-  {
-   "s": 242,
-   "type": "illus",
-   "prompt": "A dusty hull emptied of men at the end of a shift, stones slowing, light on the floor",
-   "move": "in"
-  },
-  {
-   "s": 243,
-   "type": "illus",
-   "prompt": "A grinder at a dust-filled trough while his wife and two children eat at the table in the background, piece-rate wages on the shelf",
-   "move": "left"
-  },
-  {
-   "s": 244,
-   "type": "compare",
-   "title": "WHICH WOULD YOU CHOOSE?",
-   "left": [
-    "SAFETY",
-    "FIRST"
-   ],
-   "right": [
-    "WAGES",
-    "FIRST"
-   ]
-  },
-  {
-   "s": 245,
-   "type": "illus",
-   "prompt": "Grinders walking home together at dusk after a shift, caps and aprons, silhouettes against the red sky",
-   "move": "in"
-  },
-  {
-   "s": 246,
-   "type": "illus",
-   "prompt": "Crucible steel being poured in a Sheffield works, white-hot stream, workers in leather aprons shielding their faces",
-   "move": "in"
-  },
-  {
-   "s": 247,
-   "type": "illus",
-   "prompt": "A bundle of bright steel bars stacked beside a grinding wheel, sparks, a worker putting an edge on",
-   "move": "right"
-  },
-  {
-   "s": 248,
-   "type": "illus",
-   "prompt": "A lone grinder at his stone in a quiet hull at dusk, sparks lighting his face, dust in the air, the last light from the window",
-   "move": "out"
-  }
- ]
+  "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+  "shots": [
+    {
+      "s": 0,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 2,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 3,
+      "type": "words",
+      "lines": [
+        "97 FORK GRINDERS",
+        "ONLY 30 REACHED 30"
+      ]
+    },
+    {
+      "s": 4,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 5,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 6,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 7,
+      "type": "words",
+      "lines": [
+        "WHY KEEP GRINDING",
+        "DRY?"
+      ]
+    },
+    {
+      "s": 8,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 9,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 10,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 11,
+      "type": "title",
+      "text": "WHAT HAPPENED TO THE SHEFFIELD GRINDERS?",
+      "prompt": "A Sheffield fork grinder seen from behind sitting over a dry sandstone wheel in a hull, a heavy cloud of fine dust glowing in a beam of light, sparks",
+      "bg_file": "sheffield-1.jpg"
+    },
+    {
+      "s": 12,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 13,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 14,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 15,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 16,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 17,
+      "type": "words",
+      "lines": [
+        "A CUTLER'S WILL",
+        "\"POTAR WHELE\"",
+        "1584"
+      ]
+    },
+    {
+      "s": 18,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 19,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 20,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 21,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 22,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 24,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 25,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 27,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 29,
+      "type": "words",
+      "lines": [
+        "THE FIRST QUESTION"
+      ]
+    },
+    {
+      "s": 30,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 31,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 32,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 33,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 34,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 36,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 37,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "out"
+    },
+    {
+      "s": 38,
+      "type": "words",
+      "lines": [
+        "FIRST STEAM WHEEL",
+        "IN SHEFFIELD, 1786"
+      ]
+    },
+    {
+      "s": 39,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 40,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 41,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 42,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 44,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 45,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 46,
+      "move": "left",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 47,
+      "type": "words",
+      "lines": [
+        "27 TO 35 SHILLINGS",
+        "A WEEK, MID-CENTURY"
+      ]
+    },
+    {
+      "s": 48,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 50,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 51,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 52,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 53,
+      "type": "words",
+      "lines": [
+        "WHO FIRST COUNTED",
+        "THE COST?"
+      ]
+    },
+    {
+      "s": 54,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 56,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 59,
+      "type": "words",
+      "lines": [
+        "97 COUNTED",
+        "30 REACHED 30"
+      ]
+    },
+    {
+      "s": 60,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 62,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 63,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 64,
+      "type": "words",
+      "lines": [
+        "FORK GRINDERS: 29",
+        "SCISSOR GRINDERS: 32"
+      ]
+    },
+    {
+      "s": 66,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 68,
+      "type": "words",
+      "lines": [
+        "AVERAGE AGE OF",
+        "THE LIVING,",
+        "NOT AT DEATH"
+      ]
+    },
+    {
+      "s": 70,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 71,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 72,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 73,
+      "type": "words",
+      "lines": [
+        "UNION WHEEL",
+        "AGE AT DEATH: 46"
+      ]
+    },
+    {
+      "s": 74,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 76,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 77,
+      "type": "words",
+      "lines": [
+        "THE NUMBERS",
+        "HIDE FACES"
+      ]
+    },
+    {
+      "s": 78,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 79,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 80,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 81,
+      "type": "words",
+      "lines": [
+        "NINE OF TEN DEAD",
+        "AROUND THIRTY"
+      ]
+    },
+    {
+      "s": 82,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 83,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 84,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 85,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 87,
+      "type": "words",
+      "lines": [
+        "NOT ONLY GROWN MEN"
+      ]
+    },
+    {
+      "s": 88,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 89,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 91,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 93,
+      "type": "words",
+      "lines": [
+        "AN ANSWER TO",
+        "THE DUST?",
+        "INVENTED EARLY"
+      ]
+    },
+    {
+      "s": 95,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 97,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "out"
+    },
+    {
+      "s": 98,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 99,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 100,
+      "type": "words",
+      "lines": [
+        "GOLD MEDAL",
+        "SOCIETY OF ARTS",
+        "1822"
+      ]
+    },
+    {
+      "s": 101,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 103,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 104,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 105,
+      "type": "words",
+      "lines": [
+        "REMEMBER",
+        "THE UNION WHEEL"
+      ]
+    },
+    {
+      "s": 107,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 108,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 110,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 111,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 112,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 113,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 114,
+      "type": "words",
+      "lines": [
+        "NEVER REALLY TOOK",
+        "TO THESE METHODS"
+      ]
+    },
+    {
+      "s": 115,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 116,
+      "type": "words",
+      "lines": [
+        "QUICKLY",
+        "OR SLOWLY?"
+      ]
+    },
+    {
+      "s": 119,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 121,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 122,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 123,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 124,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 125,
+      "type": "words",
+      "lines": [
+        "DOUBLE THE SPEED",
+        "FOUR TIMES THE LOAD"
+      ]
+    },
+    {
+      "s": 127,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 128,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 130,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 131,
+      "type": "words",
+      "lines": [
+        "ONE IN A SECOND",
+        "ONE IN TWENTY YEARS"
+      ]
+    },
+    {
+      "s": 132,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 134,
+      "move": "right",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 136,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 137,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 138,
+      "type": "words",
+      "lines": [
+        "UNION DUES: THE NATTY",
+        "ABOUT 4 SHILLINGS",
+        "A WEEK"
+      ]
+    },
+    {
+      "s": 139,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 140,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 141,
+      "type": "words",
+      "lines": [
+        "SIGNED",
+        "\"MARY ANN\""
+      ]
+    },
+    {
+      "s": 142,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 144,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 145,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 146,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 147,
+      "type": "words",
+      "lines": [
+        "NO UNION DUES",
+        "TOO MANY APPRENTICES"
+      ]
+    },
+    {
+      "s": 149,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 151,
+      "move": "right",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 152,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 153,
+      "type": "words",
+      "lines": [
+        "THE SHEFFIELD",
+        "OUTRAGES"
+      ]
+    },
+    {
+      "s": 154,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 156,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 157,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 158,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 159,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 160,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 161,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 162,
+      "type": "words",
+      "lines": [
+        "IMMUNITY FOR",
+        "THOSE WHO TESTIFIED"
+      ]
+    },
+    {
+      "s": 163,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 164,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 166,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 167,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 169,
+      "type": "words",
+      "lines": [
+        "NO BETTER AND",
+        "NO WORSE THAN ANY",
+        "OTHER MURDER"
+      ]
+    },
+    {
+      "s": 170,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 172,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 173,
+      "type": "words",
+      "lines": [
+        "TRADE UNION ACT",
+        "1871",
+        "UNIONS LEGAL"
+      ]
+    },
+    {
+      "s": 174,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 175,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 177,
+      "type": "words",
+      "lines": [
+        "THE PACE",
+        "OF THE LAW:",
+        "IT WAS SLOW"
+      ]
+    },
+    {
+      "s": 180,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 181,
+      "move": "right",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 182,
+      "type": "words",
+      "lines": [
+        "FACTORY AND",
+        "WORKSHOP ACT",
+        "1901"
+      ]
+    },
+    {
+      "s": 183,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 184,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 185,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 186,
+      "type": "words",
+      "lines": [
+        "WHEELS AFTER",
+        "1 JANUARY 1896",
+        "NEED TROUGH SPACING"
+      ]
+    },
+    {
+      "s": 187,
+      "move": "out",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 188,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 189,
+      "type": "words",
+      "lines": [
+        "11 OCTOBER 1909",
+        "NEW REGULATIONS"
+      ]
+    },
+    {
+      "s": 190,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 191,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 192,
+      "type": "words",
+      "lines": [
+        "GOOD VENTILATION",
+        "ONLY A GUESS"
+      ]
+    },
+    {
+      "s": 193,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 194,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 195,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 196,
+      "type": "words",
+      "lines": [
+        "74% HAD FIBROSIS",
+        "7.7% TUBERCULOSIS"
+      ]
+    },
+    {
+      "s": 197,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 199,
+      "type": "words",
+      "lines": [
+        "1927: COMPENSATION",
+        "FOR SILICOSIS"
+      ]
+    },
+    {
+      "s": 200,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 201,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 202,
+      "move": "out",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 203,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 204,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 205,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 206,
+      "type": "words",
+      "lines": [
+        "NEVER RUN ABOVE",
+        "THE MARKED SPEED"
+      ]
+    },
+    {
+      "s": 207,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 209,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 210,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 212,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 213,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 214,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 215,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 216,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 217,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 218,
+      "type": "words",
+      "lines": [
+        "AT 1.4 TIMES",
+        "THE MARKED SPEED:",
+        "DOUBLE THE STRESS"
+      ]
+    },
+    {
+      "s": 219,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 220,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 221,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 222,
+      "move": "right",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 223,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 225,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-4.jpg"
+    },
+    {
+      "s": 226,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 228,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-6.jpg"
+    },
+    {
+      "s": 229,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 230,
+      "type": "words",
+      "lines": [
+        "THE GRINDER'S EYE",
+        "IS NOW A PROGRAM"
+      ]
+    },
+    {
+      "s": 231,
+      "move": "out",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 232,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 233,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-7.jpg"
+    },
+    {
+      "s": 234,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "left"
+    },
+    {
+      "s": 235,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-8.jpg"
+    },
+    {
+      "s": 236,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 237,
+      "type": "words",
+      "lines": [
+        "MINORITY REPORT",
+        "TRADE UNION ACT",
+        "1871"
+      ]
+    },
+    {
+      "s": 238,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-1.jpg"
+    },
+    {
+      "s": 239,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "right"
+    },
+    {
+      "s": 240,
+      "move": "in",
+      "type": "photo",
+      "file": "hospital-2.jpg"
+    },
+    {
+      "s": 242,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 243,
+      "move": "left",
+      "type": "photo",
+      "file": "hospital-3.jpg"
+    },
+    {
+      "s": 244,
+      "type": "compare",
+      "title": "WHICH WOULD YOU CHOOSE?",
+      "left": [
+        "SAFETY",
+        "FIRST"
+      ],
+      "right": [
+        "WAGES",
+        "FIRST"
+      ]
+    },
+    {
+      "s": 245,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "in"
+    },
+    {
+      "s": 246,
+      "move": "in",
+      "type": "photo",
+      "file": "sheffield-1.jpg"
+    },
+    {
+      "s": 247,
+      "type": "photo",
+      "file": "sheffield-1.jpg",
+      "move": "right"
+    },
+    {
+      "s": 248,
+      "type": "photo",
+      "file": "hospital-5.jpg",
+      "move": "out"
+    }
+  ]
 }

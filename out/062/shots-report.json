@@ -1,0 +1,24 @@
+{
+  "shots": 309,
+  "average_seconds": 3.99,
+  "longest_seconds": 7.9,
+  "too_long": [],
+  "reused_too_often": {
+    "sheffield-1.jpg": 24,
+    "hospital-2.jpg": 7,
+    "hospital-5.jpg": 22,
+    "hospital-3.jpg": 8,
+    "hospital-4.jpg": 6,
+    "hospital-6.jpg": 5,
+    "hospital-7.jpg": 5,
+    "hospital-8.jpg": 8
+  },
+  "types": {
+    "photo": 89,
+    "words": 39,
+    "title": 1,
+    "film": 73,
+    "compare": 1
+  },
+  "card_share": 0.2
+}
