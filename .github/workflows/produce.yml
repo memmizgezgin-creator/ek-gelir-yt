@@ -31,6 +31,8 @@ jobs:
       FORCE_ID: ${{ github.event.inputs.id }}
       HAS_GEMINI: 'false'   # Gemini free tier is blocked for this account (HTTP 403, EEA); set back to the secret check if that changes
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
 

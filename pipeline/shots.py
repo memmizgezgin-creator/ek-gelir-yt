@@ -412,6 +412,34 @@ def write_sentences(vid: str) -> None:
 NO_AI_FLAG = ROOT / "config" / "no-ai-images"   # file present = zero-cost mode: no paid image generation
 
 
+CF_PER_EPISODE = int(os.environ.get("CF_IMAGES_PER_EPISODE", "120"))   # Cloudflare free allowance is 10,000 neurons a day
+
+
+def cf_generate(prompt: str, style: str, path: Path) -> bool:
+    """Free gap-fill picture: Cloudflare Workers AI FLUX-1-schnell (secrets CLOUDFLARE_API_TOKEN and
+    CLOUDFLARE_ACCOUNT_ID). False when not configured or the daily free allowance is used up."""
+    token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+    account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
+    if not token or not account:
+        return False
+    try:
+        r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/black-forest-labs/flux-1-schnell",
+                          headers={"Authorization": f"Bearer {token}"},
+                          json={"prompt": f"{prompt}. {style}"[:2000], "steps": 4}, timeout=180)
+        if not r.ok:
+            log(f"cloudflare image refused {r.status_code}: {r.text[:160]}")
+            return False
+        data = r.json()
+        raw = (data.get("result") or data).get("image")
+        img = Image.open(io.BytesIO(base64.b64decode(raw))).convert("RGB")
+    except Exception as e:  # noqa: BLE001 - any failure just means this shot becomes a photo
+        log(f"cloudflare image failed: {e}")
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(path, quality=93)
+    return True
+
+
 def no_ai_spec(vid: str, spec: dict, spec_path: Path) -> dict:
     """Zero-cost mode: every illustration shot that is not already generated becomes a licensed photo shot
     (best keyword match between the prompt and the image keys, least-used file first). Written back to the spec
@@ -425,12 +453,23 @@ def no_ai_spec(vid: str, spec: dict, spec_path: Path) -> dict:
         if sh["type"] == "photo" and sh.get("file") in usage:
             usage[sh["file"]] += 1
     changed = 0
+    cf_left = CF_PER_EPISODE
+    cands = [i for i, sh in enumerate(spec["shots"]) if sh["type"] in ("illus", "title") and not sh.get("bg_file")
+             and not illus_path(vid, sh["prompt"], int(sh.get("seed", 2000 + i))).exists()]
+    # spread the free picture budget evenly over the episode (title shot always gets one)
+    step = max(1, -(-len(cands) // max(cf_left, 1)))
+    cf_pick = {i for n, i in enumerate(cands) if n % step == 0 or spec["shots"][i]["type"] == "title"}
     for i, sh in enumerate(spec["shots"]):
         if sh["type"] not in ("illus", "title") or sh.get("bg_file"):
             continue
         seed = int(sh.get("seed", 2000 + i))
         if illus_path(vid, sh["prompt"], seed).exists():
             continue
+        if i in cf_pick and cf_left > 0 and cf_generate(sh["prompt"], spec.get("style", ""), illus_path(vid, sh["prompt"], seed)):
+            cf_left -= 1
+            continue
+        if i in cf_pick:
+            cf_left = 0   # allowance gone or not configured: stop calling, the rest become photos
         words = [w for w in re.findall(r"[a-z]+", sh["prompt"].lower()) if len(w) > 3]
 
         def score(f: str) -> tuple:
