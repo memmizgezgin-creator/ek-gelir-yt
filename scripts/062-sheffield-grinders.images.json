@@ -1,0 +1,76 @@
+{
+  "_exclude": [],
+  "_exclude_words": ["relief", "skyline", "locomotive", "modern", "museum shop"],
+  "grinder": [
+    "Sheffield grinder at grindstone photograph",
+    "knife grinder grindstone workshop 19th century",
+    "Sheffield cutlery grinders at work 1900s",
+    "fork grinder sandstone wheel Sheffield"
+  ],
+  "hull": [
+    "Sheffield grinding hull interior grinders troughs",
+    "Shepherd Wheel grinding hull interior",
+    "cutlery grinding wheel workshop interior Sheffield",
+    "Abbeydale Industrial Hamlet grinding shop interior"
+  ],
+  "sheffield": [
+    "Sheffield steel works 19th century engraving",
+    "Sheffield cutlery workers 1890s photograph",
+    "Sheffield cutlery makers workshop interior",
+    "Sheffield 1860s street engraving Illustrated London News"
+  ],
+  "wheel": [
+    "large sandstone grindstone wheel workshop",
+    "grindstone wheel water powered mill interior",
+    "grinding wheel shattered burst",
+    "Shepherd Wheel overshot water wheel"
+  ],
+  "hospital": [
+    "Victorian doctor examining patient engraving",
+    "Sheffield Public Hospital 19th century",
+    "Victorian physician at work illustration",
+    "19th century hospital ward engraving"
+  ],
+  "portrait": [
+    "Victorian working man portrait 1860s cutler",
+    "Sheffield workman photograph 19th century",
+    "William Broadhead Sheffield saw grinder",
+    "Victorian grinder portrait photograph"
+  ],
+  "invention": [
+    "Victorian inventor workshop engraving 1820s",
+    "Society of Arts gold medal 1820s",
+    "needle grinders dust magnets mask engraving",
+    "early ventilation fan factory 19th century illustration"
+  ],
+  "union": [
+    "Sheffield trade union meeting 1860s engraving",
+    "Sheffield outrages 1866 engraving Illustrated London News",
+    "Victorian trade union delegates engraving",
+    "Sheffield saw grinders 19th century"
+  ],
+  "night": [
+    "Victorian backstreet night gas lamp engraving",
+    "Sheffield street night 19th century illustration",
+    "Victorian cellar workshop engraving",
+    "Sheffield Crown Inn Scotland Street 19th century"
+  ],
+  "law": [
+    "Victorian factory inspector workshop engraving",
+    "Factory Act 1901 workshop inspection photograph",
+    "Edwardian factory dust extraction fan photograph",
+    "Edwardian grinding shop exhaust hoods photograph"
+  ],
+  "cnc": [
+    "CNC tool and cutter grinder five axis",
+    "end mill grinding machine carbide tool",
+    "diamond grinding wheel carbide tool grinding",
+    "tool grinding machine workshop photograph"
+  ],
+  "shop": [
+    "machine shop bench grinder worker photograph",
+    "toolroom surface grinder operator photograph",
+    "pedestal grinder ring test grinding wheel",
+    "machinist grinding drill bit on bench grinder"
+  ]
+}
