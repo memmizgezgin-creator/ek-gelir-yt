@@ -33,8 +33,8 @@ jobs:
           python3 - <<'PY'
           import os,io,base64,time,requests
           from PIL import Image
-          url=f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT']}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-          h={"Authorization":"Bearer "+os.environ["CF_TOKEN"]}
+          url=f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT'].strip()}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+          h={"Authorization":"Bearer "+os.environ["CF_TOKEN"].strip()}
           w,hh,st,cap=${{ inputs.width }},${{ inputs.height }},${{ inputs.steps }},${{ inputs.cap }}
           ok=0
           for i in range(cap):
