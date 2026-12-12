@@ -145,3 +145,5 @@
 - Locomotive scans (e.g. lathe-3) are not machine-shop photos; reject at fetch time.
 - Check illustrations after rendering; QA fixes are written blind and can still produce garbled or modern details.
 - Furnace film clips repeat quickly; limit them to about one in three shots.
+- Hook (Studio AI, 2026-12-12, Stellite): 35% left in the first 47 s because of a long backstory intro. Subject plus why it is special in 15 to 20 s, backstory after, cold open under 25 s.
+- Closing (same analysis): drop at the summary ("Stellite lost the race..."). Keep the summary under 40 words and put the end-screen pointer before it.
