@@ -19,5 +19,7 @@ put it into the thumbnail input[type=file] with a DataTransfer and dispatch a ch
 ## 2. Test & Compare for every new long video (API has no Test & Compare)
 For each long video listed in out/*/upload.json with a folder out/<id>/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg
 that is not marked below as compared: Studio > video > Details > Thumbnail > Test & Compare, upload all three, start the test.
-Then add the id to this list: compared = (none yet). New videos produced after 2026-12-13 are the ones that need it.
+Then add the id to this list: compared = 003 (started 2026-12-13, photo-1..3). New videos produced after 2026-12-13 are the ones that need it.
 Videos 001, 002, 051, 059 can also run Test & Compare with their three variants after item 1 (variants photo-1..3 in out/<id>/thumb-variants/).
+
+2026-12-13 note: items 1 (001, 002, 051, 059) are NOT done on purpose: each already has a running Test & Compare (about 8 days left), and replacing the thumbnail would require ending it. Left for Murat to decide; 001/002/051/059 count as compared by their running tests.
