@@ -193,5 +193,35 @@
     "video_id": "E7Ty7QVZlLc",
     "url": "https://youtube.com/shorts/E7Ty7QVZlLc",
     "posted_at": "2026-12-11T23:46:45Z"
+  },
+  {
+    "key": "057-1",
+    "id": "057",
+    "n": 1,
+    "file": "057-short-1.mp4",
+    "title": "Why the Second Hardest Crystal Beat Diamond on Steel",
+    "hook": "SOFTER THAN DIAMOND, YET WINS",
+    "seconds": 52.5,
+    "status": "pending"
+  },
+  {
+    "key": "057-2",
+    "id": "057",
+    "n": 2,
+    "file": "057-short-2.mp4",
+    "title": "The Diamond Tool That Died After One Thumbnail of Steel",
+    "hook": "DIAMOND DIED ON STEEL",
+    "seconds": 53.6,
+    "status": "pending"
+  },
+  {
+    "key": "057-3",
+    "id": "057",
+    "n": 3,
+    "file": "057-short-3.mp4",
+    "title": "He Made the First Diamond, Then Got a Savings Bond",
+    "hook": "PAID A $25 BOND",
+    "seconds": 49.1,
+    "status": "pending"
   }
 ]
