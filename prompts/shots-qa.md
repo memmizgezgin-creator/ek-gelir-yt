@@ -21,3 +21,6 @@ Score honestly: 7 means a viewer would stay, below 7 blocks the upload on purpos
 Append any new general lessons as bullet lines to docs/learnings.md (create it if missing; keep it short, no duplicates).
 
 Write only those three files.
+
+
+Zero-cost mode with free Cloudflare pictures (2026-12-13): if config/no-ai-images exists, illustrations cost nothing. Up to 150 illustrations in total are allowed, and when the licensed photo pool has fewer than 40 usable, fitting pictures (off-topic covers, football teams, ships, book plates are NOT usable) use illustrations with concrete, period-accurate prompts instead of repeating photos. The pipeline generates at most 120 of them; the rest become photos.

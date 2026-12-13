@@ -20,7 +20,7 @@ MIN_MINUTES = 12.0
 MIN_IMAGES = 10
 MAX_AVERAGE_SECONDS = 5.0
 MIN_VISUAL_SCORE = 6 if (ROOT / "config" / "no-ai-images").exists() else 7   # zero-cost mode: no paid illustrations
-MAX_ILLUSTRATIONS = 82      # credit guard, about 0.75 USD per episode at most
+MAX_ILLUSTRATIONS = 170 if (ROOT / "config" / "no-ai-images").exists() else 82   # paid mode: credit guard. Zero-cost mode: pictures are free (Cloudflare), shots.py CF_PER_EPISODE caps them
 MAX_CARD_SHARE = 0.25       # text cards are a spice, not the meal
 
 

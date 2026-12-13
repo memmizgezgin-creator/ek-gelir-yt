@@ -412,7 +412,7 @@ def write_sentences(vid: str) -> None:
 NO_AI_FLAG = ROOT / "config" / "no-ai-images"   # file present = zero-cost mode: no paid image generation
 
 
-CF_PER_EPISODE = int(os.environ.get("CF_IMAGES_PER_EPISODE", "120"))   # Cloudflare free allowance is 10,000 neurons a day
+CF_PER_EPISODE = int(os.environ.get("CF_IMAGES_PER_EPISODE", "150"))   # Cloudflare free allowance is 10,000 neurons a day
 
 
 def cf_generate(prompt: str, style: str, path: Path) -> bool:

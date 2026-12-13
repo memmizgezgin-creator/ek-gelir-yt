@@ -32,3 +32,6 @@ Rules:
 Write only scripts/{{ID}}.shots.json. Do not touch any other file.
 
 Final question: the last narration sentences ask the viewer a two-sided question (see comment_options in the script front matter). Make the shot under that question a "compare" card with the two sides from comment_options, so viewers see the choice while they hear it.
+
+
+Zero-cost mode with free Cloudflare pictures (2026-12-13): if config/no-ai-images exists, illustrations cost nothing. Up to 150 illustrations in total are allowed, and when the licensed photo pool has fewer than 40 usable, fitting pictures (off-topic covers, football teams, ships, book plates are NOT usable) use illustrations with concrete, period-accurate prompts instead of repeating photos. The pipeline generates at most 120 of them; the rest become photos.
