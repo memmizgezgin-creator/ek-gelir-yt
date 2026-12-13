@@ -1,0 +1,23 @@
+# Studio queue (read by the daily "Studio end screens and Shorts links" task)
+
+Things the YouTube API refuses, done in Studio with Claude in Chrome. Mark an item DONE with the date when finished
+(edit this file, commit to main). Raw files are public: https://raw.githubusercontent.com/memmizgezgin-creator/ek-gelir-yt/main/<path>
+
+## 1. Replace thumbnails (API returns 403, probably an active Test & Compare or a lock)
+Studio > Content > the video > Details > Thumbnail > Upload file (or, if a Test & Compare is running, stop it first).
+Upload method that works without a file on disk: in the page run javascript_tool: fetch the raw URL, build a File from the blob,
+put it into the thumbnail input[type=file] with a DataTransfer and dispatch a change event.
+
+| Video | YouTube id | Thumbnail to use | Status |
+| --- | --- | --- | --- |
+| 001 Stellite | WDf2hU5lk54 | out/001/thumb-variants/photo-1.jpg | TODO |
+| 002 Mushet | U7Ck0FI9NVw | out/002/thumb-variants/photo-2.jpg | TODO |
+| 051 Widia | lkEjSrF3w40 | out/051/thumb-variants/photo-1.jpg | TODO |
+| 059 Red-Hot | 8Vr3nF9TPQM | out/059/thumb-variants/photo-2.jpg | TODO |
+| 003 Taylor-White | XmnagpyCF0o | set by API on 2026-12-13 | DONE |
+
+## 2. Test & Compare for every new long video (API has no Test & Compare)
+For each long video listed in out/*/upload.json with a folder out/<id>/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg
+that is not marked below as compared: Studio > video > Details > Thumbnail > Test & Compare, upload all three, start the test.
+Then add the id to this list: compared = (none yet). New videos produced after 2026-12-13 are the ones that need it.
+Videos 001, 002, 051, 059 can also run Test & Compare with their three variants after item 1 (variants photo-1..3 in out/<id>/thumb-variants/).
