@@ -533,6 +533,321 @@
       "status": "todo",
       "why": "Murat/coordinator 2026-12-08: after the Hardness Race, a workshop mini-series. Physical-paradox hook (wringing: flat blocks cling with no glue), a named inventor (Carl Edvard Johansson), a decision/twist (Ford deal), and the audience is the trade.",
       "brief": "Carl Edvard Johansson, the gauge blocks, wringing and why they stick, how he made them accurate to a millionth of an inch, Ford and the Cadillac demonstration, how they underpin every modern measurement. Sourced numbers only. Open with the paradox or a named person in the first 15 s."
+    },
+    {
+      "id": "071",
+      "slug": "atmospheric-railway",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The Railway That Ran on Air Pressure, Until Rats Ate the Seals",
+      "brief": "Brunel's South Devon atmospheric railway (1847): pipe, leather flap, rats, tallow; why it failed. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "072",
+      "slug": "telharmonium",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The 200-Ton Instrument That Streamed Music Over Phone Lines in 1906",
+      "brief": "Thaddeus Cahill's Telharmonium: electrical music by telephone, dynamos, why it vanished. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "073",
+      "slug": "cugnot-steam-wagon",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The First Car Ever Built Crashed Into a Wall in 1769",
+      "brief": "Cugnot's fardier a vapeur for the French army: the first self-propelled vehicle and its accident. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "074",
+      "slug": "wardenclyffe-tower",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "Why Nobody Finished Tesla's Tower After J.P. Morgan Stopped Paying",
+      "brief": "Wardenclyffe 1901 to 1917: the plan, the funding, the demolition. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "075",
+      "slug": "beach-pneumatic-subway",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The Secret Subway Built Under New York in 1870",
+      "brief": "Alfred Ely Beach's pneumatic transit tunnel under Broadway, Boss Tweed, the hidden station. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "076",
+      "slug": "schilovsky-gyrocar",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The Car That Balanced on Two Wheels in 1914",
+      "brief": "Pyotr Schilovsky's gyroscopic car and why gyro cars were abandoned. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "077",
+      "slug": "flettner-rotor-ship",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The Ship That Sailed on Spinning Metal Towers",
+      "brief": "Anton Flettner's Buckau (1924), Magnus effect, why rotor ships were forgotten. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "078",
+      "slug": "bell-photophone",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "He Sent Speech on a Beam of Light in 1880",
+      "brief": "Alexander Graham Bell's photophone, selenium cells, the forgotten ancestor of fibre optics. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "079",
+      "slug": "ice-king-tudor",
+      "group": "N",
+      "cat": "forgotten",
+      "title": "The Man Who Shipped Frozen Lakes to India",
+      "brief": "Frederic Tudor's ice trade from Boston to Calcutta, sawdust insulation, ruin and fortune. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "080",
+      "slug": "tay-bridge-disaster",
+      "group": "N",
+      "cat": "disaster",
+      "title": "The Bridge That Fell With a Train on It in 1879",
+      "brief": "Tay Bridge collapse: cast iron, wind load, Thomas Bouch, the inquiry. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "081",
+      "slug": "tacoma-narrows-bridge",
+      "group": "N",
+      "cat": "disaster",
+      "title": "Why the Tacoma Narrows Bridge Danced Itself to Pieces",
+      "brief": "1940 collapse, aeroelastic flutter, what engineers changed after. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "082",
+      "slug": "st-francis-dam",
+      "group": "N",
+      "cat": "disaster",
+      "title": "The Dam Its Own Builder Called Safe, Hours Before It Failed",
+      "brief": "William Mulholland, St. Francis Dam 1928, the flood, the end of his career. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "083",
+      "slug": "boston-molasses-flood",
+      "group": "N",
+      "cat": "disaster",
+      "title": "The Day a Wave of Molasses Killed 21 People in Boston",
+      "brief": "1919 Purity Distilling tank failure, the lawsuit that changed engineering approval rules. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "084",
+      "slug": "r101-airship",
+      "group": "N",
+      "cat": "disaster",
+      "title": "The Airship Britain Bet the Empire On, Lost in Its First Voyage",
+      "brief": "R101 1930: design compromises, weight, the crash in France. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "085",
+      "slug": "quebec-bridge-collapse",
+      "group": "N",
+      "cat": "disaster",
+      "title": "The Bridge That Collapsed Twice and Gave Engineers a Ring",
+      "brief": "Quebec Bridge 1907 and 1916, the Iron Ring tradition. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "086",
+      "slug": "comet-airliner-fatigue",
+      "group": "N",
+      "cat": "disaster",
+      "title": "The Jet Airliner That Fell Apart Because of Square Windows",
+      "brief": "de Havilland Comet 1954, metal fatigue, the water tank test at Farnborough. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "087",
+      "slug": "slater-memorized-mill",
+      "group": "N",
+      "cat": "espionage",
+      "title": "The Apprentice Who Memorized a Secret Machine and Smuggled It to America",
+      "brief": "Samuel Slater, Arkwright spinning frame, 1789 emigration. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "088",
+      "slug": "silk-smuggling-monks",
+      "group": "N",
+      "cat": "espionage",
+      "title": "Two Monks Hid Silkworm Eggs in Hollow Canes and Broke China's Monopoly",
+      "brief": "Justinian, around 552, the silk monopoly. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "089",
+      "slug": "tea-theft-fortune",
+      "group": "N",
+      "cat": "espionage",
+      "title": "The Botanist Who Stole China's Tea Secret",
+      "brief": "Robert Fortune 1848, East India Company, Darjeeling. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "090",
+      "slug": "wickham-rubber-seeds",
+      "group": "N",
+      "cat": "espionage",
+      "title": "How 70,000 Rubber Seeds Left Brazil in a Single Ship",
+      "brief": "Henry Wickham 1876, Kew, the end of Brazil's rubber monopoly. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "091",
+      "slug": "lowell-power-loom",
+      "group": "N",
+      "cat": "espionage",
+      "title": "He Memorized a British Power Loom and Built It in Massachusetts",
+      "brief": "Francis Cabot Lowell 1810-1814, Waltham, Lowell mills. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "092",
+      "slug": "habakkuk-ice-carrier",
+      "group": "N",
+      "cat": "war",
+      "title": "The Aircraft Carrier They Planned to Build From Ice and Sawdust",
+      "brief": "Project Habakkuk, Geoffrey Pyke, Pykrete, Churchill, the Lake Patricia test. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "093",
+      "slug": "dambusters-bouncing-bomb",
+      "group": "N",
+      "cat": "war",
+      "title": "The Spinning Bomb That Skipped Over Water to Break Dams",
+      "brief": "Barnes Wallis, Upkeep, Operation Chastise 1943. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "094",
+      "slug": "paris-gun",
+      "group": "N",
+      "cat": "war",
+      "title": "The Cannon That Shelled Paris From 120 Kilometres Away",
+      "brief": "German Paris Gun 1918, barrel wear, metallurgy, range. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "095",
+      "slug": "hobarts-funnies",
+      "group": "N",
+      "cat": "war",
+      "title": "The Strange Tanks That Cleared the Way on D-Day",
+      "brief": "Hobart's Funnies: flail, bridge, flame tanks, Percy Hobart. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "096",
+      "slug": "mulberry-harbours",
+      "group": "N",
+      "cat": "war",
+      "title": "They Towed Two Floating Harbours Across the Channel in 1944",
+      "brief": "Mulberry harbours, Phoenix caissons, Whale roadways. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "097",
+      "slug": "aluminium-napoleon-iii",
+      "group": "N",
+      "cat": "fortune",
+      "title": "When Aluminium Cost More Than Gold: The Metal Napoleon III Served to Kings",
+      "brief": "Aluminium before Hall-Heroult, Deville, the price crash in 1886. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "098",
+      "slug": "goodyear-vulcanization",
+      "group": "N",
+      "cat": "fortune",
+      "title": "He Found the Secret of Rubber by Accident and Died in Debt",
+      "brief": "Charles Goodyear 1839-1844, sulphur, patent fights. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "099",
+      "slug": "gillette-safety-razor",
+      "group": "N",
+      "cat": "fortune",
+      "title": "The Salesman Who Made a Fortune Selling Disposable Steel Blades",
+      "brief": "King Camp Gillette, William Nickerson, the blade steel problem, 1903. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "100",
+      "slug": "levi-rivet-jeans",
+      "group": "N",
+      "cat": "fortune",
+      "title": "The Tailor Who Invented Riveted Jeans and Needed a Partner to Patent Them",
+      "brief": "Jacob Davis, Levi Strauss, 1873 patent. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "101",
+      "slug": "glidden-barbed-wire",
+      "group": "N",
+      "cat": "fortune",
+      "title": "The Wire That Changed the American West",
+      "brief": "Joseph Glidden 1874, the barbed wire wars, fencing the plains. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "102",
+      "slug": "brearley-stainless-steel",
+      "group": "N",
+      "cat": "metal",
+      "title": "He Threw Away a Failed Steel Sample, Then Found the Metal That Never Rusts",
+      "brief": "Harry Brearley, Sheffield 1913, stainless steel, the cutlery trade. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "103",
+      "slug": "wootz-damascus-steel",
+      "group": "N",
+      "cat": "metal",
+      "title": "The Lost Secret of Damascus Steel",
+      "brief": "Wootz steel, carbon nanotubes claim, why the recipe was lost. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "104",
+      "slug": "huntsman-crucible-steel",
+      "group": "N",
+      "cat": "metal",
+      "title": "The Clockmaker Who Made Steel Pure Enough for Sheffield to Dominate the World",
+      "brief": "Benjamin Huntsman crucible steel 1740s, secrecy, Sheffield. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
+    },
+    {
+      "id": "105",
+      "slug": "maudslay-screw-lathe",
+      "group": "N",
+      "cat": "metal",
+      "title": "The Machine That Made Every Other Machine Possible",
+      "brief": "Henry Maudslay's screw-cutting lathe (1800), precision, standardised screws. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo"
     }
   ]
 }

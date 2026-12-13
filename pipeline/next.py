@@ -26,8 +26,22 @@ def main() -> None:
         todo = (core + radar) if last_r or not radar else (radar + core)
         # Series parts first, in watch order (config/series.json), so a series is finished within about a week.
         order = [v for s in load_json(ROOT / "config" / "series.json", {"series": []})["series"] for v in s["episodes"]]
-        in_series = sorted((t for t in todo if t["id"] in order), key=lambda t: order.index(t["id"]))
-        todo = in_series + [t for t in todo if t["id"] not in order]
+        # Channel concept (Murat 2026-12-13): untold history of inventions, engineering and technology.
+        # Target mix of the categorized "N" topics; a topic whose script already exists (earlier run) goes first.
+        mix = {"forgotten": .25, "disaster": .20, "espionage": .15, "war": .15, "fortune": .15, "metal": .10}
+        have = [t for t in data["topics"] if t.get("cat") and t["status"] == "done"]
+        queued = [t for t in todo if t.get("cat")]
+        def deficit(c):
+            return mix.get(c, 0) * (len(have) + 1) - sum(1 for t in have if t["cat"] == c)
+        queued.sort(key=lambda t: (-deficit(t["cat"]), t["id"]))
+        def has_script(t):
+            return any(not f.name.endswith("-check.md") for f in (ROOT / "scripts").glob(f"{t['id']}-*.md"))
+        started = [t for t in todo if not t.get("cat") and has_script(t)]
+        if queued or started:
+            todo = started + queued + [t for t in todo if t not in started and t not in queued]
+        else:
+            in_series = sorted((t for t in todo if t["id"] in order), key=lambda t: order.index(t["id"]))
+            todo = in_series + [t for t in todo if t["id"] not in order]
         pool = [t for t in data["topics"] if t["id"] == forced] if forced else (
             [t for t in data["topics"] if t["status"] == "rendered"] + todo)
         if not pool:
