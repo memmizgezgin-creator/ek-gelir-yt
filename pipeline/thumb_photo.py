@@ -61,13 +61,22 @@ def compose(img: Image.Image, words: str) -> Image.Image:
     base = Image.composite(shade, base, g.resize((TW, TH)))
     d = ImageDraw.Draw(base)
     ws = words.upper().split()
-    lines = [" ".join(ws)] if len(" ".join(ws)) <= 11 else ws
-    size = 170
-    while True:
-        f = ImageFont.truetype(BOLD, size)
-        if max(d.textlength(l, font=f) for l in lines) <= TW * 0.56 and size * 1.1 * len(lines) <= TH * 0.8:
-            break
-        size -= 6
+    def fit(lines):
+        size = 190
+        while size > 40:
+            f = ImageFont.truetype(BOLD, size)
+            if max(d.textlength(l, font=f) for l in lines) <= TW * 0.56 and size * 1.1 * len(lines) <= TH * 0.8:
+                return size, f
+            size -= 6
+        return size, ImageFont.truetype(BOLD, size)
+
+    one = [" ".join(ws)]
+    size, f = fit(one)
+    lines = one
+    if len(ws) > 1 and size < 140:          # big words beat a long thin line
+        size2, f2 = fit(ws)
+        if size2 > size:
+            size, f, lines = size2, f2, ws
     y = (TH - size * 1.1 * len(lines)) / 2
     for l in lines:
         d.text((60, y), l, font=f, fill=(255, 210, 31), stroke_width=9, stroke_fill=(0, 0, 0))
