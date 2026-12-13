@@ -35,7 +35,7 @@ jobs:
         run: |
           cd pipeline
           for id in ${{ github.event.inputs.ids }}; do
-            if [ "${{ github.event.inputs.set_on_youtube }}" = "true" ]; then python thumb_photo.py $id --set; python set_title.py $id; else python thumb_photo.py $id; fi
+            if [ "${{ github.event.inputs.set_on_youtube }}" = "true" ]; then python thumb_photo.py $id --set || echo "::warning::thumbnail API refused for $id"; python set_title.py $id; else python thumb_photo.py $id; fi
           done
       - name: Commit
         run: |
