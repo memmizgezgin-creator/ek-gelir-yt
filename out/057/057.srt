@@ -1,0 +1,1433 @@
+1
+00:00:01,000 --> 00:00:04,989
+Diamond can cut almost anything, including
+other diamonds.
+
+2
+00:00:05,339 --> 00:00:10,794
+Put a diamond tool against hardened steel,
+and it can wear about ten thousand times
+
+3
+00:00:10,794 --> 00:00:12,699
+faster than it does on brass.
+
+4
+00:00:13,849 --> 00:00:18,991
+So why does the hardest material in the
+shop fail on the most common metal in it?
+
+5
+00:00:19,341 --> 00:00:22,818
+And what finally did the job where diamond
+could not?
+
+6
+00:00:23,968 --> 00:00:29,401
+To answer that, we will follow one cutting
+insert, from a pinch of powder to a worn
+
+7
+00:00:29,401 --> 00:00:29,728
+edge.
+
+8
+00:00:30,078 --> 00:00:35,507
+Along the way we meet a chemist, a man who
+was paid a twenty five dollar savings bond
+
+9
+00:00:35,507 --> 00:00:40,043
+for making diamond, and a family of
+ceramic tips that took a completely
+
+10
+00:00:40,043 --> 00:00:41,001
+different road.
+
+11
+00:00:41,351 --> 00:00:43,420
+I will come back to that bond.
+
+12
+00:00:45,370 --> 00:00:50,073
+This is part five of the Hardness Race,
+and you do not need the earlier parts to
+
+13
+00:00:50,073 --> 00:00:50,661
+follow it.
+
+14
+00:00:51,811 --> 00:00:54,200
+Here is where the last part left off.
+
+15
+00:00:54,550 --> 00:00:59,739
+Carbide cut steel at up to about one
+hundred and fifty metres a minute, nearly
+
+16
+00:00:59,739 --> 00:01:02,401
+four times faster than high-speed steel.
+
+17
+00:01:02,751 --> 00:01:07,679
+But every faster cut makes more heat, and
+heat is what ends a cutting edge.
+
+18
+00:01:08,029 --> 00:01:09,885
+So the question moved on.
+
+19
+00:01:10,235 --> 00:01:15,368
+Which material stays hard in the hottest
+place on the machine, the tiny spot where
+
+20
+00:01:15,368 --> 00:01:16,933
+the chip leaves the tool?
+
+21
+00:01:18,083 --> 00:01:19,534
+Two answers came.
+
+22
+00:01:19,884 --> 00:01:21,484
+One was a ceramic.
+
+23
+00:01:21,834 --> 00:01:26,828
+The other was a crystal made in a press,
+and it came from a laboratory that had
+
+24
+00:01:26,828 --> 00:01:28,725
+just learned to make diamonds.
+
+25
+00:01:30,675 --> 00:01:34,280
+Start with the failure, because everything
+else follows from it.
+
+26
+00:01:35,430 --> 00:01:37,585
+A diamond is pure carbon.
+
+27
+00:01:37,935 --> 00:01:42,479
+At the high temperatures of a fast cut,
+carbon is soluble in iron.
+
+28
+00:01:42,829 --> 00:01:45,282
+The diamond does not simply chip.
+
+29
+00:01:45,632 --> 00:01:48,128
+Its carbon goes into the hot steel.
+
+30
+00:01:49,278 --> 00:01:54,206
+A United States patent on cutting steel
+with diamond puts it plainly.
+
+31
+00:01:54,556 --> 00:01:59,307
+Under the heat and pressure at the tip,
+the surface layer of the diamond is
+
+32
+00:01:59,307 --> 00:02:00,700
+converted to graphite.
+
+33
+00:02:01,050 --> 00:02:05,914
+Iron and nickel in the workpiece act as a
+catalyst for that conversion.
+
+34
+00:02:06,264 --> 00:02:09,251
+The graphite wears away almost at once.
+
+35
+00:02:10,401 --> 00:02:13,750
+The patent gives a number a machinist can
+picture.
+
+36
+00:02:14,100 --> 00:02:19,491
+On hardened steel, the wear rate of a
+diamond tool is about ten thousand times
+
+37
+00:02:19,491 --> 00:02:21,012
+greater than on brass.
+
+38
+00:02:22,162 --> 00:02:25,042
+Think about what that number means in the
+shop.
+
+39
+00:02:25,392 --> 00:02:30,638
+The same patent says one diamond tool
+finished only about a third of a square
+
+40
+00:02:30,638 --> 00:02:34,181
+inch of hardened steel before it had to be
+replaced.
+
+41
+00:02:34,531 --> 00:02:37,411
+A third of a square inch is a thumbnail.
+
+42
+00:02:37,761 --> 00:02:39,383
+That is not a tool.
+
+43
+00:02:39,733 --> 00:02:41,503
+That is a consumable.
+
+44
+00:02:42,653 --> 00:02:45,128
+So the rule on the floor was simple.
+
+45
+00:02:45,478 --> 00:02:47,398
+Keep diamond off steel.
+
+46
+00:02:47,748 --> 00:02:53,374
+Diamond worked well on soft metals such as
+copper and aluminium, and on some brittle
+
+47
+00:02:53,374 --> 00:02:53,977
+ceramics.
+
+48
+00:02:54,327 --> 00:02:55,863
+Steel was the wall.
+
+49
+00:02:57,013 --> 00:03:03,224
+Then, in 1983, a researcher named John
+Casstevens filed a patent for the United
+
+50
+00:03:03,224 --> 00:03:06,997
+States Department of Energy, with a clever
+idea.
+
+51
+00:03:07,347 --> 00:03:11,337
+If carbon is leaving the diamond, surround
+the cut with carbon.
+
+52
+00:03:11,687 --> 00:03:17,280
+He blew a gaseous hydrocarbon, methane in
+the examples, over the point where tool
+
+53
+00:03:17,280 --> 00:03:18,385
+meets workpiece.
+
+54
+00:03:18,735 --> 00:03:24,473
+With that atmosphere, the patent reports
+optical-quality surfaces on mild steel and
+
+55
+00:03:24,473 --> 00:03:25,925
+on high-carbon steel.
+
+56
+00:03:27,075 --> 00:03:31,256
+It is a fine piece of work, and it shows
+how real the problem is.
+
+57
+00:03:31,606 --> 00:03:36,555
+A diamond can cut steel if the shop builds
+a cloud of methane around the tip.
+
+58
+00:03:36,905 --> 00:03:40,767
+A shop floor does not want a cloud of
+methane around the tip.
+
+59
+00:03:41,117 --> 00:03:43,997
+It wants an insert you clamp in a holder.
+
+60
+00:03:44,347 --> 00:03:49,303
+And that insert was already waiting, in a
+different laboratory, a quarter of a
+
+61
+00:03:49,303 --> 00:03:50,320
+century earlier.
+
+62
+00:03:52,270 --> 00:03:56,942
+In the middle of the twentieth century,
+the question was turned upside down.
+
+63
+00:03:57,292 --> 00:04:00,385
+Not how to cut with diamond, but how to
+make it.
+
+64
+00:04:01,535 --> 00:04:07,117
+At General Electric, a group working on
+Project Superpressure included Tracy Hall,
+
+65
+00:04:07,117 --> 00:04:11,541
+Francis Bundy, Herbert Strong and a
+chemist named Robert Wentorf.
+
+66
+00:04:11,891 --> 00:04:17,901
+On December sixteenth, 1954, Hall made a
+synthetic diamond with a process that
+
+67
+00:04:17,901 --> 00:04:19,443
+others could repeat.
+
+68
+00:04:20,593 --> 00:04:23,195
+His method was hard to imagine.
+
+69
+00:04:23,545 --> 00:04:28,865
+A press of his own design, with a belt of
+shrink-fit steel sleeves around a small
+
+70
+00:04:28,865 --> 00:04:29,391
+chamber.
+
+71
+00:04:29,741 --> 00:04:32,855
+Iron sulfide and powdered carbon inside.
+
+72
+00:04:33,205 --> 00:04:38,169
+About one hundred thousand atmospheres of
+pressure, and about sixteen hundred
+
+73
+00:04:38,169 --> 00:04:39,200
+degrees Celsius.
+
+74
+00:04:40,350 --> 00:04:43,081
+One detail belongs to the trade.
+
+75
+00:04:43,431 --> 00:04:48,562
+Hall reportedly had the first hardened
+steel version of that press machined off
+
+76
+00:04:48,562 --> 00:04:49,212
+the books.
+
+77
+00:04:49,562 --> 00:04:55,023
+Somebody on a machine had to cut hardened
+steel to make the tool that made diamond.
+
+78
+00:04:55,373 --> 00:04:57,955
+That is a story we will meet again.
+
+79
+00:04:59,105 --> 00:05:02,134
+Stockholm was there first, and nobody
+knew.
+
+80
+00:05:02,484 --> 00:05:08,241
+A Swedish company, ASEA, had made diamond
+on February sixteenth, 1953, at an
+
+81
+00:05:08,241 --> 00:05:13,620
+estimated eight point four gigapascals and
+twenty four hundred degrees.
+
+82
+00:05:13,970 --> 00:05:16,317
+It was not reported at the time.
+
+83
+00:05:16,667 --> 00:05:21,893
+What Hall had was a process that others
+could repeat, verified and written down.
+
+84
+00:05:23,043 --> 00:05:25,689
+So what did General Electric pay him?
+
+85
+00:05:26,039 --> 00:05:28,449
+A twenty five dollar savings bond.
+
+86
+00:05:28,799 --> 00:05:31,914
+In 1955 Hall left the company.
+
+87
+00:05:33,864 --> 00:05:35,443
+Now take our insert.
+
+88
+00:05:35,793 --> 00:05:37,777
+It begins as a powder.
+
+89
+00:05:38,927 --> 00:05:44,345
+Robert Wentorf was born in West Bend,
+Wisconsin, in 1926.
+
+90
+00:05:44,695 --> 00:05:49,303
+He spent his career at the General
+Electric research laboratory in
+
+91
+00:05:49,303 --> 00:05:50,839
+Schenectady, New York.
+
+92
+00:05:51,189 --> 00:05:55,733
+He had worked on the diamond project, so
+he knew what a press could do to carbon.
+
+93
+00:05:56,883 --> 00:05:59,315
+So he turned to another material.
+
+94
+00:05:59,665 --> 00:06:03,100
+Boron nitride is a chemical cousin of
+carbon.
+
+95
+00:06:03,450 --> 00:06:07,717
+It is made of boron and nitrogen, and it
+has a hexagonal form.
+
+96
+00:06:08,867 --> 00:06:13,752
+If pressure turns graphite into diamond,
+what does it do to boron nitride?
+
+97
+00:06:14,902 --> 00:06:16,267
+Hold that question.
+
+98
+00:06:16,617 --> 00:06:19,625
+The answer came in 1957.
+
+99
+00:06:21,575 --> 00:06:27,735
+In 1957, Wentorf published a short paper
+called "Cubic Form of Boron Nitride." He
+
+100
+00:06:27,735 --> 00:06:33,895
+had squeezed the soft powder until its
+atoms locked into a cubic crystal, a cubic
+
+101
+00:06:33,895 --> 00:06:34,503
+crystal.
+
+102
+00:06:35,653 --> 00:06:37,765
+The conditions are severe.
+
+103
+00:06:38,115 --> 00:06:43,051
+Direct conversion has been observed at
+pressures from five to eighteen
+
+104
+00:06:43,051 --> 00:06:43,897
+gigapascals.
+
+105
+00:06:44,247 --> 00:06:49,089
+Five is close to fifty thousand times the
+pressure of the air around you.
+
+106
+00:06:49,439 --> 00:06:54,572
+The temperatures run from about seventeen
+hundred to over three thousand degrees
+
+107
+00:06:54,572 --> 00:06:57,909
+Celsius, although catalysts bring both
+numbers down.
+
+108
+00:06:59,059 --> 00:07:02,131
+General Electric later called it Borazon.
+
+109
+00:07:02,481 --> 00:07:06,854
+The company took the name as a trademark
+in 1969.
+
+110
+00:07:08,004 --> 00:07:12,930
+The result was a crystal that is a little
+less hard than diamond, but that does
+
+111
+00:07:12,930 --> 00:07:14,489
+something diamond cannot.
+
+112
+00:07:14,839 --> 00:07:17,101
+It does not dissolve in iron.
+
+113
+00:07:18,251 --> 00:07:22,517
+Wentorf is called the inventor of cubic
+boron nitride.
+
+114
+00:07:22,867 --> 00:07:28,713
+In 2010, after his death, he was inducted
+into the National Inventors Hall of Fame.
+
+115
+00:07:30,663 --> 00:07:33,543
+So here is the paradox in one line.
+
+116
+00:07:33,893 --> 00:07:38,714
+The second hardest material known is
+better on steel than the hardest.
+
+117
+00:07:39,864 --> 00:07:45,497
+Cubic boron nitride is insoluble in iron,
+nickel and related alloys at high
+
+118
+00:07:45,497 --> 00:07:48,952
+temperature, while diamond is soluble in
+them.
+
+119
+00:07:49,302 --> 00:07:51,115
+That is the whole difference.
+
+120
+00:07:51,465 --> 00:07:53,705
+It is chemistry, not hardness.
+
+121
+00:07:54,855 --> 00:07:56,647
+Heat is the other half.
+
+122
+00:07:56,997 --> 00:08:02,702
+In air, a thin layer of boron oxide forms
+on the surface and protects it against
+
+123
+00:08:02,702 --> 00:08:07,195
+further oxidation up to about thirteen
+hundred degrees Celsius.
+
+124
+00:08:07,545 --> 00:08:12,302
+At fourteen hundred degrees it still does
+not turn back into the soft form.
+
+125
+00:08:13,452 --> 00:08:16,225
+There is a ceiling, and it is worth
+knowing.
+
+126
+00:08:16,575 --> 00:08:22,482
+In laboratory tests in argon, iron, nickel
+and cobalt begin to react with the crystal
+
+127
+00:08:22,482 --> 00:08:25,749
+at fourteen hundred to fifteen hundred
+degrees.
+
+128
+00:08:26,099 --> 00:08:28,531
+So CBN is not magic.
+
+129
+00:08:28,881 --> 00:08:34,129
+It simply gives the shop a lot more room
+above where diamond is already gone.
+
+130
+00:08:35,279 --> 00:08:38,052
+That gives the shop a rule it can
+remember.
+
+131
+00:08:38,402 --> 00:08:42,733
+Polycrystalline CBN is the material for
+machining steel.
+
+132
+00:08:43,083 --> 00:08:47,627
+Diamond is preferred for aluminium alloys,
+ceramics and stone.
+
+133
+00:08:47,977 --> 00:08:53,161
+Two crystals, built from the same kind of
+press, and each one has its own metals.
+
+134
+00:08:53,511 --> 00:08:56,433
+The line between them is drawn by iron.
+
+135
+00:08:57,583 --> 00:09:02,362
+It also explains why the crystal was never
+just a cheaper diamond.
+
+136
+00:09:02,712 --> 00:09:05,656
+It was a different answer to a different
+question.
+
+137
+00:09:06,006 --> 00:09:08,566
+Diamond asks how hard the edge is.
+
+138
+00:09:08,916 --> 00:09:14,335
+Boron nitride asks what the edge does when
+the chip is red hot and made of iron.
+
+139
+00:09:15,485 --> 00:09:20,893
+Quick guess before we move on: did this
+crystal make its name on lathe tools or on
+
+140
+00:09:20,893 --> 00:09:21,949
+grinding wheels?
+
+141
+00:09:22,299 --> 00:09:24,325
+Put your guess in the comments.
+
+142
+00:09:26,275 --> 00:09:29,411
+The answer from the record is the grinding
+wheel.
+
+143
+00:09:29,761 --> 00:09:35,284
+Borazon replaced aluminium oxide for
+grinding hardened steels, owing to its
+
+144
+00:09:35,284 --> 00:09:37,420
+superior abrasive properties.
+
+145
+00:09:38,570 --> 00:09:43,479
+For the grinder hand, the man who stood at
+the machine all shift, that meant a wheel
+
+146
+00:09:43,479 --> 00:09:45,290
+that could work hardened steel.
+
+147
+00:09:46,440 --> 00:09:51,261
+But grinding is the process that hard
+turning is always measured against.
+
+148
+00:09:51,611 --> 00:09:56,548
+To take part of that job to the lathe,
+someone had to put the crystal into a tool
+
+149
+00:09:56,548 --> 00:09:58,438
+that could stand a turning cut.
+
+150
+00:09:58,788 --> 00:10:01,263
+And that is where our insert takes shape.
+
+151
+00:10:03,213 --> 00:10:07,245
+How do you make an insert out of a crystal
+that is too hard to cut?
+
+152
+00:10:08,395 --> 00:10:10,272
+You do not cut the crystal.
+
+153
+00:10:10,622 --> 00:10:11,667
+You press it.
+
+154
+00:10:12,017 --> 00:10:18,238
+A polycrystalline form, called PCBN, is
+made by sintering grains of cubic boron
+
+155
+00:10:18,238 --> 00:10:22,727
+nitride at an ultra-high pressure of
+several gigapascals.
+
+156
+00:10:23,077 --> 00:10:28,047
+One patent describes about five
+gigapascals at about thirteen hundred
+
+157
+00:10:28,047 --> 00:10:29,199
+degrees Celsius.
+
+158
+00:10:30,349 --> 00:10:33,443
+The grains need something to hold them
+together.
+
+159
+00:10:33,793 --> 00:10:39,347
+One patent claims a material that is at
+least eighty percent cubic boron nitride
+
+160
+00:10:39,347 --> 00:10:41,707
+by weight, and the rest is binder.
+
+161
+00:10:42,857 --> 00:10:48,084
+A second patent states the trade-off in a
+sentence a machinist will recognise.
+
+162
+00:10:48,434 --> 00:10:54,727
+For hardened steel, ten to fifty percent
+of titanium carbide, titanium nitride or
+
+163
+00:10:54,727 --> 00:10:57,757
+titanium carbonitride is usually added.
+
+164
+00:10:58,107 --> 00:11:02,608
+It lowers the toughness, but it greatly
+improves the chemical stability.
+
+165
+00:11:03,758 --> 00:11:05,721
+The binder is a bargain.
+
+166
+00:11:06,071 --> 00:11:11,349
+You give up some toughness to buy chemical
+stability, and the shop decides which it
+
+167
+00:11:11,349 --> 00:11:12,812
+needs more for the job.
+
+168
+00:11:13,962 --> 00:11:16,373
+There are two ways to make the tool.
+
+169
+00:11:16,723 --> 00:11:22,406
+One is to sinter the powder mix into a
+solid body, and cut and grind it into an
+
+170
+00:11:22,406 --> 00:11:22,909
+insert.
+
+171
+00:11:23,259 --> 00:11:28,872
+The other is to sinter a thin layer of
+powder that bonds to a substrate, usually
+
+172
+00:11:28,872 --> 00:11:30,555
+a cemented carbide disc.
+
+173
+00:11:30,905 --> 00:11:36,432
+Those chips are then brazed onto a regular
+carbide tool and ground to the finished
+
+174
+00:11:36,432 --> 00:11:36,836
+state.
+
+175
+00:11:37,186 --> 00:11:42,178
+Our insert is the second kind, a thin
+layer of crystal on a carbide back.
+
+176
+00:11:43,328 --> 00:11:46,400
+Think about what that means at the
+grinding bench.
+
+177
+00:11:46,750 --> 00:11:51,792
+The tip you will clamp in the holder is
+mostly carbide, the material from the last
+
+178
+00:11:51,792 --> 00:11:53,022
+part of this series.
+
+179
+00:11:53,372 --> 00:11:56,935
+The crystal is only a thin working layer
+on its back.
+
+180
+00:11:57,285 --> 00:12:02,487
+The toolmaker who brazes and grinds that
+chip is handling one of the hardest edges
+
+181
+00:12:02,487 --> 00:12:06,927
+in the shop, and the carbide under it is
+what holds it in the machine.
+
+182
+00:12:08,077 --> 00:12:10,232
+That layer has to be right.
+
+183
+00:12:10,582 --> 00:12:15,431
+The powder starts as agglomerates,
+spherical lumps typically fifty to two
+
+184
+00:12:15,431 --> 00:12:18,753
+hundred microns across, usually about one
+hundred.
+
+185
+00:12:19,103 --> 00:12:23,903
+Those lumps are pressed into a solid
+before any machine ever touches them.
+
+186
+00:12:25,853 --> 00:12:30,221
+While the crystal was being pressed,
+another family of tips had taken a
+
+187
+00:12:30,221 --> 00:12:31,143
+different road.
+
+188
+00:12:32,293 --> 00:12:36,496
+Ceramic inserts reached industry after the
+Second World War.
+
+189
+00:12:36,846 --> 00:12:42,371
+The first ceramic used for this purpose
+was alumina, which is aluminium oxide.
+
+190
+00:12:43,521 --> 00:12:46,615
+Alumina has the opposite problem to
+diamond.
+
+191
+00:12:46,965 --> 00:12:48,607
+Heat does not ruin it.
+
+192
+00:12:48,957 --> 00:12:53,160
+It keeps its hardness at the temperatures
+that develop in the cut.
+
+193
+00:12:53,510 --> 00:12:59,115
+A ceramic tip can cut dry, with no coolant
+at all, which is why it suits the long
+
+194
+00:12:59,115 --> 00:13:01,467
+clean passes of a production line.
+
+195
+00:13:02,617 --> 00:13:03,876
+But it is brittle.
+
+196
+00:13:04,226 --> 00:13:09,672
+Some ceramics, including alumina, work
+best in uninterrupted cuts, because a hit
+
+197
+00:13:09,672 --> 00:13:11,714
+on a corner can chip the edge.
+
+198
+00:13:12,064 --> 00:13:17,184
+Ceramics are also sensitive to thermal
+shock, because their toughness is low.
+
+199
+00:13:17,534 --> 00:13:21,353
+Thermal shock is a real risk when the
+temperature swings.
+
+200
+00:13:22,503 --> 00:13:26,513
+So the ceramic asks for a steady cut and a
+rigid machine.
+
+201
+00:13:28,463 --> 00:13:32,047
+So how do you cut a more difficult job
+with a brittle tip?
+
+202
+00:13:33,197 --> 00:13:35,053
+You change the recipe.
+
+203
+00:13:35,403 --> 00:13:39,414
+For interrupted cutting, a better choice
+is silicon nitride.
+
+204
+00:13:39,764 --> 00:13:45,097
+Another family, the sialons, was first
+reported around 1971.
+
+205
+00:13:45,447 --> 00:13:50,372
+They have high strength at room
+temperature and at high temperature, good
+
+206
+00:13:50,372 --> 00:13:55,095
+thermal shock resistance and good
+oxidation resistance up to about one
+
+207
+00:13:55,095 --> 00:13:56,242
+thousand degrees.
+
+208
+00:13:56,592 --> 00:13:59,941
+Sialon is used to machine chilled cast
+iron.
+
+209
+00:14:01,091 --> 00:14:02,990
+Then came reinforcement.
+
+210
+00:14:03,340 --> 00:14:08,592
+Alumina reinforced with silicon carbide
+whiskers, tiny fibres mixed through the
+
+211
+00:14:08,592 --> 00:14:13,047
+ceramic, became a widely used composite
+for high-performance tools.
+
+212
+00:14:13,397 --> 00:14:17,130
+The whiskers stop a crack from running
+across the whole edge.
+
+213
+00:14:18,280 --> 00:14:23,810
+Hardened steels, nickel-based superalloys
+and cast iron are the work ceramics are
+
+214
+00:14:23,810 --> 00:14:24,765
+used on today.
+
+215
+00:14:25,115 --> 00:14:29,275
+Each grade is a different compromise
+between the hard and the tough.
+
+216
+00:14:30,425 --> 00:14:35,801
+Hold that thought, because the ceramic and
+the crystal are about to meet on the same
+
+217
+00:14:35,801 --> 00:14:36,057
+job.
+
+218
+00:14:38,007 --> 00:14:40,375
+Now put our insert on a lathe.
+
+219
+00:14:40,725 --> 00:14:44,395
+The work is a part that has already been
+through the furnace.
+
+220
+00:14:45,545 --> 00:14:51,497
+Hard turning is done on workpieces harder
+than forty five on the Rockwell C scale.
+
+221
+00:14:51,847 --> 00:14:55,281
+It is typically done after the part is
+heat treated.
+
+222
+00:14:56,431 --> 00:15:01,530
+Here the trade offers a plain answer, and
+it is not that one process wins.
+
+223
+00:15:01,880 --> 00:15:07,107
+Grinding can produce a greater dimensional
+accuracy and a better surface finish.
+
+224
+00:15:07,457 --> 00:15:11,553
+Hard turning is generally better for
+removing a lot of stock.
+
+225
+00:15:12,703 --> 00:15:15,007
+It asks something of the machine, too.
+
+226
+00:15:15,357 --> 00:15:19,858
+A setup that is not rigid enough gives
+chatter and the wrong size.
+
+227
+00:15:20,208 --> 00:15:25,302
+The tip may be the hardest part of the
+job, but the lathe has to be as stiff as
+
+228
+00:15:25,302 --> 00:15:25,883
+the work.
+
+229
+00:15:27,033 --> 00:15:29,166
+Our insert takes its first cut.
+
+230
+00:15:29,516 --> 00:15:34,199
+A ribbon of hot chip leaves the edge, and
+the part behind it carries a bright
+
+231
+00:15:34,199 --> 00:15:35,233
+finished surface.
+
+232
+00:15:35,583 --> 00:15:40,426
+The thing diamond could not do, a crystal
+that was not diamond now does.
+
+233
+00:15:41,576 --> 00:15:44,499
+This is where the ceramic and the crystal
+meet.
+
+234
+00:15:44,849 --> 00:15:47,366
+Both are listed for hardened steel.
+
+235
+00:15:47,716 --> 00:15:52,836
+A ceramic keeps its hardness at the high
+temperatures that develop in the cut.
+
+236
+00:15:53,186 --> 00:15:57,538
+A cubic boron nitride edge does not
+dissolve into the iron.
+
+237
+00:15:57,888 --> 00:16:02,925
+They arrive at the same job by different
+roads, and each one has its own way of
+
+238
+00:16:02,925 --> 00:16:03,435
+failing.
+
+239
+00:16:04,585 --> 00:16:09,278
+Think of the three failures side by side,
+because they teach the whole story.
+
+240
+00:16:09,628 --> 00:16:12,615
+Diamond on steel fails by chemistry.
+
+241
+00:16:12,965 --> 00:16:15,226
+Its carbon goes into the chip.
+
+242
+00:16:15,576 --> 00:16:21,143
+A ceramic fails by a shock, a chip off the
+corner when the cut is interrupted or the
+
+243
+00:16:21,143 --> 00:16:22,403
+temperature swings.
+
+244
+00:16:22,753 --> 00:16:28,180
+And PCBN can fracture and chip in an
+interrupted cut too, which is why the
+
+245
+00:16:28,180 --> 00:16:29,281
+binder matters.
+
+246
+00:16:31,231 --> 00:16:35,830
+Here is what this looks like on a shop
+floor today, as a machining specialist
+
+247
+00:16:35,830 --> 00:16:36,607
+would put it.
+
+248
+00:16:36,957 --> 00:16:41,881
+I will keep to what the published sources
+and papers support, and I will say where a
+
+249
+00:16:41,881 --> 00:16:44,871
+number comes from a test and not from a
+price list.
+
+250
+00:16:46,021 --> 00:16:49,755
+Ceramics are used on ductile iron and cast
+iron.
+
+251
+00:16:50,105 --> 00:16:55,089
+Alumina performs very well dry, so no
+coolant is needed, and it likes a
+
+252
+00:16:55,089 --> 00:16:56,142
+continuous cut.
+
+253
+00:16:56,492 --> 00:16:59,756
+For an interrupted cut, move to silicon
+nitride.
+
+254
+00:17:00,106 --> 00:17:02,410
+For chilled cast iron, sialon.
+
+255
+00:17:02,760 --> 00:17:06,749
+For the toughest jobs, alumina with
+silicon carbide whiskers.
+
+256
+00:17:07,899 --> 00:17:11,142
+On hardened steel, the choice is PCBN.
+
+257
+00:17:11,492 --> 00:17:15,033
+It is mainly used on cast iron and
+hardened steel.
+
+258
+00:17:15,383 --> 00:17:21,327
+It is also used for milling hardened tool
+steels, such as forging dies and injection
+
+259
+00:17:21,327 --> 00:17:22,530
+or casting molds.
+
+260
+00:17:23,680 --> 00:17:26,624
+What does a ceramic do in a hard steel
+cut?
+
+261
+00:17:26,974 --> 00:17:32,541
+In one research paper, an alumina-zirconia
+tool had a tool life of about two and a
+
+262
+00:17:32,541 --> 00:17:35,529
+half minutes at two hundred metres a
+minute.
+
+263
+00:17:35,879 --> 00:17:42,678
+In another, ceramic composite tools showed
+improved performance between two hundred
+
+264
+00:17:42,678 --> 00:17:48,167
+and three hundred metres a minute turning
+hardened AISI 4340 steel.
+
+265
+00:17:48,517 --> 00:17:53,902
+Those are research results, not catalogue
+promises, but they show the scale of the
+
+266
+00:17:53,902 --> 00:17:54,362
+speeds.
+
+267
+00:17:55,512 --> 00:17:59,757
+The weak point of PCBN is the same as the
+old problem.
+
+268
+00:18:00,107 --> 00:18:04,937
+It can fracture and chip, or wear
+prematurely, particularly in interrupted
+
+269
+00:18:04,937 --> 00:18:05,590
+machining.
+
+270
+00:18:05,940 --> 00:18:10,804
+So a shop that hard turns has to think
+about the cut as much as the tool.
+
+271
+00:18:11,154 --> 00:18:13,351
+A smooth round bar is easy.
+
+272
+00:18:13,701 --> 00:18:18,660
+A part with a keyway or a cross hole is a
+hammer blow to the edge on every
+
+273
+00:18:18,660 --> 00:18:19,397
+revolution.
+
+274
+00:18:20,547 --> 00:18:22,937
+And the final rule for old hands.
+
+275
+00:18:23,287 --> 00:18:26,551
+Match the tool to the heat, not to the
+hardness chart.
+
+276
+00:18:26,901 --> 00:18:30,933
+Diamond is hardest, and it is still the
+wrong choice for steel.
+
+277
+00:18:32,883 --> 00:18:35,080
+Our insert has done its job.
+
+278
+00:18:35,430 --> 00:18:38,971
+Its corner is worn, and it is indexed or
+discarded.
+
+279
+00:18:39,321 --> 00:18:41,476
+Somewhere, a new one is being pressed.
+
+280
+00:18:42,626 --> 00:18:47,085
+Tracy Hall left General Electric in 1955.
+
+281
+00:18:47,435 --> 00:18:52,926
+At Brigham Young University he became a
+full professor of chemistry and director
+
+282
+00:18:52,926 --> 00:18:53,749
+of research.
+
+283
+00:18:54,099 --> 00:18:59,976
+He invented tetrahedral and cubic press
+systems, and around 1960 he transferred
+
+284
+00:18:59,976 --> 00:19:02,654
+the cubic press technology to China.
+
+285
+00:19:03,004 --> 00:19:10,106
+In the early 1960s he made the first form
+of polycrystalline diamond, and in 1966 he
+
+286
+00:19:10,106 --> 00:19:12,220
+helped found MegaDiamond.
+
+287
+00:19:12,570 --> 00:19:17,263
+He died in Provo, Utah, in 2008, aged
+eighty eight.
+
+288
+00:19:18,413 --> 00:19:21,037
+Wentorf also stayed in the work.
+
+289
+00:19:21,387 --> 00:19:27,361
+He retired from General Electric in 1988
+and went on to teach and research at
+
+290
+00:19:27,361 --> 00:19:29,921
+Rensselaer Polytechnic Institute.
+
+291
+00:19:30,271 --> 00:19:34,175
+He died in Easton, New York, in 1997.
+
+292
+00:19:35,325 --> 00:19:38,397
+So diamond did come back to the tool crib.
+
+293
+00:19:38,747 --> 00:19:40,176
+But not on steel.
+
+294
+00:19:40,526 --> 00:19:45,113
+Diamond is the tool for aluminium alloys,
+ceramics and stone.
+
+295
+00:19:45,463 --> 00:19:49,537
+The reason steel is the exception is the
+one we started with.
+
+296
+00:19:50,687 --> 00:19:55,464
+The press that made all of this, from a
+twenty five dollar bond to a box of
+
+297
+00:19:55,464 --> 00:19:59,349
+inserts, was built from hardened steel by
+people on machines.
+
+298
+00:19:59,699 --> 00:20:04,849
+From the grinder who held a wheel to the
+toolmaker who ground an insert, the trade
+
+299
+00:20:04,849 --> 00:20:06,483
+made its own better tools.
+
+300
+00:20:07,633 --> 00:20:09,446
+Now the question for you.
+
+301
+00:20:09,796 --> 00:20:15,151
+Ceramic runs dry and loves a clean cut,
+but it is sensitive to thermal shock.
+
+302
+00:20:15,501 --> 00:20:20,621
+CBN does not dissolve in iron, but it can
+chip in an interrupted cut.
+
+303
+00:20:20,971 --> 00:20:25,429
+On a hardened steel job, which would you
+trust, ceramic or CBN?
+
+304
+00:20:25,779 --> 00:20:27,443
+Tell us in the comments.
+
+305
+00:20:28,593 --> 00:20:34,103
+If this story surprised you, the video on
+screen now goes deeper into how cutting
+
+306
+00:20:34,103 --> 00:20:36,892
+tools got harder, one material at a time.
+
+307
+00:20:37,242 --> 00:20:38,458
+Watch it next.
+
+308
+00:20:39,608 --> 00:20:44,406
+Next time, in the last part of the
+Hardness Race, diamond comes back, as a
+
+309
+00:20:44,406 --> 00:20:49,464
+tool made of sintered diamond grains, and
+we find out which metals it can cut.
+
+310
+00:20:49,814 --> 00:20:52,054
+Subscribe so you do not miss it.
+
+311
+00:20:53,204 --> 00:20:57,385
+Diamond fails on steel because carbon
+dissolves in iron.
+
+312
+00:20:57,735 --> 00:21:00,914
+A crystal that does not dissolve took its
+place.
+

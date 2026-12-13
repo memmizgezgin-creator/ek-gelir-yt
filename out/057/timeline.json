@@ -1,0 +1,1578 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "The hardest tip, the wrong job",
+      "images": [
+        "diamond",
+        "lathe",
+        "sparks"
+      ],
+      "start": 1.0,
+      "end": 45.37
+    },
+    {
+      "index": 2,
+      "title": "What carbide could not promise",
+      "images": [
+        "carbide",
+        "lathe",
+        "shop"
+      ],
+      "start": 45.37,
+      "end": 90.675
+    },
+    {
+      "index": 3,
+      "title": "Why the hardest thing fails",
+      "images": [
+        "diamond",
+        "sparks",
+        "shop"
+      ],
+      "start": 90.675,
+      "end": 232.27
+    },
+    {
+      "index": 4,
+      "title": "A press, a bond and a hardened steel die",
+      "images": [
+        "lab",
+        "press",
+        "ge"
+      ],
+      "start": 232.27,
+      "end": 333.864
+    },
+    {
+      "index": 5,
+      "title": "One powder",
+      "images": [
+        "lab",
+        "press",
+        "ge"
+      ],
+      "start": 333.864,
+      "end": 381.575
+    },
+    {
+      "index": 6,
+      "title": "A crystal that was not diamond",
+      "images": [
+        "lab",
+        "press",
+        "portrait"
+      ],
+      "start": 381.575,
+      "end": 450.663
+    },
+    {
+      "index": 7,
+      "title": "Why it does not dissolve",
+      "images": [
+        "sparks",
+        "shop",
+        "lathe"
+      ],
+      "start": 450.663,
+      "end": 566.275
+    },
+    {
+      "index": 8,
+      "title": "The grinding wheel",
+      "images": [
+        "grinding",
+        "shop",
+        "ge"
+      ],
+      "start": 566.275,
+      "end": 603.213
+    },
+    {
+      "index": 9,
+      "title": "Making the blank",
+      "images": [
+        "press",
+        "insert",
+        "lab"
+      ],
+      "start": 603.213,
+      "end": 745.853
+    },
+    {
+      "index": 10,
+      "title": "The ceramic road",
+      "images": [
+        "shop",
+        "lathe",
+        "carbide"
+      ],
+      "start": 745.853,
+      "end": 808.463
+    },
+    {
+      "index": 11,
+      "title": "Toughening a ceramic",
+      "images": [
+        "shop",
+        "insert",
+        "sparks"
+      ],
+      "start": 808.463,
+      "end": 878.007
+    },
+    {
+      "index": 12,
+      "title": "Hard turning",
+      "images": [
+        "lathe",
+        "sparks",
+        "shop"
+      ],
+      "start": 878.007,
+      "end": 991.231
+    },
+    {
+      "index": 13,
+      "title": "Where you see it today",
+      "images": [
+        "insert",
+        "lathe",
+        "shop"
+      ],
+      "start": 991.231,
+      "end": 1112.883
+    },
+    {
+      "index": 14,
+      "title": "The worn edge",
+      "images": [
+        "sparks",
+        "insert",
+        "portrait"
+      ],
+      "start": 1112.883,
+      "end": 1262.864
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 4.989,
+      "text": "Diamond can cut almost anything, including other diamonds."
+    },
+    {
+      "section": 1,
+      "start": 5.339,
+      "end": 12.699,
+      "text": "Put a diamond tool against hardened steel, and it can wear about ten thousand times faster than it does on brass."
+    },
+    {
+      "section": 1,
+      "start": 13.849,
+      "end": 18.991,
+      "text": "So why does the hardest material in the shop fail on the most common metal in it?"
+    },
+    {
+      "section": 1,
+      "start": 19.341,
+      "end": 22.818,
+      "text": "And what finally did the job where diamond could not?"
+    },
+    {
+      "section": 1,
+      "start": 23.968,
+      "end": 29.728,
+      "text": "To answer that, we will follow one cutting insert, from a pinch of powder to a worn edge."
+    },
+    {
+      "section": 1,
+      "start": 30.078,
+      "end": 41.001,
+      "text": "Along the way we meet a chemist, a man who was paid a twenty five dollar savings bond for making diamond, and a family of ceramic tips that took a completely different road."
+    },
+    {
+      "section": 1,
+      "start": 41.351,
+      "end": 43.42,
+      "text": "I will come back to that bond."
+    },
+    {
+      "section": 2,
+      "start": 45.37,
+      "end": 50.661,
+      "text": "This is part five of the Hardness Race, and you do not need the earlier parts to follow it."
+    },
+    {
+      "section": 2,
+      "start": 51.811,
+      "end": 54.2,
+      "text": "Here is where the last part left off."
+    },
+    {
+      "section": 2,
+      "start": 54.55,
+      "end": 62.401,
+      "text": "Carbide cut steel at up to about one hundred and fifty metres a minute, nearly four times faster than high-speed steel."
+    },
+    {
+      "section": 2,
+      "start": 62.751,
+      "end": 67.679,
+      "text": "But every faster cut makes more heat, and heat is what ends a cutting edge."
+    },
+    {
+      "section": 2,
+      "start": 68.029,
+      "end": 69.885,
+      "text": "So the question moved on."
+    },
+    {
+      "section": 2,
+      "start": 70.235,
+      "end": 76.933,
+      "text": "Which material stays hard in the hottest place on the machine, the tiny spot where the chip leaves the tool?"
+    },
+    {
+      "section": 2,
+      "start": 78.083,
+      "end": 79.534,
+      "text": "Two answers came."
+    },
+    {
+      "section": 2,
+      "start": 79.884,
+      "end": 81.484,
+      "text": "One was a ceramic."
+    },
+    {
+      "section": 2,
+      "start": 81.834,
+      "end": 88.725,
+      "text": "The other was a crystal made in a press, and it came from a laboratory that had just learned to make diamonds."
+    },
+    {
+      "section": 3,
+      "start": 90.675,
+      "end": 94.28,
+      "text": "Start with the failure, because everything else follows from it."
+    },
+    {
+      "section": 3,
+      "start": 95.43,
+      "end": 97.585,
+      "text": "A diamond is pure carbon."
+    },
+    {
+      "section": 3,
+      "start": 97.935,
+      "end": 102.479,
+      "text": "At the high temperatures of a fast cut, carbon is soluble in iron."
+    },
+    {
+      "section": 3,
+      "start": 102.829,
+      "end": 105.282,
+      "text": "The diamond does not simply chip."
+    },
+    {
+      "section": 3,
+      "start": 105.632,
+      "end": 108.128,
+      "text": "Its carbon goes into the hot steel."
+    },
+    {
+      "section": 3,
+      "start": 109.278,
+      "end": 114.206,
+      "text": "A United States patent on cutting steel with diamond puts it plainly."
+    },
+    {
+      "section": 3,
+      "start": 114.556,
+      "end": 120.7,
+      "text": "Under the heat and pressure at the tip, the surface layer of the diamond is converted to graphite."
+    },
+    {
+      "section": 3,
+      "start": 121.05,
+      "end": 125.914,
+      "text": "Iron and nickel in the workpiece act as a catalyst for that conversion."
+    },
+    {
+      "section": 3,
+      "start": 126.264,
+      "end": 129.251,
+      "text": "The graphite wears away almost at once."
+    },
+    {
+      "section": 3,
+      "start": 130.401,
+      "end": 133.75,
+      "text": "The patent gives a number a machinist can picture."
+    },
+    {
+      "section": 3,
+      "start": 134.1,
+      "end": 141.012,
+      "text": "On hardened steel, the wear rate of a diamond tool is about ten thousand times greater than on brass."
+    },
+    {
+      "section": 3,
+      "start": 142.162,
+      "end": 145.042,
+      "text": "Think about what that number means in the shop."
+    },
+    {
+      "section": 3,
+      "start": 145.392,
+      "end": 154.181,
+      "text": "The same patent says one diamond tool finished only about a third of a square inch of hardened steel before it had to be replaced."
+    },
+    {
+      "section": 3,
+      "start": 154.531,
+      "end": 157.411,
+      "text": "A third of a square inch is a thumbnail."
+    },
+    {
+      "section": 3,
+      "start": 157.761,
+      "end": 159.383,
+      "text": "That is not a tool."
+    },
+    {
+      "section": 3,
+      "start": 159.733,
+      "end": 161.503,
+      "text": "That is a consumable."
+    },
+    {
+      "section": 3,
+      "start": 162.653,
+      "end": 165.128,
+      "text": "So the rule on the floor was simple."
+    },
+    {
+      "section": 3,
+      "start": 165.478,
+      "end": 167.398,
+      "text": "Keep diamond off steel."
+    },
+    {
+      "section": 3,
+      "start": 167.748,
+      "end": 173.977,
+      "text": "Diamond worked well on soft metals such as copper and aluminium, and on some brittle ceramics."
+    },
+    {
+      "section": 3,
+      "start": 174.327,
+      "end": 175.863,
+      "text": "Steel was the wall."
+    },
+    {
+      "section": 3,
+      "start": 177.013,
+      "end": 186.997,
+      "text": "Then, in 1983, a researcher named John Casstevens filed a patent for the United States Department of Energy, with a clever idea."
+    },
+    {
+      "section": 3,
+      "start": 187.347,
+      "end": 191.337,
+      "text": "If carbon is leaving the diamond, surround the cut with carbon."
+    },
+    {
+      "section": 3,
+      "start": 191.687,
+      "end": 198.385,
+      "text": "He blew a gaseous hydrocarbon, methane in the examples, over the point where tool meets workpiece."
+    },
+    {
+      "section": 3,
+      "start": 198.735,
+      "end": 205.925,
+      "text": "With that atmosphere, the patent reports optical-quality surfaces on mild steel and on high-carbon steel."
+    },
+    {
+      "section": 3,
+      "start": 207.075,
+      "end": 211.256,
+      "text": "It is a fine piece of work, and it shows how real the problem is."
+    },
+    {
+      "section": 3,
+      "start": 211.606,
+      "end": 216.555,
+      "text": "A diamond can cut steel if the shop builds a cloud of methane around the tip."
+    },
+    {
+      "section": 3,
+      "start": 216.905,
+      "end": 220.767,
+      "text": "A shop floor does not want a cloud of methane around the tip."
+    },
+    {
+      "section": 3,
+      "start": 221.117,
+      "end": 223.997,
+      "text": "It wants an insert you clamp in a holder."
+    },
+    {
+      "section": 3,
+      "start": 224.347,
+      "end": 230.32,
+      "text": "And that insert was already waiting, in a different laboratory, a quarter of a century earlier."
+    },
+    {
+      "section": 4,
+      "start": 232.27,
+      "end": 236.942,
+      "text": "In the middle of the twentieth century, the question was turned upside down."
+    },
+    {
+      "section": 4,
+      "start": 237.292,
+      "end": 240.385,
+      "text": "Not how to cut with diamond, but how to make it."
+    },
+    {
+      "section": 4,
+      "start": 241.535,
+      "end": 251.541,
+      "text": "At General Electric, a group working on Project Superpressure included Tracy Hall, Francis Bundy, Herbert Strong and a chemist named Robert Wentorf."
+    },
+    {
+      "section": 4,
+      "start": 251.891,
+      "end": 259.443,
+      "text": "On December sixteenth, 1954, Hall made a synthetic diamond with a process that others could repeat."
+    },
+    {
+      "section": 4,
+      "start": 260.593,
+      "end": 263.195,
+      "text": "His method was hard to imagine."
+    },
+    {
+      "section": 4,
+      "start": 263.545,
+      "end": 269.391,
+      "text": "A press of his own design, with a belt of shrink-fit steel sleeves around a small chamber."
+    },
+    {
+      "section": 4,
+      "start": 269.741,
+      "end": 272.855,
+      "text": "Iron sulfide and powdered carbon inside."
+    },
+    {
+      "section": 4,
+      "start": 273.205,
+      "end": 279.2,
+      "text": "About one hundred thousand atmospheres of pressure, and about sixteen hundred degrees Celsius."
+    },
+    {
+      "section": 4,
+      "start": 280.35,
+      "end": 283.081,
+      "text": "One detail belongs to the trade."
+    },
+    {
+      "section": 4,
+      "start": 283.431,
+      "end": 289.212,
+      "text": "Hall reportedly had the first hardened steel version of that press machined off the books."
+    },
+    {
+      "section": 4,
+      "start": 289.562,
+      "end": 295.023,
+      "text": "Somebody on a machine had to cut hardened steel to make the tool that made diamond."
+    },
+    {
+      "section": 4,
+      "start": 295.373,
+      "end": 297.955,
+      "text": "That is a story we will meet again."
+    },
+    {
+      "section": 4,
+      "start": 299.105,
+      "end": 302.134,
+      "text": "Stockholm was there first, and nobody knew."
+    },
+    {
+      "section": 4,
+      "start": 302.484,
+      "end": 313.62,
+      "text": "A Swedish company, ASEA, had made diamond on February sixteenth, 1953, at an estimated eight point four gigapascals and twenty four hundred degrees."
+    },
+    {
+      "section": 4,
+      "start": 313.97,
+      "end": 316.317,
+      "text": "It was not reported at the time."
+    },
+    {
+      "section": 4,
+      "start": 316.667,
+      "end": 321.893,
+      "text": "What Hall had was a process that others could repeat, verified and written down."
+    },
+    {
+      "section": 4,
+      "start": 323.043,
+      "end": 325.689,
+      "text": "So what did General Electric pay him?"
+    },
+    {
+      "section": 4,
+      "start": 326.039,
+      "end": 328.449,
+      "text": "A twenty five dollar savings bond."
+    },
+    {
+      "section": 4,
+      "start": 328.799,
+      "end": 331.914,
+      "text": "In 1955 Hall left the company."
+    },
+    {
+      "section": 5,
+      "start": 333.864,
+      "end": 335.443,
+      "text": "Now take our insert."
+    },
+    {
+      "section": 5,
+      "start": 335.793,
+      "end": 337.777,
+      "text": "It begins as a powder."
+    },
+    {
+      "section": 5,
+      "start": 338.927,
+      "end": 344.345,
+      "text": "Robert Wentorf was born in West Bend, Wisconsin, in 1926."
+    },
+    {
+      "section": 5,
+      "start": 344.695,
+      "end": 350.839,
+      "text": "He spent his career at the General Electric research laboratory in Schenectady, New York."
+    },
+    {
+      "section": 5,
+      "start": 351.189,
+      "end": 355.733,
+      "text": "He had worked on the diamond project, so he knew what a press could do to carbon."
+    },
+    {
+      "section": 5,
+      "start": 356.883,
+      "end": 359.315,
+      "text": "So he turned to another material."
+    },
+    {
+      "section": 5,
+      "start": 359.665,
+      "end": 363.1,
+      "text": "Boron nitride is a chemical cousin of carbon."
+    },
+    {
+      "section": 5,
+      "start": 363.45,
+      "end": 367.717,
+      "text": "It is made of boron and nitrogen, and it has a hexagonal form."
+    },
+    {
+      "section": 5,
+      "start": 368.867,
+      "end": 373.752,
+      "text": "If pressure turns graphite into diamond, what does it do to boron nitride?"
+    },
+    {
+      "section": 5,
+      "start": 374.902,
+      "end": 376.267,
+      "text": "Hold that question."
+    },
+    {
+      "section": 5,
+      "start": 376.617,
+      "end": 379.625,
+      "text": "The answer came in 1957."
+    },
+    {
+      "section": 6,
+      "start": 381.575,
+      "end": 394.503,
+      "text": "In 1957, Wentorf published a short paper called \"Cubic Form of Boron Nitride.\" He had squeezed the soft powder until its atoms locked into a cubic crystal, a cubic crystal."
+    },
+    {
+      "section": 6,
+      "start": 395.653,
+      "end": 397.765,
+      "text": "The conditions are severe."
+    },
+    {
+      "section": 6,
+      "start": 398.115,
+      "end": 403.897,
+      "text": "Direct conversion has been observed at pressures from five to eighteen gigapascals."
+    },
+    {
+      "section": 6,
+      "start": 404.247,
+      "end": 409.089,
+      "text": "Five is close to fifty thousand times the pressure of the air around you."
+    },
+    {
+      "section": 6,
+      "start": 409.439,
+      "end": 417.909,
+      "text": "The temperatures run from about seventeen hundred to over three thousand degrees Celsius, although catalysts bring both numbers down."
+    },
+    {
+      "section": 6,
+      "start": 419.059,
+      "end": 422.131,
+      "text": "General Electric later called it Borazon."
+    },
+    {
+      "section": 6,
+      "start": 422.481,
+      "end": 426.854,
+      "text": "The company took the name as a trademark in 1969."
+    },
+    {
+      "section": 6,
+      "start": 428.004,
+      "end": 434.489,
+      "text": "The result was a crystal that is a little less hard than diamond, but that does something diamond cannot."
+    },
+    {
+      "section": 6,
+      "start": 434.839,
+      "end": 437.101,
+      "text": "It does not dissolve in iron."
+    },
+    {
+      "section": 6,
+      "start": 438.251,
+      "end": 442.517,
+      "text": "Wentorf is called the inventor of cubic boron nitride."
+    },
+    {
+      "section": 6,
+      "start": 442.867,
+      "end": 448.713,
+      "text": "In 2010, after his death, he was inducted into the National Inventors Hall of Fame."
+    },
+    {
+      "section": 7,
+      "start": 450.663,
+      "end": 453.543,
+      "text": "So here is the paradox in one line."
+    },
+    {
+      "section": 7,
+      "start": 453.893,
+      "end": 458.714,
+      "text": "The second hardest material known is better on steel than the hardest."
+    },
+    {
+      "section": 7,
+      "start": 459.864,
+      "end": 468.952,
+      "text": "Cubic boron nitride is insoluble in iron, nickel and related alloys at high temperature, while diamond is soluble in them."
+    },
+    {
+      "section": 7,
+      "start": 469.302,
+      "end": 471.115,
+      "text": "That is the whole difference."
+    },
+    {
+      "section": 7,
+      "start": 471.465,
+      "end": 473.705,
+      "text": "It is chemistry, not hardness."
+    },
+    {
+      "section": 7,
+      "start": 474.855,
+      "end": 476.647,
+      "text": "Heat is the other half."
+    },
+    {
+      "section": 7,
+      "start": 476.997,
+      "end": 487.195,
+      "text": "In air, a thin layer of boron oxide forms on the surface and protects it against further oxidation up to about thirteen hundred degrees Celsius."
+    },
+    {
+      "section": 7,
+      "start": 487.545,
+      "end": 492.302,
+      "text": "At fourteen hundred degrees it still does not turn back into the soft form."
+    },
+    {
+      "section": 7,
+      "start": 493.452,
+      "end": 496.225,
+      "text": "There is a ceiling, and it is worth knowing."
+    },
+    {
+      "section": 7,
+      "start": 496.575,
+      "end": 505.749,
+      "text": "In laboratory tests in argon, iron, nickel and cobalt begin to react with the crystal at fourteen hundred to fifteen hundred degrees."
+    },
+    {
+      "section": 7,
+      "start": 506.099,
+      "end": 508.531,
+      "text": "So CBN is not magic."
+    },
+    {
+      "section": 7,
+      "start": 508.881,
+      "end": 514.129,
+      "text": "It simply gives the shop a lot more room above where diamond is already gone."
+    },
+    {
+      "section": 7,
+      "start": 515.279,
+      "end": 518.052,
+      "text": "That gives the shop a rule it can remember."
+    },
+    {
+      "section": 7,
+      "start": 518.402,
+      "end": 522.733,
+      "text": "Polycrystalline CBN is the material for machining steel."
+    },
+    {
+      "section": 7,
+      "start": 523.083,
+      "end": 527.627,
+      "text": "Diamond is preferred for aluminium alloys, ceramics and stone."
+    },
+    {
+      "section": 7,
+      "start": 527.977,
+      "end": 533.161,
+      "text": "Two crystals, built from the same kind of press, and each one has its own metals."
+    },
+    {
+      "section": 7,
+      "start": 533.511,
+      "end": 536.433,
+      "text": "The line between them is drawn by iron."
+    },
+    {
+      "section": 7,
+      "start": 537.583,
+      "end": 542.362,
+      "text": "It also explains why the crystal was never just a cheaper diamond."
+    },
+    {
+      "section": 7,
+      "start": 542.712,
+      "end": 545.656,
+      "text": "It was a different answer to a different question."
+    },
+    {
+      "section": 7,
+      "start": 546.006,
+      "end": 548.566,
+      "text": "Diamond asks how hard the edge is."
+    },
+    {
+      "section": 7,
+      "start": 548.916,
+      "end": 554.335,
+      "text": "Boron nitride asks what the edge does when the chip is red hot and made of iron."
+    },
+    {
+      "section": 7,
+      "start": 555.485,
+      "end": 561.949,
+      "text": "Quick guess before we move on: did this crystal make its name on lathe tools or on grinding wheels?"
+    },
+    {
+      "section": 7,
+      "start": 562.299,
+      "end": 564.325,
+      "text": "Put your guess in the comments."
+    },
+    {
+      "section": 8,
+      "start": 566.275,
+      "end": 569.411,
+      "text": "The answer from the record is the grinding wheel."
+    },
+    {
+      "section": 8,
+      "start": 569.761,
+      "end": 577.42,
+      "text": "Borazon replaced aluminium oxide for grinding hardened steels, owing to its superior abrasive properties."
+    },
+    {
+      "section": 8,
+      "start": 578.57,
+      "end": 585.29,
+      "text": "For the grinder hand, the man who stood at the machine all shift, that meant a wheel that could work hardened steel."
+    },
+    {
+      "section": 8,
+      "start": 586.44,
+      "end": 591.261,
+      "text": "But grinding is the process that hard turning is always measured against."
+    },
+    {
+      "section": 8,
+      "start": 591.611,
+      "end": 598.438,
+      "text": "To take part of that job to the lathe, someone had to put the crystal into a tool that could stand a turning cut."
+    },
+    {
+      "section": 8,
+      "start": 598.788,
+      "end": 601.263,
+      "text": "And that is where our insert takes shape."
+    },
+    {
+      "section": 9,
+      "start": 603.213,
+      "end": 607.245,
+      "text": "How do you make an insert out of a crystal that is too hard to cut?"
+    },
+    {
+      "section": 9,
+      "start": 608.395,
+      "end": 610.272,
+      "text": "You do not cut the crystal."
+    },
+    {
+      "section": 9,
+      "start": 610.622,
+      "end": 611.667,
+      "text": "You press it."
+    },
+    {
+      "section": 9,
+      "start": 612.017,
+      "end": 622.727,
+      "text": "A polycrystalline form, called PCBN, is made by sintering grains of cubic boron nitride at an ultra-high pressure of several gigapascals."
+    },
+    {
+      "section": 9,
+      "start": 623.077,
+      "end": 629.199,
+      "text": "One patent describes about five gigapascals at about thirteen hundred degrees Celsius."
+    },
+    {
+      "section": 9,
+      "start": 630.349,
+      "end": 633.443,
+      "text": "The grains need something to hold them together."
+    },
+    {
+      "section": 9,
+      "start": 633.793,
+      "end": 641.707,
+      "text": "One patent claims a material that is at least eighty percent cubic boron nitride by weight, and the rest is binder."
+    },
+    {
+      "section": 9,
+      "start": 642.857,
+      "end": 648.084,
+      "text": "A second patent states the trade-off in a sentence a machinist will recognise."
+    },
+    {
+      "section": 9,
+      "start": 648.434,
+      "end": 657.757,
+      "text": "For hardened steel, ten to fifty percent of titanium carbide, titanium nitride or titanium carbonitride is usually added."
+    },
+    {
+      "section": 9,
+      "start": 658.107,
+      "end": 662.608,
+      "text": "It lowers the toughness, but it greatly improves the chemical stability."
+    },
+    {
+      "section": 9,
+      "start": 663.758,
+      "end": 665.721,
+      "text": "The binder is a bargain."
+    },
+    {
+      "section": 9,
+      "start": 666.071,
+      "end": 672.812,
+      "text": "You give up some toughness to buy chemical stability, and the shop decides which it needs more for the job."
+    },
+    {
+      "section": 9,
+      "start": 673.962,
+      "end": 676.373,
+      "text": "There are two ways to make the tool."
+    },
+    {
+      "section": 9,
+      "start": 676.723,
+      "end": 682.909,
+      "text": "One is to sinter the powder mix into a solid body, and cut and grind it into an insert."
+    },
+    {
+      "section": 9,
+      "start": 683.259,
+      "end": 690.555,
+      "text": "The other is to sinter a thin layer of powder that bonds to a substrate, usually a cemented carbide disc."
+    },
+    {
+      "section": 9,
+      "start": 690.905,
+      "end": 696.836,
+      "text": "Those chips are then brazed onto a regular carbide tool and ground to the finished state."
+    },
+    {
+      "section": 9,
+      "start": 697.186,
+      "end": 702.178,
+      "text": "Our insert is the second kind, a thin layer of crystal on a carbide back."
+    },
+    {
+      "section": 9,
+      "start": 703.328,
+      "end": 706.4,
+      "text": "Think about what that means at the grinding bench."
+    },
+    {
+      "section": 9,
+      "start": 706.75,
+      "end": 713.022,
+      "text": "The tip you will clamp in the holder is mostly carbide, the material from the last part of this series."
+    },
+    {
+      "section": 9,
+      "start": 713.372,
+      "end": 716.935,
+      "text": "The crystal is only a thin working layer on its back."
+    },
+    {
+      "section": 9,
+      "start": 717.285,
+      "end": 726.927,
+      "text": "The toolmaker who brazes and grinds that chip is handling one of the hardest edges in the shop, and the carbide under it is what holds it in the machine."
+    },
+    {
+      "section": 9,
+      "start": 728.077,
+      "end": 730.232,
+      "text": "That layer has to be right."
+    },
+    {
+      "section": 9,
+      "start": 730.582,
+      "end": 738.753,
+      "text": "The powder starts as agglomerates, spherical lumps typically fifty to two hundred microns across, usually about one hundred."
+    },
+    {
+      "section": 9,
+      "start": 739.103,
+      "end": 743.903,
+      "text": "Those lumps are pressed into a solid before any machine ever touches them."
+    },
+    {
+      "section": 10,
+      "start": 745.853,
+      "end": 751.143,
+      "text": "While the crystal was being pressed, another family of tips had taken a different road."
+    },
+    {
+      "section": 10,
+      "start": 752.293,
+      "end": 756.496,
+      "text": "Ceramic inserts reached industry after the Second World War."
+    },
+    {
+      "section": 10,
+      "start": 756.846,
+      "end": 762.371,
+      "text": "The first ceramic used for this purpose was alumina, which is aluminium oxide."
+    },
+    {
+      "section": 10,
+      "start": 763.521,
+      "end": 766.615,
+      "text": "Alumina has the opposite problem to diamond."
+    },
+    {
+      "section": 10,
+      "start": 766.965,
+      "end": 768.607,
+      "text": "Heat does not ruin it."
+    },
+    {
+      "section": 10,
+      "start": 768.957,
+      "end": 773.16,
+      "text": "It keeps its hardness at the temperatures that develop in the cut."
+    },
+    {
+      "section": 10,
+      "start": 773.51,
+      "end": 781.467,
+      "text": "A ceramic tip can cut dry, with no coolant at all, which is why it suits the long clean passes of a production line."
+    },
+    {
+      "section": 10,
+      "start": 782.617,
+      "end": 783.876,
+      "text": "But it is brittle."
+    },
+    {
+      "section": 10,
+      "start": 784.226,
+      "end": 791.714,
+      "text": "Some ceramics, including alumina, work best in uninterrupted cuts, because a hit on a corner can chip the edge."
+    },
+    {
+      "section": 10,
+      "start": 792.064,
+      "end": 797.184,
+      "text": "Ceramics are also sensitive to thermal shock, because their toughness is low."
+    },
+    {
+      "section": 10,
+      "start": 797.534,
+      "end": 801.353,
+      "text": "Thermal shock is a real risk when the temperature swings."
+    },
+    {
+      "section": 10,
+      "start": 802.503,
+      "end": 806.513,
+      "text": "So the ceramic asks for a steady cut and a rigid machine."
+    },
+    {
+      "section": 11,
+      "start": 808.463,
+      "end": 812.047,
+      "text": "So how do you cut a more difficult job with a brittle tip?"
+    },
+    {
+      "section": 11,
+      "start": 813.197,
+      "end": 815.053,
+      "text": "You change the recipe."
+    },
+    {
+      "section": 11,
+      "start": 815.403,
+      "end": 819.414,
+      "text": "For interrupted cutting, a better choice is silicon nitride."
+    },
+    {
+      "section": 11,
+      "start": 819.764,
+      "end": 825.097,
+      "text": "Another family, the sialons, was first reported around 1971."
+    },
+    {
+      "section": 11,
+      "start": 825.447,
+      "end": 836.242,
+      "text": "They have high strength at room temperature and at high temperature, good thermal shock resistance and good oxidation resistance up to about one thousand degrees."
+    },
+    {
+      "section": 11,
+      "start": 836.592,
+      "end": 839.941,
+      "text": "Sialon is used to machine chilled cast iron."
+    },
+    {
+      "section": 11,
+      "start": 841.091,
+      "end": 842.99,
+      "text": "Then came reinforcement."
+    },
+    {
+      "section": 11,
+      "start": 843.34,
+      "end": 853.047,
+      "text": "Alumina reinforced with silicon carbide whiskers, tiny fibres mixed through the ceramic, became a widely used composite for high-performance tools."
+    },
+    {
+      "section": 11,
+      "start": 853.397,
+      "end": 857.13,
+      "text": "The whiskers stop a crack from running across the whole edge."
+    },
+    {
+      "section": 11,
+      "start": 858.28,
+      "end": 864.765,
+      "text": "Hardened steels, nickel-based superalloys and cast iron are the work ceramics are used on today."
+    },
+    {
+      "section": 11,
+      "start": 865.115,
+      "end": 869.275,
+      "text": "Each grade is a different compromise between the hard and the tough."
+    },
+    {
+      "section": 11,
+      "start": 870.425,
+      "end": 876.057,
+      "text": "Hold that thought, because the ceramic and the crystal are about to meet on the same job."
+    },
+    {
+      "section": 12,
+      "start": 878.007,
+      "end": 880.375,
+      "text": "Now put our insert on a lathe."
+    },
+    {
+      "section": 12,
+      "start": 880.725,
+      "end": 884.395,
+      "text": "The work is a part that has already been through the furnace."
+    },
+    {
+      "section": 12,
+      "start": 885.545,
+      "end": 891.497,
+      "text": "Hard turning is done on workpieces harder than forty five on the Rockwell C scale."
+    },
+    {
+      "section": 12,
+      "start": 891.847,
+      "end": 895.281,
+      "text": "It is typically done after the part is heat treated."
+    },
+    {
+      "section": 12,
+      "start": 896.431,
+      "end": 901.53,
+      "text": "Here the trade offers a plain answer, and it is not that one process wins."
+    },
+    {
+      "section": 12,
+      "start": 901.88,
+      "end": 907.107,
+      "text": "Grinding can produce a greater dimensional accuracy and a better surface finish."
+    },
+    {
+      "section": 12,
+      "start": 907.457,
+      "end": 911.553,
+      "text": "Hard turning is generally better for removing a lot of stock."
+    },
+    {
+      "section": 12,
+      "start": 912.703,
+      "end": 915.007,
+      "text": "It asks something of the machine, too."
+    },
+    {
+      "section": 12,
+      "start": 915.357,
+      "end": 919.858,
+      "text": "A setup that is not rigid enough gives chatter and the wrong size."
+    },
+    {
+      "section": 12,
+      "start": 920.208,
+      "end": 925.883,
+      "text": "The tip may be the hardest part of the job, but the lathe has to be as stiff as the work."
+    },
+    {
+      "section": 12,
+      "start": 927.033,
+      "end": 929.166,
+      "text": "Our insert takes its first cut."
+    },
+    {
+      "section": 12,
+      "start": 929.516,
+      "end": 935.233,
+      "text": "A ribbon of hot chip leaves the edge, and the part behind it carries a bright finished surface."
+    },
+    {
+      "section": 12,
+      "start": 935.583,
+      "end": 940.426,
+      "text": "The thing diamond could not do, a crystal that was not diamond now does."
+    },
+    {
+      "section": 12,
+      "start": 941.576,
+      "end": 944.499,
+      "text": "This is where the ceramic and the crystal meet."
+    },
+    {
+      "section": 12,
+      "start": 944.849,
+      "end": 947.366,
+      "text": "Both are listed for hardened steel."
+    },
+    {
+      "section": 12,
+      "start": 947.716,
+      "end": 952.836,
+      "text": "A ceramic keeps its hardness at the high temperatures that develop in the cut."
+    },
+    {
+      "section": 12,
+      "start": 953.186,
+      "end": 957.538,
+      "text": "A cubic boron nitride edge does not dissolve into the iron."
+    },
+    {
+      "section": 12,
+      "start": 957.888,
+      "end": 963.435,
+      "text": "They arrive at the same job by different roads, and each one has its own way of failing."
+    },
+    {
+      "section": 12,
+      "start": 964.585,
+      "end": 969.278,
+      "text": "Think of the three failures side by side, because they teach the whole story."
+    },
+    {
+      "section": 12,
+      "start": 969.628,
+      "end": 972.615,
+      "text": "Diamond on steel fails by chemistry."
+    },
+    {
+      "section": 12,
+      "start": 972.965,
+      "end": 975.226,
+      "text": "Its carbon goes into the chip."
+    },
+    {
+      "section": 12,
+      "start": 975.576,
+      "end": 982.403,
+      "text": "A ceramic fails by a shock, a chip off the corner when the cut is interrupted or the temperature swings."
+    },
+    {
+      "section": 12,
+      "start": 982.753,
+      "end": 989.281,
+      "text": "And PCBN can fracture and chip in an interrupted cut too, which is why the binder matters."
+    },
+    {
+      "section": 13,
+      "start": 991.231,
+      "end": 996.607,
+      "text": "Here is what this looks like on a shop floor today, as a machining specialist would put it."
+    },
+    {
+      "section": 13,
+      "start": 996.957,
+      "end": 1004.871,
+      "text": "I will keep to what the published sources and papers support, and I will say where a number comes from a test and not from a price list."
+    },
+    {
+      "section": 13,
+      "start": 1006.021,
+      "end": 1009.755,
+      "text": "Ceramics are used on ductile iron and cast iron."
+    },
+    {
+      "section": 13,
+      "start": 1010.105,
+      "end": 1016.142,
+      "text": "Alumina performs very well dry, so no coolant is needed, and it likes a continuous cut."
+    },
+    {
+      "section": 13,
+      "start": 1016.492,
+      "end": 1019.756,
+      "text": "For an interrupted cut, move to silicon nitride."
+    },
+    {
+      "section": 13,
+      "start": 1020.106,
+      "end": 1022.41,
+      "text": "For chilled cast iron, sialon."
+    },
+    {
+      "section": 13,
+      "start": 1022.76,
+      "end": 1026.749,
+      "text": "For the toughest jobs, alumina with silicon carbide whiskers."
+    },
+    {
+      "section": 13,
+      "start": 1027.899,
+      "end": 1031.142,
+      "text": "On hardened steel, the choice is PCBN."
+    },
+    {
+      "section": 13,
+      "start": 1031.492,
+      "end": 1035.033,
+      "text": "It is mainly used on cast iron and hardened steel."
+    },
+    {
+      "section": 13,
+      "start": 1035.383,
+      "end": 1042.53,
+      "text": "It is also used for milling hardened tool steels, such as forging dies and injection or casting molds."
+    },
+    {
+      "section": 13,
+      "start": 1043.68,
+      "end": 1046.624,
+      "text": "What does a ceramic do in a hard steel cut?"
+    },
+    {
+      "section": 13,
+      "start": 1046.974,
+      "end": 1055.529,
+      "text": "In one research paper, an alumina-zirconia tool had a tool life of about two and a half minutes at two hundred metres a minute."
+    },
+    {
+      "section": 13,
+      "start": 1055.879,
+      "end": 1068.167,
+      "text": "In another, ceramic composite tools showed improved performance between two hundred and three hundred metres a minute turning hardened AISI 4340 steel."
+    },
+    {
+      "section": 13,
+      "start": 1068.517,
+      "end": 1074.362,
+      "text": "Those are research results, not catalogue promises, but they show the scale of the speeds."
+    },
+    {
+      "section": 13,
+      "start": 1075.512,
+      "end": 1079.757,
+      "text": "The weak point of PCBN is the same as the old problem."
+    },
+    {
+      "section": 13,
+      "start": 1080.107,
+      "end": 1085.59,
+      "text": "It can fracture and chip, or wear prematurely, particularly in interrupted machining."
+    },
+    {
+      "section": 13,
+      "start": 1085.94,
+      "end": 1090.804,
+      "text": "So a shop that hard turns has to think about the cut as much as the tool."
+    },
+    {
+      "section": 13,
+      "start": 1091.154,
+      "end": 1093.351,
+      "text": "A smooth round bar is easy."
+    },
+    {
+      "section": 13,
+      "start": 1093.701,
+      "end": 1099.397,
+      "text": "A part with a keyway or a cross hole is a hammer blow to the edge on every revolution."
+    },
+    {
+      "section": 13,
+      "start": 1100.547,
+      "end": 1102.937,
+      "text": "And the final rule for old hands."
+    },
+    {
+      "section": 13,
+      "start": 1103.287,
+      "end": 1106.551,
+      "text": "Match the tool to the heat, not to the hardness chart."
+    },
+    {
+      "section": 13,
+      "start": 1106.901,
+      "end": 1110.933,
+      "text": "Diamond is hardest, and it is still the wrong choice for steel."
+    },
+    {
+      "section": 14,
+      "start": 1112.883,
+      "end": 1115.08,
+      "text": "Our insert has done its job."
+    },
+    {
+      "section": 14,
+      "start": 1115.43,
+      "end": 1118.971,
+      "text": "Its corner is worn, and it is indexed or discarded."
+    },
+    {
+      "section": 14,
+      "start": 1119.321,
+      "end": 1121.476,
+      "text": "Somewhere, a new one is being pressed."
+    },
+    {
+      "section": 14,
+      "start": 1122.626,
+      "end": 1127.085,
+      "text": "Tracy Hall left General Electric in 1955."
+    },
+    {
+      "section": 14,
+      "start": 1127.435,
+      "end": 1133.749,
+      "text": "At Brigham Young University he became a full professor of chemistry and director of research."
+    },
+    {
+      "section": 14,
+      "start": 1134.099,
+      "end": 1142.654,
+      "text": "He invented tetrahedral and cubic press systems, and around 1960 he transferred the cubic press technology to China."
+    },
+    {
+      "section": 14,
+      "start": 1143.004,
+      "end": 1152.22,
+      "text": "In the early 1960s he made the first form of polycrystalline diamond, and in 1966 he helped found MegaDiamond."
+    },
+    {
+      "section": 14,
+      "start": 1152.57,
+      "end": 1157.263,
+      "text": "He died in Provo, Utah, in 2008, aged eighty eight."
+    },
+    {
+      "section": 14,
+      "start": 1158.413,
+      "end": 1161.037,
+      "text": "Wentorf also stayed in the work."
+    },
+    {
+      "section": 14,
+      "start": 1161.387,
+      "end": 1169.921,
+      "text": "He retired from General Electric in 1988 and went on to teach and research at Rensselaer Polytechnic Institute."
+    },
+    {
+      "section": 14,
+      "start": 1170.271,
+      "end": 1174.175,
+      "text": "He died in Easton, New York, in 1997."
+    },
+    {
+      "section": 14,
+      "start": 1175.325,
+      "end": 1178.397,
+      "text": "So diamond did come back to the tool crib."
+    },
+    {
+      "section": 14,
+      "start": 1178.747,
+      "end": 1180.176,
+      "text": "But not on steel."
+    },
+    {
+      "section": 14,
+      "start": 1180.526,
+      "end": 1185.113,
+      "text": "Diamond is the tool for aluminium alloys, ceramics and stone."
+    },
+    {
+      "section": 14,
+      "start": 1185.463,
+      "end": 1189.537,
+      "text": "The reason steel is the exception is the one we started with."
+    },
+    {
+      "section": 14,
+      "start": 1190.687,
+      "end": 1199.349,
+      "text": "The press that made all of this, from a twenty five dollar bond to a box of inserts, was built from hardened steel by people on machines."
+    },
+    {
+      "section": 14,
+      "start": 1199.699,
+      "end": 1206.483,
+      "text": "From the grinder who held a wheel to the toolmaker who ground an insert, the trade made its own better tools."
+    },
+    {
+      "section": 14,
+      "start": 1207.633,
+      "end": 1209.446,
+      "text": "Now the question for you."
+    },
+    {
+      "section": 14,
+      "start": 1209.796,
+      "end": 1215.151,
+      "text": "Ceramic runs dry and loves a clean cut, but it is sensitive to thermal shock."
+    },
+    {
+      "section": 14,
+      "start": 1215.501,
+      "end": 1220.621,
+      "text": "CBN does not dissolve in iron, but it can chip in an interrupted cut."
+    },
+    {
+      "section": 14,
+      "start": 1220.971,
+      "end": 1225.429,
+      "text": "On a hardened steel job, which would you trust, ceramic or CBN?"
+    },
+    {
+      "section": 14,
+      "start": 1225.779,
+      "end": 1227.443,
+      "text": "Tell us in the comments."
+    },
+    {
+      "section": 14,
+      "start": 1228.593,
+      "end": 1236.892,
+      "text": "If this story surprised you, the video on screen now goes deeper into how cutting tools got harder, one material at a time."
+    },
+    {
+      "section": 14,
+      "start": 1237.242,
+      "end": 1238.458,
+      "text": "Watch it next."
+    },
+    {
+      "section": 14,
+      "start": 1239.608,
+      "end": 1249.464,
+      "text": "Next time, in the last part of the Hardness Race, diamond comes back, as a tool made of sintered diamond grains, and we find out which metals it can cut."
+    },
+    {
+      "section": 14,
+      "start": 1249.814,
+      "end": 1252.054,
+      "text": "Subscribe so you do not miss it."
+    },
+    {
+      "section": 14,
+      "start": 1253.204,
+      "end": 1257.385,
+      "text": "Diamond fails on steel because carbon dissolves in iron."
+    },
+    {
+      "section": 14,
+      "start": 1257.735,
+      "end": 1260.914,
+      "text": "A crystal that does not dissolve took its place."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 1262.864
+}
