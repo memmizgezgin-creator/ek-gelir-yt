@@ -90,9 +90,10 @@
     },
     {
       "s": 14,
-      "move": "left",
-      "type": "photo",
-      "file": "insert-1.jpg"
+      "type": "illus",
+      "prompt": "A white alumina ceramic cutting insert clamped in a steel lathe toolholder, resting on a workbench beside a small steel bar, 1950s machine shop, soft window light",
+      "seed": 7101,
+      "move": "left"
     },
     {
       "s": 15,
@@ -114,21 +115,24 @@
     },
     {
       "s": 18,
-      "move": "right",
-      "type": "photo",
-      "file": "diamond-14.jpg"
+      "type": "illus",
+      "prompt": "Close view of a diamond-tipped lathe tool cutting hardened steel, a glowing orange chip curling away, the diamond tip darkening, 1950s machine shop, sharp focus",
+      "seed": 5718,
+      "move": "right"
     },
     {
       "s": 19,
-      "type": "photo",
-      "file": "diamond-12.jpg",
+      "type": "illus",
+      "prompt": "Extreme close-up of a small diamond tool tip pressed against a glowing hardened steel bar, the tip surface turning dull grey-black, 1950s lathe, shallow depth of field",
+      "seed": 7102,
       "move": "in"
     },
     {
       "s": 21,
-      "move": "left",
-      "type": "photo",
-      "file": "diamond-2.jpg"
+      "type": "illus",
+      "prompt": "An engineer's wooden desk with folded blueprint sheets, a brass magnifying glass and a small diamond-tipped lathe tool, 1950s office, no readable text",
+      "seed": 7103,
+      "move": "left"
     },
     {
       "s": 22,
@@ -146,8 +150,9 @@
     },
     {
       "s": 25,
-      "type": "photo",
-      "file": "lathe-5.jpg",
+      "type": "illus",
+      "prompt": "A machinist's hand holding a small worn steel lathe tool bit up to the window light, a polished hardened steel bar in the lathe chuck behind, 1950s machine shop",
+      "seed": 7104,
       "move": "right"
     },
     {
@@ -165,8 +170,9 @@
     },
     {
       "s": 27,
-      "type": "photo",
-      "file": "lathe-4.jpg",
+      "type": "illus",
+      "prompt": "A machinist beside a belt-driven lathe looking at a short hardened steel bar with a tiny finished patch on it, a worn tool bit in the holder, 1950s shop",
+      "seed": 7105,
       "move": "in"
     },
     {
@@ -199,14 +205,16 @@
     },
     {
       "s": 34,
-      "type": "photo",
-      "file": "insert-2",
+      "type": "illus",
+      "prompt": "A diamond-tipped lathe tool turning a bright copper rod, a long curl of copper chip falling, soft window light in a 1950s machine shop",
+      "seed": 5730,
       "move": "in"
     },
     {
       "s": 35,
-      "type": "photo",
-      "file": "lathe-6.jpg",
+      "type": "illus",
+      "prompt": "A worn diamond-tipped tool pressed against a thick hardened steel bar held in a lathe chuck, the tool tip blackened and worn, 1950s machine shop",
+      "seed": 5731,
       "move": "left"
     },
     {
@@ -222,7 +230,7 @@
       "s": 38,
       "move": "in",
       "type": "photo",
-      "file": "carbide-3.jpg"
+      "file": "lab-6.jpg"
     },
     {
       "s": 39,
@@ -238,9 +246,10 @@
     },
     {
       "s": 41,
-      "move": "left",
-      "type": "photo",
-      "file": "diamond-9.jpg"
+      "type": "illus",
+      "prompt": "A lathe tool tip turning a steel bar inside a faint cloud of gas from a small brass nozzle aimed at the tip, research laboratory lathe, 1980s",
+      "seed": 5736,
+      "move": "left"
     },
     {
       "s": 42,
@@ -290,8 +299,9 @@
     },
     {
       "s": 49,
-      "type": "photo",
-      "file": "lab-11.jpg",
+      "type": "illus",
+      "prompt": "A heavy steel hydraulic press frame with a small thick-walled steel pressure vessel at its centre, steel sleeves and pipes, 1950s research laboratory, a man in shirt sleeves watching a gauge",
+      "seed": 7106,
       "move": "left"
     },
     {
@@ -321,7 +331,7 @@
     {
       "s": 55,
       "type": "photo",
-      "file": "shop-1",
+      "file": "lathe-6.jpg",
       "move": "out"
     },
     {
@@ -333,7 +343,7 @@
     {
       "s": 57,
       "type": "photo",
-      "file": "lab-7.jpg",
+      "file": "lab-5.jpg",
       "move": "in"
     },
     {
@@ -380,9 +390,8 @@
     {
       "s": 67,
       "type": "photo",
-      "file": "lab-9.jpg",
-      "move": "out",
-      "label": "Schenectady, New York"
+      "file": "ge-7.jpg",
+      "move": "out"
     },
     {
       "s": 68,
@@ -393,14 +402,15 @@
     {
       "s": 69,
       "type": "photo",
-      "file": "lab-4.jpg",
+      "file": "lab-14.jpg",
       "move": "in"
     },
     {
       "s": 71,
-      "move": "left",
-      "type": "photo",
-      "file": "lab-6.jpg"
+      "type": "illus",
+      "prompt": "A physical ball-and-stick model of a crystal lattice made of flat layered hexagonal sheets, standing on a laboratory bench, 1950s chemistry lab",
+      "seed": 5761,
+      "move": "left"
     },
     {
       "s": 73,
@@ -464,8 +474,9 @@
     },
     {
       "s": 84,
-      "type": "photo",
-      "file": "lab-5.jpg",
+      "type": "illus",
+      "prompt": "A research chemist in a white coat standing beside a heavy steel high-pressure press in a 1950s industrial laboratory, black and white documentary style",
+      "seed": 7107,
       "move": "left"
     },
     {
@@ -498,8 +509,9 @@
     },
     {
       "s": 88,
-      "type": "photo",
-      "file": "carbide-15.jpg",
+      "type": "illus",
+      "prompt": "A cutting insert on a lathe tool turning a hardened steel bar, a glowing hot red chip leaving the edge, close up, a few sparks, 1960s machine shop",
+      "seed": 5774,
       "move": "right"
     },
     {
@@ -608,7 +620,7 @@
     {
       "s": 106,
       "type": "photo",
-      "file": "carbide-6",
+      "file": "carbide-10.jpg",
       "move": "out"
     },
     {
@@ -638,9 +650,10 @@
     },
     {
       "s": 110,
-      "move": "left",
-      "type": "photo",
-      "file": "grinding-2.jpg"
+      "type": "illus",
+      "prompt": "A grinding wheel with fine dark abrasive grains grinding a hardened steel tool on a bench grinder, sparks flying, 1960s tool room",
+      "seed": 5795,
+      "move": "left"
     },
     {
       "s": 111,
@@ -650,8 +663,9 @@
     },
     {
       "s": 112,
-      "type": "photo",
-      "file": "lathe-7.jpg",
+      "type": "illus",
+      "prompt": "A machinist's hands guiding a hardened steel shaft against a large grinding wheel on a cylindrical grinder, coolant spray, 1950s shop",
+      "seed": 5797,
       "move": "right"
     },
     {
@@ -685,7 +699,7 @@
       "s": 118,
       "move": "left",
       "type": "photo",
-      "file": "press-2.jpg"
+      "file": "press-1.jpg"
     },
     {
       "s": 119,
@@ -755,9 +769,10 @@
     },
     {
       "s": 128,
-      "move": "left",
-      "type": "photo",
-      "file": "lab-5"
+      "type": "illus",
+      "prompt": "A graphite die filled with gray powder under a small hydraulic press beside a glowing furnace, 1950s laboratory, no people",
+      "seed": 5812,
+      "move": "left"
     },
     {
       "s": 129,
@@ -767,9 +782,10 @@
     },
     {
       "s": 130,
-      "move": "left",
-      "type": "photo",
-      "file": "grinding-2"
+      "type": "illus",
+      "prompt": "A toolmaker holding a small carbide tool shank with tiny dark chips being brazed onto its tip with a gas torch flame, 1950s tool room",
+      "seed": 5814,
+      "move": "left"
     },
     {
       "s": 131,
@@ -791,8 +807,9 @@
     },
     {
       "s": 134,
-      "type": "photo",
-      "file": "insert-2",
+      "type": "illus",
+      "prompt": "A cutaway side view of a small carbide cutting insert with a thin bright layer bonded on its top, close studio shot on a workbench",
+      "seed": 5818,
       "move": "left"
     },
     {
@@ -824,8 +841,9 @@
     },
     {
       "s": 139,
-      "type": "photo",
-      "file": "insert-6.jpg",
+      "type": "illus",
+      "prompt": "A white ceramic cutting insert clamped in a lathe holder turning a gray cast iron wheel hub, a long clean dry cut with no coolant, 1950s factory",
+      "seed": 5823,
       "move": "left"
     },
     {
@@ -838,20 +856,22 @@
     },
     {
       "s": 142,
-      "type": "photo",
-      "file": "insert-2.jpg",
+      "type": "illus",
+      "prompt": "A white alumina ceramic insert on a lathe holder cutting a glowing red-hot steel bar at high speed, long bright chip curling away, 1960s shop",
+      "seed": 7108,
       "move": "right"
     },
     {
       "s": 144,
       "move": "left",
       "type": "photo",
-      "file": "shop-2.jpg"
+      "file": "press-2.jpg"
     },
     {
       "s": 145,
-      "type": "photo",
-      "file": "lathe-5.jpg",
+      "type": "illus",
+      "prompt": "A production lathe making a long clean dry pass on a steel shaft, no coolant, a ribbon of bright chip, ceramic insert in the holder, 1960s factory",
+      "seed": 7109,
       "move": "left"
     },
     {
@@ -868,8 +888,9 @@
     },
     {
       "s": 149,
-      "type": "photo",
-      "file": "lab-9.jpg",
+      "type": "illus",
+      "prompt": "A white ceramic cutting insert glowing red at the edge as a jet of cold coolant hits it, hairline crack starting at the corner, lathe in the background, 1960s",
+      "seed": 7110,
       "move": "in"
     },
     {
@@ -880,8 +901,9 @@
     },
     {
       "s": 151,
-      "type": "photo",
-      "file": "insert-4",
+      "type": "illus",
+      "prompt": "A machinist's hand tightening the clamp of a lathe toolholder with a white ceramic insert, rigid heavy lathe bed behind, 1960s shop, close-up",
+      "seed": 7111,
       "move": "out"
     },
     {
@@ -901,15 +923,17 @@
     },
     {
       "s": 155,
-      "type": "photo",
-      "file": "lab-4.jpg",
+      "type": "illus",
+      "prompt": "A dark grey silicon nitride ceramic cutting insert on a steel toolholder, glowing hot steel bar turning behind it, 1970s machine shop, sharp focus",
+      "seed": 7112,
       "move": "in"
     },
     {
       "s": 156,
-      "move": "left",
-      "type": "photo",
-      "file": "carbide-12"
+      "type": "illus",
+      "prompt": "A heavy lathe turning a chilled cast iron roll, dark grey chips falling, a grey ceramic insert in the holder, 1970s foundry machine shop",
+      "seed": 7113,
+      "move": "left"
     },
     {
       "s": 157,
@@ -919,9 +943,10 @@
     },
     {
       "s": 159,
-      "move": "left",
-      "type": "photo",
-      "file": "carbide-9"
+      "type": "illus",
+      "prompt": "Extreme macro close-up of a hairline crack in white ceramic with fine needle-like silicon carbide whiskers bridging the crack, sepia tone",
+      "seed": 7114,
+      "move": "left"
     },
     {
       "s": 160,
@@ -931,8 +956,9 @@
     },
     {
       "s": 161,
-      "type": "photo",
-      "file": "lab-5.jpg",
+      "type": "illus",
+      "prompt": "Four ceramic cutting inserts in white, grey, black and beige lined up on a steel workbench, each a slightly different shape, 1970s shop, soft light",
+      "seed": 7115,
       "move": "left"
     },
     {
@@ -944,14 +970,15 @@
     {
       "s": 163,
       "type": "photo",
-      "file": "shop-2.jpg",
+      "file": "lathe-8.jpg",
       "move": "right"
     },
     {
       "s": 164,
-      "move": "in",
-      "type": "photo",
-      "file": "lathe-6"
+      "type": "illus",
+      "prompt": "A steel shaft glowing red being lifted out of a heat treatment furnace with long tongs in a 1950s heat treat shop",
+      "seed": 9143,
+      "move": "in"
     },
     {
       "s": 165,
@@ -965,7 +992,7 @@
     {
       "s": 166,
       "type": "photo",
-      "file": "lathe-1.jpg",
+      "file": "carbide-5.jpg",
       "move": "left"
     },
     {
@@ -977,7 +1004,7 @@
     {
       "s": 169,
       "type": "photo",
-      "file": "carbide-15.jpg",
+      "file": "carbide-13.jpg",
       "move": "right"
     },
     {
@@ -988,9 +1015,10 @@
     },
     {
       "s": 174,
-      "move": "in",
-      "type": "photo",
-      "file": "carbide-13.jpg"
+      "type": "illus",
+      "prompt": "A long ribbon of glowing hot steel chip leaving a lathe tool edge while the freshly turned bar behind it shines bright, close up",
+      "seed": 5849,
+      "move": "in"
     },
     {
       "s": 175,
@@ -1007,32 +1035,35 @@
     {
       "s": 177,
       "type": "photo",
-      "file": "lathe-8.jpg",
+      "file": "insert-5.jpg",
       "move": "in"
     },
     {
       "s": 180,
-      "move": "in",
-      "type": "photo",
-      "file": "insert-3.jpg"
+      "type": "illus",
+      "prompt": "Two cutting tools side by side on a workbench, one with a white ceramic insert and one with a black insert, both clamped in lathe holders, 1960s tool room",
+      "seed": 5853,
+      "move": "in"
     },
     {
       "s": 181,
-      "type": "photo",
-      "file": "insert-6.jpg",
+      "type": "illus",
+      "prompt": "Three worn cutting inserts in a row on a steel bench, one cracked, one chipped at the corner, one with a rounded worn edge, close up",
+      "seed": 5854,
       "move": "left"
     },
     {
       "s": 183,
-      "type": "photo",
-      "file": "diamond-4.jpg",
+      "type": "illus",
+      "prompt": "Macro view of a hot curling steel chip leaving a diamond tool tip, the tip surface turning black like soot",
+      "seed": 5855,
       "move": "out"
     },
     {
       "s": 184,
       "move": "right",
       "type": "photo",
-      "file": "insert-4.jpg"
+      "file": "carbide-10.jpg"
     },
     {
       "s": 185,
@@ -1043,7 +1074,7 @@
     {
       "s": 186,
       "type": "photo",
-      "file": "lathe-1",
+      "file": "lathe-1.jpg",
       "move": "left"
     },
     {
@@ -1054,23 +1085,24 @@
     },
     {
       "s": 188,
-      "type": "photo",
-      "file": "insert-2.jpg",
+      "type": "illus",
+      "prompt": "A cast iron brake drum turning on a lathe with a white ceramic insert, grey-black dusty chips, clean continuous cut, 1960s factory",
+      "seed": 7116,
       "move": "right"
     },
     {
       "s": 189,
       "type": "photo",
-      "file": "carbide-9.jpg",
+      "file": "insert-4.jpg",
       "move": "in"
     },
     {
       "s": 190,
       "type": "words",
       "lines": [
-        "INTERRUPTED CUT:",
-        "SILICON NITRIDE",
-        "CHILLED IRON: SIALON"
+        "INTERRUPTED CUT",
+        "MOVE TO",
+        "SILICON NITRIDE"
       ]
     },
     {
@@ -1089,8 +1121,9 @@
     },
     {
       "s": 195,
-      "type": "photo",
-      "file": "insert-7",
+      "type": "illus",
+      "prompt": "A ball-nose milling cutter machining a hardened steel forging die cavity in a tool room, bright cuts in the steel, 1980s",
+      "seed": 5865,
       "move": "out"
     },
     {
@@ -1131,15 +1164,17 @@
     },
     {
       "s": 202,
-      "type": "photo",
-      "file": "lathe-5.jpg",
+      "type": "illus",
+      "prompt": "A hardened steel gear blank held firmly in a rigid lathe chuck, a PCBN insert cutting a clean finish, a hand on the stiff tailstock, 1980s machine shop",
+      "seed": 7117,
       "move": "out"
     },
     {
       "s": 204,
-      "move": "right",
-      "type": "photo",
-      "file": "lathe-6.jpg"
+      "type": "illus",
+      "prompt": "A lathe tool striking a steel shaft with a keyway slot, sparks at each hit, interrupted cut, close view, 1950s shop",
+      "seed": 5872,
+      "move": "right"
     },
     {
       "s": 205,
@@ -1159,26 +1194,28 @@
     {
       "s": 208,
       "type": "photo",
-      "file": "carbide-6.jpg",
+      "file": "carbide-13.jpg",
       "move": "left"
     },
     {
       "s": 209,
-      "move": "out",
-      "type": "photo",
-      "file": "grinding-2.jpg"
+      "type": "illus",
+      "prompt": "Close macro of a cutting insert corner worn down and rounded after use, on a gray steel bench",
+      "seed": 5876,
+      "move": "out"
     },
     {
       "s": 211,
       "type": "photo",
-      "file": "lab-10.jpg",
+      "file": "portrait-1.jpg",
       "move": "right",
       "label": "Tracy Hall"
     },
     {
       "s": 212,
-      "type": "photo",
-      "file": "portrait-1.jpg",
+      "type": "illus",
+      "prompt": "A university chemistry professor in a white coat beside a large steel multi-anvil press in a 1960s laboratory, students taking notes, black and white photograph",
+      "seed": 7118,
       "move": "in"
     },
     {
@@ -1231,7 +1268,7 @@
     {
       "s": 221,
       "type": "photo",
-      "file": "insert-7",
+      "file": "diamond-14.jpg",
       "move": "out"
     },
     {

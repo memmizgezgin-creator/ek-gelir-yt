@@ -176,3 +176,13 @@
 - Check the photo pool before writing the list: book covers, ships in ice and sports teams from broad searches fill nothing; refetch by action (grinding, hull, dust, doctor).
 - Set an explicit "seed" to repeat one illustration 30+ shots apart without paying for a new picture.
 - Plan shot count against the caps: illustrations (80) + good photos + cards (20%) must cover every shot, or the list fills with junk photos.
+
+## 2026-12-13 QA of episode 057 (pass 5)
+- Check for duplicate files under different names (shop-1/shop-2, lathe-6/lathe-7) at fetch time; they count as one picture.
+- Every 4th photo shot becomes a film clip, so converting shots to illustrations only moves the films; turn the fallback off for such episodes.
+- Retail packaging, angle grinders in dirt and CAD milling-cutter renders never stand in for process lines; draw them.
+
+## 2026-12-13 QA of episode 057 (pass 6)
+- Archive photos of a different process (ammonia lab for a diamond press) read as wrong-machine; draw the machine or use a words card instead.
+- A photo labelled with a person's name must show that person, never a stand-in apparatus.
+- Auto film clips (cars, skylines, promo title cards) clash with technical narration; keep the film fallback off for engineering episodes.

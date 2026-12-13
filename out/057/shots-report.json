@@ -5,10 +5,11 @@
   "too_long": [],
   "reused_too_often": {},
   "types": {
-    "photo": 136,
+    "photo": 118,
     "words": 33,
     "title": 1,
-    "film": 20,
+    "film": 18,
+    "illus": 20,
     "compare": 5
   },
   "card_share": 0.19

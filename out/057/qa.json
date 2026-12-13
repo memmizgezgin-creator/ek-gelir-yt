@@ -1,1 +1,32 @@
-{"score": 4, "fixed": [30, 38, 45, 48, 49, 57, 91, 112, 113, 114, 118, 129, 132, 136, 138, 143, 158, 165, 168, 186, 192], "notes": "Zero-cost mode (config/no-ai-images) is still on, so no illustrations could be added; fixes only reassign photos. Replaced: a CAD milling-cutter render under 'copper and titanium' and 'hardened tool steels', a pencil-and-match photo under Hall's press and the sintering line, retail insert packaging, the same red-pipe worker under two unrelated lines, the same three-insert product shot three times, the same man with a notebook under the whisker line, and repeats of the scarred tool-holder. Card share is 0.19, so no cards were changed. Still failing: about 40 injected film clips (car on highway under 'One was a ceramic', 'A Report to Home Builders', skyline, title cards, diagram loops) cannot be fixed in the shot list; mechanism lines (graphite layer, methane cloud, sintering, brazing) sit on generic lab or tool photos; brown diamond-on-white and beige tool-holder photos still repeat because the pool is about 55 photos for 195 slots. Sheets 13, 15 and 17 were not reviewed in detail. A viewer would likely leave in the middle section, so the upload stays blocked.", "lessons": ["Turn off the film fallback and the zero-cost mode, or fetch far more photos, before QA; reassigning photos cannot fix an episode built on 55 images.", "Never use a CAD render, pencil-and-match scale photo or retail packaging as a stand-in for a process line.", "Do not give the same person or product shot to two different lines within 30 shots; check this in a script when writing the list."]}
+{
+ "score": 6,
+ "fixed": [
+  14,
+  19,
+  20,
+  23,
+  25,
+  44,
+  58,
+  70,
+  125,
+  127,
+  130,
+  132,
+  135,
+  136,
+  138,
+  140,
+  143,
+  160,
+  171,
+  177,
+  178
+ ],
+ "notes": "Photo pool is thin: most 'lab' pictures are 1920s ammonia/fixed-nitrogen apparatus shown as Hall's diamond press, and the same rough diamond crystal, insert-on-holder and lathe scans repeat all episode. Replaced empty-hall and retail-packaging photos, near-duplicate crystals within 3 shots, a mislabeled 'Tracy Hall' ammonia photo (now the real portrait), and wrong-machine shots with 18 new period illustrations (38 total). Card share left at 0.19. Unfixable from the shot list: auto-inserted archive films (highway car under 'One was a ceramic', skyline, 'Report to Home Builders', crowd/explosion under 'how to make diamond') are off-topic and will look random; score held below the bar until the film fallback is off or on-topic.",
+ "lessons": [
+  "Archive photos of a different process (ammonia lab for a diamond press) read as wrong-machine; draw it instead.",
+  "A photo labelled with a person's name must show that person.",
+  "Auto film clips (cars, skylines, promo cards) clash with technical narration; turn the film fallback off for engineering episodes."
+ ]
+}
