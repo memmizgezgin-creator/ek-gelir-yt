@@ -1,0 +1,48 @@
+name: thumbs-refresh
+
+# Photoreal thumbnails (free Cloudflare FLUX) and plain titles for already published videos. Sets them on YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Episode ids, space separated"
+        default: "001 002 003 051 059"
+      set_on_youtube:
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq fonts-dejavu-core
+      - run: pip install pillow requests numpy
+      - name: Thumbnails and titles
+        run: |
+          cd pipeline
+          for id in ${{ github.event.inputs.ids }}; do
+            if [ "${{ github.event.inputs.set_on_youtube }}" = "true" ]; then python thumb_photo.py $id --set; python set_title.py $id; else python thumb_photo.py $id; fi
+          done
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for id in ${{ github.event.inputs.ids }}; do git add out/$id/thumbnail.jpg out/$id/thumb-variants out/$id/thumb-compare.jpg 2>/dev/null || true; done
+          git add scripts topics.json 2>/dev/null || true
+          git commit -m "photoreal thumbnails and plain titles" || true
+          git pull --rebase --autostash -q origin main
+          git push

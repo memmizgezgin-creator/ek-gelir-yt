@@ -58,18 +58,13 @@ def neighbours(s: dict, vid: str) -> tuple[str | None, str | None]:
 
 def title(vid: str, base: str, limit: int = 100) -> str:
     """Base title plus " | Hardness Race 3/6" when it fits; the hook stays first."""
-    s, n, total = find(vid)
-    if not s:
-        return base[:limit]
-    tagged = f"{base} | {s['tag']} {n}/{total}"
-    return tagged if len(tagged) <= limit else base[:limit]
+    # Studio 2026-12-13: "Hardness Race 3/6" in the title lowers CTR for new viewers; series info stays in the description.
+    return base[:limit]
 
 
 def title_part(vid: str, base: str, limit: int = 100) -> str:
     """Localized titles: only the part number, " (3/6)", when it fits."""
-    s, n, total = find(vid)
-    tagged = f"{base} ({n}/{total})" if s else base
-    return tagged if len(tagged) <= limit else base[:limit]
+    return base[:limit]
 
 
 def playlist_url(s: dict) -> str:

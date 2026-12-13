@@ -1,7 +1,7 @@
 ---
 id: "003"
 slug: taylor-white-process
-title: "How Overheating Steel Made Tools Cut Three Times Faster: Taylor-White"
+title: "The Overheated Steel That Tripled Cutting Speeds"
 voice: bm_george
 speed: 0.92
 sources: en.wikipedia.org/wiki/High-speed_steel | en.wikipedia.org/wiki/Frederick_Winslow_Taylor | Google Patents US668270A | Bethlehem Steel Co. v. Niles-Bement-Pond Co., 166 F. 880 (D.N.J. 1909), vLex and Cetient copies | Bethlehem Steel Co. v. Niles-Bement-Pond Co., 173 F. 1019 (3d Cir. 1909) | knifesteelnerds.com, "The History of the First Tool Steel" | ipfonline.com, "High Speed Steel - Awe Inspiring!" | Letter to the Editor, Journal of Management History (Emerald) | University of Florida speeds and feeds table

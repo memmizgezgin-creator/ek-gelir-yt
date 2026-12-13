@@ -1,0 +1,87 @@
+{
+  "001": {
+    "pick": 1,
+    "variants": [
+      {
+        "text": "STILL CUTTING",
+        "prompt": "Extreme close-up of a lathe cutting tool tip glowing dull red-orange while cutting a spinning steel bar, spray of bright sparks, heavy machinery blurred behind"
+      },
+      {
+        "text": "THE LOST ALLOY",
+        "prompt": "1910s machine shop interior, a machinist in an apron beside a large belt-driven lathe, a chunk of shiny cobalt alloy tool bit held in his hand, dust in window light"
+      },
+      {
+        "text": "COBALT ALLOY",
+        "prompt": "An old blueprint patent drawing of a cutting tool pinned on a dark wall, beside it a real polished metal tool bit lit by a spotlight, dark workshop"
+      }
+    ]
+  },
+  "002": {
+    "pick": 1,
+    "variants": [
+      {
+        "text": "THE SECRET ALLOY",
+        "prompt": "Dark Victorian steelworks, a glowing orange steel ingot lifted with tongs from a furnace, sparks, smoke, brick walls, 1860s"
+      },
+      {
+        "text": "HARDENED BY AIR",
+        "prompt": "A glowing hot steel bar cooling in still air on an iron anvil in a Victorian forge, heat shimmer, dark background, close-up"
+      },
+      {
+        "text": "KEPT SECRET",
+        "prompt": "A bearded Victorian ironmaster in a dark frock coat standing at a foundry doorway with a furnace glow behind him, serious face, seen from the side"
+      }
+    ]
+  },
+  "003": {
+    "pick": 1,
+    "variants": [
+      {
+        "text": "3X FASTER",
+        "prompt": "Close-up of a red-hot glowing lathe tool cutting steel, long blue-tinted steel chips curling away, sparks, heavy lathe chuck, dramatic lighting"
+      },
+      {
+        "text": "OVERHEATED",
+        "prompt": "A steel tool bit glowing white-hot held in tongs inside a furnace opening, intense light, 1900 steel works"
+      },
+      {
+        "text": "PARIS 1900",
+        "prompt": "Vast 1900 world exhibition machinery hall in Paris with rows of lathes and visitors in bowler hats, iron roof, sepia light"
+      }
+    ]
+  },
+  "051": {
+    "pick": 1,
+    "variants": [
+      {
+        "text": "MORE THAN GOLD",
+        "prompt": "A small grey carbide cutting insert resting next to a stack of gold bars, dramatic spotlight, dark background, macro photograph"
+      },
+      {
+        "text": "LIKE DIAMOND",
+        "prompt": "Macro close-up of a sparkling tungsten carbide lathe tool tip cutting a steel bar, tiny bright sparks, shallow depth of field"
+      },
+      {
+        "text": "KRUPP 1926",
+        "prompt": "1920s German steelworks at night, huge factory buildings with glowing furnaces, chimneys, industrial smoke, black and white archival photograph"
+      }
+    ]
+  },
+  "059": {
+    "pick": 1,
+    "variants": [
+      {
+        "text": "STILL SHARP",
+        "prompt": "Extreme close-up of a cutting edge glowing bright orange cutting steel, sparks flying, dark workshop, macro photograph"
+      },
+      {
+        "text": "BLUE MEANS DEAD",
+        "prompt": "A carbon steel lathe tool tip turned blue and straw-coloured from overheating, resting on an old workbench, macro photograph, workshop light"
+      },
+      {
+        "text": "FIVE ALLOYS",
+        "prompt": "Five different old cutting tool bits in a row on a dark wooden workbench lit from the side, from rusty steel to polished carbide, macro photograph"
+      }
+    ]
+  }
+}

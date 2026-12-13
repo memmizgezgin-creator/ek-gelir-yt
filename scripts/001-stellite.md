@@ -3,7 +3,7 @@ thumb_sepia_word: "STELLITE"
 thumb_sepia_prompt: "A machinist's hands in leather gloves guiding the tool post of a heavy belt-driven lathe in a 1910s machine shop, a long curling chip peeling off a thick steel shaft."
 id: "001"
 slug: stellite
-title: "The Metal That Kept Cutting While Red Hot: Stellite"
+title: "The Alloy That Cuts Steel While Glowing Red Hot"
 voice: bm_george
 speed: 0.92
 sources: en.wikipedia.org/wiki/Stellite | en.wikipedia.org/wiki/Elwood_Haynes | haynesintl.com company history | Haynes Stellite Co. v. Chesterfield, 22 F.2d 635 (6th Cir. 1927) | Google Patents US873746A | en.wikipedia.org/wiki/Cemented_carbide | en.wikipedia.org/wiki/High-speed_steel | Cutting Tool Engineering, "Celebrating a century of cemented carbide"

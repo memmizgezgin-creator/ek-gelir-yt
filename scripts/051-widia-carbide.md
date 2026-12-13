@@ -3,7 +3,7 @@ thumb_sepia_word: "WIDIA"
 thumb_sepia_prompt: "A machinist's hands clamping a small cutting tool with a tiny tip into the tool post of a large 1920s lathe, a thick steel workpiece and fresh chips in the foreground."
 id: "051"
 slug: widia-carbide
-title: "The Carbide That Cost More Than Gold: Widia"
+title: "The German Diamond Metal That Cost More Than Gold"
 voice: bm_george
 speed: 0.92
 sources: https://en.wikipedia.org/wiki/Cemented_carbide | https://www.sandvik.coromant.com/fi-fi/press/celebrating-cemented-carbide | https://time.com/archive/6656825/science-carboloy-widia/ | https://www.itia.info/history-of-tungsten/ | https://en.wikipedia.org/wiki/Tungsten_carbide | https://en.wikipedia.org/wiki/Tungsten | https://en.wikipedia.org/wiki/High-speed_steel | https://en.wikipedia.org/wiki/Kennametal | https://themachinemaker.com/news/widia-marks-100-years-of-innovation-in-metal-cutting/ | https://openwa.pressbooks.pub/intromachining1/chapter/wa10-9/ | https://en.wikipedia.org/wiki/Cutting_tool_(machining)

@@ -10,7 +10,10 @@ from upload import THUMB_URL, access_token
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
-    vid = ap.parse_args().vid
+    main_for(ap.parse_args().vid)
+
+
+def main_for(vid: str):
     up = load_json(OUT / vid / "upload.json")
     if not up:
         fail(f"video {vid} has no upload.json, nothing to update")
