@@ -274,6 +274,7 @@ jobs:
           git push
 
       - name: AI video for the illustration shots (RunPod GPU, never fatal)
+        if: hashFiles('config/no-ai-images') == ''   # zero-cost mode: never rent a GPU
         # Illustrations become 4 s AI video clips (LTX-Video 13B distilled), about 0.2 to 0.3 USD per episode.
         # Real archive photos stay photos (the model warps them). Any failure here just means the stills are used.
         # Cost guard 20 USD/month and pod deletion: tools/motion/runpod_run.py. Key: RUNPOD_API_KEY secret
