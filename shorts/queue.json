@@ -259,5 +259,35 @@
     "hook": "97 MEN, 30 SURVIVED",
     "seconds": 55.3,
     "status": "pending"
+  },
+  {
+    "key": "055-1",
+    "id": "055",
+    "n": 1,
+    "file": "055-short-1.mp4",
+    "title": "Ten Feet Deep in Steel and Nobody Can See the Drill",
+    "hook": "TEN FEET INSIDE STEEL",
+    "seconds": 51.2,
+    "status": "pending"
+  },
+  {
+    "key": "055-2",
+    "id": "055",
+    "n": 2,
+    "file": "055-short-2.mp4",
+    "title": "He Failed for 20 Years Lowering Cannon Onto a Drill",
+    "hook": "20 YEARS OF FAILURE",
+    "seconds": 50.7,
+    "status": "pending"
+  },
+  {
+    "key": "055-3",
+    "id": "055",
+    "n": 3,
+    "file": "055-short-3.mp4",
+    "title": "The Oil Pressure That Threw a Machine Apart",
+    "hook": "WRECKED BY OIL PRESSURE",
+    "seconds": 53.6,
+    "status": "pending"
   }
 ]
