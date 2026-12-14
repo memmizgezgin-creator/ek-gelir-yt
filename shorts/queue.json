@@ -226,5 +226,35 @@
     "hook": "PAID A $25 BOND",
     "seconds": 49.1,
     "status": "pending"
+  },
+  {
+    "key": "062-1",
+    "id": "062",
+    "n": 1,
+    "file": "062-short-1.mp4",
+    "title": "Why Spinning Stone Wheels Exploded on Their Grinders",
+    "hook": "THE STONE EXPLODED",
+    "seconds": 53.6,
+    "status": "pending"
+  },
+  {
+    "key": "062-2",
+    "id": "062",
+    "n": 2,
+    "file": "062-short-2.mp4",
+    "title": "Who Blew Up Their Houses With Gunpowder?",
+    "hook": "BLOWN UP WITH GUNPOWDER",
+    "seconds": 48.1,
+    "status": "pending"
+  },
+  {
+    "key": "062-3",
+    "id": "062",
+    "n": 3,
+    "file": "062-short-3.mp4",
+    "title": "Why Sheffield Grinders Died Before Thirty",
+    "hook": "97 MEN, 30 SURVIVED",
+    "seconds": 55.3,
+    "status": "pending"
   }
 ]
