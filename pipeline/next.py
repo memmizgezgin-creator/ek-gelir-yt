@@ -28,12 +28,16 @@ def main() -> None:
         order = [v for s in load_json(ROOT / "config" / "series.json", {"series": []})["series"] for v in s["episodes"]]
         # Channel concept (Murat 2026-12-13): untold history of inventions, engineering and technology.
         # Target mix of the categorized "N" topics; a topic whose script already exists (earlier run) goes first.
-        mix = {"forgotten": .25, "disaster": .20, "espionage": .15, "war": .15, "fortune": .15, "metal": .10}
+        # Since 2026-12-14 (competitor study, docs/competitors.md): engineering riddles in machining, metals and
+        # measurement ("precision") lead the mix; old "metal" episodes count as precision.
+        mix = {"precision": .40, "forgotten": .15, "disaster": .15, "war": .10, "espionage": .10, "fortune": .10}
+        def cat(t):
+            return "precision" if t.get("cat") == "metal" else t.get("cat")
         have = [t for t in data["topics"] if t.get("cat") and t["status"] == "done"]
         queued = [t for t in todo if t.get("cat")]
         def deficit(c):
-            return mix.get(c, 0) * (len(have) + 1) - sum(1 for t in have if t["cat"] == c)
-        queued.sort(key=lambda t: (-deficit(t["cat"]), t["id"]))
+            return mix.get(c, 0) * (len(have) + 1) - sum(1 for t in have if cat(t) == c)
+        queued.sort(key=lambda t: (-deficit(cat(t)), t.get("rank", 99), t["id"]))
         def has_script(t):
             return any(not f.name.endswith("-check.md") for f in (ROOT / "scripts").glob(f"{t['id']}-*.md"))
         started = [t for t in todo if not t.get("cat") and has_script(t)]
