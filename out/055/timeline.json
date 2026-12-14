@@ -1,0 +1,999 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "How do you drill ten feet blind?",
+      "images": [
+        "barrel",
+        "drilling",
+        "bar"
+      ],
+      "start": 1.0,
+      "end": 69.623
+    },
+    {
+      "index": 2,
+      "title": "Why does a long drill wander?",
+      "images": [
+        "drilling",
+        "bar",
+        "foundry"
+      ],
+      "start": 69.623,
+      "end": 149.633
+    },
+    {
+      "index": 3,
+      "title": "Why did lowering the gun fail?",
+      "images": [
+        "foundry",
+        "cannon",
+        "boring"
+      ],
+      "start": 149.633,
+      "end": 207.869
+    },
+    {
+      "index": 4,
+      "title": "What if the gun turns instead?",
+      "images": [
+        "cannon",
+        "boring",
+        "shop"
+      ],
+      "start": 207.869,
+      "end": 295.901
+    },
+    {
+      "index": 5,
+      "title": "Who carried it to England?",
+      "images": [
+        "boring",
+        "foundry",
+        "shop"
+      ],
+      "start": 295.901,
+      "end": 348.098
+    },
+    {
+      "index": 6,
+      "title": "Who owned the idea?",
+      "images": [
+        "wilkinson",
+        "boring",
+        "cannon"
+      ],
+      "start": 348.098,
+      "end": 445.453
+    },
+    {
+      "index": 7,
+      "title": "How does the drill hold itself up?",
+      "images": [
+        "patent",
+        "rifle",
+        "drilling"
+      ],
+      "start": 445.453,
+      "end": 537.538
+    },
+    {
+      "index": 8,
+      "title": "What about the chips?",
+      "images": [
+        "oil",
+        "rifle",
+        "shop"
+      ],
+      "start": 537.538,
+      "end": 603.914
+    },
+    {
+      "index": 9,
+      "title": "What did the war change?",
+      "images": [
+        "war",
+        "shop",
+        "drilling"
+      ],
+      "start": 603.914,
+      "end": 658.49
+    },
+    {
+      "index": 10,
+      "title": "Where you see it today",
+      "images": [
+        "drilling",
+        "bar",
+        "rifle"
+      ],
+      "start": 658.49,
+      "end": 760.385
+    },
+    {
+      "index": 11,
+      "title": "Which would you trust?",
+      "images": [
+        "barrel",
+        "cannon",
+        "shop"
+      ],
+      "start": 760.385,
+      "end": 796.337
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 5.288,
+      "text": "A drill is pushing into a solid steel bar, and nobody can see it."
+    },
+    {
+      "section": 1,
+      "start": 5.638,
+      "end": 7.259,
+      "text": "It is ten feet in."
+    },
+    {
+      "section": 1,
+      "start": 7.609,
+      "end": 9.465,
+      "text": "The hole might be straight."
+    },
+    {
+      "section": 1,
+      "start": 9.815,
+      "end": 16.599,
+      "text": "Or it might be bending toward the side of the bar, and the first sign will be the drill breaking out through the wall."
+    },
+    {
+      "section": 1,
+      "start": 17.749,
+      "end": 23.957,
+      "text": "How do you keep a drill straight when you cannot see it, cannot touch it, and nothing holds up its far end?"
+    },
+    {
+      "section": 1,
+      "start": 25.107,
+      "end": 29.033,
+      "text": "It sounds impossible, and for a long time it nearly was."
+    },
+    {
+      "section": 1,
+      "start": 29.383,
+      "end": 35.825,
+      "text": "The answer starts in Strasbourg, around 1713, with a Swiss founder named Jean Maritz."
+    },
+    {
+      "section": 1,
+      "start": 36.175,
+      "end": 43.215,
+      "text": "It runs through an ironmaster at Bersham named John Wilkinson, and a patent fight over the same idea."
+    },
+    {
+      "section": 1,
+      "start": 44.365,
+      "end": 46.499,
+      "text": "The steps are simple to name."
+    },
+    {
+      "section": 1,
+      "start": 46.849,
+      "end": 49.003,
+      "text": "A cannon turning on its axis."
+    },
+    {
+      "section": 1,
+      "start": 49.353,
+      "end": 51.593,
+      "text": "A drill that does not turn at all."
+    },
+    {
+      "section": 1,
+      "start": 51.943,
+      "end": 56.082,
+      "text": "A bit with one cutting lip and a groove ground to its centre line."
+    },
+    {
+      "section": 1,
+      "start": 56.432,
+      "end": 60.571,
+      "text": "And oil pushed through the tool at one thousand pounds per square inch."
+    },
+    {
+      "section": 1,
+      "start": 61.721,
+      "end": 67.673,
+      "text": "If you have ever watched a twist drill walk off a centre punch half an inch down, you already know the enemy."
+    },
+    {
+      "section": 2,
+      "start": 69.623,
+      "end": 74.38,
+      "text": "A twist drill is a thin beam with a cutting edge pushing on one side."
+    },
+    {
+      "section": 2,
+      "start": 74.73,
+      "end": 77.973,
+      "text": "Anything that pushes harder on one side bends it."
+    },
+    {
+      "section": 2,
+      "start": 78.323,
+      "end": 83.485,
+      "text": "A hard spot, a point ground slightly off centre, a little chatter at the start."
+    },
+    {
+      "section": 2,
+      "start": 84.635,
+      "end": 88.07,
+      "text": "Once the drill bends, the cut itself makes it worse."
+    },
+    {
+      "section": 2,
+      "start": 88.42,
+      "end": 93.177,
+      "text": "A 1919 shop handbook, Modern Drilling Practice, says it plainly."
+    },
+    {
+      "section": 2,
+      "start": 93.527,
+      "end": 102.509,
+      "text": "When the drill turns and the work is fed forward, a drill that leaves its true course is made to leave it further, by a wedge action at the point."
+    },
+    {
+      "section": 2,
+      "start": 102.859,
+      "end": 104.757,
+      "text": "The bend feeds the bend."
+    },
+    {
+      "section": 2,
+      "start": 105.907,
+      "end": 113.097,
+      "text": "The usual rule in the shop is that a twist drill gives up being straight at around five times its diameter."
+    },
+    {
+      "section": 2,
+      "start": 113.447,
+      "end": 119.548,
+      "text": "A hole ten feet long in a one inch bar is one hundred and twenty times its diameter."
+    },
+    {
+      "section": 2,
+      "start": 120.698,
+      "end": 124.901,
+      "text": "Before anyone drilled such holes, guns were cast around a core."
+    },
+    {
+      "section": 2,
+      "start": 125.251,
+      "end": 128.856,
+      "text": "A clay core, shaped like the bore, hung inside the mould."
+    },
+    {
+      "section": 2,
+      "start": 129.206,
+      "end": 133.793,
+      "text": "But the core could shift while the iron poured, and the bore came out off centre."
+    },
+    {
+      "section": 2,
+      "start": 134.943,
+      "end": 137.46,
+      "text": "So the founders had a clear problem."
+    },
+    {
+      "section": 2,
+      "start": 137.81,
+      "end": 141.053,
+      "text": "Cast it solid and drill it, and the drill wanders."
+    },
+    {
+      "section": 2,
+      "start": 141.403,
+      "end": 144.048,
+      "text": "Cast it on a core, and the core wanders."
+    },
+    {
+      "section": 2,
+      "start": 144.398,
+      "end": 147.683,
+      "text": "Someone had to take the wandering out of the machine."
+    },
+    {
+      "section": 3,
+      "start": 149.633,
+      "end": 155.649,
+      "text": "Jean Maritz was born in 1680 in Burgdorf, in Switzerland, and moved to France."
+    },
+    {
+      "section": 3,
+      "start": 155.999,
+      "end": 160.117,
+      "text": "He became the commissioner of the king's foundries at Strasbourg."
+    },
+    {
+      "section": 3,
+      "start": 161.267,
+      "end": 165.213,
+      "text": "In 1713 he built a vertical drilling machine."
+    },
+    {
+      "section": 3,
+      "start": 165.563,
+      "end": 169.702,
+      "text": "The drill stood turning, and the cannon was slowly lowered over it."
+    },
+    {
+      "section": 3,
+      "start": 170.052,
+      "end": 171.396,
+      "text": "It looked sensible."
+    },
+    {
+      "section": 3,
+      "start": 171.746,
+      "end": 175.863,
+      "text": "The tool was fixed and the heavy part came down by its own weight."
+    },
+    {
+      "section": 3,
+      "start": 177.013,
+      "end": 178.507,
+      "text": "It did not work well."
+    },
+    {
+      "section": 3,
+      "start": 178.857,
+      "end": 183.401,
+      "text": "The account we have says the method was delicate, slow and imprecise."
+    },
+    {
+      "section": 3,
+      "start": 183.751,
+      "end": 189.809,
+      "text": "A drill that turns while the work comes down is exactly the arrangement the handbook warned about."
+    },
+    {
+      "section": 3,
+      "start": 190.159,
+      "end": 191.909,
+      "text": "Every small error grew."
+    },
+    {
+      "section": 3,
+      "start": 193.059,
+      "end": 195.853,
+      "text": "Maritz kept at it for about twenty years."
+    },
+    {
+      "section": 3,
+      "start": 196.203,
+      "end": 200.875,
+      "text": "What he tried next is the idea every deep-hole machine still uses."
+    },
+    {
+      "section": 3,
+      "start": 201.225,
+      "end": 205.919,
+      "text": "But he had only half the answer, and the other half took much longer to find."
+    },
+    {
+      "section": 4,
+      "start": 207.869,
+      "end": 212.007,
+      "text": "Around 1734 Maritz laid the cannon on its side."
+    },
+    {
+      "section": 4,
+      "start": 212.357,
+      "end": 215.685,
+      "text": "He rotated the gun, and let the drill stay still."
+    },
+    {
+      "section": 4,
+      "start": 216.035,
+      "end": 223.097,
+      "text": "The gun was cast solid, with no core at all, and the drill cut the bore the way a lathe tool cuts a shaft."
+    },
+    {
+      "section": 4,
+      "start": 224.247,
+      "end": 229.111,
+      "text": "The result, the account says, was perfectly straight bores that fitted the ball."
+    },
+    {
+      "section": 4,
+      "start": 229.461,
+      "end": 231.402,
+      "text": "The clay core was finished."
+    },
+    {
+      "section": 4,
+      "start": 231.752,
+      "end": 243.251,
+      "text": "His son, Jean Maritz the younger, became Inspector General of Gun Foundries in 1755, and his methods shaped the French artillery of the next generation."
+    },
+    {
+      "section": 4,
+      "start": 244.401,
+      "end": 245.638,
+      "text": "Why did it work?"
+    },
+    {
+      "section": 4,
+      "start": 245.988,
+      "end": 248.036,
+      "text": "The handbook gives the physics."
+    },
+    {
+      "section": 4,
+      "start": 248.386,
+      "end": 256.855,
+      "text": "If the work turns and the drill is only fed forward, a drill that is not running true is carried around by the work in a circle."
+    },
+    {
+      "section": 4,
+      "start": 257.205,
+      "end": 260.149,
+      "text": "It is bent in every direction in turn."
+    },
+    {
+      "section": 4,
+      "start": 260.499,
+      "end": 268.393,
+      "text": "And that bending, exerted from all sides, tends to carry the point back to the axis of the work, where no bending appears."
+    },
+    {
+      "section": 4,
+      "start": 269.543,
+      "end": 279.399,
+      "text": "Here is a quick guess before the next part: when the bar spins and the drill is only pushed, does the hole follow the line of the drill, or the axis of the bar?"
+    },
+    {
+      "section": 4,
+      "start": 279.749,
+      "end": 281.327,
+      "text": "Tell me in the comments."
+    },
+    {
+      "section": 4,
+      "start": 282.477,
+      "end": 285.187,
+      "text": "The hole follows the axis of the bar."
+    },
+    {
+      "section": 4,
+      "start": 285.537,
+      "end": 289.035,
+      "text": "The drill is no longer a beam being pushed sideways."
+    },
+    {
+      "section": 4,
+      "start": 289.385,
+      "end": 293.951,
+      "text": "It is a point being pulled to the centre, by the spinning steel itself."
+    },
+    {
+      "section": 5,
+      "start": 295.901,
+      "end": 299.783,
+      "text": "The method crossed the sea with a Dutch founder, Jan Verbruggen."
+    },
+    {
+      "section": 5,
+      "start": 300.133,
+      "end": 303.547,
+      "text": "He was born in Enkhuizen in 1712."
+    },
+    {
+      "section": 5,
+      "start": 303.897,
+      "end": 314.819,
+      "text": "On the twelfth of January 1770 he and his son Pieter were appointed master founders at the Royal Arsenal at Woolwich, and they moved to England that May."
+    },
+    {
+      "section": 5,
+      "start": 315.969,
+      "end": 321.047,
+      "text": "Verbruggen introduced a horizontal boring machine for guns cast solid."
+    },
+    {
+      "section": 5,
+      "start": 321.397,
+      "end": 326.133,
+      "text": "The same system had been installed at The Hague in the 1750s."
+    },
+    {
+      "section": 5,
+      "start": 326.483,
+      "end": 331.027,
+      "text": "At Woolwich, guns had been cast around a core and reamed vertically."
+    },
+    {
+      "section": 5,
+      "start": 332.177,
+      "end": 338.47,
+      "text": "In April 1774 the first guns from the Woolwich foundry passed their proof tests."
+    },
+    {
+      "section": 5,
+      "start": 339.62,
+      "end": 346.148,
+      "text": "That was the same year another man put his name on the same idea, and nearly kept it for himself."
+    },
+    {
+      "section": 6,
+      "start": 348.098,
+      "end": 361.069,
+      "text": "On the twenty-seventh of January 1774, John Wilkinson of Broseley took out patent number 1063, \"A New Method of Casting and Boring Iron Guns or Cannon.\""
+    },
+    {
+      "section": 6,
+      "start": 362.219,
+      "end": 366.784,
+      "text": "The patent said the gun was cast in a mould with no core, so it was solid."
+    },
+    {
+      "section": 6,
+      "start": 367.134,
+      "end": 378.569,
+      "text": "It was then turned, by water power or a steam engine, and pierced by drills of various sizes, one after another, until the hole was wide enough for a boring bar with cutters."
+    },
+    {
+      "section": 6,
+      "start": 379.719,
+      "end": 382.023,
+      "text": "Wilkinson was not the first."
+    },
+    {
+      "section": 6,
+      "start": 382.373,
+      "end": 385.103,
+      "text": "Maritz had done it forty years earlier."
+    },
+    {
+      "section": 6,
+      "start": 385.453,
+      "end": 387.736,
+      "text": "But Wilkinson held the patent."
+    },
+    {
+      "section": 6,
+      "start": 388.086,
+      "end": 393.931,
+      "text": "In 1778 he threatened to prosecute anyone who bored guns from solid."
+    },
+    {
+      "section": 6,
+      "start": 394.281,
+      "end": 405.716,
+      "text": "In 1779 the patent was quashed, after tests by the Board of Ordnance found his cannon superior, and the government revoked it on grounds of national need."
+    },
+    {
+      "section": 6,
+      "start": 406.866,
+      "end": 408.402,
+      "text": "Now the odd part."
+    },
+    {
+      "section": 6,
+      "start": 408.752,
+      "end": 413.424,
+      "text": "For James Watt's steam cylinders, Wilkinson used the opposite arrangement."
+    },
+    {
+      "section": 6,
+      "start": 413.774,
+      "end": 419.214,
+      "text": "The cylinder stayed still, and a boring bar turned inside it, supported at both ends."
+    },
+    {
+      "section": 6,
+      "start": 419.564,
+      "end": 427.223,
+      "text": "The first engine, with a fifty inch cylinder, started work at Tipton on the eighth of March 1776."
+    },
+    {
+      "section": 6,
+      "start": 427.573,
+      "end": 431.946,
+      "text": "A Birmingham paper called the iron parts \"unparalleled for truth.\""
+    },
+    {
+      "section": 6,
+      "start": 433.096,
+      "end": 436.979,
+      "text": "A bar can be held at both ends when the hole is wide and short."
+    },
+    {
+      "section": 6,
+      "start": 437.329,
+      "end": 441.681,
+      "text": "A long drill inside a solid bar has no far end to hold."
+    },
+    {
+      "section": 6,
+      "start": 442.031,
+      "end": 443.503,
+      "text": "So what holds it up?"
+    },
+    {
+      "section": 7,
+      "start": 445.453,
+      "end": 448.439,
+      "text": "The answer is the hole it has already cut."
+    },
+    {
+      "section": 7,
+      "start": 449.589,
+      "end": 456.075,
+      "text": "In 1877 Henry Bull of Brooklyn patented a machine for boring gun barrels."
+    },
+    {
+      "section": 7,
+      "start": 456.425,
+      "end": 462.889,
+      "text": "His boring arbor turned, and the barrel turned the opposite way, which he said made the bore perfectly true."
+    },
+    {
+      "section": 7,
+      "start": 463.239,
+      "end": 471.217,
+      "text": "The American Precision Museum says the gun drill, a long single-flute bit, was introduced around 1890."
+    },
+    {
+      "section": 7,
+      "start": 472.367,
+      "end": 478.447,
+      "text": "By 1919 the Pratt and Whitney version was a development of the old hog-nose drill."
+    },
+    {
+      "section": 7,
+      "start": 478.797,
+      "end": 484.365,
+      "text": "It had one cutting lip, an oil duct, and a chip groove milled right to the centre line."
+    },
+    {
+      "section": 7,
+      "start": 484.715,
+      "end": 490.475,
+      "text": "The point was ground with its high spot to one side, not in the middle, so that it ran true."
+    },
+    {
+      "section": 7,
+      "start": 491.625,
+      "end": 493.652,
+      "text": "Think about what one lip does."
+    },
+    {
+      "section": 7,
+      "start": 494.002,
+      "end": 499.719,
+      "text": "It cuts on one side only, so the cutting force pushes the tool sideways, into the wall."
+    },
+    {
+      "section": 7,
+      "start": 500.069,
+      "end": 503.739,
+      "text": "Modern gun drills carry hard guide pads on that side."
+    },
+    {
+      "section": 7,
+      "start": 504.089,
+      "end": 509.806,
+      "text": "In the words of one patent, the pads support the cutting forces against the borehole wall."
+    },
+    {
+      "section": 7,
+      "start": 510.156,
+      "end": 515.703,
+      "text": "The tool rides in the hole it is making, and the sliding pads smooth it as they go."
+    },
+    {
+      "section": 7,
+      "start": 516.853,
+      "end": 519.434,
+      "text": "That leaves the question of the start."
+    },
+    {
+      "section": 7,
+      "start": 519.784,
+      "end": 523.667,
+      "text": "A drill that follows its own hole needs a hole to follow."
+    },
+    {
+      "section": 7,
+      "start": 524.017,
+      "end": 531.27,
+      "text": "The 1919 work was started through a fixed guide bushing, with a small teat on the work to support the point."
+    },
+    {
+      "section": 7,
+      "start": 531.62,
+      "end": 535.588,
+      "text": "Modern makers still say it needs a bush or a pilot hole."
+    },
+    {
+      "section": 8,
+      "start": 537.538,
+      "end": 540.674,
+      "text": "A gun barrel hole is a long narrow tube."
+    },
+    {
+      "section": 8,
+      "start": 541.024,
+      "end": 542.816,
+      "text": "Chips have nowhere to go."
+    },
+    {
+      "section": 8,
+      "start": 543.966,
+      "end": 553.993,
+      "text": "The 1919 machines sent oil through the hollow drill at not less than eight hundred pounds per square inch, and in practice close to one thousand."
+    },
+    {
+      "section": 8,
+      "start": 554.343,
+      "end": 560.487,
+      "text": "The oil washed out of the point, turned, and came back along the chip groove, carrying the chips with it."
+    },
+    {
+      "section": 8,
+      "start": 561.637,
+      "end": 564.282,
+      "text": "The handbook gives the shop-floor numbers."
+    },
+    {
+      "section": 8,
+      "start": 564.632,
+      "end": 570.264,
+      "text": "Military rifle barrels were drilled at about fifteen hundred revolutions a minute."
+    },
+    {
+      "section": 8,
+      "start": 570.614,
+      "end": 578.422,
+      "text": "A two-spindle machine made roughly three barrels an hour, each one set up, drilled and removed in about forty minutes."
+    },
+    {
+      "section": 8,
+      "start": 579.572,
+      "end": 583.391,
+      "text": "And it gives a warning that only a machinist would write down."
+    },
+    {
+      "section": 8,
+      "start": 583.741,
+      "end": 586.429,
+      "text": "All that pressure sat in the oil tube."
+    },
+    {
+      "section": 8,
+      "start": 586.779,
+      "end": 594.117,
+      "text": "When the operator released the split nut after the cut, the trapped pressure could throw the tailstock back along the bed."
+    },
+    {
+      "section": 8,
+      "start": 594.467,
+      "end": 599.075,
+      "text": "Cases are on record, the book says, where a machine was wrecked that way."
+    },
+    {
+      "section": 8,
+      "start": 599.425,
+      "end": 601.964,
+      "text": "So the builders fitted a buffer spring."
+    },
+    {
+      "section": 9,
+      "start": 603.914,
+      "end": 607.498,
+      "text": "The grooved shaft of the one-lip drill was the weak part."
+    },
+    {
+      "section": 9,
+      "start": 607.848,
+      "end": 612.691,
+      "text": "It was a shaft with a slot cut along it, and it could only be pushed so hard."
+    },
+    {
+      "section": 9,
+      "start": 613.841,
+      "end": 619.643,
+      "text": "Around 1940, in Germany, during the Second World War, a new method took shape."
+    },
+    {
+      "section": 9,
+      "start": 619.993,
+      "end": 628.783,
+      "text": "It was later named BTA, for the Boring and Trepanning Association, a group dominated by the firm of Gebrüder Heller in Bremen."
+    },
+    {
+      "section": 9,
+      "start": 629.133,
+      "end": 636.77,
+      "text": "A man named Burgsmüller replaced the grooved shaft with a closed tube, and the chips now left through the inside of the tool."
+    },
+    {
+      "section": 9,
+      "start": 637.12,
+      "end": 641.557,
+      "text": "Another, Beisner, improved the tool and introduced oil as the coolant."
+    },
+    {
+      "section": 9,
+      "start": 642.707,
+      "end": 651.475,
+      "text": "After the war, high-pressure coolant and reliable industrial carbide made possible the carbide-headed single-flute drill we know now."
+    },
+    {
+      "section": 9,
+      "start": 651.825,
+      "end": 656.54,
+      "text": "The idea stayed what Maritz had found, and the hole still holds the tool."
+    },
+    {
+      "section": 10,
+      "start": 658.49,
+      "end": 664.314,
+      "text": "On the shop floor, gun drilling is still the answer when a hole must be deep, round and straight."
+    },
+    {
+      "section": 10,
+      "start": 665.464,
+      "end": 669.048,
+      "text": "A twist drill struggles past about five diameters."
+    },
+    {
+      "section": 10,
+      "start": 669.398,
+      "end": 672.854,
+      "text": "A gun drill can do three hundred to one or more."
+    },
+    {
+      "section": 10,
+      "start": 673.204,
+      "end": 677.556,
+      "text": "The usual range is three to fifty millimetres in diameter."
+    },
+    {
+      "section": 10,
+      "start": 677.906,
+      "end": 684.626,
+      "text": "A rifle barrel of five point seven millimetres and twenty inches is nearly ninety diameters."
+    },
+    {
+      "section": 10,
+      "start": 684.976,
+      "end": 689.328,
+      "text": "A ten-foot hole in a one inch bar is one hundred and twenty."
+    },
+    {
+      "section": 10,
+      "start": 690.478,
+      "end": 697.475,
+      "text": "You find it in engine crankcases and cylinder heads, in mould cooling lines, even in uilleann pipes."
+    },
+    {
+      "section": 10,
+      "start": 697.825,
+      "end": 701.857,
+      "text": "On a lathe it is practical under about fifty centimetres."
+    },
+    {
+      "section": 10,
+      "start": 702.207,
+      "end": 705.045,
+      "text": "For more you want a purpose-built machine."
+    },
+    {
+      "section": 10,
+      "start": 705.395,
+      "end": 710.024,
+      "text": "On a machining centre, single-lip drills reach about forty diameters."
+    },
+    {
+      "section": 10,
+      "start": 711.174,
+      "end": 713.265,
+      "text": "Modern heads are carbide."
+    },
+    {
+      "section": 10,
+      "start": 713.615,
+      "end": 719.481,
+      "text": "A high-speed gun drill can feed through P20 mould steel at about thirty inches a minute."
+    },
+    {
+      "section": 10,
+      "start": 719.831,
+      "end": 727.554,
+      "text": "For bigger holes, over about sixteen millimetres, BTA tubes take over, and ejector systems above nineteen."
+    },
+    {
+      "section": 10,
+      "start": 727.904,
+      "end": 735.989,
+      "text": "Holes of IT9 to IT7 can be reached, and the guide pads can cut the roughness by about seventy percent."
+    },
+    {
+      "section": 10,
+      "start": 737.139,
+      "end": 744.99,
+      "text": "The 1919 handbook allowed up to one hundred and thirty surface feet a minute on machine steel with these drills."
+    },
+    {
+      "section": 10,
+      "start": 745.34,
+      "end": 747.601,
+      "text": "My rule is from the same book."
+    },
+    {
+      "section": 10,
+      "start": 747.951,
+      "end": 752.495,
+      "text": "Start it through a bush, keep the oil flowing, and never let the chips pack."
+    },
+    {
+      "section": 10,
+      "start": 752.845,
+      "end": 758.435,
+      "text": "Every deep oil gallery in an engine exists because a shop learned to trust the hole."
+    },
+    {
+      "section": 11,
+      "start": 760.385,
+      "end": 763.67,
+      "text": "So, was it better to turn the work or to turn the tool?"
+    },
+    {
+      "section": 11,
+      "start": 764.02,
+      "end": 765.855,
+      "text": "Maritz bet on the work."
+    },
+    {
+      "section": 11,
+      "start": 766.205,
+      "end": 770.301,
+      "text": "For a deep hole in your shop, would you turn the workpiece, or the drill?"
+    },
+    {
+      "section": 11,
+      "start": 770.651,
+      "end": 772.293,
+      "text": "Answer in the comments."
+    },
+    {
+      "section": 11,
+      "start": 773.443,
+      "end": 781.571,
+      "text": "If this story surprised you, the video on screen now goes deeper into another tool that solved a problem that looked impossible."
+    },
+    {
+      "section": 11,
+      "start": 781.921,
+      "end": 785.719,
+      "text": "Watch it next, and subscribe so you do not miss the next one."
+    },
+    {
+      "section": 11,
+      "start": 786.869,
+      "end": 790.495,
+      "text": "How do you drill ten feet straight without seeing inside?"
+    },
+    {
+      "section": 11,
+      "start": 790.845,
+      "end": 794.387,
+      "text": "You turn the steel, and let the hole it makes hold the drill."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 796.337
+}

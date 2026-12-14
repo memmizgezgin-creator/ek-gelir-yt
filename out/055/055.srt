@@ -1,0 +1,880 @@
+1
+00:00:01,000 --> 00:00:05,288
+A drill is pushing into a solid steel bar,
+and nobody can see it.
+
+2
+00:00:05,638 --> 00:00:07,259
+It is ten feet in.
+
+3
+00:00:07,609 --> 00:00:09,465
+The hole might be straight.
+
+4
+00:00:09,815 --> 00:00:14,512
+Or it might be bending toward the side of
+the bar, and the first sign will be the
+
+5
+00:00:14,512 --> 00:00:16,599
+drill breaking out through the wall.
+
+6
+00:00:17,749 --> 00:00:22,259
+How do you keep a drill straight when you
+cannot see it, cannot touch it, and
+
+7
+00:00:22,259 --> 00:00:23,957
+nothing holds up its far end?
+
+8
+00:00:25,107 --> 00:00:29,033
+It sounds impossible, and for a long time
+it nearly was.
+
+9
+00:00:29,383 --> 00:00:35,288
+The answer starts in Strasbourg, around
+1713, with a Swiss founder named Jean
+
+10
+00:00:35,288 --> 00:00:35,825
+Maritz.
+
+11
+00:00:36,175 --> 00:00:41,878
+It runs through an ironmaster at Bersham
+named John Wilkinson, and a patent fight
+
+12
+00:00:41,878 --> 00:00:43,215
+over the same idea.
+
+13
+00:00:44,365 --> 00:00:46,499
+The steps are simple to name.
+
+14
+00:00:46,849 --> 00:00:49,003
+A cannon turning on its axis.
+
+15
+00:00:49,353 --> 00:00:51,593
+A drill that does not turn at all.
+
+16
+00:00:51,943 --> 00:00:56,082
+A bit with one cutting lip and a groove
+ground to its centre line.
+
+17
+00:00:56,432 --> 00:01:00,571
+And oil pushed through the tool at one
+thousand pounds per square inch.
+
+18
+00:01:01,721 --> 00:01:06,185
+If you have ever watched a twist drill
+walk off a centre punch half an inch down,
+
+19
+00:01:06,185 --> 00:01:07,673
+you already know the enemy.
+
+20
+00:01:09,623 --> 00:01:14,380
+A twist drill is a thin beam with a
+cutting edge pushing on one side.
+
+21
+00:01:14,730 --> 00:01:17,973
+Anything that pushes harder on one side
+bends it.
+
+22
+00:01:18,323 --> 00:01:23,485
+A hard spot, a point ground slightly off
+centre, a little chatter at the start.
+
+23
+00:01:24,635 --> 00:01:28,070
+Once the drill bends, the cut itself makes
+it worse.
+
+24
+00:01:28,420 --> 00:01:33,177
+A 1919 shop handbook, Modern Drilling
+Practice, says it plainly.
+
+25
+00:01:33,527 --> 00:01:38,359
+When the drill turns and the work is fed
+forward, a drill that leaves its true
+
+26
+00:01:38,359 --> 00:01:42,509
+course is made to leave it further, by a
+wedge action at the point.
+
+27
+00:01:42,859 --> 00:01:44,757
+The bend feeds the bend.
+
+28
+00:01:45,907 --> 00:01:51,469
+The usual rule in the shop is that a twist
+drill gives up being straight at around
+
+29
+00:01:51,469 --> 00:01:53,097
+five times its diameter.
+
+30
+00:01:53,447 --> 00:01:59,548
+A hole ten feet long in a one inch bar is
+one hundred and twenty times its diameter.
+
+31
+00:02:00,698 --> 00:02:04,901
+Before anyone drilled such holes, guns
+were cast around a core.
+
+32
+00:02:05,251 --> 00:02:08,856
+A clay core, shaped like the bore, hung
+inside the mould.
+
+33
+00:02:09,206 --> 00:02:13,793
+But the core could shift while the iron
+poured, and the bore came out off centre.
+
+34
+00:02:14,943 --> 00:02:17,460
+So the founders had a clear problem.
+
+35
+00:02:17,810 --> 00:02:21,053
+Cast it solid and drill it, and the drill
+wanders.
+
+36
+00:02:21,403 --> 00:02:24,048
+Cast it on a core, and the core wanders.
+
+37
+00:02:24,398 --> 00:02:27,683
+Someone had to take the wandering out of
+the machine.
+
+38
+00:02:29,633 --> 00:02:35,649
+Jean Maritz was born in 1680 in Burgdorf,
+in Switzerland, and moved to France.
+
+39
+00:02:35,999 --> 00:02:40,117
+He became the commissioner of the king's
+foundries at Strasbourg.
+
+40
+00:02:41,267 --> 00:02:45,213
+In 1713 he built a vertical drilling
+machine.
+
+41
+00:02:45,563 --> 00:02:49,702
+The drill stood turning, and the cannon
+was slowly lowered over it.
+
+42
+00:02:50,052 --> 00:02:51,396
+It looked sensible.
+
+43
+00:02:51,746 --> 00:02:55,863
+The tool was fixed and the heavy part came
+down by its own weight.
+
+44
+00:02:57,013 --> 00:02:58,507
+It did not work well.
+
+45
+00:02:58,857 --> 00:03:03,401
+The account we have says the method was
+delicate, slow and imprecise.
+
+46
+00:03:03,751 --> 00:03:08,435
+A drill that turns while the work comes
+down is exactly the arrangement the
+
+47
+00:03:08,435 --> 00:03:09,809
+handbook warned about.
+
+48
+00:03:10,159 --> 00:03:11,909
+Every small error grew.
+
+49
+00:03:13,059 --> 00:03:15,853
+Maritz kept at it for about twenty years.
+
+50
+00:03:16,203 --> 00:03:20,875
+What he tried next is the idea every
+deep-hole machine still uses.
+
+51
+00:03:21,225 --> 00:03:25,919
+But he had only half the answer, and the
+other half took much longer to find.
+
+52
+00:03:27,869 --> 00:03:32,007
+Around 1734 Maritz laid the cannon on its
+side.
+
+53
+00:03:32,357 --> 00:03:35,685
+He rotated the gun, and let the drill stay
+still.
+
+54
+00:03:36,035 --> 00:03:41,483
+The gun was cast solid, with no core at
+all, and the drill cut the bore the way a
+
+55
+00:03:41,483 --> 00:03:43,097
+lathe tool cuts a shaft.
+
+56
+00:03:44,247 --> 00:03:48,803
+The result, the account says, was
+perfectly straight bores that fitted the
+
+57
+00:03:48,803 --> 00:03:49,111
+ball.
+
+58
+00:03:49,461 --> 00:03:51,402
+The clay core was finished.
+
+59
+00:03:51,752 --> 00:03:57,692
+His son, Jean Maritz the younger, became
+Inspector General of Gun Foundries in
+
+60
+00:03:57,692 --> 00:04:03,251
+1755, and his methods shaped the French
+artillery of the next generation.
+
+61
+00:04:04,401 --> 00:04:05,638
+Why did it work?
+
+62
+00:04:05,988 --> 00:04:08,036
+The handbook gives the physics.
+
+63
+00:04:08,386 --> 00:04:13,721
+If the work turns and the drill is only
+fed forward, a drill that is not running
+
+64
+00:04:13,721 --> 00:04:16,855
+true is carried around by the work in a
+circle.
+
+65
+00:04:17,205 --> 00:04:20,149
+It is bent in every direction in turn.
+
+66
+00:04:20,499 --> 00:04:25,914
+And that bending, exerted from all sides,
+tends to carry the point back to the axis
+
+67
+00:04:25,914 --> 00:04:28,393
+of the work, where no bending appears.
+
+68
+00:04:29,543 --> 00:04:34,440
+Here is a quick guess before the next
+part: when the bar spins and the drill is
+
+69
+00:04:34,440 --> 00:04:39,399
+only pushed, does the hole follow the line
+of the drill, or the axis of the bar?
+
+70
+00:04:39,749 --> 00:04:41,327
+Tell me in the comments.
+
+71
+00:04:42,477 --> 00:04:45,187
+The hole follows the axis of the bar.
+
+72
+00:04:45,537 --> 00:04:49,035
+The drill is no longer a beam being pushed
+sideways.
+
+73
+00:04:49,385 --> 00:04:53,951
+It is a point being pulled to the centre,
+by the spinning steel itself.
+
+74
+00:04:55,901 --> 00:04:59,783
+The method crossed the sea with a Dutch
+founder, Jan Verbruggen.
+
+75
+00:05:00,133 --> 00:05:03,547
+He was born in Enkhuizen in 1712.
+
+76
+00:05:03,897 --> 00:05:09,861
+On the twelfth of January 1770 he and his
+son Pieter were appointed master founders
+
+77
+00:05:09,861 --> 00:05:14,819
+at the Royal Arsenal at Woolwich, and they
+moved to England that May.
+
+78
+00:05:15,969 --> 00:05:21,047
+Verbruggen introduced a horizontal boring
+machine for guns cast solid.
+
+79
+00:05:21,397 --> 00:05:26,133
+The same system had been installed at The
+Hague in the 1750s.
+
+80
+00:05:26,483 --> 00:05:31,027
+At Woolwich, guns had been cast around a
+core and reamed vertically.
+
+81
+00:05:32,177 --> 00:05:38,470
+In April 1774 the first guns from the
+Woolwich foundry passed their proof tests.
+
+82
+00:05:39,620 --> 00:05:45,332
+That was the same year another man put his
+name on the same idea, and nearly kept it
+
+83
+00:05:45,332 --> 00:05:46,148
+for himself.
+
+84
+00:05:48,098 --> 00:05:55,056
+On the twenty-seventh of January 1774,
+John Wilkinson of Broseley took out patent
+
+85
+00:05:55,056 --> 00:06:01,069
+number 1063, "A New Method of Casting and
+Boring Iron Guns or Cannon."
+
+86
+00:06:02,219 --> 00:06:06,784
+The patent said the gun was cast in a
+mould with no core, so it was solid.
+
+87
+00:06:07,134 --> 00:06:12,319
+It was then turned, by water power or a
+steam engine, and pierced by drills of
+
+88
+00:06:12,319 --> 00:06:17,704
+various sizes, one after another, until
+the hole was wide enough for a boring bar
+
+89
+00:06:17,704 --> 00:06:18,569
+with cutters.
+
+90
+00:06:19,719 --> 00:06:22,023
+Wilkinson was not the first.
+
+91
+00:06:22,373 --> 00:06:25,103
+Maritz had done it forty years earlier.
+
+92
+00:06:25,453 --> 00:06:27,736
+But Wilkinson held the patent.
+
+93
+00:06:28,086 --> 00:06:33,931
+In 1778 he threatened to prosecute anyone
+who bored guns from solid.
+
+94
+00:06:34,281 --> 00:06:40,111
+In 1779 the patent was quashed, after
+tests by the Board of Ordnance found his
+
+95
+00:06:40,111 --> 00:06:45,716
+cannon superior, and the government
+revoked it on grounds of national need.
+
+96
+00:06:46,866 --> 00:06:48,402
+Now the odd part.
+
+97
+00:06:48,752 --> 00:06:53,424
+For James Watt's steam cylinders,
+Wilkinson used the opposite arrangement.
+
+98
+00:06:53,774 --> 00:06:58,890
+The cylinder stayed still, and a boring
+bar turned inside it, supported at both
+
+99
+00:06:58,890 --> 00:06:59,214
+ends.
+
+100
+00:06:59,564 --> 00:07:05,547
+The first engine, with a fifty inch
+cylinder, started work at Tipton on the
+
+101
+00:07:05,547 --> 00:07:07,223
+eighth of March 1776.
+
+102
+00:07:07,573 --> 00:07:11,946
+A Birmingham paper called the iron parts
+"unparalleled for truth."
+
+103
+00:07:13,096 --> 00:07:16,979
+A bar can be held at both ends when the
+hole is wide and short.
+
+104
+00:07:17,329 --> 00:07:21,681
+A long drill inside a solid bar has no far
+end to hold.
+
+105
+00:07:22,031 --> 00:07:23,503
+So what holds it up?
+
+106
+00:07:25,453 --> 00:07:28,439
+The answer is the hole it has already cut.
+
+107
+00:07:29,589 --> 00:07:36,075
+In 1877 Henry Bull of Brooklyn patented a
+machine for boring gun barrels.
+
+108
+00:07:36,425 --> 00:07:41,137
+His boring arbor turned, and the barrel
+turned the opposite way, which he said
+
+109
+00:07:41,137 --> 00:07:42,889
+made the bore perfectly true.
+
+110
+00:07:43,239 --> 00:07:49,400
+The American Precision Museum says the gun
+drill, a long single-flute bit, was
+
+111
+00:07:49,400 --> 00:07:51,217
+introduced around 1890.
+
+112
+00:07:52,367 --> 00:07:58,447
+By 1919 the Pratt and Whitney version was
+a development of the old hog-nose drill.
+
+113
+00:07:58,797 --> 00:08:04,042
+It had one cutting lip, an oil duct, and a
+chip groove milled right to the centre
+
+114
+00:08:04,042 --> 00:08:04,365
+line.
+
+115
+00:08:04,715 --> 00:08:09,906
+The point was ground with its high spot to
+one side, not in the middle, so that it
+
+116
+00:08:09,906 --> 00:08:10,475
+ran true.
+
+117
+00:08:11,625 --> 00:08:13,652
+Think about what one lip does.
+
+118
+00:08:14,002 --> 00:08:19,387
+It cuts on one side only, so the cutting
+force pushes the tool sideways, into the
+
+119
+00:08:19,387 --> 00:08:19,719
+wall.
+
+120
+00:08:20,069 --> 00:08:23,739
+Modern gun drills carry hard guide pads on
+that side.
+
+121
+00:08:24,089 --> 00:08:28,907
+In the words of one patent, the pads
+support the cutting forces against the
+
+122
+00:08:28,907 --> 00:08:29,806
+borehole wall.
+
+123
+00:08:30,156 --> 00:08:35,703
+The tool rides in the hole it is making,
+and the sliding pads smooth it as they go.
+
+124
+00:08:36,853 --> 00:08:39,434
+That leaves the question of the start.
+
+125
+00:08:39,784 --> 00:08:43,667
+A drill that follows its own hole needs a
+hole to follow.
+
+126
+00:08:44,017 --> 00:08:49,508
+The 1919 work was started through a fixed
+guide bushing, with a small teat on the
+
+127
+00:08:49,508 --> 00:08:51,270
+work to support the point.
+
+128
+00:08:51,620 --> 00:08:55,588
+Modern makers still say it needs a bush or
+a pilot hole.
+
+129
+00:08:57,538 --> 00:09:00,674
+A gun barrel hole is a long narrow tube.
+
+130
+00:09:01,024 --> 00:09:02,816
+Chips have nowhere to go.
+
+131
+00:09:03,966 --> 00:09:09,119
+The 1919 machines sent oil through the
+hollow drill at not less than eight
+
+132
+00:09:09,119 --> 00:09:13,993
+hundred pounds per square inch, and in
+practice close to one thousand.
+
+133
+00:09:14,343 --> 00:09:18,892
+The oil washed out of the point, turned,
+and came back along the chip groove,
+
+134
+00:09:18,892 --> 00:09:20,487
+carrying the chips with it.
+
+135
+00:09:21,637 --> 00:09:24,282
+The handbook gives the shop-floor numbers.
+
+136
+00:09:24,632 --> 00:09:29,777
+Military rifle barrels were drilled at
+about fifteen hundred revolutions a
+
+137
+00:09:29,777 --> 00:09:30,264
+minute.
+
+138
+00:09:30,614 --> 00:09:36,086
+A two-spindle machine made roughly three
+barrels an hour, each one set up, drilled
+
+139
+00:09:36,086 --> 00:09:38,422
+and removed in about forty minutes.
+
+140
+00:09:39,572 --> 00:09:43,391
+And it gives a warning that only a
+machinist would write down.
+
+141
+00:09:43,741 --> 00:09:46,429
+All that pressure sat in the oil tube.
+
+142
+00:09:46,779 --> 00:09:51,752
+When the operator released the split nut
+after the cut, the trapped pressure could
+
+143
+00:09:51,752 --> 00:09:54,117
+throw the tailstock back along the bed.
+
+144
+00:09:54,467 --> 00:09:59,075
+Cases are on record, the book says, where
+a machine was wrecked that way.
+
+145
+00:09:59,425 --> 00:10:01,964
+So the builders fitted a buffer spring.
+
+146
+00:10:03,914 --> 00:10:07,498
+The grooved shaft of the one-lip drill was
+the weak part.
+
+147
+00:10:07,848 --> 00:10:12,691
+It was a shaft with a slot cut along it,
+and it could only be pushed so hard.
+
+148
+00:10:13,841 --> 00:10:19,643
+Around 1940, in Germany, during the Second
+World War, a new method took shape.
+
+149
+00:10:19,993 --> 00:10:25,900
+It was later named BTA, for the Boring and
+Trepanning Association, a group dominated
+
+150
+00:10:25,900 --> 00:10:28,783
+by the firm of Gebrüder Heller in Bremen.
+
+151
+00:10:29,133 --> 00:10:33,937
+A man named Burgsmüller replaced the
+grooved shaft with a closed tube, and the
+
+152
+00:10:33,937 --> 00:10:36,770
+chips now left through the inside of the
+tool.
+
+153
+00:10:37,120 --> 00:10:41,557
+Another, Beisner, improved the tool and
+introduced oil as the coolant.
+
+154
+00:10:42,707 --> 00:10:48,154
+After the war, high-pressure coolant and
+reliable industrial carbide made possible
+
+155
+00:10:48,154 --> 00:10:51,475
+the carbide-headed single-flute drill we
+know now.
+
+156
+00:10:51,825 --> 00:10:56,540
+The idea stayed what Maritz had found, and
+the hole still holds the tool.
+
+157
+00:10:58,490 --> 00:11:03,525
+On the shop floor, gun drilling is still
+the answer when a hole must be deep, round
+
+158
+00:11:03,525 --> 00:11:04,314
+and straight.
+
+159
+00:11:05,464 --> 00:11:09,048
+A twist drill struggles past about five
+diameters.
+
+160
+00:11:09,398 --> 00:11:12,854
+A gun drill can do three hundred to one or
+more.
+
+161
+00:11:13,204 --> 00:11:17,556
+The usual range is three to fifty
+millimetres in diameter.
+
+162
+00:11:17,906 --> 00:11:23,371
+A rifle barrel of five point seven
+millimetres and twenty inches is nearly
+
+163
+00:11:23,371 --> 00:11:24,626
+ninety diameters.
+
+164
+00:11:24,976 --> 00:11:29,328
+A ten-foot hole in a one inch bar is one
+hundred and twenty.
+
+165
+00:11:30,478 --> 00:11:35,850
+You find it in engine crankcases and
+cylinder heads, in mould cooling lines,
+
+166
+00:11:35,850 --> 00:11:37,475
+even in uilleann pipes.
+
+167
+00:11:37,825 --> 00:11:41,857
+On a lathe it is practical under about
+fifty centimetres.
+
+168
+00:11:42,207 --> 00:11:45,045
+For more you want a purpose-built machine.
+
+169
+00:11:45,395 --> 00:11:50,024
+On a machining centre, single-lip drills
+reach about forty diameters.
+
+170
+00:11:51,174 --> 00:11:53,265
+Modern heads are carbide.
+
+171
+00:11:53,615 --> 00:11:59,009
+A high-speed gun drill can feed through
+P20 mould steel at about thirty inches a
+
+172
+00:11:59,009 --> 00:11:59,481
+minute.
+
+173
+00:11:59,831 --> 00:12:05,274
+For bigger holes, over about sixteen
+millimetres, BTA tubes take over, and
+
+174
+00:12:05,274 --> 00:12:07,554
+ejector systems above nineteen.
+
+175
+00:12:07,904 --> 00:12:14,228
+Holes of IT9 to IT7 can be reached, and
+the guide pads can cut the roughness by
+
+176
+00:12:14,228 --> 00:12:15,989
+about seventy percent.
+
+177
+00:12:17,139 --> 00:12:22,515
+The 1919 handbook allowed up to one
+hundred and thirty surface feet a minute
+
+178
+00:12:22,515 --> 00:12:24,990
+on machine steel with these drills.
+
+179
+00:12:25,340 --> 00:12:27,601
+My rule is from the same book.
+
+180
+00:12:27,951 --> 00:12:32,495
+Start it through a bush, keep the oil
+flowing, and never let the chips pack.
+
+181
+00:12:32,845 --> 00:12:38,435
+Every deep oil gallery in an engine exists
+because a shop learned to trust the hole.
+
+182
+00:12:40,385 --> 00:12:43,670
+So, was it better to turn the work or to
+turn the tool?
+
+183
+00:12:44,020 --> 00:12:45,855
+Maritz bet on the work.
+
+184
+00:12:46,205 --> 00:12:50,301
+For a deep hole in your shop, would you
+turn the workpiece, or the drill?
+
+185
+00:12:50,651 --> 00:12:52,293
+Answer in the comments.
+
+186
+00:12:53,443 --> 00:12:58,691
+If this story surprised you, the video on
+screen now goes deeper into another tool
+
+187
+00:12:58,691 --> 00:13:01,571
+that solved a problem that looked
+impossible.
+
+188
+00:13:01,921 --> 00:13:05,719
+Watch it next, and subscribe so you do not
+miss the next one.
+
+189
+00:13:06,869 --> 00:13:10,495
+How do you drill ten feet straight without
+seeing inside?
+
+190
+00:13:10,845 --> 00:13:14,387
+You turn the steel, and let the hole it
+makes hold the drill.
+

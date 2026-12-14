@@ -488,11 +488,13 @@
       "slug": "gun-drilling-machines",
       "group": "R",
       "title": "How Do You Drill a Hole Ten Feet Long and Keep It Straight?",
-      "status": "todo",
+      "status": "done",
       "why": "Gap topic: 'What Happened to Gun Drilling Machines?' has 174,279 views (fr) with few English equivalents; odd-process-with-a-surprising-reason pattern like Dustrialize shot towers (11.8x).",
       "cat": "precision",
       "rank": 1,
-      "brief": "Deep-hole drilling: gun barrels and long shafts, why a drill wanders, the D-bit and the gun drill with coolant through the tool, the work spinning instead of the drill. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
+      "brief": "Deep-hole drilling: gun barrels and long shafts, why a drill wanders, the D-bit and the gun drill with coolant through the tool, the work spinning instead of the drill. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "date": "2026-12-14",
+      "url": "https://youtu.be/jQ9siWMwog0"
     },
     {
       "id": "056",
