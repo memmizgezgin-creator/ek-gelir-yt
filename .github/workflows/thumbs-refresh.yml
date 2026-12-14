@@ -29,6 +29,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restore Cloudflare budget ledger (free 10,000 neurons a day, cf_budget.py)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/cf-neurons.json
+          key: cf-ledger-${{ github.run_id }}
+          restore-keys: cf-ledger-
+
       - run: sudo apt-get install -y -qq fonts-dejavu-core
       - run: pip install pillow requests numpy
       - name: Thumbnails and titles
@@ -37,6 +44,14 @@ jobs:
           for id in ${{ github.event.inputs.ids }}; do
             if [ "${{ github.event.inputs.set_on_youtube }}" = "true" ]; then python thumb_photo.py $id --set || echo "::warning::thumbnail API refused for $id"; python set_title.py $id; else python thumb_photo.py $id; fi
           done
+      - name: Save Cloudflare budget ledger
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/cf-neurons.json
+          key: cf-ledger-${{ github.run_id }}-${{ github.run_attempt }}
+      - run: python pipeline/cf_budget.py
+        if: always()
       - name: Commit
         run: |
           git config user.name "ek-gelir-yt bot"

@@ -1,0 +1,39 @@
+name: reach
+
+# Daily thumbnail CTR (Reporting API) and retention / traffic sources (Analytics API) -> docs/reach.md.
+# Needs YT_REFRESH_TOKEN with the yt-analytics.readonly scope (docs/setup.md). Free.
+on:
+  schedule:
+    - cron: "41 5 * * *"   # 05:41 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reach
+  cancel-in-progress: false
+
+jobs:
+  reach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: cd pipeline && python reach.py
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radar/reach.json docs/reach.md
+          git commit -m "reach: daily CTR and retention" || exit 0
+          git pull --rebase --autostash -q origin main
+          git push

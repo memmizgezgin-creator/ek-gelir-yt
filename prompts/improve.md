@@ -4,6 +4,7 @@ Today: {{DATE}}.
 
 ## 1. Read
 - docs/own-stats.md (our numbers this week from the API; views/day, week growth, likes per 1K, comments)
+- docs/reach.md (daily from the API: thumbnail impressions and CTR per video, last 7 days vs the 7 before, daily CTR of long videos to judge thumbnail/title changes, average percentage viewed, traffic sources of long videos incl. SHORTS_CONTENT_LINKS. Prefer it over the proxies and over older Studio numbers.)
 - docs/studio-analytics.md (YouTube Studio numbers the API cannot give: impressions CTR, average percentage viewed, traffic sources, new vs returning viewers, audience age and gender; refreshed weekly by the Studio browser task. Prefer these over the API proxies when they are recent.)
 - docs/audience.md (who watches and how we write for them; you may update it)
 - docs/improvement-log.md (earlier weeks: what was changed, the hypothesis, which metric to check)

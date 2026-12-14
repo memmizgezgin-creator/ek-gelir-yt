@@ -52,6 +52,13 @@ jobs:
           path: models
           key: kokoro-v1.0
 
+      - name: Restore Cloudflare budget ledger (free 10,000 neurons a day, cf_budget.py)
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/cf-neurons.json
+          key: cf-ledger-${{ github.run_id }}
+          restore-keys: cf-ledger-
+
       - name: Restore AI illustrations (a rebuild never pays for the same picture twice)
         uses: actions/cache/restore@v4
         with:
@@ -443,6 +450,17 @@ jobs:
           from: ek-gelir-yt
           subject: "ek-gelir-yt pipeline failed"
           body: "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      - name: Cloudflare budget used today
+        if: always()
+        run: python pipeline/cf_budget.py || true
+
+      - name: Save Cloudflare budget ledger
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/cf-neurons.json
+          key: cf-ledger-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Save AI illustrations (also after a failed gate, so a rerun never re-buys them)
         if: always()

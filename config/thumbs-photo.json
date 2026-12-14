@@ -4,11 +4,13 @@
     "variants": [
       {
         "text": "STILL CUTTING",
-        "prompt": "Extreme close-up of a lathe cutting tool tip glowing dull red-orange while cutting a spinning steel bar, spray of bright sparks, heavy machinery blurred behind"
+        "prompt": "Extreme close-up of a lathe cutting tool tip glowing dull red-orange while cutting a spinning steel bar, spray of bright sparks, heavy machinery blurred behind",
+        "ref": "File:LatheCarbideTippedTool.jpg"
       },
       {
         "text": "THE LOST ALLOY",
-        "prompt": "1910s machine shop interior, a machinist in an apron beside a large belt-driven lathe, a chunk of shiny cobalt alloy tool bit held in his hand, dust in window light"
+        "prompt": "1910s machine shop interior, a machinist in an apron beside a large belt-driven lathe, a chunk of shiny cobalt alloy tool bit held in his hand, dust in window light",
+        "ref": "File:Machine-shop-r.jpg"
       },
       {
         "text": "COBALT ALLOY",
@@ -76,7 +78,8 @@
       },
       {
         "text": "BLUE MEANS DEAD",
-        "prompt": "A carbon steel lathe tool tip turned blue and straw-coloured from overheating, resting on an old workbench, macro photograph, workshop light"
+        "prompt": "A carbon steel lathe tool tip turned blue and straw-coloured from overheating, resting on an old workbench, macro photograph, workshop light",
+        "ref": "File:LatheCarbideTippedTool.jpg"
       },
       {
         "text": "FIVE ALLOYS",
