@@ -8,7 +8,7 @@ Create the channel on the Google account that will own it. Suggested name: "Lost
 ## 2. Google Cloud OAuth client (free, no billing)
 1. console.cloud.google.com, create project `ek-gelir-yt`.
 2. APIs and Services, Library, enable "YouTube Data API v3".
-3. OAuth consent screen: External, app name `ek-gelir-yt`, your email as support and developer contact. Scope: `https://www.googleapis.com/auth/youtube.upload` and `https://www.googleapis.com/auth/youtube.force-ssl` (captions). Add yourself as a test user, then press "Publish app" so the refresh token does not expire after 7 days.
+3. OAuth consent screen: External, app name `ek-gelir-yt`, your email as support and developer contact. Scope: `https://www.googleapis.com/auth/youtube.upload` `https://www.googleapis.com/auth/youtube.force-ssl` (captions) and `https://www.googleapis.com/auth/yt-analytics.readonly` (CTR and retention for pipeline/reach.py; also enable "YouTube Reporting API" and "YouTube Analytics API" in APIs & Services). Add yourself as a test user, then press "Publish app" so the refresh token does not expire after 7 days.
 4. Credentials, Create OAuth client ID, type "Desktop app". Copy client ID and secret.
 
 ## 3. Refresh token (one command on the Mac)
