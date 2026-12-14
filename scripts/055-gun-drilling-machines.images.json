@@ -1,0 +1,76 @@
+{
+  "_exclude": [],
+  "_exclude_words": ["relief", "skyline", "locomotive", "modern", "museum shop", "map", "logo", "football", "bus", "tram", "CNC", "exterior"],
+  "barrel": [
+    "rifle barrel drilling machine factory 1900",
+    "gun barrel boring machine workers",
+    "Springfield Armory barrel shop interior",
+    "rifle barrel blanks workshop 1910"
+  ],
+  "drilling": [
+    "deep hole drilling machine lathe 1910",
+    "machine shop drilling lathe workers 1910",
+    "machinist at drilling machine 1900",
+    "Pratt & Whitney machine shop interior"
+  ],
+  "bar": [
+    "long steel bar lathe machine shop 1900",
+    "steel shaft turning lathe workers",
+    "machine shop interior lathes belt driven",
+    "boring bar machine tool 1900"
+  ],
+  "foundry": [
+    "cannon foundry casting 18th century engraving",
+    "Royal Brass Foundry Woolwich",
+    "cannon casting pit foundry workers",
+    "iron foundry interior 1800 casting guns"
+  ],
+  "cannon": [
+    "cannon boring horizontal engraving 18th century",
+    "boring a cannon Encyclopedie plate",
+    "Royal Arsenal Woolwich cannon boring",
+    "cannon barrels workshop 1780"
+  ],
+  "boring": [
+    "cannon boring machine 18th century",
+    "John Smeaton boring mill",
+    "cylinder boring machine Wilkinson",
+    "boring mill water powered ironworks"
+  ],
+  "shop": [
+    "machine shop workers 1910 interior",
+    "gun factory workers interior 1915",
+    "ordnance factory machine shop 1917",
+    "armory machine shop interior 1900"
+  ],
+  "wilkinson": [
+    "John Wilkinson ironmaster portrait",
+    "Bersham Ironworks",
+    "Wilkinson cannon boring Bersham engraving",
+    "Boulton and Watt engine cylinder boring"
+  ],
+  "patent": [
+    "patent drawing gun barrel boring machine 1877",
+    "patent drawing drilling machine 1880",
+    "patent drawing rifle barrel machine",
+    "US195882 machine for boring gun barrels"
+  ],
+  "rifle": [
+    "rifle barrel drilling 1918 workers",
+    "rifle factory barrel department 1917",
+    "Enfield rifle factory machine shop 1915",
+    "Springfield rifle barrel drilling"
+  ],
+  "oil": [
+    "cutting oil pump machine shop 1910",
+    "lathe cutting oil coolant machinist",
+    "machinist oil can lathe 1900",
+    "drilling lathe coolant chips"
+  ],
+  "war": [
+    "munitions factory machine shop 1941 workers",
+    "gun barrel factory 1942 workers lathe",
+    "arms factory interior 1940 machine tools",
+    "machine tool factory 1943 interior"
+  ]
+}
