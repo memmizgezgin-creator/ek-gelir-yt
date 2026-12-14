@@ -1,0 +1,1634 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Ninety-seven fork grinders",
+      "images": [
+        "grinder",
+        "hull",
+        "sheffield"
+      ],
+      "start": 1.0,
+      "end": 62.203
+    },
+    {
+      "index": 2,
+      "title": "A man on a horsing",
+      "images": [
+        "grinder",
+        "hull",
+        "wheel"
+      ],
+      "start": 62.203,
+      "end": 158.589
+    },
+    {
+      "index": 3,
+      "title": "Why dry",
+      "images": [
+        "hull",
+        "grinder",
+        "sheffield"
+      ],
+      "start": 158.589,
+      "end": 249.041
+    },
+    {
+      "index": 4,
+      "title": "The doctors count",
+      "images": [
+        "sheffield",
+        "grinder",
+        "hospital"
+      ],
+      "start": 249.041,
+      "end": 341.081
+    },
+    {
+      "index": 5,
+      "title": "One of ten",
+      "images": [
+        "hull",
+        "portrait",
+        "grinder"
+      ],
+      "start": 341.081,
+      "end": 416.831
+    },
+    {
+      "index": 6,
+      "title": "The life preserver",
+      "images": [
+        "invention",
+        "wheel",
+        "sheffield"
+      ],
+      "start": 416.831,
+      "end": 523.845
+    },
+    {
+      "index": 7,
+      "title": "The stone that breaks",
+      "images": [
+        "wheel",
+        "grinder",
+        "hull"
+      ],
+      "start": 523.845,
+      "end": 591.26
+    },
+    {
+      "index": 8,
+      "title": "Apprentices and gunpowder",
+      "images": [
+        "union",
+        "sheffield",
+        "night"
+      ],
+      "start": 591.26,
+      "end": 715.911
+    },
+    {
+      "index": 9,
+      "title": "The man at the top",
+      "images": [
+        "portrait",
+        "union",
+        "sheffield"
+      ],
+      "start": 715.911,
+      "end": 824.582
+    },
+    {
+      "index": 10,
+      "title": "Law catches up",
+      "images": [
+        "law",
+        "hull",
+        "sheffield"
+      ],
+      "start": 824.582,
+      "end": 955.693
+    },
+    {
+      "index": 11,
+      "title": "Where you see it today",
+      "images": [
+        "cnc",
+        "wheel",
+        "shop"
+      ],
+      "start": 955.693,
+      "end": 1128.122
+    },
+    {
+      "index": 12,
+      "title": "What the trade made possible",
+      "images": [
+        "sheffield",
+        "hull",
+        "portrait"
+      ],
+      "start": 1128.122,
+      "end": 1233.227
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 4.861,
+      "text": "In 1843, a doctor in Sheffield named G."
+    },
+    {
+      "section": 1,
+      "start": 5.211,
+      "end": 5.873,
+      "text": "C."
+    },
+    {
+      "section": 1,
+      "start": 6.223,
+      "end": 9.145,
+      "text": "Holland looked at ninety-seven fork grinders."
+    },
+    {
+      "section": 1,
+      "start": 9.495,
+      "end": 13.613,
+      "text": "Only thirty of them had lived to see their thirtieth birthday."
+    },
+    {
+      "section": 1,
+      "start": 13.963,
+      "end": 20.256,
+      "text": "About two thirds were dead before thirty, killed by the fine dust of the stone they worked on."
+    },
+    {
+      "section": 1,
+      "start": 21.406,
+      "end": 23.283,
+      "text": "Many of the men knew it."
+    },
+    {
+      "section": 1,
+      "start": 23.633,
+      "end": 28.049,
+      "text": "And every morning they sat down at the same dry stone wheel again."
+    },
+    {
+      "section": 1,
+      "start": 29.199,
+      "end": 31.845,
+      "text": "So why did they keep grinding dry?"
+    },
+    {
+      "section": 1,
+      "start": 32.995,
+      "end": 40.909,
+      "text": "This is the story of the Sheffield grinders, the men who put the edge on the knives, forks, files and saws the city made."
+    },
+    {
+      "section": 1,
+      "start": 41.259,
+      "end": 47.211,
+      "text": "Every cutting tool we talk about on this channel needed an edge, and somebody had to grind it."
+    },
+    {
+      "section": 1,
+      "start": 47.561,
+      "end": 53.663,
+      "text": "For these men, that job came with a price that was written down by doctors, year after year."
+    },
+    {
+      "section": 1,
+      "start": 54.813,
+      "end": 60.253,
+      "text": "We will follow that count of the dead, and we will end up at a grinding wheel in your own shop."
+    },
+    {
+      "section": 2,
+      "start": 62.203,
+      "end": 64.293,
+      "text": "First, what did the job look like?"
+    },
+    {
+      "section": 2,
+      "start": 65.443,
+      "end": 69.07,
+      "text": "In Sheffield, grinders worked in a building called a wheel."
+    },
+    {
+      "section": 2,
+      "start": 69.42,
+      "end": 75.351,
+      "text": "Inside a wheel were rooms called hulls, and in the hulls were troughs, one for each grinder."
+    },
+    {
+      "section": 2,
+      "start": 75.701,
+      "end": 81.717,
+      "text": "A drum turned by water or by a steam engine drove every stone through a set of belts."
+    },
+    {
+      "section": 2,
+      "start": 82.867,
+      "end": 88.456,
+      "text": "The oldest of these places we can still walk into is Shepherd Wheel, on the Porter Brook."
+    },
+    {
+      "section": 2,
+      "start": 88.806,
+      "end": 93.179,
+      "text": "A cutler left a \"Potar Whele\" in his will there in 1584."
+    },
+    {
+      "section": 2,
+      "start": 93.529,
+      "end": 99.908,
+      "text": "Its overshot water wheel is eighteen feet across, and it kept grinding until 1930."
+    },
+    {
+      "section": 2,
+      "start": 101.058,
+      "end": 103.554,
+      "text": "The stone itself was sandstone."
+    },
+    {
+      "section": 2,
+      "start": 103.904,
+      "end": 107.936,
+      "text": "A big one could be about six feet across and eight inches wide."
+    },
+    {
+      "section": 2,
+      "start": 108.286,
+      "end": 110.739,
+      "text": "The grinder did not stand at it."
+    },
+    {
+      "section": 2,
+      "start": 111.089,
+      "end": 119.132,
+      "text": "He sat on a narrow wooden seat called a horsing, leaned over the stone, and held the work against it as it turned away from him."
+    },
+    {
+      "section": 2,
+      "start": 119.482,
+      "end": 125.583,
+      "text": "A fork grinder worked bent over the stone like that, close above the point where steel met rock."
+    },
+    {
+      "section": 2,
+      "start": 126.733,
+      "end": 129.741,
+      "text": "Most of these men did not work for a factory."
+    },
+    {
+      "section": 2,
+      "start": 130.091,
+      "end": 137.643,
+      "text": "They were little mesters, self-employed men who rented a trough or even a whole hull, and sometimes took on an apprentice."
+    },
+    {
+      "section": 2,
+      "start": 137.993,
+      "end": 141.385,
+      "text": "They owned their skill, and they paid rent on the power."
+    },
+    {
+      "section": 2,
+      "start": 142.535,
+      "end": 144.413,
+      "text": "Keep that rent in mind."
+    },
+    {
+      "section": 2,
+      "start": 144.763,
+      "end": 146.363,
+      "text": "It matters later."
+    },
+    {
+      "section": 2,
+      "start": 147.513,
+      "end": 149.795,
+      "text": "Now, here is the first question."
+    },
+    {
+      "section": 2,
+      "start": 150.145,
+      "end": 153.388,
+      "text": "Grinding on a wet stone was known and was done."
+    },
+    {
+      "section": 2,
+      "start": 153.738,
+      "end": 156.639,
+      "text": "Why was the dangerous way, dry, so common?"
+    },
+    {
+      "section": 3,
+      "start": 158.589,
+      "end": 160.445,
+      "text": "The answer starts with money."
+    },
+    {
+      "section": 3,
+      "start": 160.795,
+      "end": 165.851,
+      "text": "Dry grinding was almost unknown in Sheffield before 1700."
+    },
+    {
+      "section": 3,
+      "start": 166.201,
+      "end": 171.556,
+      "text": "It spread after 1800, and one historian ties its growth to piece rates."
+    },
+    {
+      "section": 3,
+      "start": 171.906,
+      "end": 174.231,
+      "text": "A man was paid for what he finished."
+    },
+    {
+      "section": 3,
+      "start": 174.581,
+      "end": 180.597,
+      "text": "Water mixed with dust sprayed from a wet stone, and grinders on wet work were often soaked."
+    },
+    {
+      "section": 3,
+      "start": 181.747,
+      "end": 183.582,
+      "text": "Power changed as well."
+    },
+    {
+      "section": 3,
+      "start": 183.932,
+      "end": 188.967,
+      "text": "The first steam driven wheel appeared in Sheffield in 1786."
+    },
+    {
+      "section": 3,
+      "start": 190.117,
+      "end": 194.106,
+      "text": "Then, around 1830, Sheffield began making forks."
+    },
+    {
+      "section": 3,
+      "start": 194.456,
+      "end": 198.275,
+      "text": "Fork grinding turned out to be the worst branch of the trade."
+    },
+    {
+      "section": 3,
+      "start": 199.425,
+      "end": 202.006,
+      "text": "The stone itself added more dust."
+    },
+    {
+      "section": 3,
+      "start": 202.356,
+      "end": 207.007,
+      "text": "A new stone was drilled, then \"raced\" or \"hacked\" dry to make it round."
+    },
+    {
+      "section": 3,
+      "start": 207.357,
+      "end": 211.879,
+      "text": "That took half an hour to an hour and threw out a heavy cloud of dust."
+    },
+    {
+      "section": 3,
+      "start": 212.229,
+      "end": 214.384,
+      "text": "A working stone clogged, too."
+    },
+    {
+      "section": 3,
+      "start": 214.734,
+      "end": 219.065,
+      "text": "Grinders cleaned it as often as thirty or forty times a day."
+    },
+    {
+      "section": 3,
+      "start": 220.215,
+      "end": 222.369,
+      "text": "The pay was a living wage."
+    },
+    {
+      "section": 3,
+      "start": 222.719,
+      "end": 228.095,
+      "text": "Some men earned twenty seven to thirty five shillings a week in the middle of the century."
+    },
+    {
+      "section": 3,
+      "start": 229.245,
+      "end": 230.845,
+      "text": "There was one more thing."
+    },
+    {
+      "section": 3,
+      "start": 231.195,
+      "end": 233.286,
+      "text": "The dust did not kill at once."
+    },
+    {
+      "section": 3,
+      "start": 233.636,
+      "end": 238.265,
+      "text": "Doctors later said the illness could take twenty years to show itself."
+    },
+    {
+      "section": 3,
+      "start": 238.615,
+      "end": 241.986,
+      "text": "A young man felt fine, took the wage, and married."
+    },
+    {
+      "section": 3,
+      "start": 242.336,
+      "end": 243.893,
+      "text": "The cough came later."
+    },
+    {
+      "section": 3,
+      "start": 245.043,
+      "end": 247.091,
+      "text": "So who first counted the cost?"
+    },
+    {
+      "section": 4,
+      "start": 249.041,
+      "end": 254.567,
+      "text": "A doctor named Knight published a paper on grinders' asthma around 1830."
+    },
+    {
+      "section": 4,
+      "start": 254.917,
+      "end": 256.559,
+      "text": "Then came the numbers."
+    },
+    {
+      "section": 4,
+      "start": 257.709,
+      "end": 259.992,
+      "text": "In 1843, G."
+    },
+    {
+      "section": 4,
+      "start": 260.342,
+      "end": 261.003,
+      "text": "C."
+    },
+    {
+      "section": 4,
+      "start": 261.353,
+      "end": 265.044,
+      "text": "Holland, whom you met at the start, counted the fork grinders."
+    },
+    {
+      "section": 4,
+      "start": 265.394,
+      "end": 269.042,
+      "text": "Of ninety-seven, only thirty reached thirty years old."
+    },
+    {
+      "section": 4,
+      "start": 270.192,
+      "end": 274.928,
+      "text": "In 1857, a doctor at the Sheffield Public Hospital, J."
+    },
+    {
+      "section": 4,
+      "start": 275.278,
+      "end": 275.939,
+      "text": "C."
+    },
+    {
+      "section": 4,
+      "start": 276.289,
+      "end": 283.841,
+      "text": "Hall, wrote that a boy who started at ten could expect to live no longer than thirty years if he stayed in the job."
+    },
+    {
+      "section": 4,
+      "start": 284.991,
+      "end": 290.581,
+      "text": "In 1865, Hall gave the average age of living grinders by branch."
+    },
+    {
+      "section": 4,
+      "start": 290.931,
+      "end": 293.064,
+      "text": "Fork grinders, twenty nine."
+    },
+    {
+      "section": 4,
+      "start": 293.414,
+      "end": 295.611,
+      "text": "Scissor grinders, thirty two."
+    },
+    {
+      "section": 4,
+      "start": 295.961,
+      "end": 298.457,
+      "text": "Edge tool grinders, thirty three."
+    },
+    {
+      "section": 4,
+      "start": 298.807,
+      "end": 301.517,
+      "text": "Table knife grinders, thirty five."
+    },
+    {
+      "section": 4,
+      "start": 302.667,
+      "end": 304.203,
+      "text": "Read that carefully."
+    },
+    {
+      "section": 4,
+      "start": 304.553,
+      "end": 309.438,
+      "text": "Those are the average ages of the men still alive, not the age at death."
+    },
+    {
+      "section": 4,
+      "start": 309.788,
+      "end": 312.732,
+      "text": "But it tells you what a grinding shop looked like."
+    },
+    {
+      "section": 4,
+      "start": 313.082,
+      "end": 320.101,
+      "text": "One historian of the file grinders says it plainly: many died before thirty, and few worked past fifty."
+    },
+    {
+      "section": 4,
+      "start": 321.251,
+      "end": 322.872,
+      "text": "There was one exception."
+    },
+    {
+      "section": 4,
+      "start": 323.222,
+      "end": 329.707,
+      "text": "Hall found that at the Union wheel, one wheel with a good name, the average age of death was forty six."
+    },
+    {
+      "section": 4,
+      "start": 330.057,
+      "end": 331.764,
+      "text": "Something there was different."
+    },
+    {
+      "section": 4,
+      "start": 332.914,
+      "end": 335.303,
+      "text": "We will come back to the Union wheel."
+    },
+    {
+      "section": 4,
+      "start": 335.653,
+      "end": 339.131,
+      "text": "First, I want you to meet some of the men behind the numbers."
+    },
+    {
+      "section": 5,
+      "start": 341.081,
+      "end": 343.043,
+      "text": "The numbers hide faces."
+    },
+    {
+      "section": 5,
+      "start": 343.393,
+      "end": 346.188,
+      "text": "Here are some that the sources let us see."
+    },
+    {
+      "section": 5,
+      "start": 347.338,
+      "end": 354.186,
+      "text": "A doctor named Hubert Montague Murray treated a thirty three year old man, a worker from a carding room."
+    },
+    {
+      "section": 5,
+      "start": 354.536,
+      "end": 359.229,
+      "text": "He was the only survivor of ten men who had started in the trade together."
+    },
+    {
+      "section": 5,
+      "start": 359.579,
+      "end": 363.889,
+      "text": "The other nine had died around thirty of the same lung trouble."
+    },
+    {
+      "section": 5,
+      "start": 364.239,
+      "end": 366.905,
+      "text": "This man died in 1900."
+    },
+    {
+      "section": 5,
+      "start": 368.055,
+      "end": 374.647,
+      "text": "A grinder aged twenty six told a doctor he expected to \"drop off his perch\" in about two years."
+    },
+    {
+      "section": 5,
+      "start": 374.997,
+      "end": 380.608,
+      "text": "Historians who read these records note a rather reckless attitude among the men."
+    },
+    {
+      "section": 5,
+      "start": 380.958,
+      "end": 383.646,
+      "text": "Many of them called the illness asthma."
+    },
+    {
+      "section": 5,
+      "start": 383.996,
+      "end": 387.217,
+      "text": "A bad night, a bad week, and then the next shift."
+    },
+    {
+      "section": 5,
+      "start": 388.367,
+      "end": 390.117,
+      "text": "And not only grown men."
+    },
+    {
+      "section": 5,
+      "start": 390.467,
+      "end": 397.613,
+      "text": "Boys as young as seven or eight worked in the wheels, mostly polishing, and often coughed and ran short of breath."
+    },
+    {
+      "section": 5,
+      "start": 398.763,
+      "end": 401.537,
+      "text": "You might think the trade would have fled from this."
+    },
+    {
+      "section": 5,
+      "start": 401.887,
+      "end": 403.124,
+      "text": "Many did not."
+    },
+    {
+      "section": 5,
+      "start": 403.474,
+      "end": 405.885,
+      "text": "A grinder's skill was his living."
+    },
+    {
+      "section": 5,
+      "start": 407.035,
+      "end": 409.381,
+      "text": "Here is something to hold on to."
+    },
+    {
+      "section": 5,
+      "start": 409.731,
+      "end": 411.971,
+      "text": "Was there an answer to the dust?"
+    },
+    {
+      "section": 5,
+      "start": 412.321,
+      "end": 414.881,
+      "text": "There was, and it was invented early."
+    },
+    {
+      "section": 6,
+      "start": 416.831,
+      "end": 420.031,
+      "text": "In the early 1820s, a man named J."
+    },
+    {
+      "section": 6,
+      "start": 420.381,
+      "end": 421.043,
+      "text": "H."
+    },
+    {
+      "section": 6,
+      "start": 421.393,
+      "end": 427.302,
+      "text": "Abraham watched needle grinders at Hathersage, a village near Sheffield, and had an idea."
+    },
+    {
+      "section": 6,
+      "start": 427.652,
+      "end": 430.66,
+      "text": "The danger there was steel dust, not stone."
+    },
+    {
+      "section": 6,
+      "start": 431.01,
+      "end": 436.834,
+      "text": "His device was a canvas screen with magnets, and he called it the Grinders' Life Preserver."
+    },
+    {
+      "section": 6,
+      "start": 437.184,
+      "end": 441.707,
+      "text": "The Society of Arts gave him a gold medal in 1822."
+    },
+    {
+      "section": 6,
+      "start": 442.857,
+      "end": 444.371,
+      "text": "It did not catch on."
+    },
+    {
+      "section": 6,
+      "start": 444.721,
+      "end": 448.86,
+      "text": "By 1824, only twenty four grinders were using it."
+    },
+    {
+      "section": 6,
+      "start": 450.01,
+      "end": 456.858,
+      "text": "Later, a fan was added to the idea, and a man named William Calton invented a fan for it as well."
+    },
+    {
+      "section": 6,
+      "start": 457.208,
+      "end": 465.592,
+      "text": "Joseph Rodgers and Sons, the cutlery firm, had what a doctor called a perfect system of ventilation by 1841."
+    },
+    {
+      "section": 6,
+      "start": 465.942,
+      "end": 469.078,
+      "text": "The Union wheel also had a good reputation."
+    },
+    {
+      "section": 6,
+      "start": 469.428,
+      "end": 470.431,
+      "text": "Remember it."
+    },
+    {
+      "section": 6,
+      "start": 471.581,
+      "end": 474.141,
+      "text": "So why did most grinders refuse?"
+    },
+    {
+      "section": 6,
+      "start": 475.291,
+      "end": 476.848,
+      "text": "Think back to the rent."
+    },
+    {
+      "section": 6,
+      "start": 477.198,
+      "end": 479.353,
+      "text": "The grinder rented his trough."
+    },
+    {
+      "section": 6,
+      "start": 479.703,
+      "end": 488.769,
+      "text": "A good fan cost about one pound ten shillings to three pounds in 1857, which was real money for a man on piece rates."
+    },
+    {
+      "section": 6,
+      "start": 489.119,
+      "end": 492.426,
+      "text": "The owner of the wheel did not see why he should pay."
+    },
+    {
+      "section": 6,
+      "start": 492.776,
+      "end": 499.091,
+      "text": "And responsibility was hard to place, because the man using the stone was the tenant, not the owner."
+    },
+    {
+      "section": 6,
+      "start": 499.441,
+      "end": 503.665,
+      "text": "A fan also had to be fitted, kept clean and kept running."
+    },
+    {
+      "section": 6,
+      "start": 504.015,
+      "end": 508.239,
+      "text": "The historians say grinders \"never really took to these methods.\""
+    },
+    {
+      "section": 6,
+      "start": 509.389,
+      "end": 512.29,
+      "text": "Before we go on, one quick question for you."
+    },
+    {
+      "section": 6,
+      "start": 512.64,
+      "end": 517.568,
+      "text": "Do you think the law, when it came, forced the trade to change quickly, or slowly?"
+    },
+    {
+      "section": 6,
+      "start": 517.918,
+      "end": 519.347,
+      "text": "Hold your answer."
+    },
+    {
+      "section": 6,
+      "start": 519.697,
+      "end": 521.895,
+      "text": "We will check it in a few minutes."
+    },
+    {
+      "section": 7,
+      "start": 523.845,
+      "end": 525.743,
+      "text": "Dust was the slow killer."
+    },
+    {
+      "section": 7,
+      "start": 526.093,
+      "end": 528.056,
+      "text": "The stone had a fast one."
+    },
+    {
+      "section": 7,
+      "start": 529.206,
+      "end": 533.323,
+      "text": "Spinning wheels sometimes shattered and threw stone across the hull."
+    },
+    {
+      "section": 7,
+      "start": 533.673,
+      "end": 539.711,
+      "text": "The injuries listed by the sources are cuts, bruises, lost teeth and, occasionally, death."
+    },
+    {
+      "section": 7,
+      "start": 540.861,
+      "end": 543.186,
+      "text": "Any machinist knows the physics."
+    },
+    {
+      "section": 7,
+      "start": 543.536,
+      "end": 548.549,
+      "text": "A wheel fails when the spin pulls on the stone harder than the bond can hold."
+    },
+    {
+      "section": 7,
+      "start": 548.899,
+      "end": 552.014,
+      "text": "That pull rises with the square of the speed."
+    },
+    {
+      "section": 7,
+      "start": 552.364,
+      "end": 556.396,
+      "text": "Double the revolutions, and you load the wheel four times as hard."
+    },
+    {
+      "section": 7,
+      "start": 556.746,
+      "end": 561.375,
+      "text": "Add a hidden crack, or a stone clamped badly, and there is your accident."
+    },
+    {
+      "section": 7,
+      "start": 562.525,
+      "end": 565.021,
+      "text": "Now think about those Sheffield stones."
+    },
+    {
+      "section": 7,
+      "start": 565.371,
+      "end": 570.769,
+      "text": "Big sandstone wheels, up to six feet across, with a man sitting right over them."
+    },
+    {
+      "section": 7,
+      "start": 571.119,
+      "end": 574.788,
+      "text": "A fault in the stone or a poor mounting is all it takes."
+    },
+    {
+      "section": 7,
+      "start": 575.938,
+      "end": 582.253,
+      "text": "So the trade lived with two dangers, one that arrived in a second and one that took twenty years."
+    },
+    {
+      "section": 7,
+      "start": 582.603,
+      "end": 587.616,
+      "text": "Meanwhile, the men had one more problem, and it was not the stone or the dust."
+    },
+    {
+      "section": 7,
+      "start": 587.966,
+      "end": 589.31,
+      "text": "It was each other."
+    },
+    {
+      "section": 8,
+      "start": 591.26,
+      "end": 594.481,
+      "text": "The trades defended themselves in their own way."
+    },
+    {
+      "section": 8,
+      "start": 594.831,
+      "end": 603.365,
+      "text": "Grinders formed unions, and the unions set rules about how many apprentices a man could take and what wage was acceptable."
+    },
+    {
+      "section": 8,
+      "start": 603.715,
+      "end": 610.947,
+      "text": "Targets included employers who hired non-union workers or apprentices, or paid below the union rate."
+    },
+    {
+      "section": 8,
+      "start": 612.097,
+      "end": 614.017,
+      "text": "Membership was not cheap."
+    },
+    {
+      "section": 8,
+      "start": 614.367,
+      "end": 623.604,
+      "text": "Union dues, called the natty, were about four shillings a week in the mid-1850s, out of a wage of perhaps twenty seven to thirty five."
+    },
+    {
+      "section": 8,
+      "start": 623.954,
+      "end": 627.303,
+      "text": "The unions also used a weapon called rattening."
+    },
+    {
+      "section": 8,
+      "start": 627.653,
+      "end": 635.291,
+      "text": "Methods included threatening letters, damaged machinery and physical intimidation, all meant to bring a man into line."
+    },
+    {
+      "section": 8,
+      "start": 635.641,
+      "end": 643.043,
+      "text": "The letters came signed \"Mary Ann.\" The name came from how the place looked afterwards, as though rats had been through it."
+    },
+    {
+      "section": 8,
+      "start": 644.193,
+      "end": 645.431,
+      "text": "It went further."
+    },
+    {
+      "section": 8,
+      "start": 645.781,
+      "end": 651.647,
+      "text": "In 1853, the horse of a man named Elisha Parker, at Dore, was hamstrung."
+    },
+    {
+      "section": 8,
+      "start": 651.997,
+      "end": 657.48,
+      "text": "In 1854, men tried to blow up his house, but only damaged the door."
+    },
+    {
+      "section": 8,
+      "start": 657.83,
+      "end": 665.297,
+      "text": "Later he was shot at point-blank range, spent eleven weeks in the infirmary, and needed a year to go back to work."
+    },
+    {
+      "section": 8,
+      "start": 666.447,
+      "end": 674.191,
+      "text": "On 25 April 1857, the house of another employer, George Gillot, was blown up with gunpowder."
+    },
+    {
+      "section": 8,
+      "start": 674.541,
+      "end": 679.682,
+      "text": "He had stopped paying union dues and kept more apprentices than the trade allowed."
+    },
+    {
+      "section": 8,
+      "start": 680.032,
+      "end": 681.995,
+      "text": "His family was not hurt."
+    },
+    {
+      "section": 8,
+      "start": 683.145,
+      "end": 686.089,
+      "text": "By the 1860s it had gotten worse."
+    },
+    {
+      "section": 8,
+      "start": 686.439,
+      "end": 695.207,
+      "text": "A can of gunpowder was thrown into the cellar of a man named Thomas Fearnehough, who was accused of taking on unlawful apprentices."
+    },
+    {
+      "section": 8,
+      "start": 695.557,
+      "end": 705.541,
+      "text": "And James Linley, a saw grinder who employed apprentices at lower rates than union men would cost, was shot dead at the Crown Inn on Scotland Street."
+    },
+    {
+      "section": 8,
+      "start": 706.691,
+      "end": 708.589,
+      "text": "The country read about it."
+    },
+    {
+      "section": 8,
+      "start": 708.939,
+      "end": 712.139,
+      "text": "These became known as the Sheffield Outrages."
+    },
+    {
+      "section": 8,
+      "start": 712.489,
+      "end": 713.961,
+      "text": "Who was behind them?"
+    },
+    {
+      "section": 9,
+      "start": 715.911,
+      "end": 718.877,
+      "text": "The name that came out was William Broadhead."
+    },
+    {
+      "section": 9,
+      "start": 720.027,
+      "end": 726.149,
+      "text": "He was born in 1815 at Whirlow, and he had been a saw grinder with his father since childhood."
+    },
+    {
+      "section": 9,
+      "start": 726.499,
+      "end": 731.79,
+      "text": "He became general secretary of the Saw Grinders' Union in 1848."
+    },
+    {
+      "section": 9,
+      "start": 732.14,
+      "end": 737.132,
+      "text": "By 1866, he was treasurer of a national alliance of trades."
+    },
+    {
+      "section": 9,
+      "start": 737.482,
+      "end": 741.13,
+      "text": "He was a working saw grinder who became a union leader."
+    },
+    {
+      "section": 9,
+      "start": 742.28,
+      "end": 750.877,
+      "text": "In November 1866, delegations from the Sheffield and London trades councils asked the Home Secretary to investigate."
+    },
+    {
+      "section": 9,
+      "start": 751.227,
+      "end": 754.598,
+      "text": "In May 1867, a commission began."
+    },
+    {
+      "section": 9,
+      "start": 754.948,
+      "end": 758.831,
+      "text": "It offered immunity to those who testified, and many did."
+    },
+    {
+      "section": 9,
+      "start": 759.181,
+      "end": 764.557,
+      "text": "Broadhead and most union members received what were called certificates of immunity."
+    },
+    {
+      "section": 9,
+      "start": 765.707,
+      "end": 770.037,
+      "text": "Broadhead then confessed that he had ordered a murder and other crimes."
+    },
+    {
+      "section": 9,
+      "start": 770.387,
+      "end": 772.158,
+      "text": "He was never convicted."
+    },
+    {
+      "section": 9,
+      "start": 772.508,
+      "end": 777.223,
+      "text": "He kept his union position, though he was refused a licence to run a pub."
+    },
+    {
+      "section": 9,
+      "start": 778.373,
+      "end": 780.485,
+      "text": "A commentator named E."
+    },
+    {
+      "section": 9,
+      "start": 780.835,
+      "end": 781.539,
+      "text": "S."
+    },
+    {
+      "section": 9,
+      "start": 781.889,
+      "end": 789.441,
+      "text": "Beesly was heavily criticised for saying a trades' union murder was no better and no worse than any other murder."
+    },
+    {
+      "section": 9,
+      "start": 789.791,
+      "end": 792.607,
+      "text": "That tells you how tense the country was."
+    },
+    {
+      "section": 9,
+      "start": 793.757,
+      "end": 795.698,
+      "text": "But note what came out of it."
+    },
+    {
+      "section": 9,
+      "start": 796.048,
+      "end": 804.475,
+      "text": "Some members of the commission sympathised with the unions and wrote a minority report asking that unions be recognised."
+    },
+    {
+      "section": 9,
+      "start": 804.825,
+      "end": 812.121,
+      "text": "It became the basis for the Trade Union Act of 1871, which made unions legal for the first time."
+    },
+    {
+      "section": 9,
+      "start": 813.271,
+      "end": 817.772,
+      "text": "So a trade that was dying in the hull helped create the right to organise."
+    },
+    {
+      "section": 9,
+      "start": 818.122,
+      "end": 820.405,
+      "text": "But the dust was still in the air."
+    },
+    {
+      "section": 9,
+      "start": 820.755,
+      "end": 822.632,
+      "text": "What finally changed that?"
+    },
+    {
+      "section": 10,
+      "start": 824.582,
+      "end": 827.889,
+      "text": "Do you remember my question about the pace of the law?"
+    },
+    {
+      "section": 10,
+      "start": 828.239,
+      "end": 829.817,
+      "text": "Here is the answer."
+    },
+    {
+      "section": 10,
+      "start": 830.167,
+      "end": 831.298,
+      "text": "It was slow."
+    },
+    {
+      "section": 10,
+      "start": 832.448,
+      "end": 841.899,
+      "text": "The Factory Act of 1857 barred children under eleven from the grinding wheels and gave inspectors the power to enforce fans."
+    },
+    {
+      "section": 10,
+      "start": 842.249,
+      "end": 849.438,
+      "text": "The Act of 1867 was permissive, and Sheffield's own sanitary authority refused to run it."
+    },
+    {
+      "section": 10,
+      "start": 850.588,
+      "end": 855.153,
+      "text": "The big change came with the Factory and Workshop Act of 1901."
+    },
+    {
+      "section": 10,
+      "start": 855.503,
+      "end": 865.082,
+      "text": "It required ventilation that rendered dust harmless so far as was practicable, and it put the duty on the owner of the wheel instead of the tenant."
+    },
+    {
+      "section": 10,
+      "start": 865.432,
+      "end": 867.992,
+      "text": "That fixed the old problem of the rent."
+    },
+    {
+      "section": 10,
+      "start": 869.142,
+      "end": 872.022,
+      "text": "There was a smaller rule on the floor as well."
+    },
+    {
+      "section": 10,
+      "start": 872.372,
+      "end": 878.943,
+      "text": "Wheels put up after 1 January 1896 needed a minimum spacing between troughs."
+    },
+    {
+      "section": 10,
+      "start": 879.293,
+      "end": 884.605,
+      "text": "Small changes, more than half a century after the first doctors counted the dead."
+    },
+    {
+      "section": 10,
+      "start": 885.755,
+      "end": 892.667,
+      "text": "In 1908, the Secretary of State declared metal grinding and stone racing a dangerous trade."
+    },
+    {
+      "section": 10,
+      "start": 893.017,
+      "end": 897.475,
+      "text": "On 11 October 1909, new regulations took effect."
+    },
+    {
+      "section": 10,
+      "start": 897.825,
+      "end": 903.82,
+      "text": "Dry grinding now needed dust hoods, ducts and fans, and racing needed respirators."
+    },
+    {
+      "section": 10,
+      "start": 904.97,
+      "end": 910.453,
+      "text": "As for the Union wheel, the sources I found do not say why its grinders lived longer."
+    },
+    {
+      "section": 10,
+      "start": 910.803,
+      "end": 915.005,
+      "text": "Good ventilation is the obvious guess, and it is only a guess."
+    },
+    {
+      "section": 10,
+      "start": 916.155,
+      "end": 918.246,
+      "text": "There was a last, bitter twist."
+    },
+    {
+      "section": 10,
+      "start": 918.596,
+      "end": 922.073,
+      "text": "For years doctors believed wet grinding was safe."
+    },
+    {
+      "section": 10,
+      "start": 922.423,
+      "end": 927.778,
+      "text": "In the 1920s, two researchers, Macklin and Middleton, found something else."
+    },
+    {
+      "section": 10,
+      "start": 928.128,
+      "end": 937.728,
+      "text": "Among wet sandstone hand grinders, nearly seventy four percent showed fibrosis of the lungs, and seven point seven percent had tuberculosis."
+    },
+    {
+      "section": 10,
+      "start": 938.078,
+      "end": 940.873,
+      "text": "The wet grinders were the worst affected."
+    },
+    {
+      "section": 10,
+      "start": 941.223,
+      "end": 943.804,
+      "text": "And you cannot fit a fan to a wet trough."
+    },
+    {
+      "section": 10,
+      "start": 944.954,
+      "end": 953.743,
+      "text": "Not until 1927 did a scheme make the employers of sandstone grinders liable for compensation for silicosis."
+    },
+    {
+      "section": 11,
+      "start": 955.693,
+      "end": 959.768,
+      "text": "Now, from where I stand, at a machine, what is left of all this?"
+    },
+    {
+      "section": 11,
+      "start": 960.918,
+      "end": 963.606,
+      "text": "The grinding wheel itself is everywhere."
+    },
+    {
+      "section": 11,
+      "start": 963.956,
+      "end": 965.855,
+      "text": "The sandstone is gone."
+    },
+    {
+      "section": 11,
+      "start": 966.205,
+      "end": 973.522,
+      "text": "Most wheels today are artificial composites, and a vitrified wheel is held together by a glass based bond."
+    },
+    {
+      "section": 11,
+      "start": 973.872,
+      "end": 977.072,
+      "text": "It is still brittle, and the same physics applies."
+    },
+    {
+      "section": 11,
+      "start": 978.222,
+      "end": 982.638,
+      "text": "That is why every wheel is marked with a maximum operating speed."
+    },
+    {
+      "section": 11,
+      "start": 982.988,
+      "end": 984.652,
+      "text": "Never run above it."
+    },
+    {
+      "section": 11,
+      "start": 985.002,
+      "end": 989.909,
+      "text": "On a hand held cut off wheel, the ceiling is eighty metres a second at the rim."
+    },
+    {
+      "section": 11,
+      "start": 990.259,
+      "end": 992.691,
+      "text": "A cup wheel is limited to fifty."
+    },
+    {
+      "section": 11,
+      "start": 993.041,
+      "end": 996.966,
+      "text": "Remember that the load rises with the square of the speed."
+    },
+    {
+      "section": 11,
+      "start": 998.116,
+      "end": 1004.303,
+      "text": "Every vitrified wheel of about four inches and up gets a ring test before it is mounted."
+    },
+    {
+      "section": 11,
+      "start": 1004.653,
+      "end": 1011.991,
+      "text": "Hang it on a finger through the bore, tap it lightly with a wooden handle, about 45 degrees either side of the top."
+    },
+    {
+      "section": 11,
+      "start": 1012.341,
+      "end": 1013.984,
+      "text": "A sound wheel rings."
+    },
+    {
+      "section": 11,
+      "start": 1014.334,
+      "end": 1017.918,
+      "text": "A cracked wheel gives a dull thud, and it goes in the bin."
+    },
+    {
+      "section": 11,
+      "start": 1019.068,
+      "end": 1022.929,
+      "text": "Resin wheels damp the ring, so those you inspect by eye."
+    },
+    {
+      "section": 11,
+      "start": 1023.279,
+      "end": 1029.978,
+      "text": "Undersized flanges concentrate the stress at the mounting, which is another way a good wheel dies."
+    },
+    {
+      "section": 11,
+      "start": 1031.128,
+      "end": 1037.741,
+      "text": "Mount it with flanges matched to the wheel, paper blotters, and a nut that is snug but not overtightened."
+    },
+    {
+      "section": 11,
+      "start": 1038.091,
+      "end": 1040.843,
+      "text": "The margin is thinner than you might think."
+    },
+    {
+      "section": 11,
+      "start": 1041.193,
+      "end": 1049.556,
+      "text": "A wheel marked for eighty metres a second, run at about one point four times that, carries roughly double its design stress."
+    },
+    {
+      "section": 11,
+      "start": 1049.906,
+      "end": 1057.885,
+      "text": "The American standard works from a burst factor of about one and a half, and the European one asks for one point seven three."
+    },
+    {
+      "section": 11,
+      "start": 1058.235,
+      "end": 1065.68,
+      "text": "Under the American standard, each wheel gets a proof spin at one hundred and ten percent of marked speed at the factory."
+    },
+    {
+      "section": 11,
+      "start": 1066.83,
+      "end": 1070.094,
+      "text": "Wet grinding has its own lesson from Sheffield."
+    },
+    {
+      "section": 11,
+      "start": 1070.444,
+      "end": 1078.444,
+      "text": "You cannot fit a dust fan to a wet trough, so the 1920s researchers could only suggest better cross ventilation."
+    },
+    {
+      "section": 11,
+      "start": 1079.594,
+      "end": 1081.727,
+      "text": "The dust has not gone either."
+    },
+    {
+      "section": 11,
+      "start": 1082.077,
+      "end": 1092.147,
+      "text": "The silica rule in America was tightened in 2016, from two hundred and fifty to fifty micrograms per cubic metre over eight hours."
+    },
+    {
+      "section": 11,
+      "start": 1092.497,
+      "end": 1099.878,
+      "text": "Silicosis still kills tens of thousands of people each year, about forty six thousand in 2013."
+    },
+    {
+      "section": 11,
+      "start": 1101.028,
+      "end": 1102.607,
+      "text": "And the grinding trade?"
+    },
+    {
+      "section": 11,
+      "start": 1102.957,
+      "end": 1105.005,
+      "text": "It moved inside a machine."
+    },
+    {
+      "section": 11,
+      "start": 1105.355,
+      "end": 1120.331,
+      "text": "A modern five axis CNC tool grinder, such as a Walter Helitronic, makes and resharpens round tools such as custom cutters and step tools, and it can run a \"lights out\" program overnight with nobody at the horsing."
+    },
+    {
+      "section": 11,
+      "start": 1120.681,
+      "end": 1123.177,
+      "text": "Diamond wheels grind carbide."
+    },
+    {
+      "section": 11,
+      "start": 1123.527,
+      "end": 1126.172,
+      "text": "The grinder's eye is now a program."
+    },
+    {
+      "section": 12,
+      "start": 1128.122,
+      "end": 1130.191,
+      "text": "So what did these men leave us?"
+    },
+    {
+      "section": 12,
+      "start": 1131.341,
+      "end": 1136.803,
+      "text": "Every tool in this series, from Mushet's steel to Stellite to carbide, needed an edge."
+    },
+    {
+      "section": 12,
+      "start": 1137.153,
+      "end": 1142.721,
+      "text": "A bar of the best steel is only a bar until someone grinds a clearance angle on it."
+    },
+    {
+      "section": 12,
+      "start": 1143.071,
+      "end": 1146.548,
+      "text": "The grinder is where the metallurgy turned into a cut."
+    },
+    {
+      "section": 12,
+      "start": 1147.698,
+      "end": 1156.893,
+      "text": "Sheffield's grinders did that for knives, forks, scissors, files, saws and edge tools, by eye and by hand, with a stone that could kill them."
+    },
+    {
+      "section": 12,
+      "start": 1158.043,
+      "end": 1160.304,
+      "text": "They gave something else as well."
+    },
+    {
+      "section": 12,
+      "start": 1160.654,
+      "end": 1169.593,
+      "text": "The inquiry into their unions produced the minority report that became the basis of the Trade Union Act of 1871."
+    },
+    {
+      "section": 12,
+      "start": 1169.943,
+      "end": 1178.945,
+      "text": "The doctors who counted them, Holland and Hall among them, left the record that the dust rules of 1901 and 1909 answered."
+    },
+    {
+      "section": 12,
+      "start": 1179.295,
+      "end": 1186.954,
+      "text": "And the hood and duct over a dry wheel are the same idea the 1909 rules required over their horsings."
+    },
+    {
+      "section": 12,
+      "start": 1188.104,
+      "end": 1193.459,
+      "text": "If you ever worked a grinder, or your father or grandfather did, tell us in the comments."
+    },
+    {
+      "section": 12,
+      "start": 1193.809,
+      "end": 1196.198,
+      "text": "Their years deserve to be told."
+    },
+    {
+      "section": 12,
+      "start": 1197.348,
+      "end": 1200.377,
+      "text": "Here is the question I want to leave with you."
+    },
+    {
+      "section": 12,
+      "start": 1200.727,
+      "end": 1206.893,
+      "text": "Many grinders never took to dust fans, which cost money, while the piece rate paid their family."
+    },
+    {
+      "section": 12,
+      "start": 1207.243,
+      "end": 1210.763,
+      "text": "Would you have fought for safety first, or for wages first?"
+    },
+    {
+      "section": 12,
+      "start": 1211.113,
+      "end": 1212.777,
+      "text": "Tell us in the comments."
+    },
+    {
+      "section": 12,
+      "start": 1213.927,
+      "end": 1220.839,
+      "text": "If this story surprised you, the video on screen now goes deeper into the steel these wheels put an edge on."
+    },
+    {
+      "section": 12,
+      "start": 1221.189,
+      "end": 1224.986,
+      "text": "Watch it next, and subscribe so you do not miss the next one."
+    },
+    {
+      "section": 12,
+      "start": 1226.136,
+      "end": 1231.277,
+      "text": "The Sheffield grinders ground the world's edges, and many paid for it with their lives."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 1233.227
+}

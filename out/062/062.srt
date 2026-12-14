@@ -1,0 +1,1456 @@
+1
+00:00:01,000 --> 00:00:04,861
+In 1843, a doctor in Sheffield named G.
+
+2
+00:00:05,211 --> 00:00:05,873
+C.
+
+3
+00:00:06,223 --> 00:00:09,145
+Holland looked at ninety-seven fork
+grinders.
+
+4
+00:00:09,495 --> 00:00:13,613
+Only thirty of them had lived to see their
+thirtieth birthday.
+
+5
+00:00:13,963 --> 00:00:19,579
+About two thirds were dead before thirty,
+killed by the fine dust of the stone they
+
+6
+00:00:19,579 --> 00:00:20,256
+worked on.
+
+7
+00:00:21,406 --> 00:00:23,283
+Many of the men knew it.
+
+8
+00:00:23,633 --> 00:00:28,049
+And every morning they sat down at the
+same dry stone wheel again.
+
+9
+00:00:29,199 --> 00:00:31,845
+So why did they keep grinding dry?
+
+10
+00:00:32,995 --> 00:00:38,007
+This is the story of the Sheffield
+grinders, the men who put the edge on the
+
+11
+00:00:38,007 --> 00:00:40,909
+knives, forks, files and saws the city
+made.
+
+12
+00:00:41,259 --> 00:00:46,443
+Every cutting tool we talk about on this
+channel needed an edge, and somebody had
+
+13
+00:00:46,443 --> 00:00:47,211
+to grind it.
+
+14
+00:00:47,561 --> 00:00:52,925
+For these men, that job came with a price
+that was written down by doctors, year
+
+15
+00:00:52,925 --> 00:00:53,663
+after year.
+
+16
+00:00:54,813 --> 00:00:59,732
+We will follow that count of the dead, and
+we will end up at a grinding wheel in your
+
+17
+00:00:59,732 --> 00:01:00,253
+own shop.
+
+18
+00:01:02,203 --> 00:01:04,293
+First, what did the job look like?
+
+19
+00:01:05,443 --> 00:01:09,070
+In Sheffield, grinders worked in a
+building called a wheel.
+
+20
+00:01:09,420 --> 00:01:14,503
+Inside a wheel were rooms called hulls,
+and in the hulls were troughs, one for
+
+21
+00:01:14,503 --> 00:01:15,351
+each grinder.
+
+22
+00:01:15,701 --> 00:01:21,287
+A drum turned by water or by a steam
+engine drove every stone through a set of
+
+23
+00:01:21,287 --> 00:01:21,717
+belts.
+
+24
+00:01:22,867 --> 00:01:28,075
+The oldest of these places we can still
+walk into is Shepherd Wheel, on the Porter
+
+25
+00:01:28,075 --> 00:01:28,456
+Brook.
+
+26
+00:01:28,806 --> 00:01:33,179
+A cutler left a "Potar Whele" in his will
+there in 1584.
+
+27
+00:01:33,529 --> 00:01:39,908
+Its overshot water wheel is eighteen feet
+across, and it kept grinding until 1930.
+
+28
+00:01:41,058 --> 00:01:43,554
+The stone itself was sandstone.
+
+29
+00:01:43,904 --> 00:01:47,936
+A big one could be about six feet across
+and eight inches wide.
+
+30
+00:01:48,286 --> 00:01:50,739
+The grinder did not stand at it.
+
+31
+00:01:51,089 --> 00:01:56,156
+He sat on a narrow wooden seat called a
+horsing, leaned over the stone, and held
+
+32
+00:01:56,156 --> 00:01:59,132
+the work against it as it turned away from
+him.
+
+33
+00:01:59,482 --> 00:02:04,620
+A fork grinder worked bent over the stone
+like that, close above the point where
+
+34
+00:02:04,620 --> 00:02:05,583
+steel met rock.
+
+35
+00:02:06,733 --> 00:02:09,741
+Most of these men did not work for a
+factory.
+
+36
+00:02:10,091 --> 00:02:15,022
+They were little mesters, self-employed
+men who rented a trough or even a whole
+
+37
+00:02:15,022 --> 00:02:17,643
+hull, and sometimes took on an apprentice.
+
+38
+00:02:17,993 --> 00:02:21,385
+They owned their skill, and they paid rent
+on the power.
+
+39
+00:02:22,535 --> 00:02:24,413
+Keep that rent in mind.
+
+40
+00:02:24,763 --> 00:02:26,363
+It matters later.
+
+41
+00:02:27,513 --> 00:02:29,795
+Now, here is the first question.
+
+42
+00:02:30,145 --> 00:02:33,388
+Grinding on a wet stone was known and was
+done.
+
+43
+00:02:33,738 --> 00:02:36,639
+Why was the dangerous way, dry, so common?
+
+44
+00:02:38,589 --> 00:02:40,445
+The answer starts with money.
+
+45
+00:02:40,795 --> 00:02:45,851
+Dry grinding was almost unknown in
+Sheffield before 1700.
+
+46
+00:02:46,201 --> 00:02:51,556
+It spread after 1800, and one historian
+ties its growth to piece rates.
+
+47
+00:02:51,906 --> 00:02:54,231
+A man was paid for what he finished.
+
+48
+00:02:54,581 --> 00:03:00,129
+Water mixed with dust sprayed from a wet
+stone, and grinders on wet work were often
+
+49
+00:03:00,129 --> 00:03:00,597
+soaked.
+
+50
+00:03:01,747 --> 00:03:03,582
+Power changed as well.
+
+51
+00:03:03,932 --> 00:03:08,967
+The first steam driven wheel appeared in
+Sheffield in 1786.
+
+52
+00:03:10,117 --> 00:03:14,106
+Then, around 1830, Sheffield began making
+forks.
+
+53
+00:03:14,456 --> 00:03:18,275
+Fork grinding turned out to be the worst
+branch of the trade.
+
+54
+00:03:19,425 --> 00:03:22,006
+The stone itself added more dust.
+
+55
+00:03:22,356 --> 00:03:27,007
+A new stone was drilled, then "raced" or
+"hacked" dry to make it round.
+
+56
+00:03:27,357 --> 00:03:31,879
+That took half an hour to an hour and
+threw out a heavy cloud of dust.
+
+57
+00:03:32,229 --> 00:03:34,384
+A working stone clogged, too.
+
+58
+00:03:34,734 --> 00:03:39,065
+Grinders cleaned it as often as thirty or
+forty times a day.
+
+59
+00:03:40,215 --> 00:03:42,369
+The pay was a living wage.
+
+60
+00:03:42,719 --> 00:03:47,612
+Some men earned twenty seven to thirty
+five shillings a week in the middle of the
+
+61
+00:03:47,612 --> 00:03:48,095
+century.
+
+62
+00:03:49,245 --> 00:03:50,845
+There was one more thing.
+
+63
+00:03:51,195 --> 00:03:53,286
+The dust did not kill at once.
+
+64
+00:03:53,636 --> 00:03:58,265
+Doctors later said the illness could take
+twenty years to show itself.
+
+65
+00:03:58,615 --> 00:04:01,986
+A young man felt fine, took the wage, and
+married.
+
+66
+00:04:02,336 --> 00:04:03,893
+The cough came later.
+
+67
+00:04:05,043 --> 00:04:07,091
+So who first counted the cost?
+
+68
+00:04:09,041 --> 00:04:14,567
+A doctor named Knight published a paper on
+grinders' asthma around 1830.
+
+69
+00:04:14,917 --> 00:04:16,559
+Then came the numbers.
+
+70
+00:04:17,709 --> 00:04:19,992
+In 1843, G.
+
+71
+00:04:20,342 --> 00:04:21,003
+C.
+
+72
+00:04:21,353 --> 00:04:25,044
+Holland, whom you met at the start,
+counted the fork grinders.
+
+73
+00:04:25,394 --> 00:04:29,042
+Of ninety-seven, only thirty reached
+thirty years old.
+
+74
+00:04:30,192 --> 00:04:34,928
+In 1857, a doctor at the Sheffield Public
+Hospital, J.
+
+75
+00:04:35,278 --> 00:04:35,939
+C.
+
+76
+00:04:36,289 --> 00:04:41,854
+Hall, wrote that a boy who started at ten
+could expect to live no longer than thirty
+
+77
+00:04:41,854 --> 00:04:43,841
+years if he stayed in the job.
+
+78
+00:04:44,991 --> 00:04:50,581
+In 1865, Hall gave the average age of
+living grinders by branch.
+
+79
+00:04:50,931 --> 00:04:53,064
+Fork grinders, twenty nine.
+
+80
+00:04:53,414 --> 00:04:55,611
+Scissor grinders, thirty two.
+
+81
+00:04:55,961 --> 00:04:58,457
+Edge tool grinders, thirty three.
+
+82
+00:04:58,807 --> 00:05:01,517
+Table knife grinders, thirty five.
+
+83
+00:05:02,667 --> 00:05:04,203
+Read that carefully.
+
+84
+00:05:04,553 --> 00:05:09,438
+Those are the average ages of the men
+still alive, not the age at death.
+
+85
+00:05:09,788 --> 00:05:12,732
+But it tells you what a grinding shop
+looked like.
+
+86
+00:05:13,082 --> 00:05:18,862
+One historian of the file grinders says it
+plainly: many died before thirty, and few
+
+87
+00:05:18,862 --> 00:05:20,101
+worked past fifty.
+
+88
+00:05:21,251 --> 00:05:22,872
+There was one exception.
+
+89
+00:05:23,222 --> 00:05:28,436
+Hall found that at the Union wheel, one
+wheel with a good name, the average age of
+
+90
+00:05:28,436 --> 00:05:29,707
+death was forty six.
+
+91
+00:05:30,057 --> 00:05:31,764
+Something there was different.
+
+92
+00:05:32,914 --> 00:05:35,303
+We will come back to the Union wheel.
+
+93
+00:05:35,653 --> 00:05:39,131
+First, I want you to meet some of the men
+behind the numbers.
+
+94
+00:05:41,081 --> 00:05:43,043
+The numbers hide faces.
+
+95
+00:05:43,393 --> 00:05:46,188
+Here are some that the sources let us see.
+
+96
+00:05:47,338 --> 00:05:52,391
+A doctor named Hubert Montague Murray
+treated a thirty three year old man, a
+
+97
+00:05:52,391 --> 00:05:54,186
+worker from a carding room.
+
+98
+00:05:54,536 --> 00:05:59,229
+He was the only survivor of ten men who
+had started in the trade together.
+
+99
+00:05:59,579 --> 00:06:03,889
+The other nine had died around thirty of
+the same lung trouble.
+
+100
+00:06:04,239 --> 00:06:06,905
+This man died in 1900.
+
+101
+00:06:08,055 --> 00:06:13,946
+A grinder aged twenty six told a doctor he
+expected to "drop off his perch" in about
+
+102
+00:06:13,946 --> 00:06:14,647
+two years.
+
+103
+00:06:14,997 --> 00:06:20,608
+Historians who read these records note a
+rather reckless attitude among the men.
+
+104
+00:06:20,958 --> 00:06:23,646
+Many of them called the illness asthma.
+
+105
+00:06:23,996 --> 00:06:27,217
+A bad night, a bad week, and then the next
+shift.
+
+106
+00:06:28,367 --> 00:06:30,117
+And not only grown men.
+
+107
+00:06:30,467 --> 00:06:35,589
+Boys as young as seven or eight worked in
+the wheels, mostly polishing, and often
+
+108
+00:06:35,589 --> 00:06:37,613
+coughed and ran short of breath.
+
+109
+00:06:38,763 --> 00:06:41,537
+You might think the trade would have fled
+from this.
+
+110
+00:06:41,887 --> 00:06:43,124
+Many did not.
+
+111
+00:06:43,474 --> 00:06:45,885
+A grinder's skill was his living.
+
+112
+00:06:47,035 --> 00:06:49,381
+Here is something to hold on to.
+
+113
+00:06:49,731 --> 00:06:51,971
+Was there an answer to the dust?
+
+114
+00:06:52,321 --> 00:06:54,881
+There was, and it was invented early.
+
+115
+00:06:56,831 --> 00:07:00,031
+In the early 1820s, a man named J.
+
+116
+00:07:00,381 --> 00:07:01,043
+H.
+
+117
+00:07:01,393 --> 00:07:06,496
+Abraham watched needle grinders at
+Hathersage, a village near Sheffield, and
+
+118
+00:07:06,496 --> 00:07:07,302
+had an idea.
+
+119
+00:07:07,652 --> 00:07:10,660
+The danger there was steel dust, not
+stone.
+
+120
+00:07:11,010 --> 00:07:15,863
+His device was a canvas screen with
+magnets, and he called it the Grinders'
+
+121
+00:07:15,863 --> 00:07:16,834
+Life Preserver.
+
+122
+00:07:17,184 --> 00:07:21,707
+The Society of Arts gave him a gold medal
+in 1822.
+
+123
+00:07:22,857 --> 00:07:24,371
+It did not catch on.
+
+124
+00:07:24,721 --> 00:07:28,860
+By 1824, only twenty four grinders were
+using it.
+
+125
+00:07:30,010 --> 00:07:35,788
+Later, a fan was added to the idea, and a
+man named William Calton invented a fan
+
+126
+00:07:35,788 --> 00:07:36,858
+for it as well.
+
+127
+00:07:37,208 --> 00:07:43,790
+Joseph Rodgers and Sons, the cutlery firm,
+had what a doctor called a perfect system
+
+128
+00:07:43,790 --> 00:07:45,592
+of ventilation by 1841.
+
+129
+00:07:45,942 --> 00:07:49,078
+The Union wheel also had a good
+reputation.
+
+130
+00:07:49,428 --> 00:07:50,431
+Remember it.
+
+131
+00:07:51,581 --> 00:07:54,141
+So why did most grinders refuse?
+
+132
+00:07:55,291 --> 00:07:56,848
+Think back to the rent.
+
+133
+00:07:57,198 --> 00:07:59,353
+The grinder rented his trough.
+
+134
+00:07:59,703 --> 00:08:05,643
+A good fan cost about one pound ten
+shillings to three pounds in 1857, which
+
+135
+00:08:05,643 --> 00:08:08,769
+was real money for a man on piece rates.
+
+136
+00:08:09,119 --> 00:08:12,426
+The owner of the wheel did not see why he
+should pay.
+
+137
+00:08:12,776 --> 00:08:17,687
+And responsibility was hard to place,
+because the man using the stone was the
+
+138
+00:08:17,687 --> 00:08:19,091
+tenant, not the owner.
+
+139
+00:08:19,441 --> 00:08:23,665
+A fan also had to be fitted, kept clean
+and kept running.
+
+140
+00:08:24,015 --> 00:08:28,239
+The historians say grinders "never really
+took to these methods."
+
+141
+00:08:29,389 --> 00:08:32,290
+Before we go on, one quick question for
+you.
+
+142
+00:08:32,640 --> 00:08:37,568
+Do you think the law, when it came, forced
+the trade to change quickly, or slowly?
+
+143
+00:08:37,918 --> 00:08:39,347
+Hold your answer.
+
+144
+00:08:39,697 --> 00:08:41,895
+We will check it in a few minutes.
+
+145
+00:08:43,845 --> 00:08:45,743
+Dust was the slow killer.
+
+146
+00:08:46,093 --> 00:08:48,056
+The stone had a fast one.
+
+147
+00:08:49,206 --> 00:08:53,323
+Spinning wheels sometimes shattered and
+threw stone across the hull.
+
+148
+00:08:53,673 --> 00:08:58,354
+The injuries listed by the sources are
+cuts, bruises, lost teeth and,
+
+149
+00:08:58,354 --> 00:08:59,711
+occasionally, death.
+
+150
+00:09:00,861 --> 00:09:03,186
+Any machinist knows the physics.
+
+151
+00:09:03,536 --> 00:09:08,549
+A wheel fails when the spin pulls on the
+stone harder than the bond can hold.
+
+152
+00:09:08,899 --> 00:09:12,014
+That pull rises with the square of the
+speed.
+
+153
+00:09:12,364 --> 00:09:16,396
+Double the revolutions, and you load the
+wheel four times as hard.
+
+154
+00:09:16,746 --> 00:09:21,375
+Add a hidden crack, or a stone clamped
+badly, and there is your accident.
+
+155
+00:09:22,525 --> 00:09:25,021
+Now think about those Sheffield stones.
+
+156
+00:09:25,371 --> 00:09:30,427
+Big sandstone wheels, up to six feet
+across, with a man sitting right over
+
+157
+00:09:30,427 --> 00:09:30,769
+them.
+
+158
+00:09:31,119 --> 00:09:34,788
+A fault in the stone or a poor mounting is
+all it takes.
+
+159
+00:09:35,938 --> 00:09:41,398
+So the trade lived with two dangers, one
+that arrived in a second and one that took
+
+160
+00:09:41,398 --> 00:09:42,253
+twenty years.
+
+161
+00:09:42,603 --> 00:09:47,616
+Meanwhile, the men had one more problem,
+and it was not the stone or the dust.
+
+162
+00:09:47,966 --> 00:09:49,310
+It was each other.
+
+163
+00:09:51,260 --> 00:09:54,481
+The trades defended themselves in their
+own way.
+
+164
+00:09:54,831 --> 00:10:00,544
+Grinders formed unions, and the unions set
+rules about how many apprentices a man
+
+165
+00:10:00,544 --> 00:10:03,365
+could take and what wage was acceptable.
+
+166
+00:10:03,715 --> 00:10:09,413
+Targets included employers who hired
+non-union workers or apprentices, or paid
+
+167
+00:10:09,413 --> 00:10:10,947
+below the union rate.
+
+168
+00:10:12,097 --> 00:10:14,017
+Membership was not cheap.
+
+169
+00:10:14,367 --> 00:10:19,923
+Union dues, called the natty, were about
+four shillings a week in the mid-1850s,
+
+170
+00:10:19,923 --> 00:10:23,604
+out of a wage of perhaps twenty seven to
+thirty five.
+
+171
+00:10:23,954 --> 00:10:27,303
+The unions also used a weapon called
+rattening.
+
+172
+00:10:27,653 --> 00:10:32,092
+Methods included threatening letters,
+damaged machinery and physical
+
+173
+00:10:32,092 --> 00:10:35,291
+intimidation, all meant to bring a man
+into line.
+
+174
+00:10:35,641 --> 00:10:40,191
+The letters came signed "Mary Ann." The
+name came from how the place looked
+
+175
+00:10:40,191 --> 00:10:43,043
+afterwards, as though rats had been
+through it.
+
+176
+00:10:44,193 --> 00:10:45,431
+It went further.
+
+177
+00:10:45,781 --> 00:10:51,647
+In 1853, the horse of a man named Elisha
+Parker, at Dore, was hamstrung.
+
+178
+00:10:51,997 --> 00:10:57,480
+In 1854, men tried to blow up his house,
+but only damaged the door.
+
+179
+00:10:57,830 --> 00:11:03,116
+Later he was shot at point-blank range,
+spent eleven weeks in the infirmary, and
+
+180
+00:11:03,116 --> 00:11:05,297
+needed a year to go back to work.
+
+181
+00:11:06,447 --> 00:11:13,340
+On 25 April 1857, the house of another
+employer, George Gillot, was blown up with
+
+182
+00:11:13,340 --> 00:11:14,191
+gunpowder.
+
+183
+00:11:14,541 --> 00:11:19,682
+He had stopped paying union dues and kept
+more apprentices than the trade allowed.
+
+184
+00:11:20,032 --> 00:11:21,995
+His family was not hurt.
+
+185
+00:11:23,145 --> 00:11:26,089
+By the 1860s it had gotten worse.
+
+186
+00:11:26,439 --> 00:11:31,834
+A can of gunpowder was thrown into the
+cellar of a man named Thomas Fearnehough,
+
+187
+00:11:31,834 --> 00:11:35,207
+who was accused of taking on unlawful
+apprentices.
+
+188
+00:11:35,557 --> 00:11:40,684
+And James Linley, a saw grinder who
+employed apprentices at lower rates than
+
+189
+00:11:40,684 --> 00:11:45,541
+union men would cost, was shot dead at the
+Crown Inn on Scotland Street.
+
+190
+00:11:46,691 --> 00:11:48,589
+The country read about it.
+
+191
+00:11:48,939 --> 00:11:52,139
+These became known as the Sheffield
+Outrages.
+
+192
+00:11:52,489 --> 00:11:53,961
+Who was behind them?
+
+193
+00:11:55,911 --> 00:11:58,877
+The name that came out was William
+Broadhead.
+
+194
+00:12:00,027 --> 00:12:05,491
+He was born in 1815 at Whirlow, and he had
+been a saw grinder with his father since
+
+195
+00:12:05,491 --> 00:12:06,149
+childhood.
+
+196
+00:12:06,499 --> 00:12:11,790
+He became general secretary of the Saw
+Grinders' Union in 1848.
+
+197
+00:12:12,140 --> 00:12:17,132
+By 1866, he was treasurer of a national
+alliance of trades.
+
+198
+00:12:17,482 --> 00:12:21,130
+He was a working saw grinder who became a
+union leader.
+
+199
+00:12:22,280 --> 00:12:28,336
+In November 1866, delegations from the
+Sheffield and London trades councils asked
+
+200
+00:12:28,336 --> 00:12:30,877
+the Home Secretary to investigate.
+
+201
+00:12:31,227 --> 00:12:34,598
+In May 1867, a commission began.
+
+202
+00:12:34,948 --> 00:12:38,831
+It offered immunity to those who
+testified, and many did.
+
+203
+00:12:39,181 --> 00:12:44,557
+Broadhead and most union members received
+what were called certificates of immunity.
+
+204
+00:12:45,707 --> 00:12:50,037
+Broadhead then confessed that he had
+ordered a murder and other crimes.
+
+205
+00:12:50,387 --> 00:12:52,158
+He was never convicted.
+
+206
+00:12:52,508 --> 00:12:57,223
+He kept his union position, though he was
+refused a licence to run a pub.
+
+207
+00:12:58,373 --> 00:13:00,485
+A commentator named E.
+
+208
+00:13:00,835 --> 00:13:01,539
+S.
+
+209
+00:13:01,889 --> 00:13:07,553
+Beesly was heavily criticised for saying a
+trades' union murder was no better and no
+
+210
+00:13:07,553 --> 00:13:09,441
+worse than any other murder.
+
+211
+00:13:09,791 --> 00:13:12,607
+That tells you how tense the country was.
+
+212
+00:13:13,757 --> 00:13:15,698
+But note what came out of it.
+
+213
+00:13:16,048 --> 00:13:21,642
+Some members of the commission sympathised
+with the unions and wrote a minority
+
+214
+00:13:21,642 --> 00:13:24,475
+report asking that unions be recognised.
+
+215
+00:13:24,825 --> 00:13:30,969
+It became the basis for the Trade Union
+Act of 1871, which made unions legal for
+
+216
+00:13:30,969 --> 00:13:32,121
+the first time.
+
+217
+00:13:33,271 --> 00:13:37,772
+So a trade that was dying in the hull
+helped create the right to organise.
+
+218
+00:13:38,122 --> 00:13:40,405
+But the dust was still in the air.
+
+219
+00:13:40,755 --> 00:13:42,632
+What finally changed that?
+
+220
+00:13:44,582 --> 00:13:47,889
+Do you remember my question about the pace
+of the law?
+
+221
+00:13:48,239 --> 00:13:49,817
+Here is the answer.
+
+222
+00:13:50,167 --> 00:13:51,298
+It was slow.
+
+223
+00:13:52,448 --> 00:13:58,672
+The Factory Act of 1857 barred children
+under eleven from the grinding wheels and
+
+224
+00:13:58,672 --> 00:14:01,899
+gave inspectors the power to enforce fans.
+
+225
+00:14:02,249 --> 00:14:08,621
+The Act of 1867 was permissive, and
+Sheffield's own sanitary authority refused
+
+226
+00:14:08,621 --> 00:14:09,438
+to run it.
+
+227
+00:14:10,588 --> 00:14:15,153
+The big change came with the Factory and
+Workshop Act of 1901.
+
+228
+00:14:15,503 --> 00:14:21,080
+It required ventilation that rendered dust
+harmless so far as was practicable, and it
+
+229
+00:14:21,080 --> 00:14:25,082
+put the duty on the owner of the wheel
+instead of the tenant.
+
+230
+00:14:25,432 --> 00:14:27,992
+That fixed the old problem of the rent.
+
+231
+00:14:29,142 --> 00:14:32,022
+There was a smaller rule on the floor as
+well.
+
+232
+00:14:32,372 --> 00:14:38,943
+Wheels put up after 1 January 1896 needed
+a minimum spacing between troughs.
+
+233
+00:14:39,293 --> 00:14:44,605
+Small changes, more than half a century
+after the first doctors counted the dead.
+
+234
+00:14:45,755 --> 00:14:51,438
+In 1908, the Secretary of State declared
+metal grinding and stone racing a
+
+235
+00:14:51,438 --> 00:14:52,667
+dangerous trade.
+
+236
+00:14:53,017 --> 00:14:57,475
+On 11 October 1909, new regulations took
+effect.
+
+237
+00:14:57,825 --> 00:15:03,820
+Dry grinding now needed dust hoods, ducts
+and fans, and racing needed respirators.
+
+238
+00:15:04,970 --> 00:15:09,996
+As for the Union wheel, the sources I
+found do not say why its grinders lived
+
+239
+00:15:09,996 --> 00:15:10,453
+longer.
+
+240
+00:15:10,803 --> 00:15:15,005
+Good ventilation is the obvious guess, and
+it is only a guess.
+
+241
+00:15:16,155 --> 00:15:18,246
+There was a last, bitter twist.
+
+242
+00:15:18,596 --> 00:15:22,073
+For years doctors believed wet grinding
+was safe.
+
+243
+00:15:22,423 --> 00:15:27,778
+In the 1920s, two researchers, Macklin and
+Middleton, found something else.
+
+244
+00:15:28,128 --> 00:15:33,722
+Among wet sandstone hand grinders, nearly
+seventy four percent showed fibrosis of
+
+245
+00:15:33,722 --> 00:15:37,728
+the lungs, and seven point seven percent
+had tuberculosis.
+
+246
+00:15:38,078 --> 00:15:40,873
+The wet grinders were the worst affected.
+
+247
+00:15:41,223 --> 00:15:43,804
+And you cannot fit a fan to a wet trough.
+
+248
+00:15:44,954 --> 00:15:51,505
+Not until 1927 did a scheme make the
+employers of sandstone grinders liable for
+
+249
+00:15:51,505 --> 00:15:53,743
+compensation for silicosis.
+
+250
+00:15:55,693 --> 00:15:59,768
+Now, from where I stand, at a machine,
+what is left of all this?
+
+251
+00:16:00,918 --> 00:16:03,606
+The grinding wheel itself is everywhere.
+
+252
+00:16:03,956 --> 00:16:05,855
+The sandstone is gone.
+
+253
+00:16:06,205 --> 00:16:11,362
+Most wheels today are artificial
+composites, and a vitrified wheel is held
+
+254
+00:16:11,362 --> 00:16:13,522
+together by a glass based bond.
+
+255
+00:16:13,872 --> 00:16:17,072
+It is still brittle, and the same physics
+applies.
+
+256
+00:16:18,222 --> 00:16:22,638
+That is why every wheel is marked with a
+maximum operating speed.
+
+257
+00:16:22,988 --> 00:16:24,652
+Never run above it.
+
+258
+00:16:25,002 --> 00:16:29,909
+On a hand held cut off wheel, the ceiling
+is eighty metres a second at the rim.
+
+259
+00:16:30,259 --> 00:16:32,691
+A cup wheel is limited to fifty.
+
+260
+00:16:33,041 --> 00:16:36,966
+Remember that the load rises with the
+square of the speed.
+
+261
+00:16:38,116 --> 00:16:43,734
+Every vitrified wheel of about four inches
+and up gets a ring test before it is
+
+262
+00:16:43,734 --> 00:16:44,303
+mounted.
+
+263
+00:16:44,653 --> 00:16:49,996
+Hang it on a finger through the bore, tap
+it lightly with a wooden handle, about 45
+
+264
+00:16:49,996 --> 00:16:51,991
+degrees either side of the top.
+
+265
+00:16:52,341 --> 00:16:53,984
+A sound wheel rings.
+
+266
+00:16:54,334 --> 00:16:57,918
+A cracked wheel gives a dull thud, and it
+goes in the bin.
+
+267
+00:16:59,068 --> 00:17:02,929
+Resin wheels damp the ring, so those you
+inspect by eye.
+
+268
+00:17:03,279 --> 00:17:08,873
+Undersized flanges concentrate the stress
+at the mounting, which is another way a
+
+269
+00:17:08,873 --> 00:17:09,978
+good wheel dies.
+
+270
+00:17:11,128 --> 00:17:16,024
+Mount it with flanges matched to the
+wheel, paper blotters, and a nut that is
+
+271
+00:17:16,024 --> 00:17:17,741
+snug but not overtightened.
+
+272
+00:17:18,091 --> 00:17:20,843
+The margin is thinner than you might
+think.
+
+273
+00:17:21,193 --> 00:17:26,768
+A wheel marked for eighty metres a second,
+run at about one point four times that,
+
+274
+00:17:26,768 --> 00:17:29,556
+carries roughly double its design stress.
+
+275
+00:17:29,906 --> 00:17:35,054
+The American standard works from a burst
+factor of about one and a half, and the
+
+276
+00:17:35,054 --> 00:17:37,885
+European one asks for one point seven
+three.
+
+277
+00:17:38,235 --> 00:17:43,240
+Under the American standard, each wheel
+gets a proof spin at one hundred and ten
+
+278
+00:17:43,240 --> 00:17:45,680
+percent of marked speed at the factory.
+
+279
+00:17:46,830 --> 00:17:50,094
+Wet grinding has its own lesson from
+Sheffield.
+
+280
+00:17:50,444 --> 00:17:56,066
+You cannot fit a dust fan to a wet trough,
+so the 1920s researchers could only
+
+281
+00:17:56,066 --> 00:17:58,444
+suggest better cross ventilation.
+
+282
+00:17:59,594 --> 00:18:01,727
+The dust has not gone either.
+
+283
+00:18:02,077 --> 00:18:08,244
+The silica rule in America was tightened
+in 2016, from two hundred and fifty to
+
+284
+00:18:08,244 --> 00:18:12,147
+fifty micrograms per cubic metre over
+eight hours.
+
+285
+00:18:12,497 --> 00:18:19,243
+Silicosis still kills tens of thousands of
+people each year, about forty six thousand
+
+286
+00:18:19,243 --> 00:18:19,878
+in 2013.
+
+287
+00:18:21,028 --> 00:18:22,607
+And the grinding trade?
+
+288
+00:18:22,957 --> 00:18:25,005
+It moved inside a machine.
+
+289
+00:18:25,355 --> 00:18:30,678
+A modern five axis CNC tool grinder, such
+as a Walter Helitronic, makes and
+
+290
+00:18:30,678 --> 00:18:36,214
+resharpens round tools such as custom
+cutters and step tools, and it can run a
+
+291
+00:18:36,214 --> 00:18:40,331
+"lights out" program overnight with nobody
+at the horsing.
+
+292
+00:18:40,681 --> 00:18:43,177
+Diamond wheels grind carbide.
+
+293
+00:18:43,527 --> 00:18:46,172
+The grinder's eye is now a program.
+
+294
+00:18:48,122 --> 00:18:50,191
+So what did these men leave us?
+
+295
+00:18:51,341 --> 00:18:56,481
+Every tool in this series, from Mushet's
+steel to Stellite to carbide, needed an
+
+296
+00:18:56,481 --> 00:18:56,803
+edge.
+
+297
+00:18:57,153 --> 00:19:02,517
+A bar of the best steel is only a bar
+until someone grinds a clearance angle on
+
+298
+00:19:02,517 --> 00:19:02,721
+it.
+
+299
+00:19:03,071 --> 00:19:06,548
+The grinder is where the metallurgy turned
+into a cut.
+
+300
+00:19:07,698 --> 00:19:12,886
+Sheffield's grinders did that for knives,
+forks, scissors, files, saws and edge
+
+301
+00:19:12,886 --> 00:19:16,893
+tools, by eye and by hand, with a stone
+that could kill them.
+
+302
+00:19:18,043 --> 00:19:20,304
+They gave something else as well.
+
+303
+00:19:20,654 --> 00:19:27,338
+The inquiry into their unions produced the
+minority report that became the basis of
+
+304
+00:19:27,338 --> 00:19:29,593
+the Trade Union Act of 1871.
+
+305
+00:19:29,943 --> 00:19:36,170
+The doctors who counted them, Holland and
+Hall among them, left the record that the
+
+306
+00:19:36,170 --> 00:19:38,945
+dust rules of 1901 and 1909 answered.
+
+307
+00:19:39,295 --> 00:19:45,805
+And the hood and duct over a dry wheel are
+the same idea the 1909 rules required over
+
+308
+00:19:45,805 --> 00:19:46,954
+their horsings.
+
+309
+00:19:48,104 --> 00:19:52,911
+If you ever worked a grinder, or your
+father or grandfather did, tell us in the
+
+310
+00:19:52,911 --> 00:19:53,459
+comments.
+
+311
+00:19:53,809 --> 00:19:56,198
+Their years deserve to be told.
+
+312
+00:19:57,348 --> 00:20:00,377
+Here is the question I want to leave with
+you.
+
+313
+00:20:00,727 --> 00:20:05,724
+Many grinders never took to dust fans,
+which cost money, while the piece rate
+
+314
+00:20:05,724 --> 00:20:06,893
+paid their family.
+
+315
+00:20:07,243 --> 00:20:10,763
+Would you have fought for safety first, or
+for wages first?
+
+316
+00:20:11,113 --> 00:20:12,777
+Tell us in the comments.
+
+317
+00:20:13,927 --> 00:20:19,030
+If this story surprised you, the video on
+screen now goes deeper into the steel
+
+318
+00:20:19,030 --> 00:20:20,839
+these wheels put an edge on.
+
+319
+00:20:21,189 --> 00:20:24,986
+Watch it next, and subscribe so you do not
+miss the next one.
+
+320
+00:20:26,136 --> 00:20:30,919
+The Sheffield grinders ground the world's
+edges, and many paid for it with their
+
+321
+00:20:30,919 --> 00:20:31,277
+lives.
+
