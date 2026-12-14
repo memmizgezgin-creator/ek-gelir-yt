@@ -186,3 +186,13 @@
 - Archive photos of a different process (ammonia lab for a diamond press) read as wrong-machine; draw the machine or use a words card instead.
 - A photo labelled with a person's name must show that person, never a stand-in apparatus.
 - Auto film clips (cars, skylines, promo title cards) clash with technical narration; keep the film fallback off for engineering episodes.
+- Fan, blower and ventilation prompts drift to modern electric fans; describe riveted cast-iron casings with curved iron vanes.
+- Prompts with headphones-like, power-tool or "grinder in hand" wording give modern tools; describe the stone wheel and hand only.
+- Never show newspapers, ledgers, signboards or reports with readable faces in prompts; describe them from behind or closed with "no text".
+- Dust, disease and death lines need tired, serious faces; add "not smiling" or the model gives grinning boys.
+- When the photo pool is empty, plan card share at 1 in 6 and illustration count under the 120 generation cap from the start.
+
+## 2026-12-14 QA of episode 062 (zero-cost)
+- Gravestone, plaque and newspaper prompts give garbled letters; use blank crosses, earth mounds or pages facing away.
+- Compare cards with long titles overflow the frame; keep titles under ~25 characters or use a words card.
+- A lone hand on a desk for a pause line renders as a severed hand; show a seated thinker instead.

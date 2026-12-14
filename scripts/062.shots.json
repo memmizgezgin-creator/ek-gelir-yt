@@ -47,7 +47,8 @@
   {
    "s": 10,
    "type": "illus",
-   "prompt": "A thin young grinder coughing into his hand while a doctor in a frock coat listens at his chest, in a small cottage room, oil lamp"
+   "prompt": "A Sheffield grinding master in a dark coat quietly telling a young apprentice about the dust, both lit by a brass oil lamp with a tall glass chimney and a visible flame, 1840s, no electric light",
+   "seed": 7009
   },
   {
    "s": 11,
@@ -106,7 +107,8 @@
   {
    "s": 26,
    "type": "illus",
-   "prompt": "A craftsman's hands holding a polished steel table fork up to the light in a dim workshop"
+   "prompt": "A single plain steel table fork held up in a worn hand against a whitewashed workshop wall, soft window light, no clocks, no numbers",
+   "seed": 7020
   },
   {
    "s": 29,
@@ -115,16 +117,15 @@
   },
   {
    "s": 32,
-   "type": "words",
-   "lines": [
-    "The answer",
-    "starts with money"
-   ]
+   "type": "illus",
+   "prompt": "A Victorian man handing a few coins across a counter to a workman in a cap, a small purse of money open between them, Sheffield 1840s",
+   "seed": 7022
   },
   {
    "s": 34,
    "type": "illus",
-   "prompt": "A foreman paying grinders by the finished piece at a counter, a ledger and a pile of forks on the table"
+   "prompt": "A Sheffield workman at a wooden bench counting finished forks into a wooden tray, a small dish of shillings beside him, oil lamp, rough grinding stone behind, 1850s, no glassware",
+   "seed": 7023
   },
   {
    "s": 36,
@@ -139,7 +140,8 @@
   {
    "s": 39,
    "type": "illus",
-   "prompt": "A forge smith with tongs shaping a table fork on an anvil, glowing steel, sparks"
+   "prompt": "A blacksmith in a leather apron hammering a hot fork blank on an anvil, sparks flying, forge glow, Sheffield workshop around 1830, no white coat",
+   "seed": 7026
   },
   {
    "s": 40,
@@ -157,7 +159,8 @@
   {
    "s": 44,
    "type": "illus",
-   "prompt": "A grinder cleaning a clogged stone face with a hard tool, dust and sparks"
+   "prompt": "Close view of a rough grey sandstone grinding wheel clogged and glazed with wet slurry, a hand holding a steel fork blank against it, 1840s hull, no power tools, no electric cable",
+   "seed": 7029
   },
   {
    "s": 47,
@@ -170,7 +173,8 @@
   {
    "s": 48,
    "type": "illus",
-   "prompt": "A cheerful young grinder at work at the wheel, dust gently floating in the light, looking healthy"
+   "prompt": "A thin pale boy of twelve with a dust-smudged face in a patched shirt, serious tired expression, mouth closed, looking at a heavy sandstone grinding wheel on a wooden trough, dust in window light, 1840s Sheffield",
+   "seed": 8031
   },
   {
    "s": 50,
@@ -188,7 +192,8 @@
   {
    "s": 54,
    "type": "illus",
-   "prompt": "A doctor in 1830 writing a paper at a desk by candlelight, papers, a quill, seen from behind"
+   "prompt": "A bearded doctor in a dark frock coat writing with a quill pen at a desk by two candles, bare head, no headwear, 1830, Sheffield study",
+   "seed": 7034
   },
   {
    "s": 55,
@@ -211,7 +216,8 @@
   {
    "s": 62,
    "type": "illus",
-   "prompt": "A ten-year-old boy standing next to an older grinder at a wheel on his first day, looking up at the huge stone"
+   "prompt": "A ten year old boy in a cloth cap standing beside a large plain sandstone grinding wheel with no markings, looking up at an elderly doctor in a frock coat, 1850s workshop",
+   "seed": 7038
   },
   {
    "s": 63,
@@ -247,12 +253,14 @@
   {
    "s": 70,
    "type": "illus",
-   "prompt": "A dim grinding shop crowded with seated men and dust, a dark interior with a single window"
+   "prompt": "Grinders sitting hunched at their benches in a dim low Sheffield grinding shop lit by one oil lantern and a small window, stone wheels around them, 1840s, no electric bulbs",
+   "seed": 7043
   },
   {
    "s": 71,
    "type": "illus",
-   "prompt": "A gaunt file grinder in his early thirties at work, hollow cheeks, bent shoulders, files stacked beside him"
+   "prompt": "A gaunt young file grinder in a rough linen shirt coughing into his fist, holding a flat steel file, a stone wheel beside him, dust in the window light, 1850s",
+   "seed": 7044
   },
   {
    "s": 73,
@@ -275,7 +283,8 @@
   {
    "s": 79,
    "type": "illus",
-   "prompt": "A doctor listening to the chest of a thirty-three-year-old worker sitting on a chair in a plain room"
+   "prompt": "A Victorian doctor in a dark frock coat listening to the chest of a pale thin man seated in a plain shirt, consulting room lit by an oil lamp, around 1900, no text",
+   "seed": 7048
   },
   {
    "s": 80,
@@ -288,7 +297,8 @@
   {
    "s": 81,
    "type": "illus",
-   "prompt": "Rows of old gravestones in a Sheffield churchyard under a grey sky, nine fresh graves"
+   "prompt": "A single plain Victorian burial ground on a grey hillside, nine freshly dug mounds of earth in a row with simple blank wooden crosses, a lone mourner seen from behind, no inscriptions, no text",
+   "seed": 8050
   },
   {
    "s": 83,
@@ -301,7 +311,8 @@
   {
    "s": 84,
    "type": "illus",
-   "prompt": "A young grinder shrugging and half-smiling while a doctor writes notes, a reckless attitude"
+   "prompt": "A doctor in a dark frock coat taking notes while a young grinder shrugs with a careless, defiant look, arms folded, grinding workshop, 1850s",
+   "seed": 7052
   },
   {
    "s": 85,
@@ -311,15 +322,14 @@
   {
    "s": 88,
    "type": "illus",
-   "prompt": "Young boys polishing cutlery at a polishing wheel in a grimy hull, one coughing, short of breath"
+   "prompt": "Two small boys of seven or eight in patched shirts polishing small metal blades at a polishing wheel in a smoky workshop, one coughing into his fist, 1840s",
+   "seed": 7054
   },
   {
    "s": 89,
-   "type": "words",
-   "lines": [
-    "Would the trade",
-    "have fled?"
-   ]
+   "type": "illus",
+   "prompt": "A thin Sheffield grinder standing in a doorway looking at the street, a stone wheel behind him, dusk, 1840s, contemplating whether to leave",
+   "seed": 7055
   },
   {
    "s": 91,
@@ -329,7 +339,8 @@
   {
    "s": 94,
    "type": "illus",
-   "prompt": "An inventor's workbench by a window with a canvas screen, magnets, and a drawing, 1820s"
+   "prompt": "A bearded 1820s inventor holding a horseshoe magnet up to a spinning needle-grinding stone in a small workshop, fine steel dust clinging to the magnet, window light, no writing",
+   "seed": 8057
   },
   {
    "s": 97,
@@ -353,12 +364,14 @@
   {
    "s": 101,
    "type": "illus",
-   "prompt": "A single grinder wearing a canvas guard over his mouth while his neighbours work bare-faced"
+   "prompt": "A needle grinder in a cloth cap and waistcoat pushing a small wire mouth guard aside on his bench and turning away from it, dusty Hathersage workshop, 1820s, oil lamp",
+   "seed": 7061
   },
   {
    "s": 103,
    "type": "illus",
-   "prompt": "A wooden fan housing and sheet-metal duct fitted beside a grinding stone, fan blades visible, hull interior"
+   "prompt": "A wooden-framed centrifugal blower with curved iron vanes in a riveted cast-iron snail-shaped casing standing in a workshop, 1840s, no electric parts",
+   "seed": 7062
   },
   {
    "s": 104,
@@ -367,21 +380,21 @@
   },
   {
    "s": 105,
-   "type": "words",
-   "lines": [
-    "The Union wheel",
-    "Remember it"
-   ]
+   "type": "illus",
+   "prompt": "Two grinders in aprons and flat caps standing in the doorway of a stone grinding wheel, a large iron ventilation fan casing and pipe visible on the wall beside them, a neat tidy workshop, 1840s, no signs or text",
+   "seed": 8064
   },
   {
    "s": 107,
    "type": "illus",
-   "prompt": "A group of grinders shaking their heads at a foreman who points to a new fan"
+   "prompt": "Three grinders in flat caps shaking their heads with arms folded, refusing, while a foreman holds up a riveted cast-iron blower casing, Victorian workshop, 1850s",
+   "seed": 7065
   },
   {
    "s": 110,
    "type": "illus",
-   "prompt": "A heap of silver coins and a few gold sovereigns on a bench beside a wooden fan casing, a grinder doing sums"
+   "prompt": "A neat stack of silver shillings and gold sovereigns on a worn wooden counter, a hand counting them, dim workshop with a blurred iron blower casing behind, 1857",
+   "seed": 7066
   },
   {
    "s": 111,
@@ -391,7 +404,8 @@
   {
    "s": 113,
    "type": "illus",
-   "prompt": "Hands cleaning a dusty fan blade with a rag, the fan casing open, fine dust everywhere"
+   "prompt": "Hands wiping grey dust from inside a riveted cast-iron blower casing with a rag, iron vanes visible, workshop window light, 1850s",
+   "seed": 7068
   },
   {
    "s": 115,
@@ -400,21 +414,17 @@
   },
   {
    "s": 116,
-   "type": "compare",
-   "title": "HOW FAST DID THE LAW CHANGE THE TRADE?",
-   "left": [
-    "QUICKLY",
-    "?"
-   ],
-   "right": [
-    "SLOWLY",
-    "?"
+   "type": "words",
+   "lines": [
+    "Quickly",
+    "or slowly?"
    ]
   },
   {
    "s": 117,
    "type": "illus",
-   "prompt": "A pocket watch lying open on a wooden table with a folded newspaper"
+   "prompt": "A Victorian man in a frock coat seen from the side sitting still in a study with his chin on his folded hands, thinking, unlit candle on the desk, shallow focus, no text",
+   "seed": 8071
   },
   {
    "s": 121,
@@ -443,7 +453,8 @@
   {
    "s": 129,
    "type": "illus",
-   "prompt": "A grinder sitting right over a huge six-foot sandstone wheel, close above the turning stone"
+   "prompt": "A big plain sandstone grinding wheel six feet across with no markings, a grinder sitting astride a wooden seat right over it, 1840s hull, window light",
+   "seed": 7076
   },
   {
    "s": 131,
@@ -456,12 +467,14 @@
   {
    "s": 132,
    "type": "illus",
-   "prompt": "Two grinders arguing face to face in a dim workshop, others looking on"
+   "prompt": "Two grinders in cloth caps talking in a hull, one holding a rough sandstone block, the other with arms crossed, stone wheels behind, 1850s, no power tools",
+   "seed": 7078
   },
   {
    "s": 135,
    "type": "illus",
-   "prompt": "A union rule book open on a table, a hand pointing to a line, apprentice indentures nearby"
+   "prompt": "A hand resting on a closed leather-bound ledger on a wooden table, brass clasp, candle beside it, no visible text, 1850s union meeting room",
+   "seed": 7079
   },
   {
    "s": 136,
@@ -471,7 +484,8 @@
   {
    "s": 138,
    "type": "illus",
-   "prompt": "A union collector with a cash box at a table taking coins from grinders in a queue"
+   "prompt": "Grinders in caps queueing to drop small coins into a plain wooden collection box held by a man at a table, 1850s hall, no phones or devices",
+   "seed": 7081
   },
   {
    "s": 139,
@@ -498,7 +512,8 @@
   {
    "s": 142,
    "type": "illus",
-   "prompt": "A lone horse in a stable yard at night in the countryside at Dore, a lantern, quiet"
+   "prompt": "A dark Sheffield back street at night, the silhouette of a man crouching at the base of a brick door, flickering gas lamp, 1850s, ominous",
+   "seed": 7085
   },
   {
    "s": 144,
@@ -528,25 +543,26 @@
   {
    "s": 151,
    "type": "illus",
-   "prompt": "The entrance of the Crown Inn, a Victorian public house on a Sheffield street at night, a gas lamp, wet cobbles"
+   "prompt": "A narrow gas-lit Sheffield alley at night outside a pub with a plain blank signboard, a dropped flat cap on the wet cobbles, 1860s, no lettering",
+   "seed": 7091
   },
   {
    "s": 152,
    "type": "illus",
-   "prompt": "Men reading a newspaper in a street, concerned faces, Victorian clothing"
+   "prompt": "A crowd of Sheffield townsmen in caps and coats on a street corner, one holding up a folded newspaper with the back of the page to camera, shocked faces, 1850s, no text visible",
+   "seed": 8092
   },
   {
    "s": 154,
-   "type": "words",
-   "lines": [
-    "Who was",
-    "behind them?"
-   ]
+   "type": "illus",
+   "prompt": "A hooded figure in a long coat watching a street from a dark doorway, gas lamp, Sheffield 1860s, mysterious",
+   "seed": 7093
   },
   {
    "s": 156,
    "type": "illus",
-   "prompt": "A young saw grinder working beside his father at a wheel, a long saw blade between them"
+   "prompt": "A boy of about eight in a patched shirt and cap holding the end of a long saw blade while his father grinds it on a stone wheel, 1820s Whirlow workshop",
+   "seed": 7094
   },
   {
    "s": 157,
@@ -560,12 +576,14 @@
   {
    "s": 158,
    "type": "illus",
-   "prompt": "A long table with delegates from trades councils seated, hats on the table, Victorian meeting room"
+   "prompt": "Delegates in frock coats seated at a long table with papers, hats hung on pegs along the wall, trade union meeting room, 1866, gaslight",
+   "seed": 7096
   },
   {
    "s": 160,
    "type": "illus",
-   "prompt": "Union delegates in frock coats standing at a government office door in London, a clerk opening it"
+   "prompt": "Two men in top hats and frock coats walking up the stone steps of a plain government building, one carrying a sealed envelope, 1866 London street, no plaques, signs or text",
+   "seed": 8097
   },
   {
    "s": 161,
@@ -584,7 +602,8 @@
   {
    "s": 164,
    "type": "illus",
-   "prompt": "A man seen from behind speaking in a hearing room, clerks writing every word, tense atmosphere"
+   "prompt": "Men in 1860s frock coats and waistcoats taking notes in a crowded wood-panelled inquiry room while a witness stands before them, no modern clothes",
+   "seed": 7100
   },
   {
    "s": 165,
@@ -597,20 +616,20 @@
   {
    "s": 167,
    "type": "illus",
-   "prompt": "A Victorian commentator writing at a desk by lamplight, newspaper cuttings on the wall"
+   "prompt": "A Victorian commentator writing at a desk by a brass oil lamp with a glass chimney, stacks of papers, 1860s, no electric lamp",
+   "seed": 7102
   },
   {
    "s": 169,
    "type": "illus",
-   "prompt": "Gentlemen at a club reading a newspaper with angry faces, leather chairs, pipe smoke"
+   "prompt": "Three Victorian gentlemen in frock coats in an 1867 club room, one speaking angrily with a raised hand, the others listening with frowns, no newspaper, no text",
+   "seed": 8103
   },
   {
    "s": 170,
-   "type": "words",
-   "lines": [
-    "The country",
-    "was tense"
-   ]
+   "type": "illus",
+   "prompt": "A tense crowd of men in caps and coats standing in a Sheffield street at dusk looking at a closed door, 1867, uneasy mood",
+   "seed": 7104
   },
   {
    "s": 172,
@@ -644,7 +663,8 @@
   {
    "s": 181,
    "type": "illus",
-   "prompt": "A local council of men in frock coats around a table refusing, arms crossed, a Victorian town hall room"
+   "prompt": "Victorian town councillors in frock coats standing with arms folded around a long table with papers and a water jug, 1867, no glasses, no bottles",
+   "seed": 7110
   },
   {
    "s": 182,
@@ -658,7 +678,8 @@
   {
    "s": 183,
    "type": "illus",
-   "prompt": "A wheel owner standing with an inspector beneath a fan and duct installed above a grinding trough"
+   "prompt": "A factory inspector in a bowler hat and frock coat standing in a grinding workshop beside an iron blower and a belt-driven wheel, 1900s",
+   "seed": 7112
   },
   {
    "s": 184,
@@ -694,7 +715,8 @@
   {
    "s": 190,
    "type": "illus",
-   "prompt": "A dry grinding wheel under an iron hood with a duct and fan, the grinder working at it, a respirator on a hook beside him"
+   "prompt": "A grinder at a dry grinding wheel under a sheet-metal hood with a duct, a cloth respirator over his mouth, 1920s workshop, no text or labels",
+   "seed": 7118
   },
   {
    "s": 191,
@@ -837,15 +859,14 @@
   {
    "s": 225,
    "type": "illus",
-   "prompt": "A patient in a hospital ward breathing with oxygen, an older man in bed, a nurse beside"
+   "prompt": "An older man in a plain iron hospital bed in a bare ward, grey-faced and short of breath, a nurse in a long apron standing by the window, no cot, no equipment, 1930s",
+   "seed": 8141
   },
   {
    "s": 226,
-   "type": "words",
-   "lines": [
-    "The trade moved",
-    "inside a machine"
-   ]
+   "type": "illus",
+   "prompt": "A modern engineer standing at the glass window of an enclosed CNC grinding machine with a spinning wheel inside, clean workshop",
+   "seed": 7142
   },
   {
    "s": 228,
@@ -874,21 +895,21 @@
   },
   {
    "s": 236,
-   "type": "words",
-   "lines": [
-    "They gave",
-    "something else"
-   ]
+   "type": "illus",
+   "prompt": "A Sheffield grinder's family at a plain wooden table sharing bread, a stone grinding wheel visible through the window, 1850s",
+   "seed": 7148
   },
   {
    "s": 237,
    "type": "illus",
-   "prompt": "A minority report and papers on a desk, a pen and a lamp, a calendar page"
+   "prompt": "Several sheets of plain unwritten paper and a fountain-less dip pen on a Victorian desk by a window, a sealed folded report with ribbon, no writing",
+   "seed": 7149
   },
   {
    "s": 238,
    "type": "illus",
-   "prompt": "Two doctors' record books and dust rules papers on a shelf in an old surgery, two men looking at them from behind"
+   "prompt": "A stack of closed plain-covered ledgers on a wooden desk, two doctors in frock coats blurred behind, 1860s, no lettering",
+   "seed": 7150
   },
   {
    "s": 239,
@@ -902,11 +923,9 @@
   },
   {
    "s": 241,
-   "type": "words",
-   "lines": [
-    "Their years",
-    "deserve to be told"
-   ]
+   "type": "illus",
+   "prompt": "An elderly man seated by a window with a flat file and a worn leather apron on his knee, reflective, warm light, a stone wheel in the corner, 1850s",
+   "seed": 7153
   },
   {
    "s": 243,

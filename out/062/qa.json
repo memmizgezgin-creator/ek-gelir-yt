@@ -1,0 +1,21 @@
+{
+ "score": 7,
+ "fixed": [
+  31,
+  50,
+  57,
+  64,
+  70,
+  71,
+  92,
+  97,
+  103,
+  141
+ ],
+ "notes": "Pool of licensed photos is unusable (book plates, ships, football), so the episode is illustration-led, as intended in zero-cost mode. Overall sepia look is consistent and on topic. Fixed: gravestones with garbled lettering (50), empty building exterior (64), disembodied hand (71), readable-looking newspapers and plaque (92, 97, 103), grinning boy on a dust line (31), generic desk for the magnetic guard (57), hospital bed with a cot (141), and the compare card whose title ran off screen (70, now a words card). Remaining weak spots: a few stock-looking desk and paper shots (113-116, 149-150) and some modern-looking tool shots (145, 142-144).",
+ "lessons": [
+  "Gravestone, plaque and newspaper prompts produce garbled letters; use blank crosses, mounds, or pages facing away.",
+  "Compare cards with long question titles overflow the frame; keep compare titles under about 25 characters or use a words card.",
+  "Do not ask for a lone hand on a desk for a pause line; it renders as a severed hand."
+ ]
+}
