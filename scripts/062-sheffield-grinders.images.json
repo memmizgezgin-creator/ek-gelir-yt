@@ -1,29 +1,47 @@
 {
   "_exclude": [],
-  "_exclude_words": ["relief", "skyline", "locomotive", "modern", "museum shop"],
+  "_exclude_words": [
+    "relief",
+    "skyline",
+    "locomotive",
+    "modern",
+    "museum shop",
+    "map",
+    "logo",
+    "football",
+    "bus",
+    "tram"
+  ],
   "grinder": [
-    "Sheffield grinder at grindstone photograph",
-    "knife grinder grindstone workshop 19th century",
-    "Sheffield cutlery grinders at work 1900s",
-    "fork grinder sandstone wheel Sheffield"
+    "Sheffield grinder",
+    "Sheffield grinders",
+    "knife grinder grindstone",
+    "cutlery grinder",
+    "scissor grinder Sheffield",
+    "grinder grindstone 1900"
   ],
   "hull": [
-    "Sheffield grinding hull interior grinders troughs",
-    "Shepherd Wheel grinding hull interior",
-    "cutlery grinding wheel workshop interior Sheffield",
-    "Abbeydale Industrial Hamlet grinding shop interior"
+    "Shepherd Wheel",
+    "Shepherd Wheel interior",
+    "Abbeydale Industrial Hamlet grinding",
+    "grinding hull",
+    "Wortley Top Forge",
+    "Abbeydale Industrial Hamlet"
   ],
   "sheffield": [
-    "Sheffield steel works 19th century engraving",
-    "Sheffield cutlery workers 1890s photograph",
-    "Sheffield cutlery makers workshop interior",
-    "Sheffield 1860s street engraving Illustrated London News"
+    "Sheffield cutlery",
+    "Sheffield 1880",
+    "Sheffield cutlers",
+    "Sheffield works engraving",
+    "Kelham Island Museum",
+    "Sheffield little mesters"
   ],
   "wheel": [
-    "large sandstone grindstone wheel workshop",
-    "grindstone wheel water powered mill interior",
-    "grinding wheel shattered burst",
-    "Shepherd Wheel overshot water wheel"
+    "grindstone",
+    "sandstone grindstone",
+    "old grindstone",
+    "grindstones mill",
+    "Shepherd Wheel water wheel"
   ],
   "hospital": [
     "Victorian doctor examining patient engraving",
@@ -32,45 +50,44 @@
     "19th century hospital ward engraving"
   ],
   "portrait": [
-    "Victorian working man portrait 1860s cutler",
-    "Sheffield workman photograph 19th century",
-    "William Broadhead Sheffield saw grinder",
-    "Victorian grinder portrait photograph"
+    "William Broadhead",
+    "Victorian workman portrait",
+    "cutler portrait",
+    "Sheffield workman"
   ],
   "invention": [
-    "Victorian inventor workshop engraving 1820s",
-    "Society of Arts gold medal 1820s",
-    "needle grinders dust magnets mask engraving",
-    "early ventilation fan factory 19th century illustration"
+    "Society of Arts medal",
+    "needle grinders",
+    "needle making Redditch",
+    "Victorian inventor engraving"
   ],
   "union": [
-    "Sheffield trade union meeting 1860s engraving",
-    "Sheffield outrages 1866 engraving Illustrated London News",
-    "Victorian trade union delegates engraving",
-    "Sheffield saw grinders 19th century"
+    "Sheffield Outrages",
+    "trade union banner Victorian",
+    "Sheffield saw grinders"
   ],
   "night": [
-    "Victorian backstreet night gas lamp engraving",
-    "Sheffield street night 19th century illustration",
-    "Victorian cellar workshop engraving",
-    "Sheffield Crown Inn Scotland Street 19th century"
+    "Victorian street gas lamp",
+    "Sheffield street Victorian",
+    "gas lamp street night 1890",
+    "Sheffield Victorian"
   ],
   "law": [
-    "Victorian factory inspector workshop engraving",
-    "Factory Act 1901 workshop inspection photograph",
-    "Edwardian factory dust extraction fan photograph",
-    "Edwardian grinding shop exhaust hoods photograph"
+    "factory inspector",
+    "dust extraction factory",
+    "grinding shop",
+    "grinding room factory 1910"
   ],
   "cnc": [
-    "CNC tool and cutter grinder five axis",
-    "end mill grinding machine carbide tool",
-    "diamond grinding wheel carbide tool grinding",
-    "tool grinding machine workshop photograph"
+    "tool and cutter grinder",
+    "cylindrical grinder",
+    "grinding machine",
+    "end mill grinding"
   ],
   "shop": [
-    "machine shop bench grinder worker photograph",
-    "toolroom surface grinder operator photograph",
-    "pedestal grinder ring test grinding wheel",
-    "machinist grinding drill bit on bench grinder"
+    "bench grinder",
+    "surface grinder",
+    "pedestal grinder",
+    "grinding wheel sparks"
   ]
 }
