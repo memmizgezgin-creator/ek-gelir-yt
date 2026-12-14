@@ -1,7 +1,8 @@
 """Photoreal thumbnails (Studio 2026-12-13: CTR 2.0 percent, 64 percent of views on TV, men 45 to 65+; cartoon
-thumbnails read as cheap). Free: Cloudflare Workers AI FLUX-1-schnell makes the picture, Pillow sets 2 to 3 big words.
+thumbnails read as cheap). Free: Cloudflare Workers AI FLUX makes the picture
+(--engine schnell default; klein4b / klein9b = FLUX.2 with an optional Commons reference photo per variant, "ref"), Pillow sets 2 to 3 big words.
 
-    python pipeline/thumb_photo.py <id> [--set]
+    python pipeline/thumb_photo.py <id> [--set] [--engine schnell|klein4b|klein9b] [--compare]
 
 Variants come from config/thumbs-photo.json (id -> {"pick": 1, "variants": [{"text", "prompt"}...]}) or, for new
 videos, from the script front matter (thumb_text/thumb_prompt, _2, _3). Writes out/<id>/thumb-variants/photo-N.jpg,
@@ -27,21 +28,50 @@ STYLE = ("Photorealistic documentary photograph, 1920s archival industrial photo
          "the frame, dark empty space on the left, no text, no letters, no numbers, no logos, not a cartoon, not an illustration")
 
 
-def cf_image(prompt: str) -> Image.Image:
+ENGINES = {"schnell": "flux-1-schnell", "klein4b": "flux-2-klein-4b", "klein9b": "flux-2-klein-9b"}
+UA = {"User-Agent": "ek-gelir-yt thumbnail bot (github.com/memmizgezgin-creator/ek-gelir-yt)"}
+
+
+def commons_ref(title: str) -> bytes:
+    """A Commons file as a reference picture for FLUX.2, at most 512 px on the long side (model input limit)."""
+    name = title.removeprefix("File:").replace(" ", "_")
+    r = requests.get(f"https://commons.wikimedia.org/wiki/Special:FilePath/{name}", params={"width": 512},
+                     headers=UA, timeout=60)
+    r.raise_for_status()
+    im = Image.open(io.BytesIO(r.content)).convert("RGB")
+    im.thumbnail((512, 512))
+    buf = io.BytesIO()
+    im.save(buf, "PNG")
+    return buf.getvalue()
+
+
+def cf_image(prompt: str, engine: str = "schnell", ref: str | None = None) -> Image.Image:
+    """schnell: text only, square 1024. klein4b / klein9b (FLUX.2): native 1280x720 and an optional Commons
+    reference photo (input_image_0) so the real object is drawn, not an invented one."""
     token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
     account = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
     if not token or not account:
         fail("CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID missing")
-    url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/black-forest-labs/{ENGINES[engine]}"
+    text = f"{prompt}. {STYLE}"
+    files = None
+    if engine != "schnell" and ref:
+        text = f"The object in image 1 is the real historical subject; keep its shape and details. {text}"
+        files = {"input_image_0": ("ref.png", commons_ref(ref), "image/png")}
     for attempt in range(3):
-        r = requests.post(url, headers={"Authorization": f"Bearer {token}"},
-                          json={"prompt": f"{prompt}. {STYLE}"[:2000], "steps": 6}, timeout=180)
+        if engine == "schnell":
+            r = requests.post(url, headers={"Authorization": f"Bearer {token}"},
+                              json={"prompt": text[:2000], "steps": 6}, timeout=180)
+        else:   # FLUX.2 on Workers AI takes multipart form data
+            form = {"prompt": (None, text[:2000]), "width": (None, str(TW)), "height": (None, str(TH))}
+            r = requests.post(url, headers={"Authorization": f"Bearer {token}"}, files={**form, **(files or {})},
+                              timeout=240)
         if r.ok:
             data = r.json()
             return Image.open(io.BytesIO(base64.b64decode((data.get("result") or data)["image"]))).convert("RGB")
-        log(f"cloudflare {r.status_code}: {r.text[:160]}")
+        log(f"cloudflare {engine} {r.status_code}: {r.text[:160]}")
         time.sleep(5 * (attempt + 1))
-    fail("cloudflare image failed")
+    fail(f"cloudflare image failed ({engine})")
 
 
 def frame(img: Image.Image) -> Image.Image:
@@ -103,17 +133,23 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
     ap.add_argument("--set", action="store_true")
+    ap.add_argument("--engine", choices=list(ENGINES), default=os.environ.get("THUMB_ENGINE", "schnell"))
+    ap.add_argument("--compare", action="store_true",
+                    help="engine test: write out/<id>/thumb-engines/<engine>-N.jpg only, leave the live thumbnail alone")
     a = ap.parse_args()
     vars_, pick = variants_for(a.vid)
     d = OUT / a.vid
-    (d / "thumb-variants").mkdir(parents=True, exist_ok=True)
+    vdir = d / ("thumb-engines" if a.compare else "thumb-variants")
+    vdir.mkdir(parents=True, exist_ok=True)
     made = []
     for i, v in enumerate(vars_[:3], 1):
-        th = compose(cf_image(v["prompt"]), v["text"])
-        p = d / "thumb-variants" / f"photo-{i}.jpg"
+        th = compose(cf_image(v["prompt"], a.engine, v.get("ref")), v["text"])
+        p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)
-        log(f"{a.vid}: variant {i} '{v['text']}' saved")
+        log(f"{a.vid}: {a.engine} variant {i} '{v['text']}'{' (ref)' if v.get('ref') and a.engine != 'schnell' else ''} saved")
+    if a.compare:
+        return
     made[min(pick, len(made)) - 1].save(d / "thumbnail.jpg", quality=92)
     sheet = Image.new("RGB", (TW // 2 * len(made), TH // 2))
     for i, th in enumerate(made):
