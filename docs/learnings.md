@@ -205,3 +205,10 @@
 - 'Hull', 'long room with troughs' drift to railway carriages; write 'low stone-walled workshop, flagged floor, small deep windows'.
 - A named person in a prompt must be drawn with a visible face; 'hands only' gives headless figures.
 - Plan illustrations at or under 120 in zero-cost mode; the surplus becomes poorly fitting photos.
+- When the photo pool is mostly modern exteriors, plan illustrations for the second half instead of filling it with building photos.
+- The pipeline may swap photo slots for archive film (cars, skylines, title cards); use illustrations where no relevant film exists.
+- Never use a portrait of one named person to stand in for another.
+- In historic people scenes add "no lettering, no spectacles, no jewelry, 1700s clothing" to prompts; the model drifts to modern clothes and garbled text.
+- Use a words card for pure call-to-action lines instead of an unrelated object picture.
+- Say "no numerals, no plates, no watch, no spectacles" in prompts; cannons, cylinders and wrists come out with garbled marks or modern items.
+- Plan the second half of an episode with its own photo set or illustrations; a photo pool of modern building exteriors never fits.
