@@ -19,7 +19,8 @@ import time
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from common import OUT, ROOT, fail, find_script, load_json, log, parse_script
+import cf_budget
+from common import ASSETS, OUT, ROOT, fail, find_script, load_json, log, parse_script
 
 TW, TH = 1280, 720
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -45,6 +46,19 @@ def commons_ref(title: str) -> bytes:
     return buf.getvalue()
 
 
+class BudgetSpent(Exception):
+    """Today's free Cloudflare share is used up (cf_budget)."""
+
+
+def archive_base(vid: str, n: int) -> Image.Image:
+    """Free fallback picture: the n-th largest licensed photo of the episode, filled to 16:9."""
+    pics = sorted((p for p in (ASSETS / vid).glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png")),
+                  key=lambda p: -p.stat().st_size)
+    if not pics:
+        fail(f"{vid}: Cloudflare budget spent and no licensed photos in assets/{vid}")
+    return ImageOps.fit(Image.open(pics[(n - 1) % len(pics)]).convert("RGB"), (TW, TH), Image.LANCZOS)
+
+
 def cf_image(prompt: str, engine: str = "schnell", ref: str | None = None) -> Image.Image:
     """schnell: text only, square 1024. klein4b / klein9b (FLUX.2): native 1280x720 and an optional Commons
     reference photo (input_image_0) so the real object is drawn, not an invented one."""
@@ -53,6 +67,9 @@ def cf_image(prompt: str, engine: str = "schnell", ref: str | None = None) -> Im
     if not token or not account:
         fail("CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID missing")
     url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/black-forest-labs/{ENGINES[engine]}"
+    w, h = (1024, 1024) if engine == "schnell" else (TW, TH)
+    if not cf_budget.reserve(ENGINES[engine], kind="thumb", width=w, height=h, ref_mp=0.2 if ref else 0.0):
+        raise BudgetSpent(engine)
     text = f"{prompt}. {STYLE}"
     files = None
     if engine != "schnell" and ref:
@@ -143,7 +160,14 @@ def main() -> None:
     vdir.mkdir(parents=True, exist_ok=True)
     made = []
     for i, v in enumerate(vars_[:3], 1):
-        th = compose(cf_image(v["prompt"], a.engine, v.get("ref")), v["text"])
+        try:
+            pic = cf_image(v["prompt"], a.engine, v.get("ref"))
+        except BudgetSpent:
+            if a.compare:
+                fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
+            log(f"{a.vid}: variant {i} uses an archive photo (Cloudflare free share spent today)")
+            pic = archive_base(a.vid, i)
+        th = compose(pic, v["text"])
         p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)
