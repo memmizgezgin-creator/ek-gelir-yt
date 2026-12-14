@@ -1,14 +1,16 @@
 {
-  "shots": 315,
-  "average_seconds": 3.92,
-  "longest_seconds": 7.99,
+  "shots": 322,
+  "average_seconds": 3.83,
+  "longest_seconds": 7.67,
   "too_long": [],
   "reused_too_often": {},
   "types": {
-    "illus": 126,
-    "words": 25,
+    "illus": 149,
+    "words": 40,
+    "photo": 20,
     "title": 1,
-    "compare": 5
+    "film": 3,
+    "compare": 2
   },
-  "card_share": 0.19
+  "card_share": 0.2
 }

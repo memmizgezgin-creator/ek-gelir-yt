@@ -196,3 +196,12 @@
 - Gravestone, plaque and newspaper prompts give garbled letters; use blank crosses, earth mounds or pages facing away.
 - Compare cards with long titles overflow the frame; keep titles under ~25 characters or use a words card.
 - A lone hand on a desk for a pause line renders as a severed hand; show a seated thinker instead.
+- Every 4th photo shot is swapped for random archive film (cars, home builders); keep photos few and good.
+- Prompts with "lamp" or "bulb" draw electric bulbs; write "candle" or "oil lantern". Pre-1910 doctors: "frock coat, no white lab coat".
+- Say "male workers in flat caps"; "workers in aprons" draws women.
+- Ask for "plain, unmarked" machines, walls, signboards and papers; named objects get garbled lettering.
+- "Fan" prompts draw modern pedestal fans; describe a wooden-bladed belt-driven fan.
+- Grindstones are solid round discs; always write 'solid sandstone disc, no spokes' or the model draws cart wheels.
+- 'Hull', 'long room with troughs' drift to railway carriages; write 'low stone-walled workshop, flagged floor, small deep windows'.
+- A named person in a prompt must be drawn with a visible face; 'hands only' gives headless figures.
+- Plan illustrations at or under 120 in zero-cost mode; the surplus becomes poorly fitting photos.

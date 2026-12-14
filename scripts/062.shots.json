@@ -4,13 +4,13 @@
   {
    "s": 0,
    "type": "illus",
-   "prompt": "A Sheffield doctor in a dark frock coat in 1843 examining a pale thin fork grinder in a cramped stone workshop, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A Sheffield doctor in a dark frock coat in 1843 seated facing a thin pale male fork grinder in flat cap, the doctor holding the grinder's wrist and looking at his hands, both men fully visible with faces, cramped stone workshop, single candle in a brass candlestick on a shelf, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
    "s": 2,
    "type": "illus",
-   "prompt": "Ninety-seven fork grinders in aprons standing in rows inside a long dim stone grinding hull, a doctor with a notebook counting them from the doorway, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Ninety-seven male fork grinders in flat caps, shirt sleeves and leather aprons standing in rows inside a long dim stone grinding hull, a doctor in a frock coat with a notebook counting them from the doorway, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -36,7 +36,7 @@
   {
    "s": 6,
    "type": "illus",
-   "prompt": "A grinder in a flat cap sitting down at a dry stone wheel at dawn, pale morning light through a small window, other men arriving behind him, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A male grinder in a flat cap sitting down astride a plain wooden seat in front of a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes, pale dawn light through a small window, two more men in flat caps arriving in the doorway behind him, no cart wheels, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
@@ -60,7 +60,7 @@
   {
    "s": 10,
    "type": "illus",
-   "prompt": "A doctor in a frock coat at a desk by an oil lamp writing, seen from behind, a grinder's worn leather apron hanging on the wall, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A doctor in a frock coat seen from behind writing at a plain wooden desk by a single candle in a brass candlestick, a grinder's worn flat cap on the desk, window light, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -73,7 +73,7 @@
   {
    "s": 12,
    "type": "illus",
-   "prompt": "A grinder's dusty hands holding a fork against a turning sandstone wheel, sparks and wet grey slurry, close up, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A grinder's dusty hands holding a steel fork against a turning rough sandstone wheel, sparks and grey grit flying, plain stone wheel with no dials or markings, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -109,38 +109,42 @@
   },
   {
    "s": 18,
-   "type": "photo",
-   "file": "hull-8.jpg",
-   "move": "out"
+   "type": "words",
+   "lines": [
+    "18 FEET ACROSS",
+    "GROUND UNTIL 1930"
+   ]
   },
   {
    "s": 19,
-   "type": "photo",
-   "file": "grinder-12.jpg",
+   "type": "illus",
+   "prompt": "A rough block of pale yellow sandstone being chiselled into a round grindstone in a Yorkshire quarry by two male quarrymen in flat caps, iron chisels and a wooden mallet, stone dust, hillside behind, 1800s, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
    "s": 20,
    "type": "illus",
-   "prompt": "A huge six foot sandstone grinding wheel beside a man standing for scale, eight inch wide face, stone hull, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A huge six foot a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes set in a stone hull, a male grinder in flat cap and apron standing beside it for scale reaching only to the middle of the stone, eight inch thick edge visible, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "out"
   },
   {
    "s": 21,
-   "type": "photo",
-   "file": "grinder-14.jpg",
-   "move": "left"
+   "type": "words",
+   "lines": [
+    "THE GRINDER",
+    "DID NOT STAND AT IT"
+   ]
   },
   {
    "s": 22,
    "type": "illus",
-   "prompt": "A grinder sitting astride a narrow wooden seat, the horsing, leaning far over a turning sandstone wheel holding a blade against it, the wheel turning away from him, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A male grinder in flat cap sitting astride a narrow wooden bench called a horsing, leaning far forward over a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes and holding a steel blade against its top, wheel turning away from him, side view, no spokes, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
    "s": 23,
-   "type": "photo",
-   "file": "grinder-2.jpg",
+   "type": "illus",
+   "prompt": "Extreme close view of a grinder's bent back and hands low over a sandstone wheel, the fork blade just touching the stone, sparks, his face close above the point where steel met rock, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -173,9 +177,11 @@
   },
   {
    "s": 29,
-   "type": "photo",
-   "file": "grinder-6.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "THE FIRST",
+    "QUESTION"
+   ]
   },
   {
    "s": 30,
@@ -199,8 +205,8 @@
   },
   {
    "s": 33,
-   "type": "illus",
-   "prompt": "A 1690s grinder at a wet stone wheel beside a stream, a wooden water wheel turning outside the door, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "type": "photo",
+   "file": "grinder-14.jpg",
    "move": "in"
   },
   {
@@ -212,13 +218,13 @@
   {
    "s": 36,
    "type": "illus",
-   "prompt": "Water mixed with dust spraying from a wet stone, a grinder soaked through, glistening wet apron, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A male grinder in flat cap and leather apron at a wet stone in a water trough, water and grey spray flying off the stone, his shirt and apron soaked and dripping, plain apron with no badge or logo, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
    "s": 37,
-   "type": "photo",
-   "file": "hull-3.jpg",
+   "type": "illus",
+   "prompt": "A big wooden overshot water wheel turning beside a stone grinding wheel building on a stream, a steam engine house with chimney rising in the background, 1800s, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -290,7 +296,7 @@
   {
    "s": 48,
    "type": "illus",
-   "prompt": "A grinder coming home with his wages in a leather pouch, his wife meeting him at the cottage door, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A male grinder in a flat cap handing a few coins to his wife at the door of a stone cottage, wife in a shawl, candle on a shelf, plain clothes, payday evening, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -302,7 +308,7 @@
   {
    "s": 50,
    "type": "illus",
-   "prompt": "An older grinder with a grey face sitting while a doctor listens to his chest with a wooden stethoscope, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "An older grinder with a grey face sitting on a wooden stool while a Victorian doctor in a dark frock coat listens to his chest with a wooden stethoscope, grinding wheel beside them, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -334,13 +340,13 @@
   {
    "s": 58,
    "type": "illus",
-   "prompt": "Doctor G. C. Holland seen from behind standing before a row of fork grinders in a hull, counting them, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A Victorian doctor in a dark frock coat seen from behind counting fork grinders at their stone wheels in a long hull, notebook in hand, men at troughs, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
    "s": 59,
    "type": "illus",
-   "prompt": "Thirty grinders standing in their aprons in front of a long dark hull, the older ones very few, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Thirty male grinders in flat caps and leather aprons standing in front of a long dark hull, the older ones very few, grey tired faces, a doctor in a frock coat at the side, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -389,9 +395,11 @@
   },
   {
    "s": 68,
-   "type": "photo",
-   "file": "hull-2.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "READ THAT",
+    "CAREFULLY"
+   ]
   },
   {
    "s": 69,
@@ -416,7 +424,7 @@
   {
    "s": 72,
    "type": "illus",
-   "prompt": "A single grinder standing apart in an airy hull, walking out into the sunlight, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A male grinder in a flat cap walking away along a clean stone-floored hull toward an open door of bright daylight, calm, other grinders working without dust in the background, a wooden duct above, no railway carriage, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
@@ -430,15 +438,17 @@
   },
   {
    "s": 74,
-   "type": "illus",
-   "prompt": "A tidy well lit hull with high windows open, fresh air, grinders working at neat wooden troughs, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "type": "photo",
+   "file": "hull-3.jpg",
    "move": "in"
   },
   {
    "s": 75,
-   "type": "photo",
-   "file": "hull-9.jpg",
-   "move": "out"
+   "type": "words",
+   "lines": [
+    "BACK TO THE",
+    "UNION WHEEL"
+   ]
   },
   {
    "s": 76,
@@ -455,13 +465,13 @@
   {
    "s": 78,
    "type": "illus",
-   "prompt": "Several grinders sitting on their horsings in a hull between jobs, faces turned to the camera, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Four male grinders in flat caps working at stone wheels inside a long low stone-walled Sheffield grinding hull with a flagged floor and small deep windows, wooden troughs, leather belts overhead, seen from the doorway, no railway carriage, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
    "s": 79,
    "type": "illus",
-   "prompt": "Doctor Hubert Montague Murray treating a thirty three year old worker in a plain room, stethoscope, oil lamp, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Doctor Hubert Montague Murray in a dark Victorian suit with a wooden stethoscope treating a thirty three year old worker in a plain room, a candle on the table, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -484,8 +494,8 @@
   },
   {
    "s": 84,
-   "type": "photo",
-   "file": "hull-5.jpg",
+   "type": "illus",
+   "prompt": "Several grinders in flat caps laughing and shrugging at the door of a grinding hull, clay pipes in their mouths, careless attitude, dusty light, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -530,7 +540,7 @@
   {
    "s": 94,
    "type": "illus",
-   "prompt": "An inventor's workbench in the 1820s with a small wire mesh frame, a magnet and cloth, lit by a window, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A bearded inventor in a frock coat at a wooden table in 1820 working on a sketch of a canvas face screen with two small horseshoe magnets beside it, a candle and inkwell, a sheet with only blank drawings, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -553,16 +563,17 @@
   },
   {
    "s": 100,
-   "type": "photo",
-   "file": "invention-8.jpg",
-   "label": "Gold medal, 1822",
+   "type": "illus",
+   "prompt": "A hand holding a plain round gold medal on a dark velvet cloth, blank face with no lettering, a candle and quill beside it, 1822, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
    "s": 101,
-   "type": "illus",
-   "prompt": "A canvas dust screen with magnets hanging unused on a hook on a hull wall, dust on it, oil lamps and daylight only, no electric bulbs, no writing visible",
-   "move": "left"
+   "type": "words",
+   "lines": [
+    "IT DID NOT",
+    "CATCH ON"
+   ]
   },
   {
    "s": 102,
@@ -593,19 +604,21 @@
   {
    "s": 107,
    "type": "illus",
-   "prompt": "A group of grinders refusing a fan, shaking their heads while a man in a frock coat shows them the fitting, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A group of grinders in flat caps refusing a wooden-bladed ventilating fan with iron belt drive, shaking their heads while a man in a frock coat explains it, Victorian workshop, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
    "s": 108,
-   "type": "photo",
-   "file": "hull-2.jpg",
-   "move": "out"
+   "type": "words",
+   "lines": [
+    "THINK BACK",
+    "TO THE RENT"
+   ]
   },
   {
    "s": 109,
-   "type": "illus",
-   "prompt": "A grinder handing coins for rent of his trough to the wheel owner in a doorway, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "type": "photo",
+   "file": "grinder-6.jpg",
    "move": "right"
   },
   {
@@ -621,7 +634,7 @@
   {
    "s": 111,
    "type": "illus",
-   "prompt": "A wheel owner with folded arms and a top hat standing in his yard, refusing to pay, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A stout male mill owner in a frock coat and top hat standing with arms crossed outside a stone grinding wheel building, refusing, dour face, stone wall and a water wheel behind him, no cart, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -633,7 +646,7 @@
   {
    "s": 113,
    "type": "illus",
-   "prompt": "A grinder wiping and repairing the belt of a dust fan beside his wheel, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A male grinder in a flat cap bolting a riveted cast-iron fan casing with curved iron vanes beside his trough, wrench in hand, belt running up to the shaft, riveted iron, no electric fan, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -648,11 +661,11 @@
    "title": "How fast did the law change the trade?",
    "left": [
     "QUICKLY",
-    "The law forced fast change"
+    "Forced fast change"
    ],
    "right": [
     "SLOWLY",
-    "The law changed little at a time"
+    "Changed bit by bit"
    ]
   },
   {
@@ -672,7 +685,7 @@
   {
    "s": 120,
    "type": "illus",
-   "prompt": "A sandstone wheel spinning very fast, a hairline crack showing across its face, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A grinder in flat cap at a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes that has just burst, pieces of stone flying across the hull, he ducks away, dust cloud, serious face, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -711,7 +724,7 @@
   {
    "s": 127,
    "type": "illus",
-   "prompt": "A badly clamped sandstone wheel with a hidden crack, wedged crudely with timber, wobbling as it turns, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Close view of a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes with a long dark crack running across its face, flaking edge, lit from a small window, stone hull wall behind, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
@@ -732,7 +745,7 @@
   {
    "s": 132,
    "type": "illus",
-   "prompt": "A grinder at his wheel with a worried look over his shoulder at other men, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A tired male grinder in flat cap and apron seated at a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes in a stone hull, looking over his shoulder with a worried serious face, dust in the air, not smiling, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -834,7 +847,7 @@
   {
    "s": 151,
    "type": "illus",
-   "prompt": "The front of a Sheffield inn at night in the 1860s, gaslight, a crowd gathering around a fallen man, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Exterior of a plain stone Victorian public house at night with an unmarked blank signboard, warm candlelit windows, three men in flat caps in silhouette outside, a gas street lamp, no lettering, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
@@ -905,7 +918,7 @@
   {
    "s": 163,
    "type": "illus",
-   "prompt": "A plain sealed paper with a red wax seal laid on a table, no writing, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A plain sealed blank paper with a red wax seal laid on a wooden table, no marks or writing at all, soft window light, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -1016,7 +1029,7 @@
   {
    "s": 186,
    "type": "illus",
-   "prompt": "Wheels set in a modern 1896 hull with wide clear spacing between wooden troughs, airy windows, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A grinding hull with two rows of plain wooden troughs, a solid round sandstone grinding wheel like a thick flat disc of rough grey stone with no spokes at each trough and a clear gap between the rows marked by a wooden measuring rod on the floor, small windows, male grinders absent, 1896, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
@@ -1036,7 +1049,7 @@
   {
    "s": 189,
    "type": "illus",
-   "prompt": "A government official in a frock coat holding a sealed notice, standing before a grinding works on 11 October 1909, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A government official in a Victorian frock coat holding a folded sealed notice with a red seal, standing before a grinding wheel, machine surfaces plain and unmarked, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -1060,7 +1073,7 @@
   {
    "s": 194,
    "type": "illus",
-   "prompt": "Doctors in 1900 telling a grinder that wet grinding is safe, a bottle of water on the table, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Doctors in 1900 dark frock coats and waistcoats at a table talking to a seated grinder in a flat cap, a water jug on the table, no signs or labels, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -1082,13 +1095,13 @@
   {
    "s": 197,
    "type": "illus",
-   "prompt": "A wet sandstone grinder with a worn face and heavy cough, a hospital bed behind, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A wet sandstone grinder with a worn thin face and heavy cough, hand on his chest, a hospital iron bed behind, natural normal face and hands, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "left"
   },
   {
    "s": 198,
    "type": "illus",
-   "prompt": "A wet trough at a stone wheel where no fan could be fitted, water pooling, a grinder bending over, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "A wet grinding trough with a stone half under water and a wooden lid hood over a dry-ground stone beside it, a male grinder studying it with hand on chin, a wall of plain whitewashed brick, no text, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "in"
   },
   {
@@ -1105,21 +1118,25 @@
   },
   {
    "s": 201,
-   "type": "photo",
-   "file": "shop-13.jpg",
+   "type": "illus",
+   "prompt": "A modern workshop wall with a plain bench grinder and an angle grinder with a cut-off disc on a steel bench, grinding wheels stacked on a shelf, sepia, no brand names, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "out"
   },
   {
    "s": 202,
-   "type": "photo",
-   "file": "wheel-4.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "THE SANDSTONE",
+    "IS GONE"
+   ]
   },
   {
    "s": 203,
-   "type": "photo",
-   "file": "wheel-11.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "MOST WHEELS TODAY",
+    "ARE COMPOSITES"
+   ]
   },
   {
    "s": 204,
@@ -1291,14 +1308,16 @@
   },
   {
    "s": 231,
-   "type": "illus",
-   "prompt": "A modern engineer looking at an old grindstone in a museum, thoughtful, window light, oil lamps and daylight only, no electric bulbs, no writing visible",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "WHAT DID THEY",
+    "LEAVE US?"
+   ]
   },
   {
    "s": 232,
    "type": "illus",
-   "prompt": "Three cutting tools on a bench: a Mushet steel bar, a Stellite tip and a carbide insert, side by side, oil lamps and daylight only, no electric bulbs, no writing visible",
+   "prompt": "Three plain cutting tools on a bench: a thick unmarked steel bar, a small brazed tip and a carbide insert, sepia, no stamps or lettering, oil lamps and daylight only, no electric bulbs, no writing visible",
    "move": "right"
   },
   {
@@ -1309,9 +1328,11 @@
   },
   {
    "s": 234,
-   "type": "illus",
-   "prompt": "A cutting tool at the cut: a lathe tool shaving a bright curl from a steel bar, oil lamps and daylight only, no electric bulbs, no writing visible",
-   "move": "left"
+   "type": "words",
+   "lines": [
+    "WHERE METALLURGY",
+    "BECAME A CUT"
+   ]
   },
   {
    "s": 235,
@@ -1321,9 +1342,11 @@
   },
   {
    "s": 236,
-   "type": "photo",
-   "file": "grinder-5.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "THEY GAVE",
+    "SOMETHING ELSE"
+   ]
   },
   {
    "s": 237,
