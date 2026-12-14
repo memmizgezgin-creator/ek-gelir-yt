@@ -4,8 +4,13 @@ thumbnails read as cheap). Free: Cloudflare Workers AI FLUX makes the picture
 
     python pipeline/thumb_photo.py <id> [--set] [--engine schnell|klein4b|klein9b] [--compare]
 
-Variants come from config/thumbs-photo.json (id -> {"pick": 1, "variants": [{"text", "prompt"}...]}) or, for new
-videos, from the script front matter (thumb_text/thumb_prompt, _2, _3). Writes out/<id>/thumb-variants/photo-N.jpg,
+Variants come from config/thumbs-photo.json (id -> {"pick": 1, "variants": [{"text", "prompt", "patent"}...]}) or,
+for new videos, from the script front matter (thumb_text/thumb_prompt, _2, _3, and thumb_patent for variant 3).
+
+Template (competitor study 2026-12-14, docs/competitors.md): light, warm and the same on every video, so it stands
+out on YouTube's dark UI and on TV. A cream paper panel on the left with 2 to 4 big dark words (the last word in
+the accent colour), the picture on the right in a warm sepia grade. A variant with "patent" (thumb_patent) is a real
+patent drawing on paper instead of a FLUX picture: public domain, costs no Cloudflare neurons. Writes out/<id>/thumb-variants/photo-N.jpg,
 out/<id>/thumbnail.jpg (the picked one) and out/<id>/thumb-compare.jpg. --set uploads thumbnail.jpg to YouTube.
 """
 from __future__ import annotations
@@ -14,16 +19,22 @@ import argparse
 import base64
 import io
 import os
+import re
 import time
 
 import requests
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 import cf_budget
 from common import ASSETS, OUT, ROOT, fail, find_script, load_json, log, parse_script
 
 TW, TH = 1280, 720
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+PAPER = (241, 231, 208)
+INK = (34, 24, 15)
+ACCENT = (200, 96, 18)
+PANEL = 0.46                 # share of the width taken by the paper panel
+PATENT_HOSTS = ("patentimages.storage.googleapis.com", "upload.wikimedia.org", "commons.wikimedia.org")
 STYLE = ("Photorealistic documentary photograph, 1920s archival industrial photography, Kodak Tri-X 400 film grain, "
          "dramatic workshop lighting, high contrast, dark industrial background, the subject large on the right side of "
          "the frame, dark empty space on the left, no text, no letters, no numbers, no logos, not a cartoon, not an illustration")
@@ -99,36 +110,96 @@ def frame(img: Image.Image) -> Image.Image:
     return img.crop((0, top, w, top + ch)).resize((TW, TH), Image.LANCZOS)
 
 
-def compose(img: Image.Image, words: str) -> Image.Image:
-    base = frame(img)
-    g = Image.new("L", (TW, 1), 0)
-    for x in range(TW):
-        g.putpixel((x, 0), int(235 * max(0.0, 1 - x / (TW * 0.62))))
-    shade = Image.new("RGB", (TW, TH), (8, 6, 4))
-    base = Image.composite(shade, base, g.resize((TW, TH)))
-    d = ImageDraw.Draw(base)
-    ws = words.upper().split()
-    def fit(lines):
-        size = 190
-        while size > 40:
-            f = ImageFont.truetype(BOLD, size)
-            if max(d.textlength(l, font=f) for l in lines) <= TW * 0.56 and size * 1.1 * len(lines) <= TH * 0.8:
-                return size, f
-            size -= 6
-        return size, ImageFont.truetype(BOLD, size)
+def paper(w: int, h: int) -> Image.Image:
+    """Cream paper with a faint grain, made in code."""
+    noise = Image.effect_noise((w, h), 18).filter(ImageFilter.GaussianBlur(0.8))
+    base = Image.new("RGB", (w, h), PAPER)
+    tint = ImageOps.colorize(noise, (215, 200, 170), (250, 243, 226))
+    return Image.blend(base, tint, 0.35)
 
-    one = [" ".join(ws)]
-    size, f = fit(one)
-    lines = one
-    if len(ws) > 1 and size < 140:          # big words beat a long thin line
-        size2, f2 = fit(ws)
-        if size2 > size:
-            size, f, lines = size2, f2, ws
-    y = (TH - size * 1.1 * len(lines)) / 2
-    for l in lines:
-        d.text((60, y), l, font=f, fill=(255, 210, 31), stroke_width=9, stroke_fill=(0, 0, 0))
-        y += size * 1.1
+
+def sepia(img: Image.Image) -> Image.Image:
+    """Warm archive grade: lifts dark FLUX pictures so the thumbnail is not dark on dark."""
+    g = ImageOps.autocontrast(img.convert("L"), cutoff=1)
+    g = g.point(lambda v: int(40 + v * 0.84))
+    warm = ImageOps.colorize(g, (48, 32, 18), (250, 236, 206))
+    return Image.blend(warm, img, 0.3)
+
+
+def lines_for(words: str) -> list[str]:
+    """At most two lines, split where the two halves are closest in length."""
+    ws = words.replace("|", " ").upper().split()
+    if len(ws) < 2:
+        return [" ".join(ws)]
+    best = min(range(1, len(ws)), key=lambda i: abs(len(" ".join(ws[:i])) - len(" ".join(ws[i:]))))
+    return [" ".join(ws[:best]), " ".join(ws[best:])]
+
+
+def letter(base: Image.Image, words: str) -> Image.Image:
+    """Paper panel on the left with the words, accent on the last word, a short rule under them."""
+    pw = int(TW * PANEL)
+    panel = paper(pw, TH)
+    edge = Image.new("L", (pw, TH), 255)
+    ImageDraw.Draw(edge).rectangle((pw - 28, 0, pw, TH), fill=0)
+    edge = edge.filter(ImageFilter.GaussianBlur(10))
+    base.paste(panel, (0, 0), edge)
+    d = ImageDraw.Draw(base)
+    lines = lines_for(words)
+    room = pw - 120
+    size = 170
+    while size > 40:
+        f = ImageFont.truetype(BOLD, size)
+        if max(d.textlength(l, font=f) for l in lines) <= room and size * 1.08 * len(lines) <= TH * 0.62:
+            break
+        size -= 4
+    f = ImageFont.truetype(BOLD, size)
+    y = (TH - size * 1.08 * len(lines)) / 2 - 10
+    for i, l in enumerate(lines):
+        x = 54
+        ws = l.split()
+        for j, w in enumerate(ws):
+            last = i == len(lines) - 1 and j == len(ws) - 1
+            d.text((x, y), w, font=f, fill=ACCENT if last and len(lines) + len(ws) > 1 else INK)
+            x += d.textlength(w + " ", font=f)
+        y += size * 1.08
+    d.rectangle((56, y + 18, 56 + min(room, 260), y + 28), fill=ACCENT)
     return base
+
+
+def compose(img: Image.Image, words: str) -> Image.Image:
+    base = sepia(frame(img))
+    pic = base.crop((int(TW * 0.12), 0, TW, TH)).resize((TW - int(TW * PANEL) + 40, TH), Image.LANCZOS)
+    canvas = Image.new("RGB", (TW, TH), PAPER)
+    canvas.paste(pic, (int(TW * PANEL) - 40, 0))
+    return letter(canvas, words)
+
+
+def patent_image(src: str) -> Image.Image:
+    """A patent drawing from Commons ("File:...") or Google Patents (https URL on an allowed host)."""
+    if src.startswith("File:"):
+        url = f"https://commons.wikimedia.org/wiki/Special:FilePath/{src.removeprefix('File:').replace(' ', '_')}"
+        params = {"width": 1600}
+    else:
+        host = re.sub(r"^https://([^/]+)/.*$", r"\1", src)
+        if not src.startswith("https://") or host not in PATENT_HOSTS:
+            raise ValueError(f"thumb_patent must be a Commons 'File:' title or an https URL on {PATENT_HOSTS}")
+        url, params = src, None
+    r = requests.get(url, params=params, headers=UA, timeout=60)
+    r.raise_for_status()
+    return Image.open(io.BytesIO(r.content)).convert("L")
+
+
+def compose_patent(drawing: Image.Image, words: str) -> Image.Image:
+    """The real drawing printed in dark ink on the same paper, right of the panel."""
+    canvas = paper(TW, TH)
+    g = ImageOps.autocontrast(drawing, cutoff=2)
+    box_w, box_h = TW - int(TW * PANEL) - 30, TH - 60
+    g.thumbnail((box_w, box_h), Image.LANCZOS)
+    g = g.filter(ImageFilter.MinFilter(3))          # patent lines are hairlines; thicken them for a phone screen
+    ink = Image.new("RGB", g.size, INK)
+    mask = ImageOps.invert(g).point(lambda v: min(255, int(v * 1.3)))
+    canvas.paste(ink, (int(TW * PANEL) + (box_w - g.width) // 2 + 10, (TH - g.height) // 2), mask)
+    return letter(canvas, words)
 
 
 def variants_for(vid: str) -> tuple[list[dict], int]:
@@ -140,7 +211,10 @@ def variants_for(vid: str) -> tuple[list[dict], int]:
     for suf in ("", "_2", "_3"):
         t, p = meta.get(f"thumb_text{suf}"), meta.get(f"thumb_prompt{suf}")
         if t and p:
-            out.append({"text": t.replace("|", " "), "prompt": p})
+            v = {"text": t.replace("|", " "), "prompt": p}
+            if suf == "_3" and meta.get("thumb_patent"):
+                v["patent"] = meta["thumb_patent"].strip()
+            out.append(v)
     if not out:
         fail(f"{vid}: no thumbnail variants in config/thumbs-photo.json or the script")
     return out, 1
@@ -160,14 +234,22 @@ def main() -> None:
     vdir.mkdir(parents=True, exist_ok=True)
     made = []
     for i, v in enumerate(vars_[:3], 1):
-        try:
-            pic = cf_image(v["prompt"], a.engine, v.get("ref"))
-        except BudgetSpent:
-            if a.compare:
-                fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
-            log(f"{a.vid}: variant {i} uses an archive photo (Cloudflare free share spent today)")
-            pic = archive_base(a.vid, i)
-        th = compose(pic, v["text"])
+        th = None
+        if v.get("patent") and not a.compare:
+            try:
+                th = compose_patent(patent_image(v["patent"]), v["text"])
+                log(f"{a.vid}: variant {i} is the patent drawing {v['patent']}")
+            except Exception as e:   # a dead link must not stop the upload; fall back to the FLUX prompt
+                log(f"{a.vid}: patent drawing failed ({e}), variant {i} uses its prompt")
+        if th is None:
+            try:
+                pic = cf_image(v["prompt"], a.engine, v.get("ref"))
+            except BudgetSpent:
+                if a.compare:
+                    fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
+                log(f"{a.vid}: variant {i} uses an archive photo (Cloudflare free share spent today)")
+                pic = archive_base(a.vid, i)
+            th = compose(pic, v["text"])
         p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)

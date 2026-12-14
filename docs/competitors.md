@@ -61,3 +61,32 @@ Ours: colourful cartoon characters with yellow/white sans text. Off-genre for th
 6. YouTube auto-dubbing: Mr Ambitious serves 21 languages. One Studio setting (Settings > Upload defaults > Advanced > Allow automatic dubbing) if available on the channel. Free.
 7. Spoken end-screen pointer in the last line. APPLIED in prompts/script-gen.md.
 8. Cadence: winners post daily. Do not raise ours until 1 to 5 hold quality; volume with weak packaging only multiplies 100-view videos.
+
+# Competitor study 2: Inked Engineering (2026-12-14)
+
+Read in the browser on 2026-12-14: channel tabs, watch pages, descriptions and transcripts. A new channel in our exact niche (@InkedEngineering, "calm films about how people solved impossible problems before modern machines"): 3.4K subscribers, 6 long videos and 9 Shorts in about two weeks, AI voice, AI engravings plus mechanisms drawn in code.
+
+| Views | Age | Length | Title |
+|---|---|---|---|
+| 576K | 2 weeks | 13:32 | To Cut an Accurate Screw, You Need an Accurate Screw. So How? |
+| 320K | 19 hours | 12:42 | Why Does Squeezing a Solid Steel Bar Make a Hole in the Middle? |
+| 172K | 2 weeks | 12:20 | How Did They Dig the Brooklyn Bridge's Foundations Without Drowning? |
+| 127K | 7 days | 13:56 | To Cut an Accurate Gear, You Need an Accurate Gear. So How? |
+| 64K | 3 days | 12:50 | Why Did James Watt's Steam Engine Wait 11 Years for a Hole? |
+| 7.1K | 10 days | 12:09 | How a Box of Steel Blocks Settled the Length of the Inch |
+
+Shorts: best 3.1K, most under 1K. Their growth is long-form browse and suggested traffic, not Shorts.
+
+What they do that we did not:
+1. The product is a mechanism, not a biography. Each film answers one physical riddle and draws the machine working (patent figure, arrows, forces). People and dates carry the riddle.
+2. Titles are riddles the viewer cannot answer. The one statement title without a riddle (the inch blocks) has 1 to 2 percent of the views of the others.
+3. Hook: the phenomenon first, no name, no year ("Squeeze a solid bar of red-hot steel... it opens up in the middle. It sounds impossible. It wasn't."), the brothers and 1885 only at about 20 s, then a list in concrete nouns of what the film will show. The last line repeats the first sentence and answers it.
+4. Length 12 to 14 min, about 2,000 words at about 155 wpm, sentences about 13 words.
+5. Chapters are questions ("Why not drill through solid steel?", "Why does the middle open?"); the description lists primary sources (patents, Rowland 1882, Holtzapffel, Nasmyth).
+6. Thumbnails: light cream or sepia, 2 to 4 big words with one accent-coloured word, same template on every video. They rotate Test & Compare variants: the screw video showed a plain diagram and later a photoreal scene, so the diagram is a variant, not a proven winner.
+7. Captions uploaded in about 38 languages.
+8. A long video every 2 to 3 days, not daily.
+
+Their topics overlap our queue (053 Watt boring, 067 screw thread, 068 gear cutting, 070 Johansson blocks, 052 and 105 Maudslay, 021 Whitworth): those are on hold in topics.json.
+
+Applied (PR, 2026-12-14): riddle title rule, phenomenon-first hook, question chapters and a closing that answers the opening line, 1,900 to 2,300 words, light thumbnail template with a public-domain patent drawing as variant 3 (pipeline/thumb_photo.py, no Cloudflare neurons), a "precision" category at 40 percent of the queue with riddle working titles (pipeline/next.py, topics.json). Not applied: cadence (Murat's call), uploaded multi-language captions.

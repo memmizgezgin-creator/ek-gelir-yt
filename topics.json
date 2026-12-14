@@ -1,5 +1,5 @@
 {
-  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday. Topics with a \"series\" key (config/series.json) go first, in series order, so a series finishes within about a week.",
+  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday. Topics with a \"series\" key (config/series.json) go first, in series order, so a series finishes within about a week. Since 2026-12-14 (competitor study): the categorized queue mixes precision 40 percent (engineering riddles in machining, metals and measurement, ordered by \"rank\"), forgotten 15, disaster 15, war 10, espionage 10, fortune 10. Topics with \"hold\" are skipped (hold_reason says why).",
   "topics": [
     {
       "id": "001",
@@ -156,7 +156,9 @@
       "slug": "whitworth-threads",
       "group": "A",
       "title": "What Happened to Whitworth Threads? The First Standard Screw Thread",
-      "status": "todo"
+      "status": "todo",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
     },
     {
       "id": "022",
@@ -183,8 +185,11 @@
       "id": "025",
       "slug": "bessemer-converter",
       "group": "B",
-      "title": "What Happened to the Bessemer Converter? The Fire-Breathing Vessel That Made Cheap Steel",
-      "status": "todo"
+      "title": "Why Does Blowing Cold Air Through Molten Iron Make It Hotter?",
+      "status": "todo",
+      "cat": "precision",
+      "rank": 3,
+      "brief": "Bessemer converter: carbon and silicon burn as fuel, the blow, the phosphorus failure and Thomas-Gilchrist's fix, Mushet's spiegeleisen. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
     },
     {
       "id": "026",
@@ -197,8 +202,11 @@
       "id": "027",
       "slug": "steam-hammers",
       "group": "B",
-      "title": "What Happened to Steam Hammers? Nasmyth's Giant That Could Crack an Egg",
-      "status": "todo"
+      "title": "How Could a Hammer Big Enough to Forge Ship Shafts Crack an Egg?",
+      "status": "todo",
+      "cat": "precision",
+      "rank": 7,
+      "brief": "Nasmyth steam hammer: the Great Britain paddle shaft problem, the 1839 sketch, control of the blow, the egg demonstration (fact-check it). Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
     },
     {
       "id": "028",
@@ -397,17 +405,21 @@
       "id": "063",
       "slug": "file-cutters",
       "group": "R",
-      "title": "The History of File Cutters: The Trade That Cut Every Tooth by Hand",
+      "title": "How Did One Man Cut Every Tooth of a File by Hand?",
       "status": "todo",
-      "brief": "Trade-history format. Hand file cutting with chisel and hammer on a lead block, the speed of a skilled cutter, lead poisoning, the file-cutting machines that ended the trade, Nicholson and Sheffield. Give named workers where sources allow."
+      "brief": "Sheffield file cutters: hammer and chisel on a lead block, teeth per inch, the file-cutting machine fight, lead poisoning. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "cat": "precision",
+      "rank": 8
     },
     {
       "id": "064",
       "slug": "before-carbide-hard-steel",
       "group": "R",
-      "title": "Before Carbide: How Did Machinists Actually Cut Hardened Steel?",
+      "title": "How Did They Cut Hardened Steel Before Anything Was Harder?",
       "status": "todo",
-      "brief": "'Before X: how did they actually...' format (Before CNC on another channel: 151K). Carbon steel, grinding instead of cutting, annealing then rehardening, the first HSS and Stellite jobs. Practical shop detail for retired machinists. Do not retell the Hardness Race episodes; link to them."
+      "brief": "Before carbide: grinding, emery and corundum wheels, annealing then re-hardening, tool steels at their limit. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "cat": "precision",
+      "rank": 4
     },
     {
       "id": "065",
@@ -449,7 +461,9 @@
       "group": "R",
       "title": "The Lathe That Made Every Other Machine Possible",
       "status": "todo",
-      "why": "Machine tool as root of everything, like Machine Thinking 'The 1751 Machine that Made Everything' (9.7x) and 'Origins of Precision' (3M search views)."
+      "why": "Machine tool as root of everything, like Machine Thinking 'The 1751 Machine that Made Everything' (9.7x) and 'Origins of Precision' (3M search views).",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
     },
     {
       "id": "053",
@@ -457,7 +471,9 @@
       "group": "R",
       "title": "Why Cannon Makers Built the Machine That Saved the Steam Engine",
       "status": "todo",
-      "why": "Odd-process-with-a-surprising-reason pattern like Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (11.8x)."
+      "why": "Odd-process-with-a-surprising-reason pattern like Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (11.8x).",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
     },
     {
       "id": "054",
@@ -471,9 +487,12 @@
       "id": "055",
       "slug": "gun-drilling-machines",
       "group": "R",
-      "title": "The Drill That Could Bore a Straight Hole Down a Rifle Barrel",
+      "title": "How Do You Drill a Hole Ten Feet Long and Keep It Straight?",
       "status": "todo",
-      "why": "Gap topic: 'What Happened to Gun Drilling Machines?' has 174,279 views (fr) with few English equivalents; odd-process-with-a-surprising-reason pattern like Dustrialize shot towers (11.8x)."
+      "why": "Gap topic: 'What Happened to Gun Drilling Machines?' has 174,279 views (fr) with few English equivalents; odd-process-with-a-surprising-reason pattern like Dustrialize shot towers (11.8x).",
+      "cat": "precision",
+      "rank": 1,
+      "brief": "Deep-hole drilling: gun barrels and long shafts, why a drill wanders, the D-bit and the gun drill with coolant through the tool, the work spinning instead of the drill. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
     },
     {
       "id": "056",
@@ -511,7 +530,9 @@
       "group": "R",
       "title": "The Screw Thread That Almost Cost the Allies the War",
       "status": "todo",
-      "why": "Gap: Japanese screw-history video 474,734 views (ja) while the top English result for our lathe/machining searches is a general 3M-view history, nothing on thread incompatibility; pattern of Dustrialize 'The Invention That Turned Iron Into an Empire' (17.6x)."
+      "why": "Gap: Japanese screw-history video 474,734 views (ja) while the top English result for our lathe/machining searches is a general 3M-view history, nothing on thread incompatibility; pattern of Dustrialize 'The Invention That Turned Iron Into an Empire' (17.6x).",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
     },
     {
       "id": "068",
@@ -519,7 +540,9 @@
       "group": "R",
       "title": "The Machine That Cut Every Gear in Your Car, and Almost Nobody Knows Its Name",
       "status": "todo",
-      "why": "Machine Thinking 'The 1751 Machine that Made Everything' (9.7x, 6.1M views): one unsung machine behind everything, applied to the gear hobber."
+      "why": "Machine Thinking 'The 1751 Machine that Made Everything' (9.7x, 6.1M views): one unsung machine behind everything, applied to the gear hobber.",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
     },
     {
       "id": "069",
@@ -536,7 +559,9 @@
       "title": "The Blocks That Stick Together Without Glue: Johansson and the Birth of Exact Measurement",
       "status": "todo",
       "why": "Murat/coordinator 2026-12-08: after the Hardness Race, a workshop mini-series. Physical-paradox hook (wringing: flat blocks cling with no glue), a named inventor (Carl Edvard Johansson), a decision/twist (Ford deal), and the audience is the trade.",
-      "brief": "Carl Edvard Johansson, the gauge blocks, wringing and why they stick, how he made them accurate to a millionth of an inch, Ford and the Cadillac demonstration, how they underpin every modern measurement. Sourced numbers only. Open with the paradox or a named person in the first 15 s."
+      "brief": "Carl Edvard Johansson, the gauge blocks, wringing and why they stick, how he made them accurate to a millionth of an inch, Ford and the Cadillac demonstration, how they underpin every modern measurement. Sourced numbers only. Open with the paradox or a named person in the first 15 s.",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
     },
     {
       "id": "071",
@@ -776,10 +801,11 @@
       "id": "097",
       "slug": "aluminium-napoleon-iii",
       "group": "N",
-      "cat": "fortune",
-      "title": "When Aluminium Cost More Than Gold: The Metal Napoleon III Served to Kings",
-      "brief": "Aluminium before Hall-Heroult, Deville, the price crash in 1886. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "cat": "precision",
+      "title": "Why Did Aluminium Cost More Than Gold When It Is in Every Lump of Clay?",
+      "brief": "Aluminium before Hall-Heroult: abundance vs extraction, Deville's sodium process, Napoleon III, the 1886 electrolysis, the Washington Monument cap. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo",
+      "rank": 9
     },
     {
       "id": "098",
@@ -821,28 +847,31 @@
       "id": "102",
       "slug": "brearley-stainless-steel",
       "group": "N",
-      "cat": "metal",
-      "title": "He Threw Away a Failed Steel Sample, Then Found the Metal That Never Rusts",
-      "brief": "Harry Brearley, Sheffield 1913, stainless steel, the cutlery trade. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "cat": "precision",
+      "title": "Why Doesn't Stainless Steel Rust When Steel Does?",
+      "brief": "Harry Brearley 1913 Sheffield, the chromium oxide film, etching test that failed, cutlery and the patent story. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo",
+      "rank": 6
     },
     {
       "id": "103",
       "slug": "wootz-damascus-steel",
       "group": "N",
-      "cat": "metal",
-      "title": "The Lost Secret of Damascus Steel",
-      "brief": "Wootz steel, carbon nanotubes claim, why the recipe was lost. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "cat": "precision",
+      "title": "How Did Smiths Make Damascus Steel Without Knowing What Was in It?",
+      "brief": "Wootz and Damascus blades: carbide bands, trace vanadium, why the recipe was lost; no myths stated as fact. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo",
+      "rank": 13
     },
     {
       "id": "104",
       "slug": "huntsman-crucible-steel",
       "group": "N",
-      "cat": "metal",
-      "title": "The Clockmaker Who Made Steel Pure Enough for Sheffield to Dominate the World",
-      "brief": "Benjamin Huntsman crucible steel 1740s, secrecy, Sheffield. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "cat": "precision",
+      "title": "Why Did Sheffield Melt Steel That Was Already Steel?",
+      "brief": "Benjamin Huntsman crucible steel: blister steel was uneven, clock springs, the clay crucible and coke heat, the secret and its theft. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo",
+      "rank": 10
     },
     {
       "id": "105",
@@ -851,6 +880,58 @@
       "cat": "metal",
       "title": "The Machine That Made Every Other Machine Possible",
       "brief": "Henry Maudslay's screw-cutting lathe (1800), precision, standardised screws. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
+      "status": "todo",
+      "hold": true,
+      "hold_reason": "Covered by a competitor channel (Inked Engineering) in Nov/Dec 2026; a remake would look like a copy. Revisit only with a clearly different riddle (docs/competitors.md, 2026-12-14)."
+    },
+    {
+      "id": "106",
+      "slug": "steel-ball-grinding",
+      "group": "N",
+      "cat": "precision",
+      "rank": 2,
+      "title": "How Do You Make a Steel Ball Perfectly Round When Nothing Can Hold It?",
+      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo"
+    },
+    {
+      "id": "107",
+      "slug": "rifling-machine",
+      "group": "N",
+      "cat": "precision",
+      "rank": 5,
+      "title": "How Do You Cut a Spiral Groove Inside a Barrel You Cannot See Into?",
+      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo"
+    },
+    {
+      "id": "108",
+      "slug": "coolidge-ductile-tungsten",
+      "group": "N",
+      "cat": "precision",
+      "rank": 11,
+      "title": "How Did They Draw a Wire From a Metal Nobody Could Melt?",
+      "brief": "William Coolidge at GE, 1906 to 1910: pressed and sintered tungsten powder, hot swaging and drawing to make it ductile, light bulb filaments, the road to sintered carbide. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo"
+    },
+    {
+      "id": "109",
+      "slug": "universal-milling-machine",
+      "group": "N",
+      "cat": "precision",
+      "rank": 12,
+      "title": "Why Was the First Universal Milling Machine Built to Make Drills?",
+      "brief": "Joseph R. Brown, Brown and Sharpe, 1861 to 1862: cutting the spiral flutes of twist drills, the dividing head geared to the table (fact-check the details). Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo"
+    },
+    {
+      "id": "110",
+      "slug": "musket-gauges-interchangeable",
+      "group": "N",
+      "cat": "precision",
+      "rank": 14,
+      "title": "How Did They Make Musket Parts Fit Any Gun Before Anyone Could Measure a Thousandth?",
+      "brief": "John Hall at Harpers Ferry, 1820s: fixtures and go/no-go gauges instead of measuring, the 1827 test, the American system of manufactures. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
       "status": "todo"
     }
   ]
