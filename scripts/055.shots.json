@@ -1,0 +1,931 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "shots": [
+  {
+   "s": 0,
+   "type": "illus",
+   "prompt": "A steel bar clamped in a deep-hole drilling lathe, a long slender drill disappearing into the end of the bar, a fine stream of oil running from the chuck, machinist in a flat cap watching the machine from the side",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "illus",
+   "prompt": "A very long solid steel bar lying along a lathe bed, ten feet of bar stretching away into the dim workshop, the drill entering only at the near end",
+   "move": "right"
+  },
+  {
+   "s": 2,
+   "type": "illus",
+   "prompt": "Close-up of a machinist's weathered hand resting on a long steel bar while he listens, daylight from tall workshop windows, plain bare wall behind",
+   "move": "out"
+  },
+  {
+   "s": 3,
+   "type": "illus",
+   "prompt": "A thick steel bar cut open lengthwise on a workbench, showing a drilled hole that curves toward the outer wall, a broken drill tip lying at the break-out, clean blank steel surfaces",
+   "move": "left"
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "A male machinist in a flat cap and leather apron stands at a long drilling lathe, hands on his hips, looking puzzled at a long steel bar, tall windows, belts overhead",
+   "move": "in"
+  },
+  {
+   "s": 5,
+   "type": "title",
+   "text": "THE DRILL NOBODY CAN SEE",
+   "prompt": "A long steel bar in a deep-hole drilling lathe, a drill entering one end, a faint glow of light at the far end of the dark bar, workshop gloom with shafts of window light",
+   "move": "right"
+  },
+  {
+   "s": 6,
+   "type": "illus",
+   "prompt": "An early 1700s French foundry town street at dawn, stone houses and a river, smoke rising from a distant foundry chimney, a man in a long coat seen from behind walking toward it, candle-lit windows",
+   "move": "out"
+  },
+  {
+   "s": 7,
+   "type": "illus",
+   "prompt": "A British ironworks of the 1770s, a blast furnace glowing at dusk, a stout ironmaster in a long coat and tricorn hat seen from behind, workers moving iron with long tongs",
+   "move": "left"
+  },
+  {
+   "s": 8,
+   "type": "illus",
+   "prompt": "Two clean wooden models of a cannon and a drill laid side by side on a plain wooden table, daylight from a small deep window",
+   "move": "in"
+  },
+  {
+   "s": 9,
+   "type": "illus",
+   "prompt": "A cannon barrel turning on its axis, mounted horizontally between wooden supports in a stone workshop, a worker turning a big wooden wheel to rotate it, daylight from tall windows",
+   "move": "right"
+  },
+  {
+   "s": 10,
+   "type": "illus",
+   "prompt": "A stationary drill bar held firm in a heavy wooden frame while a cannon rotates beside it, side view, iron shavings on the floor, daylight from tall windows",
+   "move": "out"
+  },
+  {
+   "s": 11,
+   "type": "words",
+   "lines": [
+    "ONE CUTTING LIP",
+    "A GROOVE TO",
+    "ITS CENTRE LINE"
+   ]
+  },
+  {
+   "s": 12,
+   "type": "illus",
+   "prompt": "Oil spraying through a hollow drill into a deep narrow hole in a steel bar, a metal tube and a plain pipe nozzle feeding it, bright oily sheen on the steel, workshop gloom",
+   "move": "in"
+  },
+  {
+   "s": 13,
+   "type": "photo",
+   "file": "bar-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 14,
+   "type": "illus",
+   "prompt": "Extreme close-up of a slim twist drill flexing slightly as it bites into steel, bright curled chips, shallow depth of field",
+   "move": "out"
+  },
+  {
+   "s": 15,
+   "type": "illus",
+   "prompt": "A thin steel rod being pushed sideways at its tip by a blunt wooden block until it bows, plain workbench, side view",
+   "move": "left"
+  },
+  {
+   "s": 16,
+   "type": "illus",
+   "prompt": "A hard grey lump in a steel bar being hit by a drill point, the drill skidding sideways, curled chips and sparks, close-up",
+   "move": "in"
+  },
+  {
+   "s": 17,
+   "type": "illus",
+   "prompt": "A drill in a steel bar leaning further and further to one side, the cut widening on one flank, cutaway-style photograph of a sectioned bar on a bench",
+   "move": "right"
+  },
+  {
+   "s": 18,
+   "type": "illus",
+   "prompt": "An old shop manual bound in plain dark cloth, lying closed on a machinist's bench beside calipers and a drill, no text on the cover, daylight from a window",
+   "move": "out"
+  },
+  {
+   "s": 19,
+   "type": "illus",
+   "prompt": "A sectioned steel block on a bench showing a drilled hole bending away from the straight line, a wedge-shaped wall of metal at the drill point, a steel rule laid beside it, clean surfaces",
+   "move": "left"
+  },
+  {
+   "s": 20,
+   "type": "words",
+   "lines": [
+    "THE BEND",
+    "FEEDS THE BEND"
+   ]
+  },
+  {
+   "s": 21,
+   "type": "illus",
+   "prompt": "A machinist holding a short twist drill beside a block of steel, measuring five drill widths along the block with a steel rule, daylight from a tall window",
+   "move": "right"
+  },
+  {
+   "s": 22,
+   "type": "compare",
+   "title": "HOLE DEPTH",
+   "left": [
+    "TWIST DRILL",
+    "5 x DIAMETER"
+   ],
+   "right": [
+    "TEN-FOOT HOLE",
+    "120 x DIAMETER"
+   ]
+  },
+  {
+   "s": 23,
+   "type": "illus",
+   "prompt": "A big cannon mould of packed sand and clay in an 18th century foundry pit, workers in leather aprons and caps lowering a long mould, oil lamp glow and furnace light, no electric bulbs",
+   "move": "left"
+  },
+  {
+   "s": 24,
+   "type": "illus",
+   "prompt": "A long clay core shaped like a cannon bore hanging inside an open iron mould, held at its ends by iron bars, foundrymen in flat caps seen at the edge, furnace glow",
+   "move": "in"
+  },
+  {
+   "s": 25,
+   "type": "illus",
+   "prompt": "Molten iron pouring from a ladle into a cannon mould, the clay core inside shifting slightly off centre, sparks and orange glare, foundrymen in leather aprons",
+   "move": "right"
+  },
+  {
+   "s": 26,
+   "type": "illus",
+   "prompt": "Two foundry workers in leather aprons standing before a cooled cast cannon, one frowning, one pointing at the muzzle, dim foundry interior",
+   "move": "out"
+  },
+  {
+   "s": 27,
+   "type": "illus",
+   "prompt": "A solid cast iron cannon blank clamped on a bench with a drill entering its end, the drill veering off, iron chips on the floor, foundry daylight",
+   "move": "left"
+  },
+  {
+   "s": 28,
+   "type": "illus",
+   "prompt": "A cannon muzzle cut across showing a bore clearly off centre, thick wall on one side and thin on the other, held by two workmen, daylight from a doorway",
+   "move": "in"
+  },
+  {
+   "s": 29,
+   "type": "illus",
+   "prompt": "A pensive foundry master in a long coat standing alone in a large empty foundry, seen from behind, looking at a row of cannon blanks, shafts of daylight",
+   "move": "right"
+  },
+  {
+   "s": 30,
+   "type": "words",
+   "lines": [
+    "JEAN MARITZ",
+    "BORN 1680",
+    "BURGDORF, SWITZERLAND"
+   ]
+  },
+  {
+   "s": 31,
+   "type": "illus",
+   "prompt": "A stone royal foundry yard in France in the 1710s, rows of cast cannon laid on timber, an official in a long coat and wig seen from behind inspecting them",
+   "move": "left"
+  },
+  {
+   "s": 32,
+   "type": "words",
+   "lines": [
+    "1713",
+    "A VERTICAL",
+    "DRILLING MACHINE"
+   ]
+  },
+  {
+   "s": 33,
+   "type": "illus",
+   "prompt": "A tall vertical drilling machine in a stone foundry, a drill standing upright and turning, a heavy cannon hanging from chains above it ready to be lowered, workers on a wooden scaffold",
+   "move": "right"
+  },
+  {
+   "s": 34,
+   "type": "illus",
+   "prompt": "A heavy cannon hanging from a wooden crane above a vertical drill, workers watching, daylight from high windows",
+   "move": "out"
+  },
+  {
+   "s": 35,
+   "type": "illus",
+   "prompt": "The cannon slowly descending onto the upright turning drill, chains taut, shavings rising, workers holding ropes",
+   "move": "left"
+  },
+  {
+   "s": 36,
+   "type": "illus",
+   "prompt": "A worker shaking his head beside a vertical boring machine, a crooked hole visible in the cannon end, dim foundry",
+   "move": "in"
+  },
+  {
+   "s": 38,
+   "type": "illus",
+   "prompt": "A drill turning while the heavy workpiece sinks onto it, close side view of the point wobbling inside a hole, iron chips, shallow depth of field",
+   "move": "right"
+  },
+  {
+   "s": 39,
+   "type": "illus",
+   "prompt": "A bore in a cannon blank with a ragged, widening groove at one side, extreme close-up of rough iron, raking light",
+   "move": "out"
+  },
+  {
+   "s": 40,
+   "type": "illus",
+   "prompt": "A craftsman in a long coat and wig seen from behind in a cluttered 1720s workshop, wooden models and iron parts on benches, daylight from a window",
+   "move": "left"
+  },
+  {
+   "s": 41,
+   "type": "illus",
+   "prompt": "A cannon laid horizontally in a wooden cradle, an inventor in a long coat seen from behind sketching nothing, only gazing at it, daylight through tall windows",
+   "move": "in"
+  },
+  {
+   "s": 42,
+   "type": "illus",
+   "prompt": "Two halves of a puzzle: a cannon on a wooden cradle and a drill bar on a bench, half in light and half in shadow, still life",
+   "move": "right"
+  },
+  {
+   "s": 43,
+   "type": "words",
+   "lines": [
+    "AROUND 1734",
+    "THE CANNON",
+    "LAID ON ITS SIDE"
+   ]
+  },
+  {
+   "s": 44,
+   "type": "photo",
+   "file": "cannon-1.jpg",
+   "move": "left"
+  },
+  {
+   "s": 45,
+   "type": "illus",
+   "prompt": "A solid cast cannon turning slowly between wooden supports while a fixed boring bar cuts into its muzzle, long curls of iron falling, stone foundry with tall windows",
+   "move": "in"
+  },
+  {
+   "s": 46,
+   "type": "illus",
+   "prompt": "A cannon ball fitting snugly into the clean straight bore of a cannon muzzle, a workman's hand placing it, close-up, daylight",
+   "move": "right"
+  },
+  {
+   "s": 47,
+   "type": "illus",
+   "prompt": "A broken clay core in pieces lying on the foundry floor, dusty and abandoned, foundry shaft of light",
+   "move": "out"
+  },
+  {
+   "s": 48,
+   "type": "photo",
+   "file": "cannon-3.jpg",
+   "move": "left"
+  },
+  {
+   "s": 49,
+   "type": "illus",
+   "prompt": "A foundry master standing thoughtfully in front of a horizontal boring machine, hand on chin, seen from behind",
+   "move": "in"
+  },
+  {
+   "s": 50,
+   "type": "illus",
+   "prompt": "A plain wooden shelf with a shop handbook in a plain dark cover lying open to a page of diagrams without readable text, a pair of spectacles beside it, window light",
+   "move": "right"
+  },
+  {
+   "s": 51,
+   "type": "illus",
+   "prompt": "A steel bar spinning in a lathe chuck while a stationary drill is fed into its end, the drill trembling then settling into a perfect circle, side view",
+   "move": "out"
+  },
+  {
+   "s": 52,
+   "type": "illus",
+   "prompt": "Close-up of a drill point inside a hole, the steel bar rotating around it, bright oily chips, shallow depth of field",
+   "move": "left"
+  },
+  {
+   "s": 53,
+   "type": "illus",
+   "prompt": "A drill tip being drawn gently back to the centre of a rotating steel bar, a sectioned bar showing a perfectly central hole, clean bright steel",
+   "move": "in"
+  },
+  {
+   "s": 54,
+   "type": "compare",
+   "title": "WHICH WAY?",
+   "left": [
+    "THE HOLE FOLLOWS",
+    "THE DRILL LINE"
+   ],
+   "right": [
+    "THE HOLE FOLLOWS",
+    "THE BAR AXIS"
+   ]
+  },
+  {
+   "s": 55,
+   "type": "illus",
+   "prompt": "A cosy machinist's workbench with a mug and a small notepad with no writing, lit by a window, an invitation to think",
+   "move": "out"
+  },
+  {
+   "s": 56,
+   "type": "words",
+   "lines": [
+    "THE HOLE FOLLOWS",
+    "THE AXIS",
+    "OF THE BAR"
+   ]
+  },
+  {
+   "s": 57,
+   "type": "illus",
+   "prompt": "A thin drill bar pushed sideways against the wall of a hole, side cutaway of a steel bar on a bench, clean surfaces",
+   "move": "in"
+  },
+  {
+   "s": 58,
+   "type": "illus",
+   "prompt": "A drill tip gripped at the centre of a spinning steel bar, long exposure of the rotating bar blurred around a sharp still point",
+   "move": "right"
+  },
+  {
+   "s": 59,
+   "type": "illus",
+   "prompt": "A 1700s Dutch harbour with sailing ships and brick warehouses, a man in a long coat and his young son seen from behind boarding a small vessel, grey sea light",
+   "move": "out"
+  },
+  {
+   "s": 60,
+   "type": "illus",
+   "prompt": "A small 1710s Dutch fishing town street with gabled brick houses and a canal in morning light, a family walking, seen from behind",
+   "move": "left"
+  },
+  {
+   "s": 61,
+   "type": "photo",
+   "file": "foundry-1.jpg",
+   "label": "Royal Arsenal, Woolwich",
+   "move": "in"
+  },
+  {
+   "s": 62,
+   "type": "photo",
+   "file": "cannon-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 63,
+   "type": "illus",
+   "prompt": "A Dutch gun foundry of the 1750s, a horizontal boring machine with a large wooden water wheel in the background, workers in caps and aprons, daylight from tall windows",
+   "move": "out"
+  },
+  {
+   "s": 64,
+   "type": "illus",
+   "prompt": "A cannon being reamed vertically in an 18th century arsenal workshop, a tall wooden frame above a cast gun, workers on a scaffold, dusty shafts of light",
+   "move": "left"
+  },
+  {
+   "s": 65,
+   "type": "photo",
+   "file": "foundry-15.jpg",
+   "move": "in"
+  },
+  {
+   "s": 66,
+   "type": "illus",
+   "prompt": "Two men in long coats shaking hands over a table in a candle-lit 1774 office, seen from behind, papers sealed and blank",
+   "move": "right"
+  },
+  {
+   "s": 67,
+   "type": "photo",
+   "file": "wilkinson-1.jpg",
+   "label": "John Wilkinson",
+   "move": "out"
+  },
+  {
+   "s": 68,
+   "type": "illus",
+   "prompt": "A cannon cast solid in a sand mould, no core, a foundry floor with iron flowing from a ladle into a plain solid mould, workers in leather aprons",
+   "move": "left"
+  },
+  {
+   "s": 69,
+   "type": "illus",
+   "prompt": "Water wheel driving a long horizontal shaft inside an 18th century ironworks, leather belts and wooden gearing, a cannon turning slowly, a boring bar with cutters entering its end",
+   "move": "in"
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "A 1700s ironmaster in a long coat seen from behind looking at a boring mill, a second man gesturing to indicate someone before him, ironworks daylight",
+   "move": "right"
+  },
+  {
+   "s": 71,
+   "type": "illus",
+   "prompt": "An old French workshop with a horizontal boring machine from the 1730s, the same arrangement in an earlier stone shop, dust in the light",
+   "move": "out"
+  },
+  {
+   "s": 72,
+   "type": "words",
+   "lines": [
+    "BUT WILKINSON",
+    "HELD THE PATENT"
+   ]
+  },
+  {
+   "s": 73,
+   "type": "illus",
+   "prompt": "An ironmaster at a desk in a stone office seen from behind, a letter being sealed with wax, no writing visible, candlelight",
+   "move": "in"
+  },
+  {
+   "s": 74,
+   "type": "illus",
+   "prompt": "Officers in 1779 uniforms and powdered wigs seen from behind, watching a cannon proof-firing test on a grey English field, smoke drifting",
+   "move": "right"
+  },
+  {
+   "s": 75,
+   "type": "illus",
+   "prompt": "A single candle burning on a table beside a puzzle-like arrangement of a cannon model and a cylinder model, dark background",
+   "move": "out"
+  },
+  {
+   "s": 76,
+   "type": "photo",
+   "file": "wilkinson-1.jpg",
+   "move": "left"
+  },
+  {
+   "s": 77,
+   "type": "photo",
+   "file": "bar-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 78,
+   "type": "words",
+   "lines": [
+    "TIPTON",
+    "8 MARCH 1776",
+    "50 INCH CYLINDER"
+   ]
+  },
+  {
+   "s": 79,
+   "type": "illus",
+   "prompt": "A freshly bored iron steam engine cylinder with a bright polished inner surface, workmen admiring it, ironworks daylight",
+   "move": "out"
+  },
+  {
+   "s": 80,
+   "type": "illus",
+   "prompt": "A short wide cylinder with a boring bar supported at both ends on heavy bearings, workmen turning a handle, iron workshop interior",
+   "move": "left"
+  },
+  {
+   "s": 81,
+   "type": "illus",
+   "prompt": "A long deep hole in a solid steel bar with a slim drill entering from one end, nothing at the far end to support it, a sectioned bar on a bench",
+   "move": "in"
+  },
+  {
+   "s": 82,
+   "type": "illus",
+   "prompt": "A slim drill extended into the dark deep hole of a long steel bar, the far end invisible in shadow, close-up, raking light",
+   "move": "right"
+  },
+  {
+   "s": 83,
+   "type": "illus",
+   "prompt": "A hole in a steel bar fully filled by a drill with sliding pads touching the walls, a sectioned bar showing the hole holding the tool",
+   "move": "out"
+  },
+  {
+   "s": 84,
+   "type": "illus",
+   "prompt": "An 1877 American gunsmith's workshop, a boring machine with a rotating arbor and a gun barrel mounted at an angle, workers in flat caps and aprons, daylight from tall windows",
+   "move": "left"
+  },
+  {
+   "s": 85,
+   "type": "illus",
+   "prompt": "A rifle barrel and a boring arbor turning in opposite directions on a lathe, belts running overhead, American workshop of 1877, daylight",
+   "move": "in"
+  },
+  {
+   "s": 86,
+   "type": "illus",
+   "prompt": "A long single-flute gun drill laid on a plain workbench in a museum-style display of 1890 machine tools, daylight from a tall window, no labels",
+   "move": "right"
+  },
+  {
+   "s": 87,
+   "type": "illus",
+   "prompt": "A 1919 machine shop with a Pratt and Whitney style deep-hole drilling machine, a drill with one groove, belts and line shafts overhead, machinists in flat caps",
+   "move": "out"
+  },
+  {
+   "s": 88,
+   "type": "illus",
+   "prompt": "Close-up of a gun drill with one cutting lip, an oil hole and a groove milled to the centre line, held in a machinist's hand, no markings, workshop light",
+   "move": "left"
+  },
+  {
+   "s": 89,
+   "type": "illus",
+   "prompt": "The point of a one-lip drill ground with its high spot to one side, close-up under a bench lamp on a grinding rest, clean steel",
+   "move": "in"
+  },
+  {
+   "s": 90,
+   "type": "illus",
+   "prompt": "A single cutting lip biting a hole in steel, close-up of the lip with a thin curl of steel, shallow depth of field",
+   "move": "right"
+  },
+  {
+   "s": 91,
+   "type": "illus",
+   "prompt": "Cutaway view of a gun drill pressing sideways against the wall of a deep hole, arrows implied by the sideways lean, sectioned steel bar, clean surfaces",
+   "move": "out"
+  },
+  {
+   "s": 92,
+   "type": "illus",
+   "prompt": "Close-up of hard carbide guide pads on the side of a gun drill sliding along the smooth bore wall, bright polished steel",
+   "move": "left"
+  },
+  {
+   "s": 93,
+   "type": "illus",
+   "prompt": "A patent drawing board in an engineer's office, a draughtsman seen from behind drawing a gun drill, no readable text, daylight window",
+   "move": "in"
+  },
+  {
+   "s": 94,
+   "type": "illus",
+   "prompt": "A gun drill riding in its own polished hole, side cutaway of a long hole with sliding pads touching the walls, clean surfaces",
+   "move": "right"
+  },
+  {
+   "s": 95,
+   "type": "illus",
+   "prompt": "A steel bar end face with a centre punch mark and a drill point hovering over it, close-up, raking light",
+   "move": "out"
+  },
+  {
+   "s": 96,
+   "type": "illus",
+   "prompt": "A drill point being aligned with a small starting hole in a steel bar, a machinist's eye very close, shallow depth of field",
+   "move": "left"
+  },
+  {
+   "s": 97,
+   "type": "photo",
+   "file": "bar-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 98,
+   "type": "illus",
+   "prompt": "A hardened steel guide bushing fixed in front of a steel bar, a gun drill about to pass through it, workshop close-up",
+   "move": "right"
+  },
+  {
+   "s": 99,
+   "type": "illus",
+   "prompt": "A long narrow bore seen end-on like a dark tunnel through a steel bar, tiny glint of light at the far end",
+   "move": "out"
+  },
+  {
+   "s": 100,
+   "type": "illus",
+   "prompt": "Packed steel chips jamming in a long narrow groove of a drill, close-up, oil glistening",
+   "move": "left"
+  },
+  {
+   "s": 101,
+   "type": "illus",
+   "prompt": "Oil pushed at high pressure through a hollow drill, a thick iron oil tube and pressure gauge with a blank face on a 1919 drilling machine, machinist in a flat cap beside it",
+   "move": "in"
+  },
+  {
+   "s": 102,
+   "type": "illus",
+   "prompt": "Oil flushing out of a drill point and returning along the chip groove carrying a stream of chips, sectioned view of a bar on a bench, glistening oil",
+   "move": "right"
+  },
+  {
+   "s": 103,
+   "type": "illus",
+   "prompt": "A machinist reading a shop handbook propped on a bench next to a machine with a speed dial, no text visible, daylight from a window",
+   "move": "out"
+  },
+  {
+   "s": 104,
+   "type": "photo",
+   "file": "barrel-1.jpg",
+   "move": "left"
+  },
+  {
+   "s": 105,
+   "type": "photo",
+   "file": "bar-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 106,
+   "type": "illus",
+   "prompt": "A machinist in a flat cap writing a warning in a notebook with a pencil, seen from the side, a drilling machine behind him, daylight",
+   "move": "right"
+  },
+  {
+   "s": 107,
+   "type": "illus",
+   "prompt": "A high pressure oil tube with a thick iron coupling on a drilling machine, drops of oil on the bed, close-up",
+   "move": "out"
+  },
+  {
+   "s": 108,
+   "type": "words",
+   "lines": [
+    "TRAPPED PRESSURE",
+    "THREW THE TAILSTOCK",
+    "BACK ALONG THE BED"
+   ]
+  },
+  {
+   "s": 109,
+   "type": "illus",
+   "prompt": "A wrecked drilling machine with a broken tailstock lying on its side on a shop floor, men in flat caps standing around it, dim workshop",
+   "move": "in"
+  },
+  {
+   "s": 110,
+   "type": "illus",
+   "prompt": "A heavy coiled buffer spring fitted at the end of a long lathe bed, close-up of iron and oil, workshop light",
+   "move": "right"
+  },
+  {
+   "s": 111,
+   "type": "illus",
+   "prompt": "A one-lip drill with a long slotted shaft held across a machinist's palms, close-up, daylight",
+   "move": "out"
+  },
+  {
+   "s": 112,
+   "type": "illus",
+   "prompt": "A grooved steel drill shaft bending slightly under load in a vise, close-up, workshop light",
+   "move": "left"
+  },
+  {
+   "s": 113,
+   "type": "words",
+   "lines": [
+    "AROUND 1940",
+    "GERMANY",
+    "A NEW METHOD"
+   ]
+  },
+  {
+   "s": 114,
+   "type": "illus",
+   "prompt": "A 1950s German machine tool factory floor in Bremen, long deep-hole boring machines in a row, men in overalls, tall steel-framed windows, black-and-white documentary look",
+   "move": "right"
+  },
+  {
+   "s": 115,
+   "type": "illus",
+   "prompt": "An engineer in work clothes seen from behind in a 1940s German workshop, examining a closed hollow steel tube beside a boring machine, chips flowing out through the tube",
+   "move": "out"
+  },
+  {
+   "s": 116,
+   "type": "illus",
+   "prompt": "A hollow boring head with oil being forced around it, 1940s German workshop, an engineer adjusting a pipe, oily mist",
+   "move": "left"
+  },
+  {
+   "s": 117,
+   "type": "illus",
+   "prompt": "A modern carbide-headed single flute drill with a bright tip, held to the light, shallow depth of field, clean steel, no markings",
+   "move": "in"
+  },
+  {
+   "s": 118,
+   "type": "illus",
+   "prompt": "A single deep hole drilled through a long steel bar, end-on glow of daylight through the hole, bar resting on a bench",
+   "move": "right"
+  },
+  {
+   "s": 119,
+   "type": "photo",
+   "file": "bar-1.jpg",
+   "move": "out"
+  },
+  {
+   "s": 120,
+   "type": "compare",
+   "title": "DEPTH PER DIAMETER",
+   "left": [
+    "TWIST DRILL",
+    "5 TO 1"
+   ],
+   "right": [
+    "GUN DRILL",
+    "300 TO 1"
+   ]
+  },
+  {
+   "s": 122,
+   "type": "illus",
+   "prompt": "A row of small and large drills laid on a bench in sizes from thin to thick, plain, no markings, workshop light",
+   "move": "in"
+  },
+  {
+   "s": 123,
+   "type": "illus",
+   "prompt": "A rifle barrel blank, long and slender, on a bench next to a ruler, daylight from a window",
+   "move": "right"
+  },
+  {
+   "s": 124,
+   "type": "words",
+   "lines": [
+    "TEN FEET",
+    "ONE INCH BAR",
+    "120 TO 1"
+   ]
+  },
+  {
+   "s": 125,
+   "type": "illus",
+   "prompt": "A cut-away engine cylinder head and crankcase on a bench showing long straight oil galleries drilled through them, clean grey iron",
+   "move": "left"
+  },
+  {
+   "s": 126,
+   "type": "photo",
+   "file": "barrel-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 127,
+   "type": "illus",
+   "prompt": "A purpose-built deep-hole drilling machine with a very long bed, a long bar mounted in two steady rests, workers in overalls, workshop",
+   "move": "right"
+  },
+  {
+   "s": 128,
+   "type": "illus",
+   "prompt": "A modern machining centre with a long single-lip drill entering a steel block, coolant streaming, clean steel, shallow depth of field",
+   "move": "out"
+  },
+  {
+   "s": 129,
+   "type": "illus",
+   "prompt": "Carbide gun drill heads laid in a line on a clean bench, close-up, no markings",
+   "move": "left"
+  },
+  {
+   "s": 130,
+   "type": "words",
+   "lines": [
+    "P20 MOULD STEEL",
+    "30 INCHES",
+    "A MINUTE"
+   ]
+  },
+  {
+   "s": 131,
+   "type": "illus",
+   "prompt": "A BTA drill tube advancing through a large steel bar on a big machine, coolant pouring, wide workshop view",
+   "move": "right"
+  },
+  {
+   "s": 132,
+   "type": "illus",
+   "prompt": "Close-up of a bright polished bore surface of a drilled hole, reflecting light, with a slim gauge entering it",
+   "move": "out"
+  },
+  {
+   "s": 133,
+   "type": "words",
+   "lines": [
+    "1919 HANDBOOK",
+    "130 SURFACE FEET",
+    "A MINUTE"
+   ]
+  },
+  {
+   "s": 134,
+   "type": "illus",
+   "prompt": "A machinist's handbook open beside an oil can on a bench, a steel rule and a drill, daylight, no readable text",
+   "move": "in"
+  },
+  {
+   "s": 135,
+   "type": "words",
+   "lines": [
+    "START THROUGH A BUSH",
+    "KEEP THE OIL FLOWING",
+    "NEVER LET CHIPS PACK"
+   ]
+  },
+  {
+   "s": 136,
+   "type": "illus",
+   "prompt": "A cutaway engine block with deep oil galleries running through it, glowing in a shaft of window light, clean grey iron",
+   "move": "out"
+  },
+  {
+   "s": 137,
+   "type": "illus",
+   "prompt": "Two machinists in flat caps facing each other across a lathe, one pointing at the workpiece and one pointing at the tool, daylight from windows",
+   "move": "left"
+  },
+  {
+   "s": 138,
+   "type": "illus",
+   "prompt": "A cannon rotating on its axis while a drill stays fixed, a quiet admiring view of the machine in an old foundry, daylight",
+   "move": "in"
+  },
+  {
+   "s": 139,
+   "type": "compare",
+   "title": "YOUR CHOICE",
+   "left": [
+    "OPTION A",
+    "Turn the work"
+   ],
+   "right": [
+    "OPTION B",
+    "Turn the tool"
+   ]
+  },
+  {
+   "s": 141,
+   "type": "illus",
+   "prompt": "A machinist in a flat cap watching a screen-free workshop door, relaxed pose, behind him a row of strange tools on a shelf, warm light, no text",
+   "move": "out"
+  },
+  {
+   "s": 142,
+   "type": "illus",
+   "prompt": "A tidy workbench with a coil of oil pipe, a tool box and a single drill, warm window light, invitation to keep watching",
+   "move": "left"
+  },
+  {
+   "s": 143,
+   "type": "illus",
+   "prompt": "A long steel bar in a lathe with a hole running through its middle, light shining through the end, the machinist looking down the bar, dramatic",
+   "move": "in"
+  },
+  {
+   "s": 144,
+   "type": "words",
+   "lines": [
+    "TURN THE STEEL",
+    "LET THE HOLE",
+    "HOLD THE DRILL"
+   ]
+  }
+ ]
+}
