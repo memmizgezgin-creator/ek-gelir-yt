@@ -27,7 +27,7 @@ W, H = 1080, 1920
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 QUEUE = ROOT / "shorts" / "queue.json"
-MIN_S, MAX_S = 30.0, 57.0   # plus the CTA_S end card; Studio 2026-12-03: 50-55 s Shorts retain best on this channel
+MIN_S, MAX_S = 30.0, 56.0   # plus the CTA_S end card, total stays under 60 s; Studio 2026-12-03: 50-55 s Shorts retain best on this channel
 FG_CROP_W, FG_CROP_H = 1920, 790   # top 790 rows (the long video's own captions sit below), a little trimmed at the sides
 FG_Y = 610               # where the picture sits in the vertical frame
 CAP_MARGIN_V = 500       # captions: bottom margin in the 1920 high frame
@@ -65,18 +65,30 @@ def overlay_png(hook: str, dst: Path) -> None:
     img.save(dst)
 
 
-def cta_png(vid: str, dst: Path) -> None:
-    """End card for the last seconds of a Short: send viewers to the full episode and ask for the subscribe.
-    Studio data 2026-12-03: Shorts carry the channel but almost nobody moves on to the long video or subscribes."""
+def cta_png(vid: str, dst: Path, question: str = "") -> None:
+    """End card for the last seconds of a Short: the open question the Short stopped on, and where the answer is.
+    Studio data 2026-12-03: Shorts carry the channel but almost nobody moves on to the long video or subscribes.
+    Ask Studio 2026-12-14: end Shorts on an open loop and point to the Related video link."""
     from series import find
     s, n, total = find(vid)
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    lines = [("WATCH THE FULL STORY", 92, (255, 200, 40)), ("on Lost Tool Archive: tap the channel name", 46, (255, 255, 255))]
+    q = question.strip().upper()
+    lines = []
+    if q:  # the question in one or two lines at 64 px, split at the word nearest the middle
+        f = ImageFont.truetype(BOLD, 64)
+        words = q.split()
+        parts = [q]
+        if d.textlength(q, font=f) > W - 140 and len(words) > 1:
+            cut = min(range(1, len(words)), key=lambda i: abs(len(" ".join(words[:i])) - len(q) / 2))
+            parts = [" ".join(words[:cut]), " ".join(words[cut:])]
+        lines += [(x, 64, (255, 200, 40)) for x in parts]
+    lines += [("THE ANSWER IS IN THE FULL VIDEO" if q else "WATCH THE FULL STORY", 70 if q else 92, (255, 255, 255) if q else (255, 200, 40)),
+              ("tap the linked video on this Short", 46, (255, 255, 255))]
     lines.append((f"Part {n} of {total}: {s['title']}" if s else "New machining history every week", 48, (235, 230, 220)))
     lines.append(("SUBSCRIBE", 70, (255, 255, 255)))
-    y = 1180
-    d.rectangle([40, y - 40, W - 40, y + 470], fill=(15, 12, 10, 225))
+    y = 1180 - (110 if q else 0)
+    d.rectangle([40, y - 40, W - 40, y + 470 + (110 if q else 0)], fill=(15, 12, 10, 225))
     for text, size, col in lines:
         f = ImageFont.truetype(BOLD, size)
         while d.textlength(text, font=f) > W - 140 and size > 30:
@@ -90,7 +102,7 @@ def cta_png(vid: str, dst: Path) -> None:
     img.save(dst)
 
 
-CTA_S = 2.5  # seconds the end card is held after the narration (frozen last frame), so it never covers captions
+CTA_S = 3.0  # seconds the end card is held after the narration (frozen last frame), so it never covers captions
 
 
 def ass_time(t: float) -> str:
@@ -146,6 +158,8 @@ def render(vid: str, src: Path) -> None:
     queue = load_json(QUEUE, [])
     for n, p in enumerate(picks, 1):
         a, b = clamp(p, sents)
+        if "answer_at" in p and int(p["answer_at"]) <= b:
+            log(f"{vid} short {n}: answer_at {p['answer_at']} is inside the run (last {b}), the Short gives the payoff away")
         if legacy and any(year.search(s["text"]) for s in sents[a:b + 1]):
             log(f"{vid} short {n}: skipped, it says a year and this episode's voice reads years badly")
             continue
@@ -153,7 +167,7 @@ def render(vid: str, src: Path) -> None:
         dur = t1 - t0
         png, ass, cta = dst_dir / f"overlay-{n}.png", dst_dir / f"cap-{n}.ass", dst_dir / f"cta-{n}.png"
         overlay_png(p["hook"], png)
-        cta_png(vid, cta)
+        cta_png(vid, cta, p.get("question", ""))
         captions_ass(sents[a:b + 1], t0, ass)
         out = dst_dir / f"{vid}-short-{n}.mp4"
         # both layers come from the top 790 rows, so the long video's own captions never show, not even blurred
@@ -224,7 +238,7 @@ def post_next(count: int) -> None:
         log(f"short {q['key']} posted: https://youtube.com/shorts/{vid_id}")
         if url:
             body = {"snippet": {"videoId": vid_id, "topLevelComment": {"snippet": {
-                "textOriginal": f"The full story is here: {url}"}}}}
+                "textOriginal": f"The answer is in the full story: {url}"}}}}
             r = requests.post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
                               headers={**auth, "Content-Type": "application/json"}, data=json.dumps(body), timeout=60)
             log(f"short {q['key']} comment: {r.status_code}")
