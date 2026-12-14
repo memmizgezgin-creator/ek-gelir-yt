@@ -1,100 +1,92 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "channels": [
-    "Dustrialize (median 21,011 views over 48 long videos)",
-    "Primal Space (median 1,778,455 views over 12 long videos)",
-    "Real Engineering (median 1,069,856 views over 26 long videos)",
-    "Asianometry (median 226,038 views over 37 long videos)",
-    "Curious Droid (median 208,710 views over 49 long videos)",
-    "Practical Engineering (median 1,368,486 views over 50 long videos)",
-    "The History Guy: History Deserves to Be Remembered (median 62,332 views over 50 long videos)",
-    "Machine Thinking (median 629,711 views over 21 long videos)"
+    "Dustrialize (median 21,387 views over 48 long videos)",
+    "Primal Space (median 1,799,000 views over 12 long videos)",
+    "Real Engineering (median 1,011,339 views over 24 long videos)",
+    "Asianometry (median 228,325 views over 37 long videos)",
+    "Curious Droid (median 208,907 views over 49 long videos)",
+    "Practical Engineering (median 1,373,078 views over 50 long videos)",
+    "The History Guy: History Deserves to Be Remembered (median 59,241 views over 50 long videos)",
+    "Machine Thinking (median 630,344 views over 21 long videos)"
   ],
   "rows": [
     {
       "channel": "Dustrialize",
       "title": "The Invention That Turned Iron Into an Empire — The Bessemer Converter",
-      "views": 369102,
-      "ratio": 17.6,
-      "age_days": 132,
+      "views": 370768,
+      "ratio": 17.3,
+      "age_days": 139,
       "url": "https://youtu.be/ZP7jTDAHryQ"
     },
     {
       "channel": "Curious Droid",
       "title": "What Is a Neutron Bomb?",
-      "views": 3557045,
-      "ratio": 17.0,
-      "age_days": 281,
+      "views": 3570965,
+      "ratio": 17.1,
+      "age_days": 288,
       "url": "https://youtu.be/4Y1s9PhH7PI"
     },
     {
       "channel": "Curious Droid",
       "title": "What Happens to You 6ft from an Exploding Atomic Bomb?",
-      "views": 2841061,
-      "ratio": 13.6,
-      "age_days": 99,
+      "views": 2867063,
+      "ratio": 13.7,
+      "age_days": 107,
       "url": "https://youtu.be/Q77sBy-RmbI"
     },
     {
       "channel": "Dustrialize",
       "title": "Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower — Shot Towers",
-      "views": 267763,
-      "ratio": 12.7,
-      "age_days": 85,
+      "views": 279272,
+      "ratio": 13.1,
+      "age_days": 92,
       "url": "https://youtu.be/DCYj33y1xkY"
     },
     {
       "channel": "Machine Thinking",
       "title": "The 1751 Machine that Made Everything",
-      "views": 6082480,
+      "views": 6083665,
       "ratio": 9.7,
-      "age_days": 3188,
+      "age_days": 3196,
       "url": "https://youtu.be/djB9oK6pkbA"
-    },
-    {
-      "channel": "The History Guy: History Deserves to Be Remembered",
-      "title": "The B-32 \"Dominator.\"",
-      "views": 579077,
-      "ratio": 9.3,
-      "age_days": 90,
-      "url": "https://youtu.be/jIaoJduStEU"
     },
     {
       "channel": "Dustrialize",
       "title": "The Floating Machines That Ate Entire Valleys — Gold Dredges",
-      "views": 145558,
-      "ratio": 6.9,
-      "age_days": 106,
+      "views": 146186,
+      "ratio": 6.8,
+      "age_days": 113,
       "url": "https://youtu.be/l0s0Boh_RMQ"
     },
     {
       "channel": "Curious Droid",
       "title": "Why Does SpaceX Use 33 Engines While NASA Used Just 5?",
-      "views": 1370102,
+      "views": 1370216,
       "ratio": 6.6,
-      "age_days": 901,
+      "age_days": 908,
       "url": "https://youtu.be/okK7oSTe2EQ"
     },
     {
       "channel": "Curious Droid",
       "title": "How Small Can You Make a Nuclear Weapon?",
-      "views": 1171294,
+      "views": 1173323,
       "ratio": 5.6,
-      "age_days": 450,
+      "age_days": 457,
       "url": "https://youtu.be/88c-0ZI-vXU"
     },
     {
       "channel": "Practical Engineering",
       "title": "Why Are Beach Holes So Deadly?",
-      "views": 7269804,
-      "ratio": 5.3,
-      "age_days": 614,
+      "views": 7351681,
+      "ratio": 5.4,
+      "age_days": 622,
       "url": "https://youtu.be/0kQXOTcEB_E"
     },
     {
       "channel": "Quantum Makers",
       "title": "This Is How The World's Strongest Anchor Chains Are Made | by @Satisfyingtech116",
-      "views": 33945254,
+      "views": 34421242,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/AYbMOjFxPSo",
@@ -103,7 +95,7 @@
     {
       "channel": "Veritasium",
       "title": "How Japanese Masters Turn Sand Into Swords",
-      "views": 22975177,
+      "views": 23042869,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/Tt6WQYtefXA",
@@ -112,7 +104,7 @@
     {
       "channel": "Mighty Builds",
       "title": "100 Most Dangerous And Most Powerful Machines | Ingenious Tools And Equipment EVER BUILT",
-      "views": 9118359,
+      "views": 9129191,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/RglPFY6xh6c",
@@ -121,7 +113,7 @@
     {
       "channel": "Universe Inside You",
       "title": "Pre-Egyptian Technology Left By an Advanced Civilization That Disappeared",
-      "views": 5686468,
+      "views": 5761122,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/K3uiMsqptOs",
@@ -130,7 +122,7 @@
     {
       "channel": "Machine Thinking",
       "title": "Origins of Precision",
-      "views": 3047639,
+      "views": 3049077,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/gNRnrn5DE58",
@@ -139,7 +131,7 @@
     {
       "channel": "HISTORY",
       "title": "How Steel Forged a US Empire | The Men Who Built America (S1, E3) | Full Episode | History",
-      "views": 3011300,
+      "views": 3014293,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/EI_4QDByiW4",
@@ -148,7 +140,7 @@
     {
       "channel": "Free Documentary - History",
       "title": "War Factories | Episode 4: General Motors | Free Documentary History",
-      "views": 2434176,
+      "views": 2436273,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/vrclztGCg6M",
@@ -157,7 +149,7 @@
     {
       "channel": "HISTORY",
       "title": "Modern Marvels: How Aluminum Built the Modern World (S13, E26) | Full Episode | History",
-      "views": 2389077,
+      "views": 2401376,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/OU3Go05_Kxg",
@@ -166,7 +158,7 @@
     {
       "channel": "History of Katana 【HOK】",
       "title": "Forging a Katana by a Japanese Swordsmith - Full Process Unveiled",
-      "views": 2296374,
+      "views": 2327650,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/-ECO5fkxGMs",
@@ -175,7 +167,7 @@
     {
       "channel": "Lehigh Valley Public Media | PBS39",
       "title": "Bethlehem Steel, The People Who Built America",
-      "views": 1951932,
+      "views": 1952456,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/2QTGiHOZZFU",
@@ -184,7 +176,7 @@
     {
       "channel": "Loades Of History ",
       "title": "The Secrets of Wootz Damascus Steel",
-      "views": 1859283,
+      "views": 1859671,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/OP8PCkcBZU4",
@@ -193,25 +185,16 @@
     {
       "channel": "HISTORY",
       "title": "Modern Marvels: The World's BIGGEST Machines (S9, E18) | Full Episode | History",
-      "views": 1781058,
+      "views": 1784676,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/ngJGDXTiX34",
       "search": "history of machine tools documentary"
     },
     {
-      "channel": "HISTORY",
-      "title": "Modern Marvels: Harvesting Technology Feeds the World (S11, E49) | Full Episode | History",
-      "views": 1778625,
-      "ratio": null,
-      "age_days": null,
-      "url": "https://youtu.be/KebnHpNXV0k",
-      "search": "history of machine tools documentary"
-    },
-    {
       "channel": "Steel Plant Museum of Western New York",
       "title": "Making Steel",
-      "views": 1590860,
+      "views": 1591277,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/9AMbKpeJRoU",
@@ -220,7 +203,7 @@
     {
       "channel": "Alec Steele",
       "title": "Forging Barrels Like It's 1718",
-      "views": 1448157,
+      "views": 1461381,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/-nUbfJO1nW8",
@@ -229,7 +212,7 @@
     {
       "channel": "Jesse Hu",
       "title": "Making China's Most Iconic Blade, the Jian",
-      "views": 1414508,
+      "views": 1427512,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/u-NTZ2rJHl8",
@@ -238,7 +221,7 @@
     {
       "channel": "PBS Documentaries",
       "title": "Ghost in the Machine | Full Documentary",
-      "views": 1191139,
+      "views": 1225526,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/dLQzVLtvdv8",
@@ -247,7 +230,7 @@
     {
       "channel": "Business Casual",
       "title": "America's Forgotten Titan: George Westinghouse",
-      "views": 916393,
+      "views": 916590,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/8tuXdlGBbcg",
@@ -256,7 +239,7 @@
     {
       "channel": "Shell",
       "title": "Mastering Metal Machining | Shell Historical Film Archive",
-      "views": 347810,
+      "views": 348468,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/YinS03voTwc",
@@ -265,16 +248,25 @@
     {
       "channel": "IntroBooks Education",
       "title": "History of Industrial Revolution Documentary",
-      "views": 320476,
+      "views": 320856,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/pl67IhTFH9g",
       "search": "history of machine tools documentary"
     },
     {
+      "channel": "Deep in the Undergrowth",
+      "title": "More Industrial Revelations - E10 -  Machine Tools",
+      "views": 283214,
+      "ratio": null,
+      "age_days": null,
+      "url": "https://youtu.be/dByz2CkGaAA",
+      "search": "history of machine tools documentary"
+    },
+    {
       "channel": "Design Docs",
       "title": "The Forgotten Movement That Invented Modern Design",
-      "views": 89448,
+      "views": 90426,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/8viO9Ey8EOU",
@@ -292,7 +284,7 @@
     {
       "channel": "uskaStudio",
       "title": "1.5 Hours of Banned & Forgotten Inventions",
-      "views": 5764,
+      "views": 5765,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/1HVmZcLr5sQ",
@@ -301,7 +293,7 @@
     {
       "channel": "Industrial Case Files",
       "title": "10 Forgotten Tesla Inventions That Could’ve Changed Everything",
-      "views": 4776,
+      "views": 4788,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/A--QcGb3jKQ",
@@ -310,7 +302,7 @@
     {
       "channel": "The Lustre Archive",
       "title": "10 Lost Inventions That Would Have Changed the World Forever",
-      "views": 1910,
+      "views": 1931,
       "ratio": null,
       "age_days": null,
       "url": "https://youtu.be/D3X_nNjfuOs",
@@ -344,12 +336,12 @@
       "search": "forgotten industrial invention"
     },
     {
-      "channel": "Vintage Technology ",
-      "title": "These 15 Forgotten Inventions Built Everything We Use Today !",
-      "views": 353,
+      "channel": "Parts That Changed History",
+      "title": "10 Revolutionary Inventions Everyone Forgot — And What Their Legacy Built",
+      "views": 600,
       "ratio": null,
       "age_days": null,
-      "url": "https://youtu.be/dQ9KwYmX9sg",
+      "url": "https://youtu.be/n6yp65B-Zjk",
       "search": "forgotten industrial invention"
     },
     {
@@ -367,325 +359,316 @@
       "lang": "ru",
       "channel": "Центральное Телевидение",
       "title": "Крупная банда фальшивомонетчиков в СССР. Что помогло остановить подпольный печатный станок",
-      "views": 2915569,
+      "views": 2923134,
       "url": "https://youtu.be/IJ42fXla3ks",
       "en_query": "history of metal cutting tools",
-      "en_top_views": 1849973
+      "en_top_views": 1852913
     },
     {
       "lang": "es",
       "channel": "OndaCC",
       "title": "Documental | Grandes INVENTOS de la Historia",
-      "views": 2807539,
+      "views": 2808589,
       "url": "https://youtu.be/g7C2FJutsKc",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "es",
       "channel": "Canal Encuentro",
       "title": "Máquinas y herramientas: Historia de las máquinas y herramientas",
-      "views": 1387382,
+      "views": 1387733,
       "url": "https://youtu.be/wfUElpIHMz8",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "pt",
       "channel": "Canal Encuentro",
       "title": "Máquinas y herramientas: Historia de las máquinas y herramientas",
-      "views": 1387382,
+      "views": 1387733,
       "url": "https://youtu.be/wfUElpIHMz8",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 6116978
     },
     {
       "lang": "es",
       "channel": "Eugenio Monesma - Documentales",
       "title": "Industria y maquinaria textil tradicional | Oficios Perdidos | Documental",
-      "views": 972368,
+      "views": 973255,
       "url": "https://youtu.be/Sy6cqZmLRk8",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "pt",
       "channel": "GURÚ Motivación - Historias que Inspiran ",
       "title": "Arreglaba máquinas que los japoneses no podían, Historia de Máximo San Román y Nova",
-      "views": 742963,
+      "views": 743984,
       "url": "https://youtu.be/G_2u8UuvV0o",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 6116978
     },
     {
       "lang": "es",
       "channel": "Farwell Investor",
       "title": "¿Como Crearon Caterpillar, John Deere y Bobcat? Documental",
-      "views": 604021,
+      "views": 604701,
       "url": "https://youtu.be/yFX37I1WZ6Q",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
+    },
+    {
+      "lang": "es",
+      "channel": "Brisa do Cedro",
+      "title": "O Leilão Riu do Torno de 14 Toneladas de R$200 do Menino — a Marinha Pagou R$1.300.000 por 11 Eixos",
+      "views": 496826,
+      "url": "https://youtu.be/aGHQ43Vhnew",
+      "en_query": "history of the lathe documentary",
+      "en_top_views": 3049077
+    },
+    {
+      "lang": "pt",
+      "channel": "Brisa do Cedro",
+      "title": "O Leilão Riu do Torno de 14 Toneladas de R$200 do Menino — a Marinha Pagou R$1.300.000 por 11 Eixos",
+      "views": 496826,
+      "url": "https://youtu.be/aGHQ43Vhnew",
+      "en_query": "history of machining documentary",
+      "en_top_views": 6116978
     },
     {
       "lang": "ja",
       "channel": "歴史雑記ヒストリカ",
       "title": "偉大なる発明・ネジの歴史と進化",
-      "views": 474734,
+      "views": 474882,
       "url": "https://youtu.be/QbVmB5PfEHk",
       "en_query": "history of the lathe",
-      "en_top_views": 3047639
-    },
-    {
-      "lang": "es",
-      "channel": "Brisa do Cedro",
-      "title": "O Leilão Riu do Torno de 14 Toneladas de R$200 do Menino — a Marinha Pagou R$1.300.000 por 11 Eixos",
-      "views": 472414,
-      "url": "https://youtu.be/aGHQ43Vhnew",
-      "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
-    },
-    {
-      "lang": "pt",
-      "channel": "Brisa do Cedro",
-      "title": "O Leilão Riu do Torno de 14 Toneladas de R$200 do Menino — a Marinha Pagou R$1.300.000 por 11 Eixos",
-      "views": 472414,
-      "url": "https://youtu.be/aGHQ43Vhnew",
-      "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 3049077
     },
     {
       "lang": "de",
       "channel": "Elias Richters Dokus",
       "title": "Die Aebi-Legende: Die Maschine, die dort fährt, wo kein Traktor kann",
-      "views": 349996,
+      "views": 360080,
       "url": "https://youtu.be/v9eYno68Cfg",
       "en_query": "history of machine tools",
-      "en_top_views": 69796992
+      "en_top_views": 9129191
     },
     {
       "lang": "es",
       "channel": "Así Somos La Red",
       "title": "Salfate se refirió a los misterios en torno a la imagen de la Virgen de Guadalupe",
-      "views": 321529,
+      "views": 321652,
       "url": "https://youtu.be/ZKIVOS2DhNU",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
-    },
-    {
-      "lang": "es",
-      "channel": "IntroBooks Education",
-      "title": "History of Industrial Revolution Documentary",
-      "views": 320476,
-      "url": "https://youtu.be/pl67IhTFH9g",
-      "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
-    },
-    {
-      "lang": "fr",
-      "channel": "IntroBooks Education",
-      "title": "History of Industrial Revolution Documentary",
-      "views": 320476,
-      "url": "https://youtu.be/pl67IhTFH9g",
-      "en_query": "history of high speed steel",
-      "en_top_views": 1625933
+      "en_top_views": 3049077
     },
     {
       "lang": "de",
       "channel": "IntroBooks Education",
       "title": "History of Industrial Revolution Documentary",
-      "views": 320475,
+      "views": 320863,
       "url": "https://youtu.be/pl67IhTFH9g",
       "en_query": "history of machine tools",
-      "en_top_views": 69796992
+      "en_top_views": 9129191
+    },
+    {
+      "lang": "es",
+      "channel": "IntroBooks Education",
+      "title": "History of Industrial Revolution Documentary",
+      "views": 320863,
+      "url": "https://youtu.be/pl67IhTFH9g",
+      "en_query": "history of the lathe documentary",
+      "en_top_views": 3049077
+    },
+    {
+      "lang": "fr",
+      "channel": "IntroBooks Education",
+      "title": "History of Industrial Revolution Documentary",
+      "views": 320863,
+      "url": "https://youtu.be/pl67IhTFH9g",
+      "en_query": "history of high speed steel",
+      "en_top_views": 1633189
     },
     {
       "lang": "es",
       "channel": "Creciendo Con Dios 🌱",
       "title": "La Parábola De Las Diez Vírgenes Gira En Torno A Un Detalle Que Casi Nadie Mira",
-      "views": 301060,
+      "views": 303240,
       "url": "https://youtu.be/qHgnBq6jYvE",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "es",
       "channel": "Más que torno | Joaquin Claveria",
       "title": "El museo de MÁQUINA-HERRAMIENTA más impresionante que jamás hayamos visto. TALLER del siglo XIX",
-      "views": 284990,
+      "views": 285362,
       "url": "https://youtu.be/L8FaCiaUQK4",
       "en_query": "history of the lathe documentary",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "pt",
       "channel": "Más que torno | Joaquin Claveria",
       "title": "El museo de MÁQUINA-HERRAMIENTA más impresionante que jamás hayamos visto. TALLER del siglo XIX",
-      "views": 284990,
+      "views": 285362,
       "url": "https://youtu.be/L8FaCiaUQK4",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 6116978
     },
     {
       "lang": "pt",
       "channel": "HAMs46n4g11n",
       "title": "Maquinas Operatrizes - Sua Historia",
-      "views": 258192,
+      "views": 258240,
       "url": "https://youtu.be/CIy52J2UKec",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 6116978
     },
     {
       "lang": "ja",
       "channel": "ずんだちゃん",
       "title": "艦これオタク達、廃棄寸前の「戦艦大和の主砲旋盤」を伝説に変えてしまうｗｗ",
-      "views": 250581,
+      "views": 251455,
       "url": "https://youtu.be/Xc6fALPLh_g",
       "en_query": "history of the lathe",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "de",
       "channel": "Futurology — An Optimistic Future",
       "title": "The History of Automation [Documentary]",
-      "views": 192188,
+      "views": 192270,
       "url": "https://youtu.be/tZh__3lmNe0",
       "en_query": "history of machine tools",
-      "en_top_views": 69796992
+      "en_top_views": 9129191
     },
     {
       "lang": "fr",
       "channel": "Futurology — An Optimistic Future",
       "title": "The History of Automation [Documentary]",
-      "views": 192188,
+      "views": 192270,
       "url": "https://youtu.be/tZh__3lmNe0",
       "en_query": "history of high speed steel",
-      "en_top_views": 1625933
+      "en_top_views": 1633189
     },
     {
       "lang": "pt",
       "channel": "Futurology — An Optimistic Future",
       "title": "The History of Automation [Documentary]",
-      "views": 192188,
+      "views": 192270,
       "url": "https://youtu.be/tZh__3lmNe0",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
-    },
-    {
-      "lang": "fr",
-      "channel": "The Bird Observer",
-      "title": "What Happened to Gun Drilling Machines? How Rifle Barrels Were Bored Straight Through Solid Steel",
-      "views": 188003,
-      "url": "https://youtu.be/qSfP_VPg7VA",
-      "en_query": "history of high speed steel",
-      "en_top_views": 1625933
+      "en_top_views": 6116978
     },
     {
       "lang": "pt",
       "channel": "NAGA ",
       "title": "Automatización Total: El Futuro en Que las Máquinas lo Hacen Todo (Documental de Ciencia Ficción)",
-      "views": 183333,
+      "views": 183559,
       "url": "https://youtu.be/XBTQ7V-V978",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 6116978
     },
     {
       "lang": "fr",
       "channel": "Frontières de l’Infini | Frontiers of Infinity",
       "title": "Des machines antiques plus précises que les nôtres",
-      "views": 168168,
+      "views": 169388,
       "url": "https://youtu.be/aNS_FbXOfec",
       "en_query": "history of high speed steel",
-      "en_top_views": 1625933
+      "en_top_views": 1633189
+    },
+    {
+      "lang": "pt",
+      "channel": "DroneScapes",
+      "title": "Precision at the Thermal Limit: The Science of Metal Cutting | Restored History",
+      "views": 166475,
+      "url": "https://youtu.be/Odgi5zBgb84",
+      "en_query": "history of machining documentary",
+      "en_top_views": 6116978
+    },
+    {
+      "lang": "fr",
+      "channel": "DroneScapes",
+      "title": "Precision at the Thermal Limit: The Science of Metal Cutting | Restored History",
+      "views": 166474,
+      "url": "https://youtu.be/Odgi5zBgb84",
+      "en_query": "history of high speed steel",
+      "en_top_views": 1633189
     },
     {
       "lang": "de",
       "channel": "Alte Industrie",
       "title": "Wie nur ein Fehler Deutschlands größtes Maschinenbau-Imperium zerstörte",
-      "views": 163567,
+      "views": 163915,
       "url": "https://youtu.be/N5hZCjF4zI4",
       "en_query": "history of machine tools",
-      "en_top_views": 69796992
+      "en_top_views": 9129191
     },
     {
       "lang": "fr",
       "channel": "Old Money Lost",
       "title": "Inside the Bridgeport Factory: How America’s Most Important Machine Faded Away",
-      "views": 88391,
+      "views": 88543,
       "url": "https://youtu.be/tWizF9VzrWI",
       "en_query": "history of high speed steel",
-      "en_top_views": 1625933
+      "en_top_views": 1633189
     },
     {
       "lang": "de",
       "channel": "MySewingMall.com",
       "title": "The History of Sewing Machines Documentary",
-      "views": 60778,
+      "views": 61043,
       "url": "https://youtu.be/pyP8Q6Xv1ng",
       "en_query": "history of machine tools",
-      "en_top_views": 69796992
+      "en_top_views": 9129191
     },
     {
       "lang": "pt",
       "channel": "Otavio Bruno",
       "title": "Máquinas de Tortura Mais Terríveis da História   Documentário",
-      "views": 59751,
+      "views": 59820,
       "url": "https://youtu.be/YFIkJD99rfg",
       "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 6116978
     },
     {
       "lang": "ja",
       "channel": "禁断のパイオニア列伝",
       "title": "自転車部品 世界No.1 シマノを創った男、島野庄三郎。堺の旋盤1台の町工場から世界へ！",
-      "views": 28838,
+      "views": 28882,
       "url": "https://youtu.be/ob3lt2zoNOI",
       "en_query": "history of the lathe",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "ru",
       "channel": "Kulebyakin Joe",
       "title": "ОСНОВА ВСЕГО СОВЕТСКОГО СТАНКОСТРОЕНИЯ! Кто разрабатывал конструкцию всех станков в СССР",
-      "views": 14254,
+      "views": 14335,
       "url": "https://youtu.be/guny3NN2b-Y",
       "en_query": "history of metal cutting tools",
-      "en_top_views": 1849973
-    },
-    {
-      "lang": "pt",
-      "channel": "Usinagem Brasil",
-      "title": "História da usinagem - Documentário",
-      "views": 8010,
-      "url": "https://youtu.be/pXqtIN1zjDo",
-      "en_query": "history of machining documentary",
-      "en_top_views": 6094520
+      "en_top_views": 1852913
     },
     {
       "lang": "ru",
       "channel": "Kulebyakin Joe",
       "title": "КАК СОЗДАВАЛИ ЛУЧШИЕ ФРЕЗЕРНЫЕ СТАНКИ СССР! Тяжелая история ОЗФС",
-      "views": 5828,
+      "views": 5886,
       "url": "https://youtu.be/CDty5_sRwIo",
       "en_query": "history of metal cutting tools",
-      "en_top_views": 1849973
+      "en_top_views": 1852913
     },
     {
       "lang": "ja",
       "channel": "ジェービーエムエンジニアリング株式会社",
       "title": "これぞ産業革命！工作機械（旋盤）の歴史!!【日本工業大学工業技術博物館様コラボ】【永久保存版】【Mastercam/モノづくり/ジェービーエムエンジニアリング】",
-      "views": 5167,
+      "views": 5186,
       "url": "https://youtu.be/e82Y-JBJJ5s",
       "en_query": "history of the lathe",
-      "en_top_views": 3047639
-    },
-    {
-      "lang": "ja",
-      "channel": "The Bird Observer",
-      "title": "What Happened to Horizontal Boring Mills? The Giant Machines Used Before CNC Took Over",
-      "views": 3195,
-      "url": "https://youtu.be/X-z4kXHEZPk",
-      "en_query": "history of the lathe",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
     },
     {
       "lang": "ru",
@@ -694,16 +677,25 @@
       "views": 746,
       "url": "https://youtu.be/6mKNKkrQt4U",
       "en_query": "history of metal cutting tools",
-      "en_top_views": 1849973
+      "en_top_views": 1852913
     },
     {
       "lang": "ja",
       "channel": "Lost British Factories",
       "title": "Inside The Alfred Herbert Factory: Why Britain Lost the Machines That Built the World?",
-      "views": 476,
+      "views": 481,
       "url": "https://youtu.be/cGqOMYbneZk",
       "en_query": "history of the lathe",
-      "en_top_views": 3047639
+      "en_top_views": 3049077
+    },
+    {
+      "lang": "ja",
+      "channel": "アイアンバウンド・エラ・ジャパン",
+      "title": "工作機械の母):ねじ切り旋盤の歴史：すべての機械を生み出した「工作機械の母」とヘンリー・モーズリー",
+      "views": 0,
+      "url": "https://youtu.be/vEK-W5IP4S0",
+      "en_query": "history of the lathe",
+      "en_top_views": 3049077
     }
   ]
 }

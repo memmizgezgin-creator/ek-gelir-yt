@@ -933,6 +933,34 @@
       "title": "How Did They Make Musket Parts Fit Any Gun Before Anyone Could Measure a Thousandth?",
       "brief": "John Hall at Harpers Ferry, 1820s: fixtures and go/no-go gauges instead of measuring, the 1827 test, the American system of manufactures. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
       "status": "todo"
+    },
+    {
+      "id": "111",
+      "slug": "alfred-herbert-coventry",
+      "group": "R",
+      "title": "The Machine Tool Empire That Built Britain's Workshops and Lost Everything in One Generation",
+      "status": "todo",
+      "why": "Gap topic: German 'Wie nur ein Fehler Deutschlands größtes Maschinenbau-Imperium zerstörte' has 163,915 views (de) vs a generic 9,129,191 English 'machine tools' result with nothing on a single maker's collapse; rise-and-fall pattern of Dustrialize 'The Invention That Turned Iron Into an Empire' (17.3x). Original research on Alfred Herbert Ltd, Coventry.",
+      "brief": "Alfred Herbert Ltd of Coventry, once among the largest machine tool makers in the world: founder, the First World War boom, the product range, management and market decisions, the 1960s-70s collapse and rescue attempts. Own research and sources only, no retelling of any existing video; every claim about causes must be sourced and balanced. Machinist audience: shop-floor detail on the machines they sold."
+    },
+    {
+      "id": "112",
+      "slug": "lead-bath-hardening",
+      "group": "R",
+      "title": "Why Did Toolmakers Heat Their Steel in a Bath of Molten Lead?",
+      "status": "todo",
+      "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (13.1x): odd process with a surprising reason, applied to lead bath heat treatment of tool steel.",
+      "cat": "precision",
+      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Fact-check every temperature."
+    },
+    {
+      "id": "113",
+      "slug": "heavy-press-program",
+      "group": "R",
+      "title": "The Presses Taller Than Houses That Squeezed Steel Into Jet Engines",
+      "status": "todo",
+      "why": "Dustrialize 'The Floating Machines That Ate Entire Valleys — Gold Dredges' (6.8x) and Machine Thinking 'The 1751 Machine that Made Everything' (9.7x): giant machine with a clear purpose, applied to the Cold War heavy forging presses.",
+      "brief": "US Air Force Heavy Press Program, 1950s: why forgings beat castings for airframes and engines, the 50,000-ton presses (Wyman-Gordon, Alcoa), the German Demag press taken as a model (fact-check), dies and tooling, what the presses still make. Sourced numbers only. Open on the scale in the first 15 s."
     }
   ]
 }
