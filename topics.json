@@ -188,7 +188,7 @@
       "title": "Why Does Blowing Cold Air Through Molten Iron Make It Hotter?",
       "status": "todo",
       "cat": "precision",
-      "rank": 3,
+      "rank": 7,
       "brief": "Bessemer converter: carbon and silicon burn as fuel, the blow, the phosphorus failure and Thomas-Gilchrist's fix, Mushet's spiegeleisen. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
     },
     {
@@ -419,7 +419,7 @@
       "status": "todo",
       "brief": "Before carbide: grinding, emery and corundum wheels, annealing then re-hardening, tool steels at their limit. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
       "cat": "precision",
-      "rank": 4
+      "rank": 8
     },
     {
       "id": "065",
@@ -891,20 +891,22 @@
       "slug": "steel-ball-grinding",
       "group": "N",
       "cat": "precision",
-      "rank": 2,
+      "rank": 1,
       "title": "How Do You Make a Steel Ball Perfectly Round When Nothing Can Hold It?",
-      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
-      "status": "todo"
+      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today.",
+      "status": "todo",
+      "fmt": "explainer"
     },
     {
       "id": "107",
       "slug": "rifling-machine",
       "group": "N",
       "cat": "precision",
-      "rank": 5,
+      "rank": 2,
       "title": "How Do You Cut a Spiral Groove Inside a Barrel You Cannot See Into?",
-      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
-      "status": "todo"
+      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today.",
+      "status": "todo",
+      "fmt": "explainer"
     },
     {
       "id": "108",
@@ -953,7 +955,9 @@
       "status": "todo",
       "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (13.1x): odd process with a surprising reason, applied to lead bath heat treatment of tool steel.",
       "cat": "precision",
-      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Fact-check every temperature."
+      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Fact-check every temperature. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today.",
+      "rank": 3,
+      "fmt": "explainer"
     },
     {
       "id": "113",
@@ -963,6 +967,17 @@
       "status": "todo",
       "why": "Dustrialize 'The Floating Machines That Ate Entire Valleys — Gold Dredges' (6.8x) and Machine Thinking 'The 1751 Machine that Made Everything' (9.7x): giant machine with a clear purpose, applied to the Cold War heavy forging presses.",
       "brief": "US Air Force Heavy Press Program, 1950s: why forgings beat castings for airframes and engines, the 50,000-ton presses (Wyman-Gordon, Alcoa), the German Demag press taken as a model (fact-check), dies and tooling, what the presses still make. Sourced numbers only. Open on the scale in the first 15 s."
+    },
+    {
+      "id": "114",
+      "slug": "why-chips-curl",
+      "group": "N",
+      "cat": "precision",
+      "rank": 4,
+      "fmt": "explainer",
+      "title": "Why Does a Steel Chip Curl Instead of Just Breaking Off?",
+      "brief": "Chip formation: shear plane, Ernst and Merchant's 1940s Cincinnati Milling studies, built-up edge, chip breakers on carbide inserts, why a blue chip means heat left with the chip and not the tool. Engineering riddle episode (prompts/script-gen.md). Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo"
     }
   ]
 }
