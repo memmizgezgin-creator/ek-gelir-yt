@@ -20,7 +20,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          last=$(gh api "repos/$REPO/actions/workflows/produce.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // empty')
+          # a produce run whose video job the "due" check skipped also ends "success", so look at the video job
+          last=""
+          for row in $(gh api "repos/$REPO/actions/workflows/produce.yml/runs?status=success&per_page=30" --jq '.workflow_runs[] | "\(.id),\(.created_at)"'); do
+            c=$(gh api "repos/$REPO/actions/runs/${row%%,*}/jobs" --jq '[.jobs[] | select(.name == "video") | .conclusion][0] // "none"')
+            if [ "$c" = "success" ]; then last=${row#*,}; break; fi
+          done
           now=$(date -u +%s)
           if [ -z "$last" ]; then
             age_days=999
@@ -28,12 +33,12 @@ jobs:
             age_days=$(( (now - $(date -u -d "$last" +%s)) / 86400 ))
           fi
           echo "last success: ${last:-never}, $age_days days ago"
-          if [ "$age_days" -ge 4 ]; then
+          if [ "$age_days" -ge 2 ]; then   # one video a day since 2026-12-12
             title="Pipeline silent: no successful video for $age_days days"
             open=$(gh issue list -R "$REPO" --state open --label pipeline-silent --json number --jq 'length')
             if [ "$open" = "0" ]; then
               gh label create pipeline-silent -R "$REPO" --color D93F0B 2>/dev/null || true
               gh issue create -R "$REPO" --label pipeline-silent --title "$title" \
-                --body "Expected 3 videos a week. Last successful produce run: ${last:-never}. Check the Actions tab."
+                --body "Expected 1 video a day. Last successful produce run: ${last:-never}. Check the Actions tab."
             fi
           fi

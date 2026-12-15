@@ -1,13 +1,25 @@
 """Topic queue. `next.py pick` prints id and slug of the next todo topic as
 GitHub Actions outputs; `next.py done <id> <url>` marks it done (or "rendered" when there is no
-YouTube url, so it is picked again once uploads work)."""
+YouTube url, so it is picked again once uploads work); `next.py failed <id>` records a failed run.
+
+A failed topic no longer blocks the queue (2026-12-15: 003 failed 7 days in a row and every day was lost). It is
+skipped for the rest of that UTC day, so a later run the same day builds another topic, and after MAX_FAILS
+failures it is parked until someone fixes it and deletes "fails" from topics.json. A manual run with an id still
+builds it."""
 from __future__ import annotations
 
 import os
 import sys
-from datetime import date
+from datetime import date, datetime, timezone
 
 from common import ROOT, TOPICS, load_json, save_json, fail
+
+MAX_FAILS = int(os.environ.get("MAX_FAILS", "2"))
+
+
+def blocked(t: dict) -> bool:
+    """Failed today (UTC) or failed MAX_FAILS times: let another topic go first."""
+    return t.get("fails", 0) >= MAX_FAILS or t.get("last_fail") == str(datetime.now(timezone.utc).date())
 
 
 def main() -> None:
@@ -16,7 +28,7 @@ def main() -> None:
     if cmd == "pick":
         forced = os.environ.get("FORCE_ID", "").strip()
         # "rendered" = produced but never uploaded (YouTube not connected yet): redo it first
-        todo = [t for t in data["topics"] if t["status"] == "todo" and not t.get("hold")]
+        todo = [t for t in data["topics"] if t["status"] == "todo" and not t.get("hold") and not blocked(t)]
         # Alternate: a radar-proven topic (group R, demand seen on other channels) every other episode,
         # the core series (group A) in between. Within a group, the list order counts.
         done = sorted((t for t in data["topics"] if t["status"] == "done"), key=lambda t: t.get("date", ""))
@@ -48,7 +60,7 @@ def main() -> None:
             in_series = sorted((t for t in todo if t["id"] in order), key=lambda t: order.index(t["id"]))
             todo = in_series + [t for t in todo if t["id"] not in order]
         pool = [t for t in data["topics"] if t["id"] == forced] if forced else (
-            [t for t in data["topics"] if t["status"] == "rendered"] + todo)
+            [t for t in data["topics"] if t["status"] == "rendered" and not blocked(t)] + todo)
         if not pool:
             fail("no todo topic left in topics.json")
         t = pool[0]
@@ -62,6 +74,16 @@ def main() -> None:
         for t in data["topics"]:
             if t["id"] == vid:
                 t.update(status="done" if url else "rendered", date=str(date.today()), url=url)
+                t.pop("fails", None)
+                t.pop("last_fail", None)
+        save_json(TOPICS, data)
+    elif cmd == "failed":
+        vid = sys.argv[2]
+        for t in data["topics"]:
+            if t["id"] == vid:
+                t["fails"] = t.get("fails", 0) + 1
+                t["last_fail"] = str(datetime.now(timezone.utc).date())
+                print(f"{vid}: failed {t['fails']} time(s)" + (", parked until fixed" if t["fails"] >= MAX_FAILS else ""))
         save_json(TOPICS, data)
     else:
         fail(f"unknown command {cmd}")
