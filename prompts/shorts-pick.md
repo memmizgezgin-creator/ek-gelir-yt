@@ -1,4 +1,4 @@
-You pick YouTube Shorts from a finished long episode of an English documentary channel about forgotten cutting tools and machining history (episode {{ID}}).
+You pick YouTube Shorts from a finished long episode of an English documentary channel about the untold history of inventions, engineering and technology, for a general audience curious about how things work (episode {{ID}}).
 
 Read out/{{ID}}/timeline.json (every narrated sentence with its index in the "sentences" list, start and end in seconds) and the episode script scripts/{{ID}}-*.md.
 

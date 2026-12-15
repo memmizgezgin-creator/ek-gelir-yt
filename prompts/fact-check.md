@@ -1,4 +1,4 @@
-You fact-check one finished episode script for an English YouTube channel about cutting tool history. No hype, no em dashes.
+You fact-check one finished episode script for an English YouTube channel about the untold history of inventions, engineering and technology. No hype, no em dashes.
 
 The narration in scripts/{{ID}}-{{SLUG}}.md was written earlier but its fact-check table was lost. Study scripts/001-stellite-check.md for the format.
 
