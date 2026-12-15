@@ -1,5 +1,5 @@
 {
-  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday. Topics with a \"series\" key (config/series.json) go first, in series order, so a series finishes within about a week. Since 2026-12-14 (competitor study): the categorized queue mixes precision 40 percent (engineering riddles in machining, metals and measurement, ordered by \"rank\"), forgotten 15, disaster 15, war 10, espionage 10, fortune 10. Topics with \"hold\" are skipped (hold_reason says why).",
+  "rules": "Every other episode is a radar topic (group R, demand proven on other channels), the core series (group A) in between, each in list order. Radar adds 3 topics every Monday. Topics with a \"series\" key (config/series.json) go first, in series order, so a series finishes within about a week. Since 2026-12-15 (Murat, channel concept): the categorized queue mixes forgotten 25 percent, disaster 20, espionage 15, war 15, fortune 15, precision 10 (machining, metals and measurement); within a category \\\"rank\\\" orders it. Riddle titles and the explainer skeleton apply to every category. Topics with \"hold\" are skipped (hold_reason says why).",
   "topics": [
     {
       "id": "001",
@@ -624,9 +624,12 @@
       "slug": "flettner-rotor-ship",
       "group": "N",
       "cat": "forgotten",
-      "title": "The Ship That Sailed on Spinning Metal Towers",
-      "brief": "Anton Flettner's Buckau (1924), Magnus effect, why rotor ships were forgotten. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "title": "How Did Two Spinning Towers Push a Ship Across the Atlantic?",
+      "brief": "Anton Flettner's Buckau (1924), Magnus effect, why rotor ships were forgotten. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
+      "status": "todo",
+      "fmt": "explainer",
+      "rank": 1,
+      "working_title_old": "The Ship That Sailed on Spinning Metal Towers"
     },
     {
       "id": "078",
@@ -660,9 +663,12 @@
       "slug": "tacoma-narrows-bridge",
       "group": "N",
       "cat": "disaster",
-      "title": "Why the Tacoma Narrows Bridge Danced Itself to Pieces",
-      "brief": "1940 collapse, aeroelastic flutter, what engineers changed after. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "title": "Why Did a Steady 40 mph Wind Shake a Steel Bridge Apart?",
+      "brief": "1940 collapse, aeroelastic flutter, what engineers changed after. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
+      "status": "todo",
+      "fmt": "explainer",
+      "rank": 1,
+      "working_title_old": "Why the Tacoma Narrows Bridge Danced Itself to Pieces"
     },
     {
       "id": "082",
@@ -768,9 +774,12 @@
       "slug": "dambusters-bouncing-bomb",
       "group": "N",
       "cat": "war",
-      "title": "The Spinning Bomb That Skipped Over Water to Break Dams",
-      "brief": "Barnes Wallis, Upkeep, Operation Chastise 1943. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "title": "Why Did a Bomb Have to Spin Backwards to Skip Over Water?",
+      "brief": "Barnes Wallis, Upkeep, Operation Chastise 1943. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
+      "status": "todo",
+      "fmt": "explainer",
+      "rank": 1,
+      "working_title_old": "The Spinning Bomb That Skipped Over Water to Break Dams"
     },
     {
       "id": "094",
@@ -893,7 +902,7 @@
       "cat": "precision",
       "rank": 1,
       "title": "How Do You Make a Steel Ball Perfectly Round When Nothing Can Hold It?",
-      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today.",
+      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
       "status": "todo",
       "fmt": "explainer"
     },
@@ -904,9 +913,8 @@
       "cat": "precision",
       "rank": 2,
       "title": "How Do You Cut a Spiral Groove Inside a Barrel You Cannot See Into?",
-      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today.",
-      "status": "todo",
-      "fmt": "explainer"
+      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "status": "todo"
     },
     {
       "id": "108",
@@ -955,9 +963,8 @@
       "status": "todo",
       "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (13.1x): odd process with a surprising reason, applied to lead bath heat treatment of tool steel.",
       "cat": "precision",
-      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Fact-check every temperature. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today.",
-      "rank": 3,
-      "fmt": "explainer"
+      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Fact-check every temperature.",
+      "rank": 3
     },
     {
       "id": "113",
@@ -974,9 +981,8 @@
       "group": "N",
       "cat": "precision",
       "rank": 4,
-      "fmt": "explainer",
       "title": "Why Does a Steel Chip Curl Instead of Just Breaking Off?",
-      "brief": "Chip formation: shear plane, Ernst and Merchant's 1940s Cincinnati Milling studies, built-up edge, chip breakers on carbide inserts, why a blue chip means heat left with the chip and not the tool. Engineering riddle episode (prompts/script-gen.md). Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on how it is done today. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Chip formation: shear plane, Ernst and Merchant's 1940s Cincinnati Milling studies, built-up edge, chip breakers on carbide inserts, why a blue chip means heat left with the chip and not the tool. Engineering riddle episode (prompts/script-gen.md). Machinist audience: shop-floor detail, no basics.",
       "status": "todo"
     }
   ]
