@@ -1,9 +1,9 @@
-Pick archive photos for the YouTube thumbnail of episode {{ID}} of a documentary channel about forgotten cutting tools and machining history.
+Pick archive photos for the YouTube thumbnail of episode {{ID}} of a documentary channel about the untold history of inventions, engineering and technology.
 
 Read the episode script scripts/{{ID}}-*.md (title, thumb_text, thumb_text_2, thumb_text_3) and look at every contact sheet image in out/{{ID}}/thumb-candidates/ (sheet-*.jpg; each tile has a yellow number). out/{{ID}}/thumb-candidates/index.json maps numbers to files.
 
 The thumbnail is shown at phone size, about 160 pixels wide. The words sit on the left 45 percent; the photo shows on the right. A good photo:
-- shows ONE clear subject, big in the frame: a cutting tool, a tool bit, an insert, a lathe tool post with a cutting tip, a single machine, an ingot, a patent drawing of a tool. Second best: one person clearly working a machine.
+- shows ONE clear subject, big in the frame: the machine, device or part the title asks about (a single machine, a mechanism, a tool, a bar of glowing steel, a patent drawing). A viewer who has never been in a workshop must see in one glance what it is. Second best: one person clearly working a machine.
 - is sharp with strong contrast, so it still reads in sepia at thumbnail size.
 - is directly about the story in the title, not a building, a street, a crowd, a document page or a busy factory hall.
 

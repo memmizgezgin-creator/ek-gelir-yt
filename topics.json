@@ -189,7 +189,7 @@
       "status": "todo",
       "cat": "precision",
       "rank": 7,
-      "brief": "Bessemer converter: carbon and silicon burn as fuel, the blow, the phosphorus failure and Thomas-Gilchrist's fix, Mushet's spiegeleisen. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
+      "brief": "Bessemer converter: carbon and silicon burn as fuel, the blow, the phosphorus failure and Thomas-Gilchrist's fix, Mushet's spiegeleisen. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail."
     },
     {
       "id": "026",
@@ -206,7 +206,7 @@
       "status": "todo",
       "cat": "precision",
       "rank": 7,
-      "brief": "Nasmyth steam hammer: the Great Britain paddle shaft problem, the 1839 sketch, control of the blow, the egg demonstration (fact-check it). Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics."
+      "brief": "Nasmyth steam hammer: the Great Britain paddle shaft problem, the 1839 sketch, control of the blow, the egg demonstration (fact-check it). Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail."
     },
     {
       "id": "028",
@@ -407,7 +407,7 @@
       "group": "R",
       "title": "How Did One Man Cut Every Tooth of a File by Hand?",
       "status": "todo",
-      "brief": "Sheffield file cutters: hammer and chisel on a lead block, teeth per inch, the file-cutting machine fight, lead poisoning. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Sheffield file cutters: hammer and chisel on a lead block, teeth per inch, the file-cutting machine fight, lead poisoning. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "cat": "precision",
       "rank": 8
     },
@@ -417,7 +417,7 @@
       "group": "R",
       "title": "How Did They Cut Hardened Steel Before Anything Was Harder?",
       "status": "todo",
-      "brief": "Before carbide: grinding, emery and corundum wheels, annealing then re-hardening, tool steels at their limit. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Before carbide: grinding, emery and corundum wheels, annealing then re-hardening, tool steels at their limit. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "cat": "precision",
       "rank": 8
     },
@@ -492,7 +492,7 @@
       "why": "Gap topic: 'What Happened to Gun Drilling Machines?' has 174,279 views (fr) with few English equivalents; odd-process-with-a-surprising-reason pattern like Dustrialize shot towers (11.8x).",
       "cat": "precision",
       "rank": 1,
-      "brief": "Deep-hole drilling: gun barrels and long shafts, why a drill wanders, the D-bit and the gun drill with coolant through the tool, the work spinning instead of the drill. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Deep-hole drilling: gun barrels and long shafts, why a drill wanders, the D-bit and the gun drill with coolant through the tool, the work spinning instead of the drill. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "date": "2026-12-14",
       "url": "https://youtu.be/jQ9siWMwog0"
     },
@@ -814,7 +814,7 @@
       "group": "N",
       "cat": "precision",
       "title": "Why Did Aluminium Cost More Than Gold When It Is in Every Lump of Clay?",
-      "brief": "Aluminium before Hall-Heroult: abundance vs extraction, Deville's sodium process, Napoleon III, the 1886 electrolysis, the Washington Monument cap. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Aluminium before Hall-Heroult: abundance vs extraction, Deville's sodium process, Napoleon III, the 1886 electrolysis, the Washington Monument cap. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo",
       "rank": 9
     },
@@ -860,7 +860,7 @@
       "group": "N",
       "cat": "precision",
       "title": "Why Doesn't Stainless Steel Rust When Steel Does?",
-      "brief": "Harry Brearley 1913 Sheffield, the chromium oxide film, etching test that failed, cutlery and the patent story. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Harry Brearley 1913 Sheffield, the chromium oxide film, etching test that failed, cutlery and the patent story. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo",
       "rank": 6
     },
@@ -870,7 +870,7 @@
       "group": "N",
       "cat": "precision",
       "title": "How Did Smiths Make Damascus Steel Without Knowing What Was in It?",
-      "brief": "Wootz and Damascus blades: carbide bands, trace vanadium, why the recipe was lost; no myths stated as fact. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Wootz and Damascus blades: carbide bands, trace vanadium, why the recipe was lost; no myths stated as fact. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo",
       "rank": 13
     },
@@ -880,7 +880,7 @@
       "group": "N",
       "cat": "precision",
       "title": "Why Did Sheffield Melt Steel That Was Already Steel?",
-      "brief": "Benjamin Huntsman crucible steel: blister steel was uneven, clock springs, the clay crucible and coke heat, the secret and its theft. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Benjamin Huntsman crucible steel: blister steel was uneven, clock springs, the clay crucible and coke heat, the secret and its theft. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo",
       "rank": 10
     },
@@ -902,7 +902,7 @@
       "cat": "precision",
       "rank": 1,
       "title": "How Do You Make a Steel Ball Perfectly Round When Nothing Can Hold It?",
-      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
+      "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
       "status": "todo",
       "fmt": "explainer"
     },
@@ -913,7 +913,7 @@
       "cat": "precision",
       "rank": 2,
       "title": "How Do You Cut a Spiral Groove Inside a Barrel You Cannot See Into?",
-      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Rifling machines: the hook cutter pulled through the bore, indexing the grooves, the twist guide, button rifling later. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo"
     },
     {
@@ -923,7 +923,7 @@
       "cat": "precision",
       "rank": 11,
       "title": "How Did They Draw a Wire From a Metal Nobody Could Melt?",
-      "brief": "William Coolidge at GE, 1906 to 1910: pressed and sintered tungsten powder, hot swaging and drawing to make it ductile, light bulb filaments, the road to sintered carbide. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "William Coolidge at GE, 1906 to 1910: pressed and sintered tungsten powder, hot swaging and drawing to make it ductile, light bulb filaments, the road to sintered carbide. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo"
     },
     {
@@ -933,7 +933,7 @@
       "cat": "precision",
       "rank": 12,
       "title": "Why Was the First Universal Milling Machine Built to Make Drills?",
-      "brief": "Joseph R. Brown, Brown and Sharpe, 1861 to 1862: cutting the spiral flutes of twist drills, the dividing head geared to the table (fact-check the details). Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "Joseph R. Brown, Brown and Sharpe, 1861 to 1862: cutting the spiral flutes of twist drills, the dividing head geared to the table (fact-check the details). Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo"
     },
     {
@@ -943,7 +943,7 @@
       "cat": "precision",
       "rank": 14,
       "title": "How Did They Make Musket Parts Fit Any Gun Before Anyone Could Measure a Thousandth?",
-      "brief": "John Hall at Harpers Ferry, 1820s: fixtures and go/no-go gauges instead of measuring, the 1827 test, the American system of manufactures. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics.",
+      "brief": "John Hall at Harpers Ferry, 1820s: fixtures and go/no-go gauges instead of measuring, the 1827 test, the American system of manufactures. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo"
     },
     {
@@ -953,7 +953,7 @@
       "title": "The Machine Tool Empire That Built Britain's Workshops and Lost Everything in One Generation",
       "status": "todo",
       "why": "Gap topic: German 'Wie nur ein Fehler Deutschlands größtes Maschinenbau-Imperium zerstörte' has 163,915 views (de) vs a generic 9,129,191 English 'machine tools' result with nothing on a single maker's collapse; rise-and-fall pattern of Dustrialize 'The Invention That Turned Iron Into an Empire' (17.3x). Original research on Alfred Herbert Ltd, Coventry.",
-      "brief": "Alfred Herbert Ltd of Coventry, once among the largest machine tool makers in the world: founder, the First World War boom, the product range, management and market decisions, the 1960s-70s collapse and rescue attempts. Own research and sources only, no retelling of any existing video; every claim about causes must be sourced and balanced. Machinist audience: shop-floor detail on the machines they sold."
+      "brief": "Alfred Herbert Ltd of Coventry, once among the largest machine tool makers in the world: founder, the First World War boom, the product range, management and market decisions, the 1960s-70s collapse and rescue attempts. Own research and sources only, no retelling of any existing video; every claim about causes must be sourced and balanced. General audience curious about engineering: show plainly what the machines they sold did and why they mattered."
     },
     {
       "id": "112",
@@ -963,7 +963,7 @@
       "status": "todo",
       "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (13.1x): odd process with a surprising reason, applied to lead bath heat treatment of tool steel.",
       "cat": "precision",
-      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. Machinist audience: shop-floor detail, no basics. Fact-check every temperature.",
+      "brief": "Lead pot hardening and tempering: even heating without scale or decarburising, controlled temperature, files and tools hardened in lead baths, the health price (lead fumes, dross), salt baths replacing them. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. Fact-check every temperature.",
       "rank": 3
     },
     {
@@ -982,7 +982,7 @@
       "cat": "precision",
       "rank": 4,
       "title": "Why Does a Steel Chip Curl Instead of Just Breaking Off?",
-      "brief": "Chip formation: shear plane, Ernst and Merchant's 1940s Cincinnati Milling studies, built-up edge, chip breakers on carbide inserts, why a blue chip means heat left with the chip and not the tool. Engineering riddle episode (prompts/script-gen.md). Machinist audience: shop-floor detail, no basics.",
+      "brief": "Chip formation: shear plane, Ernst and Merchant's 1940s Cincinnati Milling studies, built-up edge, chip breakers on carbide inserts, why a blue chip means heat left with the chip and not the tool. Engineering riddle episode (prompts/script-gen.md). General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo"
     }
   ]

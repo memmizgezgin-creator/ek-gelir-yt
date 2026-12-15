@@ -1,6 +1,6 @@
 # ek-gelir-yt
 
-Faceless English YouTube channel, "What Happened to X?" format: calm archive slideshow, 15 to 20 minute narration, forgotten machines and cutting tool history. Fully automated, free tools only (see docs/abonelikler.md).
+Faceless English YouTube channel, engineering riddle format: calm archive and diagram documentary, 13 to 16 minute narration, the untold history of inventions, engineering and technology for a general audience curious about engineering. Fully automated, free tools only (see docs/abonelikler.md).
 
 ## Pipeline (GitHub Actions on a public repo, Mon/Wed/Fri 05:00 UTC)
 1. `next.py pick`: next todo topic from topics.json (first 10 from group A, cutting tools)

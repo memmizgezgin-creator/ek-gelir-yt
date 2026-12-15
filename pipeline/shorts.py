@@ -85,7 +85,7 @@ def cta_png(vid: str, dst: Path, question: str = "") -> None:
         lines += [(x, 64, (255, 200, 40)) for x in parts]
     lines += [("THE ANSWER IS IN THE FULL VIDEO" if q else "WATCH THE FULL STORY", 70 if q else 92, (255, 255, 255) if q else (255, 200, 40)),
               ("tap the linked video on this Short", 46, (255, 255, 255))]
-    lines.append((f"Part {n} of {total}: {s['title']}" if s else "New machining history every week", 48, (235, 230, 220)))
+    lines.append((f"Part {n} of {total}: {s['title']}" if s else "New engineering history every week", 48, (235, 230, 220)))
     lines.append(("SUBSCRIBE", 70, (255, 255, 255)))
     y = 1180 - (110 if q else 0)
     d.rectangle([40, y - 40, W - 40, y + 470 + (110 if q else 0)], fill=(15, 12, 10, 225))
