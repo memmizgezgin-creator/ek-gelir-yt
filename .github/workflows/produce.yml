@@ -2,7 +2,10 @@ name: produce
 
 on:
   schedule:
-    - cron: "47 2 * * *"   # every day 02:47 UTC (one long video a day); GitHub often starts schedules hours late, odd minute and early hour leave room
+    # One long video a day. GitHub starts this repo's schedules 10 to 17 hours late and sometimes not at all
+    # (2026-12-15: the 02:47 run had not started by 13:18), so there are four chances a day; the "due" job lets
+    # only the first one through, plus one retry after a failure. upload.py gives each video its own 15:30 day.
+    - cron: "47 2,8,14,20 * * *"
   workflow_dispatch:
     inputs:
       id:
@@ -24,7 +27,41 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  due:
+    # Scheduled runs only build when today (UTC) has no successful produce run yet and fewer than two failed ones
+    # (each failed run already spent part of the day's Cloudflare share). A manual run always builds.
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          today=$(date -u +%F)
+          since=$(date -u -d yesterday +%F)
+          # count the video job, not the run: a run whose video job was skipped here still ends "success".
+          # Look back two days and go by when the video job finished, so a run that crosses midnight counts today.
+          ok=0; bad=0
+          for id in $(gh api "repos/$REPO/actions/workflows/produce.yml/runs?created=>=${since}&per_page=100" \
+                        --jq ".workflow_runs[] | select(.id != $RUN_ID) | .id"); do
+            row=$(gh api "repos/$REPO/actions/runs/$id/jobs" \
+                    --jq '[.jobs[] | select(.name == "video") | "\(.conclusion) \(.completed_at // "")"][0] // "none "')
+            c=${row%% *}; day=${row#* }; day=${day:0:10}
+            if [ "$day" != "$today" ]; then continue; fi
+            if [ "$c" = "success" ]; then ok=$((ok + 1)); fi
+            if [ "$c" = "failure" ] || [ "$c" = "timed_out" ]; then bad=$((bad + 1)); fi
+          done
+          echo "today $today: $ok video built, $bad failed"
+          if [ "$ok" -ge 1 ] || [ "$bad" -ge 2 ]; then echo "go=false" >> "$GITHUB_OUTPUT"; else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+
   video:
+    needs: due
+    if: needs.due.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
@@ -424,6 +461,24 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
+          id=${{ steps.topic.outputs.id }}
+          parked=""
+          if [ -n "$id" ]; then
+            # the failed topic steps aside so the next run builds another one (next.py, MAX_FAILS)
+            # recorded in a fresh worktree of main, so this run's untracked files (gate report, caches) stay put
+            git config --local --unset-all http.https://github.com/.extraheader || true
+            git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            git config user.name "ek-gelir-yt bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            for attempt in 1 2 3; do
+              git fetch -q origin main && git worktree add -f -q --detach /tmp/queue FETCH_HEAD || break
+              parked=$(python /tmp/queue/pipeline/next.py failed "$id" || true)
+              git -C /tmp/queue add topics.json || true
+              git -C /tmp/queue commit -q -m "topic $id: failed run recorded ($parked)" || true
+              git -C /tmp/queue push -q origin HEAD:main && break
+              git worktree remove -f /tmp/queue; parked=""
+            done
+          fi
           gh label create pipeline-failure --color B60205 2>/dev/null || true
           gh issue create --label pipeline-failure \
             --title "Pipeline failed: video ${{ steps.topic.outputs.id || '?' }} ($(date -u +%F))" \
@@ -433,6 +488,7 @@ jobs:
           \`\`\`
           $(cat out/${{ steps.topic.outputs.id }}/gate.json 2>/dev/null || echo 'no gate report')
           \`\`\`
+          Queue: ${parked:-no topic picked}. A topic parked after two failures waits for a fix; delete its \`fails\` field in topics.json to put it back.
           GitHub emails the repo owner about this issue. Close it after a green run."
 
       - name: Extra email (optional, Gmail app password)

@@ -136,9 +136,16 @@ def resumable_upload(token: str, path, meta: dict) -> str:
     return ""
 
 
-def next_publish_slot() -> str | None:
-    """Next 15:30 Europe/Amsterdam at least 30 minutes away, as a UTC ISO string.
+def taken_slots(skip: str = "") -> set[str]:
+    """publishAt times already given to other episodes (out/*/upload.json), so two videos never share a day."""
+    return {d["publish_at"] for f in OUT.glob("*/upload.json") if f.parent.name != skip
+            for d in [load_json(f, {})] if d.get("publish_at")}
+
+
+def next_publish_slot(vid: str = "") -> str | None:
+    """Next free 15:30 Europe/Amsterdam at least 30 minutes away, as a UTC ISO string.
     Studio: viewers are busiest 16:00 to 22:00 (weekends 17:00 to 21:00), so go live just before.
+    A day that already has a scheduled or published episode is skipped (one long video a day, 2026-12-15).
     YT_SCHEDULE=off publishes immediately."""
     if os.environ.get("YT_SCHEDULE", "") == "off":
         return None
@@ -149,7 +156,12 @@ def next_publish_slot() -> str | None:
     slot = now.replace(hour=15, minute=30, second=0, microsecond=0)
     if slot < now + timedelta(minutes=30):
         slot += timedelta(days=1)
-    return slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    taken = taken_slots(vid)
+    while True:
+        iso = slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        if iso not in taken:
+            return iso
+        slot = (slot + timedelta(days=1)).replace(hour=15, minute=30)   # replace() keeps 15:30 across DST
 
 
 def main() -> None:
@@ -162,7 +174,7 @@ def main() -> None:
     if not gate.get("passed"):
         fail("quality gate not passed, refusing to upload")
     privacy = os.environ.get("YT_PRIVACY", "private")
-    publish_at = next_publish_slot() if privacy == "public" else None
+    publish_at = next_publish_slot(args.vid) if privacy == "public" else None
     old = load_json(OUT / args.vid / "upload.json", {})
     credits = load_json(OUT / args.vid / "credits.json", [])
     token = access_token()
@@ -208,7 +220,7 @@ def main() -> None:
                           data=body.encode("utf-8"), timeout=60)
         log(f"captions: {r.status_code}")
     save_json(OUT / args.vid / "upload.json", {"video_id": vid_id, "privacy": privacy,
-                                              "url": f"https://youtu.be/{vid_id}"})
+                                              "url": f"https://youtu.be/{vid_id}", "publish_at": publish_at})
     # replace mode: the new upload worked, now remove the older upload of the same episode
     if os.environ.get("REPLACE_OLD") == "1" and old.get("video_id") and old["video_id"] != vid_id:
         r = requests.delete("https://www.googleapis.com/youtube/v3/videos", params={"id": old["video_id"]},
