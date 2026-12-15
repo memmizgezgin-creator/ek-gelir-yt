@@ -225,8 +225,8 @@ def post_next(count: int) -> None:
         from series import short_line
         sl = short_line(q["id"])
         desc = (f"Full story: {script.meta.get('title', '')}\n{url}\n\n" + (f"{sl}\n\n" if sl else "") +
-                "Lost Tool Archive tells the stories of forgotten cutting tools and the machinists behind them.\n\n"
-                "#Shorts #machining #history #cuttingtools")
+                "Lost Tool Archive tells the untold history of inventions, engineering and technology.\n\n"
+                "#Shorts #engineering #history #inventions")
         tags = [t.strip() for t in script.meta.get("tags", "").strip("[]").split(",") if t.strip()][:10]
         meta = {"snippet": {"title": title, "description": desc, "tags": tags + ["shorts"], "categoryId": "27",
                             "defaultLanguage": "en", "defaultAudioLanguage": "en"},

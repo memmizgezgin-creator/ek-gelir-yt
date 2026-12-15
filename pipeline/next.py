@@ -28,9 +28,10 @@ def main() -> None:
         order = [v for s in load_json(ROOT / "config" / "series.json", {"series": []})["series"] for v in s["episodes"]]
         # Channel concept (Murat 2026-12-13): untold history of inventions, engineering and technology.
         # Target mix of the categorized "N" topics; a topic whose script already exists (earlier run) goes first.
-        # Since 2026-12-14 (competitor study, docs/competitors.md): engineering riddles in machining, metals and
-        # measurement ("precision") lead the mix; old "metal" episodes count as precision.
-        mix = {"precision": .40, "forgotten": .15, "disaster": .15, "war": .10, "espionage": .10, "fortune": .10}
+        # Mix follows the concept split (Murat 2026-12-15): machining, metals and measurement ("precision") are 10 percent,
+        # not the lead; the riddle title and the explainer skeleton apply to every category. Old "metal" episodes count
+        # as precision.
+        mix = {"forgotten": .25, "disaster": .20, "espionage": .15, "war": .15, "fortune": .15, "precision": .10}
         def cat(t):
             return "precision" if t.get("cat") == "metal" else t.get("cat")
         have = [t for t in data["topics"] if t.get("cat") and t["status"] == "done"]
