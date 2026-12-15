@@ -23,3 +23,4 @@ What changed from this
 - prompts/shorts-pick.md and pipeline/shorts.py: Shorts end on an open question before the payoff (answer_at must lie after the run), the end card shows that question with "THE ANSWER IS IN THE FULL VIDEO" and "tap the linked video on this Short", pinned comment "The answer is in the full story".
 - Long video length already moved to 13 to 16 minutes (PR 59), titles to the riddle rule (PR 59), which matches the CTR advice.
 - Open: new title for 002 (Murat decides), thumbnail test on 002 runs since 2026-12-13.
+- 002 title changed 2026-12-15 (Murat): "How Did a Steel Bar Harden Itself Without Water or Oil?" (was "He Invented Self-Hardening Steel and Kept the Recipe Secret", 1.42% CTR). Localized titles updated too. Compare CTR from 2026-12-17 on.

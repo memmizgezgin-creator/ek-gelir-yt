@@ -17,6 +17,7 @@ Sources
 | # | Claim in script | Status | Source |
 |---|---|---|---|
 | 1 | Robert Forester Mushet, Forest of Dean, 1868 steel that hardened by itself | VERIFIED | S1, S2 |
+| 1b | Title 2026-12-15: "How Did a Steel Bar Harden Itself Without Water or Oil?" (bar hardened in air, no water or oil quench) | VERIFIED | S2, S3; same as rows 1 and 4 |
 | 2 | "Small ironworks" for the 1868 site | REMOVED | Not supported; now "in the Forest of Dean" (S1, S2) |
 | 3 | "For a generation, the best cutting steel in the world" | REMOVED | Not in sources; replaced with "the first steel of its kind" (S2: first air-hardening tool steel) |
 | 4 | Old method: heat red hot, quench in water or oil; Mushet's skipped it | VERIFIED | S2, S3 (harder than standard water-quenched steel) |
