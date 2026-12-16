@@ -1,0 +1,166 @@
+{
+  "_exclude": [],
+  "_exclude_words": ["relief", "skyline", "modern", "map", "logo", "football", "bus", "tram", "locomotive", "stamp"],
+  "rotor": [
+    "Flettner rotor ship",
+    "Buckau rotor ship 1924",
+    "Baden-Baden rotor ship Flettner",
+    "Flettner Rotorschiff"
+  ],
+  "schooner": [
+    "three-masted schooner 1920s",
+    "schooner deck sailors 1920s",
+    "Germaniawerft Kiel 1924",
+    "sailing ship crew deck 1900s"
+  ],
+  "drawing": [
+    "Flettner rotor ship drawing",
+    "Flettner Rotorschiff Zeichnung",
+    "Magnus effect cylinder diagram",
+    "Anton Flettner patent"
+  ],
+  "tennis": [
+    "tennis players 1600s engraving",
+    "real tennis court Cambridge",
+    "jeu de paume engraving",
+    "Isaac Newton portrait"
+  ],
+  "magnus": [
+    "Heinrich Gustav Magnus",
+    "Gustav Magnus physicist",
+    "Benjamin Robins ballistics",
+    "musket ball ballistics engraving"
+  ],
+  "lab": [
+    "wind tunnel 1920s",
+    "Aerodynamische Versuchsanstalt Göttingen",
+    "Ludwig Prandtl",
+    "physics laboratory 1920s"
+  ],
+  "airflow": [
+    "Magnus effect smoke visualization cylinder",
+    "wind tunnel smoke flow cylinder",
+    "airflow around rotating cylinder",
+    "Prandtl water channel"
+  ],
+  "wing": [
+    "airplane wing airflow wind tunnel",
+    "aerofoil smoke tunnel",
+    "wing lift diagram Bernoulli",
+    "Ludwig Prandtl wind tunnel"
+  ],
+  "diagram": [
+    "Magnus effect diagram",
+    "Magnus effect",
+    "rotating cylinder lift diagram",
+    "Kutta Joukowski lift cylinder"
+  ],
+  "flettner": [
+    "Anton Flettner",
+    "Anton Flettner 1920s",
+    "Flettner engineer portrait",
+    "Flettner Rotorschiff 1925"
+  ],
+  "wannsee": [
+    "Wannsee 1920s",
+    "model ship test basin 1920s",
+    "model boat lake Berlin 1920s",
+    "Wannsee sailing boat 1925"
+  ],
+  "endplate": [
+    "Flettner rotor end plate",
+    "Buckau rotor disc",
+    "Flettner rotor ship deck",
+    "rotor ship cylinder top disc"
+  ],
+  "motor": [
+    "electric motor 1920s factory",
+    "AEG electric motor 1920s",
+    "electric motor winding workshop 1920s",
+    "Albert Betz"
+  ],
+  "workshop": [
+    "shipyard workers 1920s",
+    "shipyard machine shop 1920s",
+    "Germaniawerft",
+    "Kiel shipyard 1920s workers"
+  ],
+  "buckau": [
+    "Buckau Flettner ship",
+    "Buckau schooner rotor 1925",
+    "Flettner Buckau 1924",
+    "Baden Baden Flettner New York 1926"
+  ],
+  "deck": [
+    "schooner deck crew 1920s",
+    "sailing ship deck sailors 1900s",
+    "ship deck rigging 1920s",
+    "sailors at work on deck"
+  ],
+  "sea": [
+    "North Sea storm ship 1920s",
+    "sailing ship heavy sea",
+    "ship in rough sea 1920s",
+    "steamer North Sea 1925"
+  ],
+  "crew": [
+    "ship crew 1920s",
+    "sailors group portrait 1920s",
+    "ship captain bridge 1920s",
+    "sailors on deck 1925"
+  ],
+  "barbara": [
+    "Flettner Barbara ship",
+    "Barbara Rotorschiff 1926",
+    "AG Weser Bremen 1926",
+    "Flettner three rotor ship"
+  ],
+  "rotors": [
+    "Flettner rotors ship",
+    "Flettner Rotorschiff Barbara",
+    "rotor ship cylinders deck",
+    "Magnus rotor ship 1926"
+  ],
+  "freighter": [
+    "freighter 1920s cargo loading",
+    "cargo ship Mediterranean 1920s",
+    "dockers loading fruit ship 1920s",
+    "steamship cargo harbour 1927"
+  ],
+  "diesel": [
+    "marine diesel engine 1920s",
+    "ship engine room 1920s",
+    "diesel engine ship 1929",
+    "motor ship engine room"
+  ],
+  "engine": [
+    "ship engine room engineers 1920s",
+    "marine engine 1920s",
+    "motorship engine cylinders",
+    "engine room crew 1920s"
+  ],
+  "depression": [
+    "1929 stock market crash crowd",
+    "Great Depression 1930 unemployed",
+    "shipyard idle 1930",
+    "Wall Street 1929"
+  ],
+  "eship": [
+    "E-Ship 1 Enercon",
+    "E-Ship 1 rotors",
+    "Flettner rotor Maersk Pelican",
+    "Norsepower rotor sail"
+  ],
+  "modern": [
+    "rotor sail ship Norsepower",
+    "SC Connector rotor sails",
+    "Scandlines Copenhagen rotor sail",
+    "Maersk Pelican rotor sail"
+  ],
+  "ball": [
+    "curveball pitch",
+    "cricket ball spin bowling",
+    "golf ball flight backspin",
+    "tennis topspin serve"
+  ]
+}
