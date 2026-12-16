@@ -26,6 +26,8 @@ def main():
             bad.append(vid)
         else:
             up["privacy"] = privacy
+            if privacy == "public":
+                up.pop("publish_at", None)   # published early: shorts.py long_live() must not wait for the old schedule
             save_json(OUT / vid / "upload.json", up)
     if bad:
         fail(f"privacy not changed for {bad} (unaudited API project uploads are locked private)")

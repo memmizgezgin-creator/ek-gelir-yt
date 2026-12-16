@@ -264,6 +264,23 @@ def add_comment(auth: dict, vid_id: str, url: str) -> str:
     return r.json().get("id", "") if r.ok else ""
 
 
+def own_link_comment(auth: dict, vid_id: str, lid: str, me: str) -> bool:
+    """True if the channel itself has a top-level comment with the long video id (all pages, viewers' comments ignored)."""
+    token = ""
+    while True:
+        params = {"part": "snippet", "videoId": vid_id, "maxResults": 100}
+        if token:
+            params["pageToken"] = token
+        c = requests.get("https://www.googleapis.com/youtube/v3/commentThreads", params=params, headers=auth, timeout=60).json()
+        for t in c.get("items", []):
+            sn = t["snippet"]["topLevelComment"]["snippet"]
+            if sn.get("authorChannelId", {}).get("value") == me and lid in (sn.get("textOriginal") or sn.get("textDisplay", "")):
+                return True
+        token = c.get("nextPageToken", "")
+        if not token:
+            return False
+
+
 def links() -> None:
     """Backfill: every posted Short gets the long video URL in its description and in our own top-level comment."""
     sys.path.insert(0, str(Path(__file__).parent))
@@ -271,6 +288,7 @@ def links() -> None:
     queue = load_json(QUEUE, [])
     auth = {"Authorization": f"Bearer {access_token()}"}
     api = "https://www.googleapis.com/youtube/v3"
+    me = requests.get(f"{api}/channels", params={"part": "id", "mine": "true"}, headers=auth, timeout=60).json()["items"][0]["id"]
     for q in queue:
         if q.get("status") != "posted" or not q.get("video_id") or not long_live(q["id"]):
             continue
@@ -294,12 +312,8 @@ def links() -> None:
             log(f"{q['key']}: description link added: {r.status_code}")
         else:
             log(f"{q['key']}: description has the link")
-        c = requests.get(f"{api}/commentThreads", params={"part": "snippet", "videoId": q["video_id"], "maxResults": 100},
-                         headers=auth, timeout=60).json()
-        texts = [t["snippet"]["topLevelComment"]["snippet"].get("textOriginal", "") or
-                 t["snippet"]["topLevelComment"]["snippet"].get("textDisplay", "") for t in c.get("items", [])]
-        if any(lid in t for t in texts):
-            log(f"{q['key']}: comment with the link is there")
+        if own_link_comment(auth, q["video_id"], lid, me):
+            log(f"{q['key']}: our comment with the link is there")
         else:
             cid = add_comment(auth, q["video_id"], url)
             if cid:
