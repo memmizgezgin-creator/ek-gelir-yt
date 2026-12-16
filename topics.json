@@ -626,10 +626,12 @@
       "cat": "forgotten",
       "title": "How Did Two Spinning Towers Push a Ship Across the Atlantic?",
       "brief": "Anton Flettner's Buckau (1924), Magnus effect, why rotor ships were forgotten. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
-      "status": "todo",
+      "status": "done",
       "fmt": "explainer",
       "rank": 1,
-      "working_title_old": "The Ship That Sailed on Spinning Metal Towers"
+      "working_title_old": "The Ship That Sailed on Spinning Metal Towers",
+      "date": "2026-12-16",
+      "url": "https://youtu.be/cXYQfGvkmws"
     },
     {
       "id": "078",

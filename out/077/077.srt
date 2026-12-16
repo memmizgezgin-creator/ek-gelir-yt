@@ -1,0 +1,872 @@
+1
+00:00:01,000 --> 00:00:05,011
+Spin a steel drum in the wind, and it does
+not just sit there.
+
+2
+00:00:05,361 --> 00:00:06,961
+It pushes sideways.
+
+3
+00:00:07,311 --> 00:00:12,203
+Put that drum on a ship, with the wind
+from the side, and the push moves the ship
+
+4
+00:00:12,203 --> 00:00:12,687
+forward.
+
+5
+00:00:13,837 --> 00:00:15,202
+That sounds wrong.
+
+6
+00:00:15,552 --> 00:00:17,472
+A drum is not a sail.
+
+7
+00:00:17,822 --> 00:00:20,169
+It has no cloth to catch the air.
+
+8
+00:00:21,319 --> 00:00:25,500
+But in 1926 a ship with two of them
+crossed the Atlantic.
+
+9
+00:00:25,850 --> 00:00:31,428
+This video shows exactly how a spinning
+tower can pull a ship along, step by step:
+
+10
+00:00:31,428 --> 00:00:35,237
+a wind, a thin layer of air, two
+pressures, and a motor.
+
+11
+00:00:36,387 --> 00:00:38,520
+You have already seen the same trick.
+
+12
+00:00:38,870 --> 00:00:43,478
+It is why a tennis ball with topspin dips,
+and why a curveball curves.
+
+13
+00:00:45,428 --> 00:00:48,777
+The push was known long before any ship
+used it.
+
+14
+00:00:49,127 --> 00:00:55,408
+The article on the Magnus effect says
+Isaac Newton noticed it in 1672, watching
+
+15
+00:00:55,408 --> 00:00:58,429
+tennis players at a Cambridge college.
+
+16
+00:00:58,779 --> 00:01:05,328
+In 1742 Benjamin Robins used it to explain
+why musket balls drift off line.
+
+17
+00:01:06,478 --> 00:01:12,563
+In 1852 the German physicist Heinrich
+Gustav Magnus put a rapidly spinning brass
+
+18
+00:01:12,563 --> 00:01:15,758
+cylinder in a stream of air from a blower.
+
+19
+00:01:16,108 --> 00:01:18,583
+The cylinder was shoved sideways.
+
+20
+00:01:18,933 --> 00:01:21,215
+The effect now carries his name.
+
+21
+00:01:22,365 --> 00:01:24,605
+But nobody could explain it well.
+
+22
+00:01:24,955 --> 00:01:29,606
+Fluid dynamics, the science of how air and
+water flow, was still young.
+
+23
+00:01:29,956 --> 00:01:35,140
+For decades the push stayed a curiosity, a
+lab trick with no job to do.
+
+24
+00:01:37,090 --> 00:01:39,863
+Here is the mechanism, with no maths.
+
+25
+00:01:41,013 --> 00:01:44,277
+Wind blows from the left past a tall
+cylinder.
+
+26
+00:01:44,627 --> 00:01:49,795
+Now spin the cylinder so that the side
+facing you moves with the wind, and the
+
+27
+00:01:49,795 --> 00:01:51,518
+far side moves against it.
+
+28
+00:01:52,668 --> 00:01:54,545
+Air is slightly sticky.
+
+29
+00:01:54,895 --> 00:01:58,906
+The spinning surface drags a thin layer of
+air around with it.
+
+30
+00:01:59,256 --> 00:02:03,288
+On the side moving with the wind, that
+layer speeds the air up.
+
+31
+00:02:03,638 --> 00:02:07,563
+On the side moving against the wind, it
+slows the air down.
+
+32
+00:02:08,713 --> 00:02:11,807
+Fast air has lower pressure than slow air.
+
+33
+00:02:12,157 --> 00:02:16,829
+That is Bernoulli's principle, the same
+rule that lifts an aircraft wing.
+
+34
+00:02:17,179 --> 00:02:22,581
+So one side of the drum is pulled and the
+other is pushed, and the drum feels a net
+
+35
+00:02:22,581 --> 00:02:24,795
+force at right angles to the wind.
+
+36
+00:02:25,945 --> 00:02:28,718
+The same thing happens to a tennis ball.
+
+37
+00:02:29,068 --> 00:02:34,009
+Hit it with topspin, and the front of the
+ball drags air downward, so the ball is
+
+38
+00:02:34,009 --> 00:02:37,729
+pushed down and dips sooner than gravity
+alone would make it.
+
+39
+00:02:38,079 --> 00:02:42,346
+Now imagine that ball stretched into a
+tower fifty feet tall.
+
+40
+00:02:43,496 --> 00:02:48,659
+Think of it as a wing that is round and
+keeps its own flow going by spinning.
+
+41
+00:02:49,009 --> 00:02:52,187
+Reverse the spin, and the push reverses
+too.
+
+42
+00:02:52,537 --> 00:02:56,057
+A ship can steer its push without moving a
+single rope.
+
+43
+00:02:58,007 --> 00:02:59,906
+Now the people, briefly.
+
+44
+00:03:00,256 --> 00:03:05,824
+Anton Flettner was born in 1885 and had
+begun as a village teacher.
+
+45
+00:03:06,174 --> 00:03:10,270
+By the 1920s he was an engineer with many
+patents.
+
+46
+00:03:10,620 --> 00:03:13,756
+He saw that the Magnus push could drive a
+ship.
+
+47
+00:03:14,906 --> 00:03:19,960
+He built a small model ship with spinning
+cylinders and tried it on the Wannsee, a
+
+48
+00:03:19,960 --> 00:03:21,007
+lake near Berlin.
+
+49
+00:03:21,357 --> 00:03:26,280
+It worked well enough that he asked the
+aerodynamic research institute in
+
+50
+00:03:26,280 --> 00:03:28,909
+Göttingen for proper wind tunnel tests.
+
+51
+00:03:30,059 --> 00:03:35,333
+At Göttingen the famous fluid scientist
+Ludwig Prandtl had already studied flow
+
+52
+00:03:35,333 --> 00:03:38,337
+around spinning cylinders in a water
+channel.
+
+53
+00:03:38,687 --> 00:03:40,329
+There is a catch, though.
+
+54
+00:03:40,679 --> 00:03:46,002
+Flettner filed his patent before telling
+the institute, and the DLR article says
+
+55
+00:03:46,002 --> 00:03:47,399
+that caused friction.
+
+56
+00:03:48,549 --> 00:03:55,319
+Flettner's patent, filed in Germany in
+1923 and granted in the United States in
+
+57
+00:03:55,319 --> 00:03:58,747
+1928, describes cylinders used as sails.
+
+58
+00:03:59,097 --> 00:04:03,928
+It says the ship can be driven forward or
+backward, depending on which way the
+
+59
+00:04:03,928 --> 00:04:04,857
+cylinder turns.
+
+60
+00:04:05,207 --> 00:04:08,449
+The same patent also covers windmill
+blades.
+
+61
+00:04:09,599 --> 00:04:13,333
+So the question was no longer whether the
+push existed.
+
+62
+00:04:13,683 --> 00:04:15,688
+It was whether a ship could use it.
+
+63
+00:04:16,038 --> 00:04:19,238
+And first, someone had to stop the air
+from cheating.
+
+64
+00:04:21,188 --> 00:04:24,281
+Here is the first real engineering
+problem.
+
+65
+00:04:24,631 --> 00:04:29,722
+On a tall cylinder, the high pressure on
+one side and the low pressure on the other
+
+66
+00:04:29,722 --> 00:04:30,519
+want to meet.
+
+67
+00:04:30,869 --> 00:04:34,795
+Air slips around the top and bottom, and
+the push leaks away.
+
+68
+00:04:35,945 --> 00:04:40,169
+The fix was a flat round disc fixed to
+each end of the cylinder.
+
+69
+00:04:40,519 --> 00:04:42,460
+A disc works like a wall.
+
+70
+00:04:42,810 --> 00:04:47,001
+It keeps the two sides apart, so the
+pressure difference stays where the
+
+71
+00:04:47,001 --> 00:04:48,165
+cylinder can use it.
+
+72
+00:04:48,515 --> 00:04:53,293
+The DLR article says the researchers added
+end plates to each end.
+
+73
+00:04:54,443 --> 00:04:56,833
+The second problem was the motor.
+
+74
+00:04:57,183 --> 00:05:00,788
+The drum had to spin fast, steadily, and
+for days.
+
+75
+00:05:01,138 --> 00:05:05,979
+Albert Betz, the deputy director of the
+institute, developed small, fast
+
+76
+00:05:05,979 --> 00:05:08,669
+three-phase electric motors for the job.
+
+77
+00:05:09,819 --> 00:05:11,995
+Before I go on, a quick guess.
+
+78
+00:05:12,345 --> 00:05:16,996
+Would you expect such a ship to sail
+better, or worse, than the old sail ship
+
+79
+00:05:16,996 --> 00:05:18,083
+it was built from?
+
+80
+00:05:18,433 --> 00:05:20,055
+The answer comes soon.
+
+81
+00:05:22,005 --> 00:05:27,852
+For the test ship, Flettner chose the
+Buckau, an old three-masted sailing
+
+82
+00:05:27,852 --> 00:05:30,495
+schooner of about 455 gross tons.
+
+83
+00:05:30,845 --> 00:05:35,851
+The Germania shipyard in Kiel took away
+the sails and fitted two rotating
+
+84
+00:05:35,851 --> 00:05:37,565
+cylinders in their place.
+
+85
+00:05:38,715 --> 00:05:40,059
+How big were they?
+
+86
+00:05:40,409 --> 00:05:42,948
+The sources do not agree exactly.
+
+87
+00:05:43,298 --> 00:05:49,357
+One gives about 15 metres tall and 3
+metres across, close to fifty feet and ten
+
+88
+00:05:49,357 --> 00:05:49,741
+feet.
+
+89
+00:05:50,091 --> 00:05:55,851
+The DLR article says about 18 metres tall
+and 2.8 metres wide.
+
+90
+00:05:56,201 --> 00:06:00,083
+Either way, they stood about as tall as a
+five-storey building.
+
+91
+00:06:01,233 --> 00:06:06,695
+Each drum was turned by an electric motor,
+only a few tens of horsepower in total.
+
+92
+00:06:07,045 --> 00:06:11,205
+One account says about 140 turns a minute.
+
+93
+00:06:11,555 --> 00:06:16,952
+Do the sum and the rim of a three-metre
+drum moves at about fifty miles an hour.
+
+94
+00:06:18,102 --> 00:06:21,622
+The first trips were in October 1924.
+
+95
+00:06:21,972 --> 00:06:28,410
+Then on 12 November 1924 Prandtl and Betz
+came aboard, and they confirmed that the
+
+96
+00:06:28,410 --> 00:06:29,823
+propulsion worked.
+
+97
+00:06:30,973 --> 00:06:35,773
+One honest detail: the ship also kept a
+200 horsepower engine.
+
+98
+00:06:36,123 --> 00:06:40,987
+The rotors were meant to add push, not to
+prove the engine was unnecessary.
+
+99
+00:06:42,937 --> 00:06:49,486
+In February 1925 the Buckau sailed from
+Danzig to Scotland across the North Sea.
+
+100
+00:06:49,836 --> 00:06:55,212
+The rotors, one account says, gave no
+cause for concern even in stormy weather.
+
+101
+00:06:56,362 --> 00:06:58,837
+The sailors also had a surprise.
+
+102
+00:06:59,187 --> 00:07:04,929
+An ordinary sailing rig on that ship could
+not point closer than about 45 degrees to
+
+103
+00:07:04,929 --> 00:07:05,544
+the wind.
+
+104
+00:07:05,894 --> 00:07:09,457
+The rotor ship could tack at 20 to 30
+degrees.
+
+105
+00:07:09,807 --> 00:07:12,601
+It could sail much closer into the wind.
+
+106
+00:07:13,751 --> 00:07:14,498
+Why?
+
+107
+00:07:14,848 --> 00:07:19,957
+A flat sail has to be angled just right,
+and gets less efficient the closer it
+
+108
+00:07:19,957 --> 00:07:20,416
+points.
+
+109
+00:07:20,766 --> 00:07:22,665
+A drum has no angle.
+
+110
+00:07:23,015 --> 00:07:28,105
+Its push comes from the spin alone, and
+the crew steers it by changing the spin
+
+111
+00:07:28,105 --> 00:07:29,393
+speed and direction.
+
+112
+00:07:30,543 --> 00:07:32,378
+Then came the big test.
+
+113
+00:07:32,728 --> 00:07:39,176
+Renamed the Baden-Baden, the ship left on
+31 March 1926 for New York, by way of
+
+114
+00:07:39,176 --> 00:07:42,115
+South America, and arrived on 9 May.
+
+115
+00:07:42,465 --> 00:07:48,792
+One account says the crossing of about
+6,200 nautical miles burned only 12 tons
+
+116
+00:07:48,792 --> 00:07:55,280
+of fuel oil, where a motor ship of the
+same size without rotors would have burned
+
+117
+00:07:55,280 --> 00:07:55,521
+45.
+
+118
+00:07:55,871 --> 00:07:58,708
+Other sources think it was less efficient.
+
+119
+00:07:59,058 --> 00:08:02,706
+I would treat that figure as a claim, not
+a proven fact.
+
+120
+00:08:03,856 --> 00:08:08,699
+Either way, it made the news, and the ship
+appeared on a Popular Science cover.
+
+121
+00:08:09,849 --> 00:08:12,217
+So what had the crew really learned?
+
+122
+00:08:12,567 --> 00:08:17,801
+That a drum with no angle and no cloth
+could pull a three-masted hull across an
+
+123
+00:08:17,801 --> 00:08:18,199
+ocean.
+
+124
+00:08:18,549 --> 00:08:23,981
+And that a motor of modest size could turn
+a tower that moved a ship of hundreds of
+
+125
+00:08:23,981 --> 00:08:24,309
+tons.
+
+126
+00:08:24,659 --> 00:08:26,899
+The motor never pushed the ship.
+
+127
+00:08:27,249 --> 00:08:31,750
+It only kept the air moving around the
+drum, and the wind did the rest.
+
+128
+00:08:33,700 --> 00:08:35,897
+A test ship proves an idea.
+
+129
+00:08:36,247 --> 00:08:38,807
+A working freighter proves a business.
+
+130
+00:08:39,157 --> 00:08:41,931
+So in 1926 the A.G.
+
+131
+00:08:42,281 --> 00:08:47,038
+Weser yard in Bremen built the Barbara, a
+cargo ship with three rotors.
+
+132
+00:08:48,188 --> 00:08:54,780
+Each was bigger: one source gives 16.6
+metres tall and 4 metres across, more than
+
+133
+00:08:54,780 --> 00:08:59,175
+fifty feet tall, spinning at up to 160
+turns a minute.
+
+134
+00:08:59,525 --> 00:09:06,652
+The ship was 2,077 gross tons, with two
+diesel engines of 1,060 horsepower in all,
+
+135
+00:09:06,652 --> 00:09:08,911
+built for about ten knots.
+
+136
+00:09:10,061 --> 00:09:13,176
+The rotors were the extra, and that was
+the point.
+
+137
+00:09:13,526 --> 00:09:16,321
+The diesels were the safe core of the
+ship.
+
+138
+00:09:16,671 --> 00:09:21,672
+The rotors were meant to take some of the
+fuel bill off them whenever the wind blew
+
+139
+00:09:21,672 --> 00:09:22,516
+from the side.
+
+140
+00:09:22,866 --> 00:09:29,333
+They carried fruit and other cargo in the
+Mediterranean between 1926 and 1929, and
+
+141
+00:09:29,333 --> 00:09:32,487
+they worked as a normal freighter would.
+
+142
+00:09:32,837 --> 00:09:38,832
+By 1928 Flettner reportedly had orders for
+six more ships of the Barbara class.
+
+143
+00:09:39,982 --> 00:09:41,603
+Then the orders stopped.
+
+144
+00:09:43,553 --> 00:09:44,641
+Not physics.
+
+145
+00:09:44,991 --> 00:09:45,759
+Money.
+
+146
+00:09:46,909 --> 00:09:52,928
+The first blow was the economic crash of
+1929, which cut buying confidence and
+
+147
+00:09:52,928 --> 00:09:54,163
+shipping orders.
+
+148
+00:09:54,513 --> 00:09:57,009
+The second, and bigger, was fuel.
+
+149
+00:09:57,359 --> 00:10:03,055
+Marine diesel oil, and the engines to burn
+it, became cheap and widely available.
+
+150
+00:10:04,205 --> 00:10:09,229
+A rotor ship costs more to build and more
+to maintain, because it has spinning
+
+151
+00:10:09,229 --> 00:10:10,775
+towers and their motors.
+
+152
+00:10:11,125 --> 00:10:14,197
+It only pays back if fuel is expensive.
+
+153
+00:10:14,547 --> 00:10:19,198
+At those prices, the savings were too
+small, and the payback too long.
+
+154
+00:10:19,548 --> 00:10:24,327
+One source says plainly that it could not
+compete economically with diesel.
+
+155
+00:10:25,477 --> 00:10:28,079
+So the spinning towers were taken off.
+
+156
+00:10:28,429 --> 00:10:33,651
+The Buckau, now the Baden-Baden, was
+converted back to a three-masted schooner
+
+157
+00:10:33,651 --> 00:10:34,723
+after two years.
+
+158
+00:10:35,073 --> 00:10:39,105
+It sank in a storm in the Caribbean in
+1931.
+
+159
+00:10:40,255 --> 00:10:42,324
+Flettner moved on to aircraft.
+
+160
+00:10:42,674 --> 00:10:50,380
+In 1926 he founded an aircraft company in
+Berlin, and in the 1930s and 1940s his
+
+161
+00:10:50,380 --> 00:10:55,389
+helicopters followed, among them the Fl
+282 Kolibri.
+
+162
+00:10:55,739 --> 00:10:58,853
+He died in New York in 1961.
+
+163
+00:11:00,803 --> 00:11:05,710
+Here is where I come in, as someone who
+looks at how machines get their work done.
+
+164
+00:11:06,860 --> 00:11:08,481
+The towers came back.
+
+165
+00:11:08,831 --> 00:11:14,768
+Modern ships carry rotors for the same
+reason as 1926, with a new reason: fuel
+
+166
+00:11:14,768 --> 00:11:17,813
+costs money, and ships burn a lot of it.
+
+167
+00:11:18,163 --> 00:11:24,425
+The Enercon ship E-Ship 1, launched in
+2008, carries four rotors, each 4 metres
+
+168
+00:11:24,425 --> 00:11:31,005
+across and 27 metres tall, and the company
+says they save up to 25 percent of fuel.
+
+169
+00:11:32,155 --> 00:11:38,393
+The tanker Maersk Pelican was fitted with
+two rotor sails in 2018, and the rotor
+
+170
+00:11:38,393 --> 00:11:43,462
+maker Norsepower reported fuel and carbon
+savings of 8.2 percent.
+
+171
+00:11:43,812 --> 00:11:50,209
+The cargo ship SC Connector, in service
+since 2021, carries two tilting rotor
+
+172
+00:11:50,209 --> 00:11:52,452
+sails, each 35 metres tall.
+
+173
+00:11:52,802 --> 00:11:57,623
+Its operator reports about 25 percent
+savings on average.
+
+174
+00:11:57,973 --> 00:12:01,877
+Scandlines runs two ferries with rotor
+sails as well.
+
+175
+00:12:03,027 --> 00:12:06,803
+Why 8 percent on one ship and 25 on
+another?
+
+176
+00:12:07,153 --> 00:12:12,404
+The rotor pushes best when the wind comes
+from the side, so the saving depends on
+
+177
+00:12:12,404 --> 00:12:13,895
+the ship and its route.
+
+178
+00:12:15,045 --> 00:12:19,567
+And the same Magnus push sits in sports
+and in ships' stabilisers.
+
+179
+00:12:19,917 --> 00:12:25,132
+It curves a baseball, drifts a cricket
+ball, and a golf ball with backspin stays
+
+180
+00:12:25,132 --> 00:12:25,784
+up longer.
+
+181
+00:12:26,134 --> 00:12:29,867
+Rotating cylinders can also steady a ship
+in waves.
+
+182
+00:12:31,817 --> 00:12:33,929
+So it comes down to a question.
+
+183
+00:12:34,279 --> 00:12:41,277
+The rotor ship worked in 1926, but the
+fuel price in 1929 made it a poor bet.
+
+184
+00:12:41,627 --> 00:12:45,744
+Would you have bet on the spinning towers,
+or on the diesel engine?
+
+185
+00:12:46,094 --> 00:12:47,673
+Tell me in the comments.
+
+186
+00:12:48,823 --> 00:12:53,808
+If this story surprised you, the video on
+screen now goes deeper into another
+
+187
+00:12:53,808 --> 00:12:56,268
+machine that worked and was set aside.
+
+188
+00:12:56,618 --> 00:13:00,415
+Watch it next, and subscribe so you do not
+miss the next one.
+
+189
+00:13:01,565 --> 00:13:04,019
+So how did a spinning tower push a ship?
+
+190
+00:13:04,369 --> 00:13:08,860
+Spin makes the air fast on one side and
+slow on the other, and the pressure
+
+191
+00:13:08,860 --> 00:13:10,897
+difference pulls the ship forward.
+

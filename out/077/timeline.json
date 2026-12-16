@@ -1,0 +1,1005 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Why does a spinning drum push sideways?",
+      "images": [
+        "rotor",
+        "schooner",
+        "drawing"
+      ],
+      "start": 1.0,
+      "end": 45.428
+    },
+    {
+      "index": 2,
+      "title": "Who first noticed the push?",
+      "images": [
+        "tennis",
+        "magnus",
+        "lab"
+      ],
+      "start": 45.428,
+      "end": 97.09
+    },
+    {
+      "index": 3,
+      "title": "How does spin become a push?",
+      "images": [
+        "airflow",
+        "wing",
+        "diagram"
+      ],
+      "start": 97.09,
+      "end": 178.007
+    },
+    {
+      "index": 4,
+      "title": "Could a drum beat a sail?",
+      "images": [
+        "flettner",
+        "wannsee",
+        "lab"
+      ],
+      "start": 178.007,
+      "end": 261.188
+    },
+    {
+      "index": 5,
+      "title": "What did the end discs fix?",
+      "images": [
+        "endplate",
+        "motor",
+        "workshop"
+      ],
+      "start": 261.188,
+      "end": 322.005
+    },
+    {
+      "index": 6,
+      "title": "Would an old schooner actually move?",
+      "images": [
+        "schooner",
+        "buckau",
+        "deck"
+      ],
+      "start": 322.005,
+      "end": 402.937
+    },
+    {
+      "index": 7,
+      "title": "What did the Buckau prove?",
+      "images": [
+        "buckau",
+        "sea",
+        "crew"
+      ],
+      "start": 402.937,
+      "end": 513.7
+    },
+    {
+      "index": 8,
+      "title": "Why build a bigger one?",
+      "images": [
+        "barbara",
+        "rotors",
+        "freighter"
+      ],
+      "start": 513.7,
+      "end": 583.553
+    },
+    {
+      "index": 9,
+      "title": "What killed the spinning towers?",
+      "images": [
+        "diesel",
+        "engine",
+        "depression"
+      ],
+      "start": 583.553,
+      "end": 660.803
+    },
+    {
+      "index": 10,
+      "title": "Where you see it today",
+      "images": [
+        "eship",
+        "modern",
+        "ball"
+      ],
+      "start": 660.803,
+      "end": 751.817
+    },
+    {
+      "index": 11,
+      "title": "What pushed the ship?",
+      "images": [
+        "rotor",
+        "buckau",
+        "eship"
+      ],
+      "start": 751.817,
+      "end": 792.847
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 5.011,
+      "text": "Spin a steel drum in the wind, and it does not just sit there."
+    },
+    {
+      "section": 1,
+      "start": 5.361,
+      "end": 6.961,
+      "text": "It pushes sideways."
+    },
+    {
+      "section": 1,
+      "start": 7.311,
+      "end": 12.687,
+      "text": "Put that drum on a ship, with the wind from the side, and the push moves the ship forward."
+    },
+    {
+      "section": 1,
+      "start": 13.837,
+      "end": 15.202,
+      "text": "That sounds wrong."
+    },
+    {
+      "section": 1,
+      "start": 15.552,
+      "end": 17.472,
+      "text": "A drum is not a sail."
+    },
+    {
+      "section": 1,
+      "start": 17.822,
+      "end": 20.169,
+      "text": "It has no cloth to catch the air."
+    },
+    {
+      "section": 1,
+      "start": 21.319,
+      "end": 25.5,
+      "text": "But in 1926 a ship with two of them crossed the Atlantic."
+    },
+    {
+      "section": 1,
+      "start": 25.85,
+      "end": 35.237,
+      "text": "This video shows exactly how a spinning tower can pull a ship along, step by step: a wind, a thin layer of air, two pressures, and a motor."
+    },
+    {
+      "section": 1,
+      "start": 36.387,
+      "end": 38.52,
+      "text": "You have already seen the same trick."
+    },
+    {
+      "section": 1,
+      "start": 38.87,
+      "end": 43.478,
+      "text": "It is why a tennis ball with topspin dips, and why a curveball curves."
+    },
+    {
+      "section": 2,
+      "start": 45.428,
+      "end": 48.777,
+      "text": "The push was known long before any ship used it."
+    },
+    {
+      "section": 2,
+      "start": 49.127,
+      "end": 58.429,
+      "text": "The article on the Magnus effect says Isaac Newton noticed it in 1672, watching tennis players at a Cambridge college."
+    },
+    {
+      "section": 2,
+      "start": 58.779,
+      "end": 65.328,
+      "text": "In 1742 Benjamin Robins used it to explain why musket balls drift off line."
+    },
+    {
+      "section": 2,
+      "start": 66.478,
+      "end": 75.758,
+      "text": "In 1852 the German physicist Heinrich Gustav Magnus put a rapidly spinning brass cylinder in a stream of air from a blower."
+    },
+    {
+      "section": 2,
+      "start": 76.108,
+      "end": 78.583,
+      "text": "The cylinder was shoved sideways."
+    },
+    {
+      "section": 2,
+      "start": 78.933,
+      "end": 81.215,
+      "text": "The effect now carries his name."
+    },
+    {
+      "section": 2,
+      "start": 82.365,
+      "end": 84.605,
+      "text": "But nobody could explain it well."
+    },
+    {
+      "section": 2,
+      "start": 84.955,
+      "end": 89.606,
+      "text": "Fluid dynamics, the science of how air and water flow, was still young."
+    },
+    {
+      "section": 2,
+      "start": 89.956,
+      "end": 95.14,
+      "text": "For decades the push stayed a curiosity, a lab trick with no job to do."
+    },
+    {
+      "section": 3,
+      "start": 97.09,
+      "end": 99.863,
+      "text": "Here is the mechanism, with no maths."
+    },
+    {
+      "section": 3,
+      "start": 101.013,
+      "end": 104.277,
+      "text": "Wind blows from the left past a tall cylinder."
+    },
+    {
+      "section": 3,
+      "start": 104.627,
+      "end": 111.518,
+      "text": "Now spin the cylinder so that the side facing you moves with the wind, and the far side moves against it."
+    },
+    {
+      "section": 3,
+      "start": 112.668,
+      "end": 114.545,
+      "text": "Air is slightly sticky."
+    },
+    {
+      "section": 3,
+      "start": 114.895,
+      "end": 118.906,
+      "text": "The spinning surface drags a thin layer of air around with it."
+    },
+    {
+      "section": 3,
+      "start": 119.256,
+      "end": 123.288,
+      "text": "On the side moving with the wind, that layer speeds the air up."
+    },
+    {
+      "section": 3,
+      "start": 123.638,
+      "end": 127.563,
+      "text": "On the side moving against the wind, it slows the air down."
+    },
+    {
+      "section": 3,
+      "start": 128.713,
+      "end": 131.807,
+      "text": "Fast air has lower pressure than slow air."
+    },
+    {
+      "section": 3,
+      "start": 132.157,
+      "end": 136.829,
+      "text": "That is Bernoulli's principle, the same rule that lifts an aircraft wing."
+    },
+    {
+      "section": 3,
+      "start": 137.179,
+      "end": 144.795,
+      "text": "So one side of the drum is pulled and the other is pushed, and the drum feels a net force at right angles to the wind."
+    },
+    {
+      "section": 3,
+      "start": 145.945,
+      "end": 148.718,
+      "text": "The same thing happens to a tennis ball."
+    },
+    {
+      "section": 3,
+      "start": 149.068,
+      "end": 157.729,
+      "text": "Hit it with topspin, and the front of the ball drags air downward, so the ball is pushed down and dips sooner than gravity alone would make it."
+    },
+    {
+      "section": 3,
+      "start": 158.079,
+      "end": 162.346,
+      "text": "Now imagine that ball stretched into a tower fifty feet tall."
+    },
+    {
+      "section": 3,
+      "start": 163.496,
+      "end": 168.659,
+      "text": "Think of it as a wing that is round and keeps its own flow going by spinning."
+    },
+    {
+      "section": 3,
+      "start": 169.009,
+      "end": 172.187,
+      "text": "Reverse the spin, and the push reverses too."
+    },
+    {
+      "section": 3,
+      "start": 172.537,
+      "end": 176.057,
+      "text": "A ship can steer its push without moving a single rope."
+    },
+    {
+      "section": 4,
+      "start": 178.007,
+      "end": 179.906,
+      "text": "Now the people, briefly."
+    },
+    {
+      "section": 4,
+      "start": 180.256,
+      "end": 185.824,
+      "text": "Anton Flettner was born in 1885 and had begun as a village teacher."
+    },
+    {
+      "section": 4,
+      "start": 186.174,
+      "end": 190.27,
+      "text": "By the 1920s he was an engineer with many patents."
+    },
+    {
+      "section": 4,
+      "start": 190.62,
+      "end": 193.756,
+      "text": "He saw that the Magnus push could drive a ship."
+    },
+    {
+      "section": 4,
+      "start": 194.906,
+      "end": 201.007,
+      "text": "He built a small model ship with spinning cylinders and tried it on the Wannsee, a lake near Berlin."
+    },
+    {
+      "section": 4,
+      "start": 201.357,
+      "end": 208.909,
+      "text": "It worked well enough that he asked the aerodynamic research institute in Göttingen for proper wind tunnel tests."
+    },
+    {
+      "section": 4,
+      "start": 210.059,
+      "end": 218.337,
+      "text": "At Göttingen the famous fluid scientist Ludwig Prandtl had already studied flow around spinning cylinders in a water channel."
+    },
+    {
+      "section": 4,
+      "start": 218.687,
+      "end": 220.329,
+      "text": "There is a catch, though."
+    },
+    {
+      "section": 4,
+      "start": 220.679,
+      "end": 227.399,
+      "text": "Flettner filed his patent before telling the institute, and the DLR article says that caused friction."
+    },
+    {
+      "section": 4,
+      "start": 228.549,
+      "end": 238.747,
+      "text": "Flettner's patent, filed in Germany in 1923 and granted in the United States in 1928, describes cylinders used as sails."
+    },
+    {
+      "section": 4,
+      "start": 239.097,
+      "end": 244.857,
+      "text": "It says the ship can be driven forward or backward, depending on which way the cylinder turns."
+    },
+    {
+      "section": 4,
+      "start": 245.207,
+      "end": 248.449,
+      "text": "The same patent also covers windmill blades."
+    },
+    {
+      "section": 4,
+      "start": 249.599,
+      "end": 253.333,
+      "text": "So the question was no longer whether the push existed."
+    },
+    {
+      "section": 4,
+      "start": 253.683,
+      "end": 255.688,
+      "text": "It was whether a ship could use it."
+    },
+    {
+      "section": 4,
+      "start": 256.038,
+      "end": 259.238,
+      "text": "And first, someone had to stop the air from cheating."
+    },
+    {
+      "section": 5,
+      "start": 261.188,
+      "end": 264.281,
+      "text": "Here is the first real engineering problem."
+    },
+    {
+      "section": 5,
+      "start": 264.631,
+      "end": 270.519,
+      "text": "On a tall cylinder, the high pressure on one side and the low pressure on the other want to meet."
+    },
+    {
+      "section": 5,
+      "start": 270.869,
+      "end": 274.795,
+      "text": "Air slips around the top and bottom, and the push leaks away."
+    },
+    {
+      "section": 5,
+      "start": 275.945,
+      "end": 280.169,
+      "text": "The fix was a flat round disc fixed to each end of the cylinder."
+    },
+    {
+      "section": 5,
+      "start": 280.519,
+      "end": 282.46,
+      "text": "A disc works like a wall."
+    },
+    {
+      "section": 5,
+      "start": 282.81,
+      "end": 288.165,
+      "text": "It keeps the two sides apart, so the pressure difference stays where the cylinder can use it."
+    },
+    {
+      "section": 5,
+      "start": 288.515,
+      "end": 293.293,
+      "text": "The DLR article says the researchers added end plates to each end."
+    },
+    {
+      "section": 5,
+      "start": 294.443,
+      "end": 296.833,
+      "text": "The second problem was the motor."
+    },
+    {
+      "section": 5,
+      "start": 297.183,
+      "end": 300.788,
+      "text": "The drum had to spin fast, steadily, and for days."
+    },
+    {
+      "section": 5,
+      "start": 301.138,
+      "end": 308.669,
+      "text": "Albert Betz, the deputy director of the institute, developed small, fast three-phase electric motors for the job."
+    },
+    {
+      "section": 5,
+      "start": 309.819,
+      "end": 311.995,
+      "text": "Before I go on, a quick guess."
+    },
+    {
+      "section": 5,
+      "start": 312.345,
+      "end": 318.083,
+      "text": "Would you expect such a ship to sail better, or worse, than the old sail ship it was built from?"
+    },
+    {
+      "section": 5,
+      "start": 318.433,
+      "end": 320.055,
+      "text": "The answer comes soon."
+    },
+    {
+      "section": 6,
+      "start": 322.005,
+      "end": 330.495,
+      "text": "For the test ship, Flettner chose the Buckau, an old three-masted sailing schooner of about 455 gross tons."
+    },
+    {
+      "section": 6,
+      "start": 330.845,
+      "end": 337.565,
+      "text": "The Germania shipyard in Kiel took away the sails and fitted two rotating cylinders in their place."
+    },
+    {
+      "section": 6,
+      "start": 338.715,
+      "end": 340.059,
+      "text": "How big were they?"
+    },
+    {
+      "section": 6,
+      "start": 340.409,
+      "end": 342.948,
+      "text": "The sources do not agree exactly."
+    },
+    {
+      "section": 6,
+      "start": 343.298,
+      "end": 349.741,
+      "text": "One gives about 15 metres tall and 3 metres across, close to fifty feet and ten feet."
+    },
+    {
+      "section": 6,
+      "start": 350.091,
+      "end": 355.851,
+      "text": "The DLR article says about 18 metres tall and 2.8 metres wide."
+    },
+    {
+      "section": 6,
+      "start": 356.201,
+      "end": 360.083,
+      "text": "Either way, they stood about as tall as a five-storey building."
+    },
+    {
+      "section": 6,
+      "start": 361.233,
+      "end": 366.695,
+      "text": "Each drum was turned by an electric motor, only a few tens of horsepower in total."
+    },
+    {
+      "section": 6,
+      "start": 367.045,
+      "end": 371.205,
+      "text": "One account says about 140 turns a minute."
+    },
+    {
+      "section": 6,
+      "start": 371.555,
+      "end": 376.952,
+      "text": "Do the sum and the rim of a three-metre drum moves at about fifty miles an hour."
+    },
+    {
+      "section": 6,
+      "start": 378.102,
+      "end": 381.622,
+      "text": "The first trips were in October 1924."
+    },
+    {
+      "section": 6,
+      "start": 381.972,
+      "end": 389.823,
+      "text": "Then on 12 November 1924 Prandtl and Betz came aboard, and they confirmed that the propulsion worked."
+    },
+    {
+      "section": 6,
+      "start": 390.973,
+      "end": 395.773,
+      "text": "One honest detail: the ship also kept a 200 horsepower engine."
+    },
+    {
+      "section": 6,
+      "start": 396.123,
+      "end": 400.987,
+      "text": "The rotors were meant to add push, not to prove the engine was unnecessary."
+    },
+    {
+      "section": 7,
+      "start": 402.937,
+      "end": 409.486,
+      "text": "In February 1925 the Buckau sailed from Danzig to Scotland across the North Sea."
+    },
+    {
+      "section": 7,
+      "start": 409.836,
+      "end": 415.212,
+      "text": "The rotors, one account says, gave no cause for concern even in stormy weather."
+    },
+    {
+      "section": 7,
+      "start": 416.362,
+      "end": 418.837,
+      "text": "The sailors also had a surprise."
+    },
+    {
+      "section": 7,
+      "start": 419.187,
+      "end": 425.544,
+      "text": "An ordinary sailing rig on that ship could not point closer than about 45 degrees to the wind."
+    },
+    {
+      "section": 7,
+      "start": 425.894,
+      "end": 429.457,
+      "text": "The rotor ship could tack at 20 to 30 degrees."
+    },
+    {
+      "section": 7,
+      "start": 429.807,
+      "end": 432.601,
+      "text": "It could sail much closer into the wind."
+    },
+    {
+      "section": 7,
+      "start": 433.751,
+      "end": 434.498,
+      "text": "Why?"
+    },
+    {
+      "section": 7,
+      "start": 434.848,
+      "end": 440.416,
+      "text": "A flat sail has to be angled just right, and gets less efficient the closer it points."
+    },
+    {
+      "section": 7,
+      "start": 440.766,
+      "end": 442.665,
+      "text": "A drum has no angle."
+    },
+    {
+      "section": 7,
+      "start": 443.015,
+      "end": 449.393,
+      "text": "Its push comes from the spin alone, and the crew steers it by changing the spin speed and direction."
+    },
+    {
+      "section": 7,
+      "start": 450.543,
+      "end": 452.378,
+      "text": "Then came the big test."
+    },
+    {
+      "section": 7,
+      "start": 452.728,
+      "end": 462.115,
+      "text": "Renamed the Baden-Baden, the ship left on 31 March 1926 for New York, by way of South America, and arrived on 9 May."
+    },
+    {
+      "section": 7,
+      "start": 462.465,
+      "end": 475.521,
+      "text": "One account says the crossing of about 6,200 nautical miles burned only 12 tons of fuel oil, where a motor ship of the same size without rotors would have burned 45."
+    },
+    {
+      "section": 7,
+      "start": 475.871,
+      "end": 478.708,
+      "text": "Other sources think it was less efficient."
+    },
+    {
+      "section": 7,
+      "start": 479.058,
+      "end": 482.706,
+      "text": "I would treat that figure as a claim, not a proven fact."
+    },
+    {
+      "section": 7,
+      "start": 483.856,
+      "end": 488.699,
+      "text": "Either way, it made the news, and the ship appeared on a Popular Science cover."
+    },
+    {
+      "section": 7,
+      "start": 489.849,
+      "end": 492.217,
+      "text": "So what had the crew really learned?"
+    },
+    {
+      "section": 7,
+      "start": 492.567,
+      "end": 498.199,
+      "text": "That a drum with no angle and no cloth could pull a three-masted hull across an ocean."
+    },
+    {
+      "section": 7,
+      "start": 498.549,
+      "end": 504.309,
+      "text": "And that a motor of modest size could turn a tower that moved a ship of hundreds of tons."
+    },
+    {
+      "section": 7,
+      "start": 504.659,
+      "end": 506.899,
+      "text": "The motor never pushed the ship."
+    },
+    {
+      "section": 7,
+      "start": 507.249,
+      "end": 511.75,
+      "text": "It only kept the air moving around the drum, and the wind did the rest."
+    },
+    {
+      "section": 8,
+      "start": 513.7,
+      "end": 515.897,
+      "text": "A test ship proves an idea."
+    },
+    {
+      "section": 8,
+      "start": 516.247,
+      "end": 518.807,
+      "text": "A working freighter proves a business."
+    },
+    {
+      "section": 8,
+      "start": 519.157,
+      "end": 521.931,
+      "text": "So in 1926 the A.G."
+    },
+    {
+      "section": 8,
+      "start": 522.281,
+      "end": 527.038,
+      "text": "Weser yard in Bremen built the Barbara, a cargo ship with three rotors."
+    },
+    {
+      "section": 8,
+      "start": 528.188,
+      "end": 539.175,
+      "text": "Each was bigger: one source gives 16.6 metres tall and 4 metres across, more than fifty feet tall, spinning at up to 160 turns a minute."
+    },
+    {
+      "section": 8,
+      "start": 539.525,
+      "end": 548.911,
+      "text": "The ship was 2,077 gross tons, with two diesel engines of 1,060 horsepower in all, built for about ten knots."
+    },
+    {
+      "section": 8,
+      "start": 550.061,
+      "end": 553.176,
+      "text": "The rotors were the extra, and that was the point."
+    },
+    {
+      "section": 8,
+      "start": 553.526,
+      "end": 556.321,
+      "text": "The diesels were the safe core of the ship."
+    },
+    {
+      "section": 8,
+      "start": 556.671,
+      "end": 562.516,
+      "text": "The rotors were meant to take some of the fuel bill off them whenever the wind blew from the side."
+    },
+    {
+      "section": 8,
+      "start": 562.866,
+      "end": 572.487,
+      "text": "They carried fruit and other cargo in the Mediterranean between 1926 and 1929, and they worked as a normal freighter would."
+    },
+    {
+      "section": 8,
+      "start": 572.837,
+      "end": 578.832,
+      "text": "By 1928 Flettner reportedly had orders for six more ships of the Barbara class."
+    },
+    {
+      "section": 8,
+      "start": 579.982,
+      "end": 581.603,
+      "text": "Then the orders stopped."
+    },
+    {
+      "section": 9,
+      "start": 583.553,
+      "end": 584.641,
+      "text": "Not physics."
+    },
+    {
+      "section": 9,
+      "start": 584.991,
+      "end": 585.759,
+      "text": "Money."
+    },
+    {
+      "section": 9,
+      "start": 586.909,
+      "end": 594.163,
+      "text": "The first blow was the economic crash of 1929, which cut buying confidence and shipping orders."
+    },
+    {
+      "section": 9,
+      "start": 594.513,
+      "end": 597.009,
+      "text": "The second, and bigger, was fuel."
+    },
+    {
+      "section": 9,
+      "start": 597.359,
+      "end": 603.055,
+      "text": "Marine diesel oil, and the engines to burn it, became cheap and widely available."
+    },
+    {
+      "section": 9,
+      "start": 604.205,
+      "end": 610.775,
+      "text": "A rotor ship costs more to build and more to maintain, because it has spinning towers and their motors."
+    },
+    {
+      "section": 9,
+      "start": 611.125,
+      "end": 614.197,
+      "text": "It only pays back if fuel is expensive."
+    },
+    {
+      "section": 9,
+      "start": 614.547,
+      "end": 619.198,
+      "text": "At those prices, the savings were too small, and the payback too long."
+    },
+    {
+      "section": 9,
+      "start": 619.548,
+      "end": 624.327,
+      "text": "One source says plainly that it could not compete economically with diesel."
+    },
+    {
+      "section": 9,
+      "start": 625.477,
+      "end": 628.079,
+      "text": "So the spinning towers were taken off."
+    },
+    {
+      "section": 9,
+      "start": 628.429,
+      "end": 634.723,
+      "text": "The Buckau, now the Baden-Baden, was converted back to a three-masted schooner after two years."
+    },
+    {
+      "section": 9,
+      "start": 635.073,
+      "end": 639.105,
+      "text": "It sank in a storm in the Caribbean in 1931."
+    },
+    {
+      "section": 9,
+      "start": 640.255,
+      "end": 642.324,
+      "text": "Flettner moved on to aircraft."
+    },
+    {
+      "section": 9,
+      "start": 642.674,
+      "end": 655.389,
+      "text": "In 1926 he founded an aircraft company in Berlin, and in the 1930s and 1940s his helicopters followed, among them the Fl 282 Kolibri."
+    },
+    {
+      "section": 9,
+      "start": 655.739,
+      "end": 658.853,
+      "text": "He died in New York in 1961."
+    },
+    {
+      "section": 10,
+      "start": 660.803,
+      "end": 665.71,
+      "text": "Here is where I come in, as someone who looks at how machines get their work done."
+    },
+    {
+      "section": 10,
+      "start": 666.86,
+      "end": 668.481,
+      "text": "The towers came back."
+    },
+    {
+      "section": 10,
+      "start": 668.831,
+      "end": 677.813,
+      "text": "Modern ships carry rotors for the same reason as 1926, with a new reason: fuel costs money, and ships burn a lot of it."
+    },
+    {
+      "section": 10,
+      "start": 678.163,
+      "end": 691.005,
+      "text": "The Enercon ship E-Ship 1, launched in 2008, carries four rotors, each 4 metres across and 27 metres tall, and the company says they save up to 25 percent of fuel."
+    },
+    {
+      "section": 10,
+      "start": 692.155,
+      "end": 703.462,
+      "text": "The tanker Maersk Pelican was fitted with two rotor sails in 2018, and the rotor maker Norsepower reported fuel and carbon savings of 8.2 percent."
+    },
+    {
+      "section": 10,
+      "start": 703.812,
+      "end": 712.452,
+      "text": "The cargo ship SC Connector, in service since 2021, carries two tilting rotor sails, each 35 metres tall."
+    },
+    {
+      "section": 10,
+      "start": 712.802,
+      "end": 717.623,
+      "text": "Its operator reports about 25 percent savings on average."
+    },
+    {
+      "section": 10,
+      "start": 717.973,
+      "end": 721.877,
+      "text": "Scandlines runs two ferries with rotor sails as well."
+    },
+    {
+      "section": 10,
+      "start": 723.027,
+      "end": 726.803,
+      "text": "Why 8 percent on one ship and 25 on another?"
+    },
+    {
+      "section": 10,
+      "start": 727.153,
+      "end": 733.895,
+      "text": "The rotor pushes best when the wind comes from the side, so the saving depends on the ship and its route."
+    },
+    {
+      "section": 10,
+      "start": 735.045,
+      "end": 739.567,
+      "text": "And the same Magnus push sits in sports and in ships' stabilisers."
+    },
+    {
+      "section": 10,
+      "start": 739.917,
+      "end": 745.784,
+      "text": "It curves a baseball, drifts a cricket ball, and a golf ball with backspin stays up longer."
+    },
+    {
+      "section": 10,
+      "start": 746.134,
+      "end": 749.867,
+      "text": "Rotating cylinders can also steady a ship in waves."
+    },
+    {
+      "section": 11,
+      "start": 751.817,
+      "end": 753.929,
+      "text": "So it comes down to a question."
+    },
+    {
+      "section": 11,
+      "start": 754.279,
+      "end": 761.277,
+      "text": "The rotor ship worked in 1926, but the fuel price in 1929 made it a poor bet."
+    },
+    {
+      "section": 11,
+      "start": 761.627,
+      "end": 765.744,
+      "text": "Would you have bet on the spinning towers, or on the diesel engine?"
+    },
+    {
+      "section": 11,
+      "start": 766.094,
+      "end": 767.673,
+      "text": "Tell me in the comments."
+    },
+    {
+      "section": 11,
+      "start": 768.823,
+      "end": 776.268,
+      "text": "If this story surprised you, the video on screen now goes deeper into another machine that worked and was set aside."
+    },
+    {
+      "section": 11,
+      "start": 776.618,
+      "end": 780.415,
+      "text": "Watch it next, and subscribe so you do not miss the next one."
+    },
+    {
+      "section": 11,
+      "start": 781.565,
+      "end": 784.019,
+      "text": "So how did a spinning tower push a ship?"
+    },
+    {
+      "section": 11,
+      "start": 784.369,
+      "end": 790.897,
+      "text": "Spin makes the air fast on one side and slow on the other, and the pressure difference pulls the ship forward."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 792.847
+}
