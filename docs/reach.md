@@ -1,26 +1,65 @@
-# Reach: thumbnail CTR and retention, 2026-12-14
+# Reach: thumbnail CTR and retention, 2026-12-16
 
 From the YouTube Reporting API (impressions, CTR) and Analytics API (retention, traffic sources). CTR is clicks / thumbnail impressions, weighted over the window. Data lags about 2 days.
 
-No reach reports yet. The reporting job exists; YouTube delivers the first days within about 2 days.
+## Long videos (reach days 2026-11-16 to 2026-12-13)
 
-## Studio insight 2026-12-14
+| Impr 28d | CTR 28d | Impr 7d | CTR 7d | CTR prev 7d | Avg % viewed | Avg dur s | Title |
+|---|---|---|---|---|---|---|---|
+| 4,663 | 1.44% | 454 | 4.19% | 1.22% | 50.0 | 560 | [How Did a Steel Bar Harden Itself Without Water or Oil?](https://youtu.be/U7Ck0FI9NVw) |
+| 3,152 | 2.00% | 3,152 | 2.00% | - | 29.1 | 319 | [The Overheated Steel That Tripled Cutting Speeds](https://youtu.be/XmnagpyCF0o) |
+| 2,417 | 2.94% | 569 | 1.93% | 5.04% | 48.7 | 572 | [The Alloy That Cuts Steel While Glowing Red Hot](https://youtu.be/WDf2hU5lk54) |
+| 2,374 | 2.36% | 780 | 2.31% | 2.38% | 40.0 | 430 | [Why a Red-Hot Cutting Edge Stopped Meaning Failure](https://youtu.be/8Vr3nF9TPQM) |
+| 1,646 | 2.00% | 376 | 2.66% | 1.81% | 49.6 | 546 | [The German Diamond Metal That Cost More Than Gold](https://youtu.be/lkEjSrF3w40) |
 
-Source: Ask Studio answers in YouTube Studio (Murat asked, 2026-12-14), data 2026-11-27 to 2026-12-13 (17 days, early sample).
+## Shorts (reach days 2026-11-16 to 2026-12-13)
 
-CTR
-- Channel CTR 2.01% on 15,143 impressions; long videos 2.01% on 14,484 impressions, 1,415 views.
-- Suggested is 72.06% of impressions at 1.23% CTR (10,437 impressions). Browse (Home, Subscriptions) is 24.47% at 3.78% CTR (3,544 impressions, 786 views). The low average is mostly where the impressions come from.
-- Most impressions, lowest CTR: 002 "He Invented Self-Hardening Steel and Kept the Recipe Secret", 4,663 impressions, 1.42%. Best CTR: 001 "The Alloy That Cuts Steel While Glowing Red Hot", 2.94% on 2,414 impressions.
-- Ask Studio advice: titles with a concrete picture and action ("Glowing Red Hot", "Cuts Steel"), not "He ..." plus an abstract secret. Thumbnails built for the small Suggested slot: one high-contrast subject, 2 to 4 words that add curiosity and do not repeat the title.
+| Impr 28d | CTR 28d | Impr 7d | CTR 7d | CTR prev 7d | Avg % viewed | Avg dur s | Title |
+|---|---|---|---|---|---|---|---|
+| 132 | 1.52% | 47 | 0.00% | 2.35% | 56.0 | 26 | [The country that ran out of tungsten in a war #Shorts](https://youtu.be/SapjXU_nX7Y) |
+| 81 | 2.47% | 68 | 2.94% | 0.00% | 45.8 | 15 | [The irony that killed Stellite #Shorts](https://youtu.be/N_ToE69F6pg) |
+| 70 | 1.43% | 50 | 0.00% | 5.00% | 39.3 | 21 | [Why Hotter Hardening Made Steel Cut Three Times Faster #Shorts](https://youtu.be/PlEO6DwmijA) |
+| 61 | 4.92% | 55 | 5.45% | 0.00% | 112.0 | 59 | [What Really Won the Great Cutting Tool Contest #Shorts](https://youtu.be/cfrROAUUu5w) |
+| 53 | 0.00% | 9 | 0.00% | 0.00% | 120.9 | 66 | [The alloy that stayed hard when steel went soft #Shorts](https://youtu.be/e9c3P3I8EVw) |
+| 49 | 0.00% | 17 | 0.00% | 0.00% | 50.0 | 26 | [Hard on the bench, soft in the cut: the tool problem #Shorts](https://youtu.be/Cj3oU3qIbbk) |
+| 48 | 2.08% | 17 | 0.00% | 3.23% | 64.3 | 32 | [The cutting tool that cost twice the price of gold #Shorts](https://youtu.be/OKYmxBINKYk) |
+| 28 | 0.00% | 5 | 0.00% | 0.00% | 68.1 | 27 | [How much faster than steel? A crowd saw the answer #Shorts](https://youtu.be/i3et7vSlzw4) |
+| 25 | 4.00% | 4 | 0.00% | 4.76% | 75.8 | 30 | [The steel that hardened itself in plain air #Shorts](https://youtu.be/COO6fy2ifso) |
+| 25 | 8.00% | 25 | 8.00% | - | 44.0 | 23 | [Did Taylor Take Credit for Another Man's Discovery? #Shorts](https://youtu.be/E7Ty7QVZlLc) |
+| 22 | 0.00% | 11 | 0.00% | 0.00% | 128.4 | 73 | [The Alloy a Court Said Kept Cutting Red Hot #Shorts](https://youtu.be/b3AswkYFy9E) |
+| 22 | 0.00% | 10 | 0.00% | 0.00% | 108.2 | 42 | [Ninety percent faster with no new machine #Shorts](https://youtu.be/mPFz5dnNMUQ) |
+| 14 | 0.00% | 14 | 0.00% | - | 44.1 | 23 | [The Tool That Glowed Red and Kept Cutting #Shorts](https://youtu.be/oy2_y9Tkwko) |
+| 11 | 0.00% | 7 | 0.00% | 0.00% | 44.6 | 13 | [Why keeping a secret never made him rich #Shorts](https://youtu.be/CRuJmxXD58Q) |
+| 11 | 0.00% | 11 | 0.00% | - | 43.0 | 24 | [Why the Second Hardest Crystal Beat Diamond on Steel #Shorts](https://youtu.be/SPYmGPxfeLo) |
+| 6 | 16.67% | 6 | 16.67% | - | 32.0 | 16 | [The Inventors Who Stunned Paris, Then Lost in Court #Shorts](https://youtu.be/4myIWb2xDjY) |
 
-Shorts to long video
-- Shorts are 83.15% of views (6,966), long 16.89% (1,415). Shorts feed plus related Shorts sent 3 views to long videos.
-- Ask Studio reasons: swipe feed versus 18 to 20 minute videos; Shorts tell the complete story in 45 to 55 s, so there is no reason to click.
-- Ask Studio advice: Related video on every Short (done daily by the Studio task since 2026-12-14), end Shorts on an open loop at the turning point and point to the Related video, the Short's hook must promise the same mystery the long video pays off.
+## Daily CTR, long videos (last 14 report days)
 
-What changed from this
-- prompts/shorts-pick.md and pipeline/shorts.py: Shorts end on an open question before the payoff (answer_at must lie after the run), the end card shows that question with "THE ANSWER IS IN THE FULL VIDEO" and "tap the linked video on this Short", pinned comment "The answer is in the full story".
-- Long video length already moved to 13 to 16 minutes (PR 59), titles to the riddle rule (PR 59), which matches the CTR advice.
-- Open: new title for 002 (Murat decides), thumbnail test on 002 runs since 2026-12-13.
-- 002 title changed 2026-12-15 (Murat): "How Did a Steel Bar Harden Itself Without Water or Oil?" (was "He Invented Self-Hardening Steel and Kept the Recipe Secret", 1.42% CTR). Localized titles updated too. Compare CTR from 2026-12-17 on.
+Use this to see a thumbnail or title change: compare the days before and after it.
+
+| Day | Why a Red-Hot Cutting Edge S | How Did a Steel Bar Harden I | The Alloy That Cuts Steel Wh | The Overheated Steel That Tr | The German Diamond Metal Tha |
+|---|---|---|---|---|---|
+| 2026-11-30 | - | 0.8% (391) | 6.1% (358) | - | 0.7% (891) |
+| 2026-12-01 | - | 0.0% (3) | 1.9% (53) | - | 8.0% (113) |
+| 2026-12-02 | - | 10.0% (10) | 100.0% (2) | - | 0.0% (53) |
+| 2026-12-03 | 0.7% (749) | 10.0% (10) | 8.3% (12) | - | 5.2% (96) |
+| 2026-12-04 | 4.9% (247) | 0.0% (32) | 5.5% (73) | - | 2.2% (45) |
+| 2026-12-05 | 3.7% (381) | 0.0% (27) | 5.0% (239) | - | 5.3% (38) |
+| 2026-12-06 | 3.2% (217) | 5.9% (17) | 2.3% (175) | - | 0.0% (34) |
+| 2026-12-07 | 1.1% (90) | 5.6% (36) | 1.6% (128) | - | 3.0% (33) |
+| 2026-12-08 | 2.9% (69) | 3.1% (64) | 1.9% (54) | - | 2.4% (85) |
+| 2026-12-09 | 3.7% (161) | 3.4% (58) | 1.1% (91) | 1.5% (775) | 2.4% (82) |
+| 2026-12-10 | 1.6% (185) | 4.8% (84) | 1.6% (62) | 2.3% (1278) | 2.7% (37) |
+| 2026-12-11 | 1.9% (161) | 5.9% (135) | 1.9% (105) | 2.4% (410) | 1.3% (79) |
+| 2026-12-12 | 3.2% (62) | 0.0% (33) | 3.5% (86) | 1.7% (655) | 8.0% (25) |
+| 2026-12-13 | 1.9% (52) | 2.3% (44) | 2.3% (43) | 2.9% (34) | 2.9% (35) |
+
+## Traffic sources of long videos (views, 2026-11-18 to 2026-12-15)
+
+SHORTS_CONTENT_LINKS and RELATED_VIDEO = viewers sent by a Short's related-video link or suggestions; END_SCREEN = end cards.
+
+- Why a Red-Hot Cutting Edge Stopped Meaning Failure: SUBSCRIBER 228, RELATED_VIDEO 65, YT_CHANNEL 7, YT_SEARCH 5, NO_LINK_OTHER 4
+- How Did a Steel Bar Harden Itself Without Water or Oil?: RELATED_VIDEO 150, SUBSCRIBER 74, NO_LINK_OTHER 8, YT_CHANNEL 3, YT_SEARCH 3, PLAYLIST 1
+- The Alloy That Cuts Steel While Glowing Red Hot: SUBSCRIBER 238, RELATED_VIDEO 157, NO_LINK_OTHER 6, YT_CHANNEL 6, YT_SEARCH 6, EXT_URL 2, YT_OTHER_PAGE 1, SHORTS_CONTENT_LINKS 1
+- The Overheated Steel That Tripled Cutting Speeds: SUBSCRIBER 189, RELATED_VIDEO 45, NO_LINK_OTHER 17, YT_CHANNEL 4
+- The German Diamond Metal That Cost More Than Gold: RELATED_VIDEO 90, SUBSCRIBER 56, YT_SEARCH 17, NO_LINK_OTHER 6, YT_CHANNEL 4, END_SCREEN 1
