@@ -35,8 +35,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 
 | Short | Short id | Related video (long id) | Long video | Status |
 | --- | --- | --- | --- | --- |
-<!-- shorts-links -->
-| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | todo |
+<!-- shorts-links -->| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | todo |
 | 051-1 The cutting tool that cost twice the price of go | OKYmxBINKYk | lkEjSrF3w40 | 051 | todo |
 | 002-1 The steel that hardened itself in plain air | COO6fy2ifso | U7Ck0FI9NVw | 002 | todo |
 | 001-2 Hard on the bench, soft in the cut: the tool pro | Cj3oU3qIbbk | WDf2hU5lk54 | 001 | todo |
@@ -55,4 +54,5 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 057-2 The Diamond Tool That Died After One Thumbnail o | cSekvueId70 | zjvaMLbbuac | 057 | related DONE 2026-12-14/15, pin todo |
 | 057-3 He Made the First Diamond, Then Got a Savings Bo | Fg6ytedh6g0 | zjvaMLbbuac | 057 | related DONE 2026-12-14/15, pin todo |
 | 062-1 Why Spinning Stone Wheels Exploded on Their Grin | Qg0ETQ1Tyec | c6-znLscF4w | 062 | todo |
+| 062-2 Who Blew Up Their Houses With Gunpowder? | PmkjVO0rQZQ | c6-znLscF4w | 062 | todo |
 <!-- /shorts-links -->
