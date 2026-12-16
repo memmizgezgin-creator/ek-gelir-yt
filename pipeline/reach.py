@@ -7,7 +7,8 @@
    and traffic sources of the long videos (shows whether Shorts send anyone: SHORTS_CONTENT_LINKS, RELATED_VIDEO).
 
 Needs the yt-analytics.readonly scope on YT_REFRESH_TOKEN (docs/setup.md). Free, no quota cost worth noting.
-Writes radar/reach.json (daily rows, kept 180 days) and docs/reach.md (read by prompts/improve.md).
+Writes radar/reach.json (daily rows, kept 180 days) and docs/reach.md (read by prompts/improve.md);
+docs/reach-notes.md (hand-written Ask Studio notes) is appended to it.
 """
 from __future__ import annotations
 
@@ -204,6 +205,9 @@ def main() -> None:
                     t = {"error": str(e)[:80]}
                 md.append(f"- {meta[v]['title']}: " + (", ".join(f"{k} {n}" for k, n in t.items()) or "no views"))
             md.append("")
+    notes = ROOT / "docs" / "reach-notes.md"   # hand-written Ask Studio notes, kept through the daily rewrite
+    if notes.exists():
+        md += ["", notes.read_text().strip(), ""]
     (ROOT / "docs" / "reach.md").write_text("\n".join(md))
     log(f"reach: {added} new report days, {len(days)} stored, latest {last}")
 
