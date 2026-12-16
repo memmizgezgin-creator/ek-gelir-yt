@@ -24,3 +24,35 @@ Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 20
 - 055 Gun drill: public since 2026-12-15; a thumbnail A/B test with three template variants (THE DRILL STAYS STILL / OIL AT 1,000 PSI / THE 1877 PATENT) was already running on 2026-12-15, left as is (compared). End screen set 2026-12-14 (-> 062).
 - End screens 2026-12-14: 062 -> 002 Mushet. Shorts 057-1, 057-2 related video -> 057 long (2026-12-14). Short 057-3 related video -> 057 long (2026-12-15).
 Videos 001, 002, 051, 059 can also run Test & Compare with their three variants after item 1 (variants photo-1..3 in out/<id>/thumb-variants/).
+
+## 3. Shorts: Related video and pinned comment (API cannot do either)
+For each row without DONE: Studio > Content > Shorts > the Short > Details > Related video: pick the long video
+(search its id or title), Save. Then Comments on that Short: pin our own comment that starts with
+"The answer is in the full story" (three dots > Pin). Mark the row "DONE <date>" when both are set.
+Do the three best Shorts first: 051-3 tungsten, 001-1 alloy, 002-1 plain air.
+Rows are added automatically by shorts.py when a Short is posted (Ask Studio 2026-12-16: 69% of viewers watch
+only Shorts; Studio asks for the long video link at the end, in the description and in the pinned comment).
+
+| Short | Short id | Related video (long id) | Long video | Status |
+| --- | --- | --- | --- | --- |
+<!-- shorts-links -->
+| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | todo |
+| 051-1 The cutting tool that cost twice the price of go | OKYmxBINKYk | lkEjSrF3w40 | 051 | todo |
+| 002-1 The steel that hardened itself in plain air | COO6fy2ifso | U7Ck0FI9NVw | 002 | todo |
+| 001-2 Hard on the bench, soft in the cut: the tool pro | Cj3oU3qIbbk | WDf2hU5lk54 | 001 | todo |
+| 051-2 How much faster than steel? A crowd saw the answ | i3et7vSlzw4 | lkEjSrF3w40 | 051 | todo |
+| 002-2 Ninety percent faster with no new machine | mPFz5dnNMUQ | U7Ck0FI9NVw | 002 | todo |
+| 001-3 The irony that killed Stellite | N_ToE69F6pg | WDf2hU5lk54 | 001 | todo |
+| 051-3 The country that ran out of tungsten in a war | SapjXU_nX7Y | lkEjSrF3w40 | 051 | todo |
+| 002-3 Why keeping a secret never made him rich | CRuJmxXD58Q | U7Ck0FI9NVw | 002 | todo |
+| 059-1 Why Hotter Hardening Made Steel Cut Three Times  | PlEO6DwmijA | 8Vr3nF9TPQM | 059 | todo |
+| 059-2 The Alloy a Court Said Kept Cutting Red Hot | b3AswkYFy9E | 8Vr3nF9TPQM | 059 | todo |
+| 059-3 What Really Won the Great Cutting Tool Contest | cfrROAUUu5w | 8Vr3nF9TPQM | 059 | todo |
+| 003-1 The Tool That Glowed Red and Kept Cutting | oy2_y9Tkwko | XmnagpyCF0o | 003 | todo |
+| 003-2 The Inventors Who Stunned Paris, Then Lost in Co | 4myIWb2xDjY | XmnagpyCF0o | 003 | todo |
+| 003-3 Did Taylor Take Credit for Another Man's Discove | E7Ty7QVZlLc | XmnagpyCF0o | 003 | todo |
+| 057-1 Why the Second Hardest Crystal Beat Diamond on S | SPYmGPxfeLo | zjvaMLbbuac | 057 | related DONE 2026-12-14/15, pin todo |
+| 057-2 The Diamond Tool That Died After One Thumbnail o | cSekvueId70 | zjvaMLbbuac | 057 | related DONE 2026-12-14/15, pin todo |
+| 057-3 He Made the First Diamond, Then Got a Savings Bo | Fg6ytedh6g0 | zjvaMLbbuac | 057 | related DONE 2026-12-14/15, pin todo |
+| 062-1 Why Spinning Stone Wheels Exploded on Their Grin | Qg0ETQ1Tyec | c6-znLscF4w | 062 | todo |
+<!-- /shorts-links -->

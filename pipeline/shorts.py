@@ -2,7 +2,14 @@
 
 python shorts.py render <id> <long.mp4>   -> out/<id>/shorts/<id>-short-<n>.mp4 (1080x1920, under 60 s), queue entries
 python shorts.py post-next [count]        -> uploads the oldest pending Short(s) from shorts/queue.json (public),
-                                             adds a comment pointing to the full episode
+                                             adds a comment pointing to the full episode, lists it in docs/studio-queue.md
+python shorts.py links                    -> every posted Short: long video link in the description and in our comment
+                                             (added where missing), Studio rows for Related video and pinning
+python shorts.py studio-rows              -> only the docs/studio-queue.md rows (no API)
+
+A Short waits in the queue until its long video is public (upload.json publish_at), so its link never opens a
+private video. The API cannot set a Short's Related video or pin a comment; the daily Studio task does both from
+the docs/studio-queue.md table.
 
 Input: out/<id>/shorts.json (picked by Claude, prompts/shorts-pick.md), out/<id>/timeline.json, out/<id>/upload.json.
 The vertical frame: blurred fill, the 16:9 picture in the middle (its old small captions cropped away), a hook title
@@ -192,6 +199,115 @@ def render(vid: str, src: Path) -> None:
     save_json(QUEUE, queue)
 
 
+STUDIO = ROOT / "docs" / "studio-queue.md"
+ROWS_START, ROWS_END = "<!-- shorts-links -->", "<!-- /shorts-links -->"
+
+
+def long_live(vid: str) -> bool:
+    """The long video is public: it has a URL and its scheduled publish time (if any) has passed."""
+    u = load_json(OUT / vid / "upload.json", {})
+    if not u.get("url"):
+        return False
+    at = (u.get("publish_at") or "")[:19]
+    return not at or at <= time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
+
+
+def ready(queue: list[dict]) -> list[dict]:
+    return [q for q in queue if q.get("status") == "pending" and long_live(q["id"])]
+
+
+def studio_rows(queue: list[dict]) -> None:
+    """Adds a row to the Studio table for every posted Short not in it yet (rows already there keep their status)."""
+    text = STUDIO.read_text()
+    if ROWS_START not in text:
+        text = text.rstrip() + "\n\n" + "\n".join([
+            "## 3. Shorts: Related video and pinned comment (API cannot do either)",
+            "For each row without DONE: Studio > Content > Shorts > the Short > Details > Related video: pick the long video",
+            "(search its id or title), Save. Then Comments on that Short: pin our own comment that starts with",
+            "\"The answer is in the full story\" (three dots > Pin). Mark the row \"DONE <date>\" when both are set.",
+            "Rows are added automatically by shorts.py when a Short is posted (Ask Studio 2026-12-16: 69% of viewers watch",
+            "only Shorts; Studio asks for the long video link at the end, in the description and in the pinned comment).",
+            "", "| Short | Short id | Related video (long id) | Long video | Status |", "| --- | --- | --- | --- | --- |",
+            ROWS_START, ROWS_END, ""])
+    head, rest = text.split(ROWS_START, 1)
+    rows, tail = rest.split(ROWS_END, 1)
+    have = {ln.split("|")[2].strip() for ln in rows.strip().splitlines() if ln.count("|") > 3}
+    add = []
+    for q in queue:
+        if q.get("status") != "posted" or not q.get("video_id") or q["video_id"] in have:
+            continue
+        long = load_json(OUT / q["id"] / "upload.json", {})
+        lid = long.get("url", "").rsplit("/", 1)[-1]
+        add.append(f"| {q['key']} {q['title'][:48]} | {q['video_id']} | {lid} | {q['id']} | todo |")
+    if add:
+        rows = rows.rstrip("\n") + ("\n" if rows.strip() else "") + "\n".join(add) + "\n"
+        STUDIO.write_text(head + ROWS_START + ("\n" if not rows.startswith("\n") else "") + rows.lstrip("\n") + ROWS_END + tail)
+        log(f"studio-queue: {len(add)} Short rows added")
+
+
+COMMENT = "The answer is in the full story: {url}"
+
+
+def full_desc(script_title: str, url: str, vid: str) -> str:
+    from series import short_line
+    sl = short_line(vid)
+    return (f"Full story: {script_title}\n{url}\n\n" + (f"{sl}\n\n" if sl else "") +
+            "Lost Tool Archive tells the untold history of inventions, engineering and technology.\n\n"
+            "#Shorts #engineering #history #inventions")
+
+
+def add_comment(auth: dict, vid_id: str, url: str) -> str:
+    body = {"snippet": {"videoId": vid_id, "topLevelComment": {"snippet": {"textOriginal": COMMENT.format(url=url)}}}}
+    r = requests.post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                      headers={**auth, "Content-Type": "application/json"}, data=json.dumps(body), timeout=60)
+    log(f"comment on {vid_id}: {r.status_code}")
+    return r.json().get("id", "") if r.ok else ""
+
+
+def links() -> None:
+    """Backfill: every posted Short gets the long video URL in its description and in our own top-level comment."""
+    sys.path.insert(0, str(Path(__file__).parent))
+    from upload import access_token
+    queue = load_json(QUEUE, [])
+    auth = {"Authorization": f"Bearer {access_token()}"}
+    api = "https://www.googleapis.com/youtube/v3"
+    for q in queue:
+        if q.get("status") != "posted" or not q.get("video_id") or not long_live(q["id"]):
+            continue
+        url = load_json(OUT / q["id"] / "upload.json", {})["url"]
+        lid = url.rsplit("/", 1)[-1]
+        v = requests.get(f"{api}/videos", params={"part": "snippet", "id": q["video_id"]}, headers=auth, timeout=60).json()
+        if not v.get("items"):
+            log(f"{q['key']}: Short {q['video_id']} not found")
+            continue
+        sn = v["items"][0]["snippet"]
+        if lid not in sn.get("description", ""):
+            script = parse_script(find_script(q["id"]))
+            desc = full_desc(script.meta.get("title", ""), url, q["id"])
+            if sn.get("description", "").strip():
+                desc = desc.split("\n\n", 1)[0] + "\n\n" + sn["description"]   # keep what was there, link on top
+            body = {"id": q["video_id"], "snippet": {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage",
+                                                                       "defaultAudioLanguage") if k in sn}}
+            body["snippet"]["description"] = desc[:4900]
+            r = requests.put(f"{api}/videos?part=snippet", headers={**auth, "Content-Type": "application/json"},
+                             data=json.dumps(body), timeout=60)
+            log(f"{q['key']}: description link added: {r.status_code}")
+        else:
+            log(f"{q['key']}: description has the link")
+        c = requests.get(f"{api}/commentThreads", params={"part": "snippet", "videoId": q["video_id"], "maxResults": 100},
+                         headers=auth, timeout=60).json()
+        texts = [t["snippet"]["topLevelComment"]["snippet"].get("textOriginal", "") or
+                 t["snippet"]["topLevelComment"]["snippet"].get("textDisplay", "") for t in c.get("items", [])]
+        if any(lid in t for t in texts):
+            log(f"{q['key']}: comment with the link is there")
+        else:
+            cid = add_comment(auth, q["video_id"], url)
+            if cid:
+                q["comment_id"] = cid
+        save_json(QUEUE, queue)
+    studio_rows(queue)
+
+
 def due(count: int, gap_hours: float) -> str:
     """Files to post now: none if the last Short went out less than gap_hours ago (cron fires often, posts rarely)."""
     queue = load_json(QUEUE, [])
@@ -200,16 +316,16 @@ def due(count: int, gap_hours: float) -> str:
         age = (time.time() - time.mktime(time.strptime(last, "%Y-%m-%dT%H:%M:%SZ")) + time.timezone) / 3600
         if age < gap_hours:
             return ""
-    return " ".join([q["file"] for q in queue if q.get("status") == "pending"][:count])
+    return " ".join([q["file"] for q in ready(queue)][:count])
 
 
 def post_next(count: int) -> None:
     sys.path.insert(0, str(Path(__file__).parent))
     from upload import access_token, resumable_upload
     queue = load_json(QUEUE, [])
-    pending = [q for q in queue if q.get("status") == "pending"]
+    pending = ready(queue)
     if not pending:
-        log("shorts: nothing pending")
+        log("shorts: nothing pending whose long video is public")
         return
     token = access_token()
     auth = {"Authorization": f"Bearer {token}"}
@@ -222,11 +338,7 @@ def post_next(count: int) -> None:
         script = parse_script(find_script(q["id"]))
         url = long.get("url", "")
         title = q["title"][:88] + " #Shorts"
-        from series import short_line
-        sl = short_line(q["id"])
-        desc = (f"Full story: {script.meta.get('title', '')}\n{url}\n\n" + (f"{sl}\n\n" if sl else "") +
-                "Lost Tool Archive tells the untold history of inventions, engineering and technology.\n\n"
-                "#Shorts #engineering #history #inventions")
+        desc = full_desc(script.meta.get("title", ""), url, q["id"])
         tags = [t.strip() for t in script.meta.get("tags", "").strip("[]").split(",") if t.strip()][:10]
         meta = {"snippet": {"title": title, "description": desc, "tags": tags + ["shorts"], "categoryId": "27",
                             "defaultLanguage": "en", "defaultAudioLanguage": "en"},
@@ -237,12 +349,11 @@ def post_next(count: int) -> None:
                  posted_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
         log(f"short {q['key']} posted: https://youtube.com/shorts/{vid_id}")
         if url:
-            body = {"snippet": {"videoId": vid_id, "topLevelComment": {"snippet": {
-                "textOriginal": f"The answer is in the full story: {url}"}}}}
-            r = requests.post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
-                              headers={**auth, "Content-Type": "application/json"}, data=json.dumps(body), timeout=60)
-            log(f"short {q['key']} comment: {r.status_code}")
+            cid = add_comment(auth, vid_id, url)
+            if cid:
+                q["comment_id"] = cid
         save_json(QUEUE, queue)
+    studio_rows(queue)
 
 
 if __name__ == "__main__":
@@ -250,6 +361,10 @@ if __name__ == "__main__":
         render(sys.argv[2], Path(sys.argv[3]))
     elif len(sys.argv) >= 4 and sys.argv[1] == "due":
         print(due(int(sys.argv[2]), float(sys.argv[3])))
+    elif len(sys.argv) >= 2 and sys.argv[1] == "links":
+        links()
+    elif len(sys.argv) >= 2 and sys.argv[1] == "studio-rows":
+        studio_rows(load_json(QUEUE, []))
     elif len(sys.argv) >= 2 and sys.argv[1] == "post-next":
         post_next(int(sys.argv[2]) if len(sys.argv) > 2 else 1)
     else:

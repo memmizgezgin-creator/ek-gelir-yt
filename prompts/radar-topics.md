@@ -4,6 +4,8 @@ Read docs/topic-radar.md (this week's outlier videos from similar channels), top
 
 Find the patterns that pull viewers (topic type, conflict, title pattern) and adapt them to our concept and category mix (forgotten inventions, engineering disasters, industrial espionage, war technology, discoveries that made fortunes, metal and cutting tools; see next.py and topics.json). Never copy a video; take only the pattern.
 
+Our own winners (Ask Studio 2026-12-16, docs/reach-notes.md): the best Shorts of the last 28 days were "The country that ran out of tungsten in a war" (1,359 views), "The alloy that stayed hard when steel went soft" (1,168) and "The steel that hardened itself in plain air" (415). Their shape is a strategic material running out in a war, or a material that does what it should not. Prefer topics that carry one of those shapes inside our category mix (for example a war shortage that forced an invention, or a machine that behaved against intuition), and say so in "why" when you use it.
+
 Also read the "Popular in other languages" table: a topic with many views abroad and a much smaller top English result is a gap we can fill with an original English episode (our own research and script, never a translation of their video).
 
 Add 3 new entries (at least 1 from the other-languages gap when one exists) at the end of topics.json "topics" with "status": "todo" (they join the production queue automatically), the next free ids, a slug, "group": "R", a consequence-first title in our style (e.g. "The Steel That Made Machine Guns Possible"), and "why": one line naming the outlier(s) that inspired it with their ratio. Skip any topic already in topics.json. Do not change existing entries.
