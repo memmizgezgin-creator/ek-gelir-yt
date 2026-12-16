@@ -295,5 +295,35 @@
     "hook": "WRECKED BY OIL PRESSURE",
     "seconds": 53.6,
     "status": "pending"
+  },
+  {
+    "key": "077-1",
+    "id": "077",
+    "n": 1,
+    "file": "077-short-1.mp4",
+    "title": "The Ship Pulled Along by a Spinning Drum",
+    "hook": "A DRUM, NOT A SAIL",
+    "seconds": 50.4,
+    "status": "pending"
+  },
+  {
+    "key": "077-2",
+    "id": "077",
+    "n": 2,
+    "file": "077-short-2.mp4",
+    "title": "A Drum Spun at 50 MPH to Move a Ship",
+    "hook": "50 MPH SPINNING TOWER",
+    "seconds": 54.6,
+    "status": "pending"
+  },
+  {
+    "key": "077-3",
+    "id": "077",
+    "n": 3,
+    "file": "077-short-3.mp4",
+    "title": "Why Six More Rotor Ships Were Never Built",
+    "hook": "THEN THE ORDERS STOPPED",
+    "seconds": 54.0,
+    "status": "pending"
   }
 ]
