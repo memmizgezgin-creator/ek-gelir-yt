@@ -18,6 +18,23 @@
   ],
   "outlier_ratio": 5,
   "min_age_days": 10,
+  "new_channels": {
+    "note": "Young channels breaking out in our concept mix. 8 queries x 2 searches x 100 units = 1,600 of the 10,000 daily quota, once a week.",
+    "queries": [
+      "forgotten invention history",
+      "engineering disaster explained",
+      "cold war spy technology",
+      "secret weapon history",
+      "how did they make it before machines",
+      "industrial history documentary",
+      "lost technology history",
+      "history of metal tools"
+    ],
+    "recent_days": 30,
+    "max_videos": 25,
+    "max_age_days": 365,
+    "min_views": 20000
+  },
   "foreign": [
     {
       "lang": "de",

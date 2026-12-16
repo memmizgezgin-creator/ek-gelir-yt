@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 import statistics
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import requests
 
@@ -30,6 +30,48 @@ def videos(h, ids):
         r = requests.get(f"{API}/videos", params={"part": "snippet,statistics,contentDetails",
                          "id": ",".join(ids[i:i + 50])}, headers=h, timeout=30).json()
         out += r.get("items", [])
+    return out
+
+
+def new_channels(h, cfg, now, known):
+    """Young channels in our niche whose recent videos already pull views.
+
+    Two search.list calls per query (100 units each), then channels.list for all hits. A channel counts
+    when it has at most max_videos uploads and was created within max_age_days: a format that breaks
+    out on a young channel works without an existing audience, which is our situation.
+    """
+    nc = cfg.get("new_channels")
+    if not nc:
+        return []
+    since = (now - timedelta(days=nc.get("recent_days", 30))).strftime("%Y-%m-%dT%H:%M:%SZ")
+    best = {}
+    for q in nc["queries"]:
+        hits = []
+        for dur in ("medium", "long"):
+            r = requests.get(f"{API}/search", params={"part": "snippet", "q": q, "type": "video", "order": "viewCount",
+                             "videoDuration": dur, "publishedAfter": since, "relevanceLanguage": "en",
+                             "maxResults": 25}, headers=h, timeout=30).json()
+            hits += [x["id"]["videoId"] for x in r.get("items", [])]
+        for v in videos(h, list(dict.fromkeys(hits))):
+            if secs(v["contentDetails"].get("duration")) <= 180:
+                continue
+            cid, n = v["snippet"]["channelId"], int(v["statistics"].get("viewCount", 0))
+            if n > best.get(cid, {}).get("views", -1):
+                best[cid] = {"views": n, "title": v["snippet"]["title"], "url": f"https://youtu.be/{v['id']}", "q": q}
+    ids, out = list(best), []
+    for i in range(0, len(ids), 50):
+        r = requests.get(f"{API}/channels", params={"part": "snippet,statistics", "id": ",".join(ids[i:i + 50])},
+                         headers=h, timeout=30).json()
+        for ch in r.get("items", []):
+            st, sn, b = ch["statistics"], ch["snippet"], best[ch["id"]]
+            vids = int(st.get("videoCount", 0))
+            age = (now - datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))).days
+            if (vids <= nc.get("max_videos", 25) and age <= nc.get("max_age_days", 365)
+                    and b["views"] >= nc.get("min_views", 20000) and sn["title"] not in known):
+                out.append({"channel": sn["title"], "handle": sn.get("customUrl", ""), "videos": vids, "age_days": age,
+                            "subs": int(st.get("subscriberCount", 0)), "views": b["views"], "title": b["title"],
+                            "url": b["url"], "search": b["q"]})
+    out.sort(key=lambda x: -x["views"])
     return out
 
 
@@ -84,8 +126,10 @@ def main() -> None:
                            "views": int(v["statistics"].get("viewCount", 0)), "url": f"https://youtu.be/{v['id']}",
                            "en_query": f["en"], "en_top_views": en_top})
     abroad.sort(key=lambda x: -x["views"])
+    young = new_channels(h, cfg, now, {c.split(" (median")[0] for c in seen_ch})
     rows.sort(key=lambda x: (x["ratio"] is None, -(x["ratio"] or 0), -x["views"]))
-    save_json(ROOT / "radar" / "latest.json", {"date": str(now.date()), "channels": seen_ch, "rows": rows, "abroad": abroad})
+    save_json(ROOT / "radar" / "latest.json", {"date": str(now.date()), "channels": seen_ch, "rows": rows, "abroad": abroad,
+                                                 "new_channels": young})
     md = [f"# Topic radar, {now.date()}", "", "Outliers: long videos at {0}x or more of their channel's median views. "
           "Copy the topic type and title pattern, never the content.".format(cfg["outlier_ratio"]), "",
           "Channels checked: " + "; ".join(seen_ch), "", "| Ratio | Views | Channel | Title |", "|---|---|---|---|"]
@@ -98,8 +142,16 @@ def main() -> None:
            "| Lang | Views | Channel | Title | Top English views for \"query\" |", "|---|---|---|---|---|"]
     md += [f"| {a['lang']} | {a['views']:,} | {a['channel']} | [{a['title']}]({a['url']}) | {a['en_top_views']:,} \"{a['en_query']}\" |"
            for a in abroad[:40]]
+    nc = cfg.get("new_channels", {})
+    md += ["", "## New channels breaking out", "",
+           f"Channels at most {nc.get('max_age_days', 365)} days old with {nc.get('max_videos', 25)} or fewer uploads whose "
+           f"video from the last {nc.get('recent_days', 30)} days already has {nc.get('min_views', 20000):,}+ views. "
+           "Study the title, thumbnail and first 30 seconds; if one keeps showing up, add its handle to radar/channels.json.", "",
+           "| Views | Channel | Age (days) | Videos | Subs | Title | Search |", "|---|---|---|---|---|---|---|"]
+    md += [f"| {y['views']:,} | {y['channel']} {y['handle']} | {y['age_days']} | {y['videos']} | {y['subs']:,} | "
+           f"[{y['title']}]({y['url']}) | {y['search']} |" for y in young[:20]]
     (ROOT / "docs" / "topic-radar.md").write_text("\n".join(md) + "\n")
-    log(f"radar: {sum(1 for r in rows if r['ratio'])} outliers from {len(seen_ch)} channels")
+    log(f"radar: {sum(1 for r in rows if r['ratio'])} outliers from {len(seen_ch)} channels, {len(young)} new channels")
 
 
 if __name__ == "__main__":
