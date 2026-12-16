@@ -212,3 +212,10 @@
 - Use a words card for pure call-to-action lines instead of an unrelated object picture.
 - Say "no numerals, no plates, no watch, no spectacles" in prompts; cannons, cylinders and wrists come out with garbled marks or modern items.
 - Plan the second half of an episode with its own photo set or illustrations; a photo pool of modern building exteriors never fits.
+- Describe rotors or cylinders as plain smooth solid towers like silos; ban spokes, blades and fans, or the model draws paddle wheels.
+- Do not use car or road film clips for ship lines; use an illustration.
+- Avoid blackboards and barrels with writing in prompts; the model garbles letters.
+- Do not use paintings, lake scans or seated group photos as filler for a machine sentence.
+- Do not rely on illustrations to show rotor/cylinder towers on ships; use real photos or cards for ship shots.
+- Do not use modern military/sport photos or chart/diagram/magazine scans for modern-ship lines; illustrate the ship.
+- The QA sheet can lag the shot list; compare shots/ files against the list before judging.

@@ -62,7 +62,8 @@
    "s": 9,
    "type": "title",
    "text": "WHAT HAPPENED TO THE ROTOR SHIP?",
-   "prompt": "Two tall steel rotor cylinders on the deck of an old three-masted schooner at sea under a heavy sky, dramatic low angle"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. Two tall plain steel cylinder towers on the deck of an old three-masted schooner at sea under a heavy sky, dramatic low angle",
+   "seed": 31
   },
   {
    "s": 10,
@@ -216,8 +217,8 @@
   },
   {
    "s": 34,
-   "type": "photo",
-   "file": "rotor-9.jpg",
+   "type": "illus",
+   "prompt": "A 1920s ship's officer steering a ship at the wheel on a bridge, a hand pushing the wheel over, sea ahead, two tall plain cylindrical steel towers on deck seen through the window",
    "move": "left"
   },
   {
@@ -231,8 +232,9 @@
   {
    "s": 36,
    "type": "illus",
-   "prompt": "A village schoolroom of the 1890s, a young teacher seen from behind writing on a blackboard, rows of children at wooden desks, window light",
-   "move": "in"
+   "prompt": "A village schoolroom of the 1890s, a young male teacher seen from behind standing at a blackboard with a pointer, rows of children at wooden desks, window light, blackboard blank and dark",
+   "move": "in",
+   "seed": 11
   },
   {
    "s": 37,
@@ -242,8 +244,8 @@
   },
   {
    "s": 38,
-   "type": "photo",
-   "file": "wannsee-13.jpg",
+   "type": "illus",
+   "prompt": "A small wooden model ship with two spinning tall cylinders on a lake shore near Berlin, an engineer in 1920s suit watching it sail, calm water, no text",
    "move": "left"
   },
   {
@@ -332,8 +334,8 @@
   },
   {
    "s": 53,
-   "type": "photo",
-   "file": "workshop-1.jpg",
+   "type": "illus",
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A steel workshop, a worker bolting a large flat round steel disc onto the end of a tall cylinder, 1920s shipyard, welding light",
    "move": "in"
   },
   {
@@ -363,8 +365,9 @@
   {
    "s": 58,
    "type": "illus",
-   "prompt": "A tall drum turning steadily on a ship's deck at dusk, two sailors on watch seen from behind, sea calm and glowing",
-   "move": "out"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A tall plain grey riveted steel cylinder tower standing on a ship's deck at dusk, two sailors on watch seen from behind, sea calm and glowing",
+   "move": "out",
+   "seed": 32
   },
   {
    "s": 59,
@@ -400,8 +403,8 @@
   },
   {
    "s": 64,
-   "type": "photo",
-   "file": "workshop-2.jpg",
+   "type": "illus",
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. Shipyard workers in Kiel in the 1920s taking down the sails and rigging of an old three-masted schooner with a crane, a tall cylinder waiting on the quay",
    "move": "right"
   },
   {
@@ -471,9 +474,10 @@
   {
    "s": 74,
    "type": "illus",
-   "prompt": "Two men in long overcoats and hats on a ship's deck seen from behind, looking up at two tall steel rotors, sailors waiting nearby",
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. Two men in long overcoats and hats on a ship's deck seen from behind, looking up at two tall plain steel cylinder towers, sailors waiting nearby",
    "label": "12 November 1924",
-   "move": "out"
+   "move": "out",
+   "seed": 21
   },
   {
    "s": 75,
@@ -489,22 +493,24 @@
   },
   {
    "s": 77,
-   "type": "illus",
-   "prompt": "A schooner with two tall rotors pushing through North Sea waves in winter, spray over the bow, grey sky",
-   "label": "February 1925",
-   "move": "in"
+   "type": "photo",
+   "file": "rotor-1.jpg",
+   "move": "in",
+   "label": "February 1925"
   },
   {
    "s": 78,
    "type": "illus",
-   "prompt": "A ship with tall rotors rolling in heavy stormy seas, the drums steady and turning, spray over the deck",
-   "move": "out"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A ship with two tall plain steel cylinders on deck steady in heavy stormy seas, spray over the deck, grey sky",
+   "move": "out",
+   "seed": 23
   },
   {
    "s": 79,
    "type": "illus",
-   "prompt": "Surprised sailors in oilskins on deck looking up at the turning rotors, wind in their coats",
-   "move": "left"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. Surprised sailors in oilskins on a ship deck looking up at two tall plain steel cylinder towers, wind in their coats, bare sky above",
+   "move": "left",
+   "seed": 33
   },
   {
    "s": 80,
@@ -521,8 +527,8 @@
   },
   {
    "s": 81,
-   "type": "illus",
-   "prompt": "A rotor ship tacking sharply upwind on a rough sea, wake curving, the rotors turning, seen from a nearby boat",
+   "type": "photo",
+   "file": "rotor-9.jpg",
    "move": "in"
   },
   {
@@ -553,8 +559,8 @@
   },
   {
    "s": 87,
-   "type": "illus",
-   "prompt": "A ship with two tall rotors leaving a harbour, a crowd waving on the quay, smoke from a tug",
+   "type": "photo",
+   "file": "buckau-5.jpg",
    "move": "out"
   },
   {
@@ -566,9 +572,11 @@
   },
   {
    "s": 89,
-   "type": "illus",
-   "prompt": "A rotor ship crossing the open Atlantic under blue skies, calm swell, the rotors turning, a thin plume from the funnel",
-   "move": "right"
+   "type": "words",
+   "lines": [
+    "6,200 NAUTICAL MILES",
+    "12 TONS OF FUEL OIL"
+   ]
   },
   {
    "s": 90,
@@ -587,8 +595,9 @@
   {
    "s": 92,
    "type": "illus",
-   "prompt": "A crowd of people on a New York pier in 1926, hats raised, watching a ship with two tall cylinders come in, photographers with box cameras",
-   "move": "left"
+   "prompt": "A crowd of people seen from behind on a New York pier in 1926, hats raised and waving, photographers with box cameras, harbour and skyline ahead, no ship in view",
+   "move": "left",
+   "seed": 34
   },
   {
    "s": 93,
@@ -598,9 +607,10 @@
   },
   {
    "s": 94,
-   "type": "photo",
-   "file": "rotor-1.jpg",
-   "move": "in"
+   "type": "illus",
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A tall plain steel cylinder tower on the deck of a large old schooner hull with bare masts and no sails, a long ocean horizon, sepia 1920s photograph",
+   "move": "in",
+   "seed": 35
   },
   {
    "s": 95,
@@ -674,8 +684,9 @@
   {
    "s": 106,
    "type": "illus",
-   "prompt": "A cargo ship with three tall rotors with wind from the side, smoke from the funnel drifting, calm sea",
-   "move": "in"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A 1920s cargo ship with three tall plain steel cylinders on deck, wind from the side, smoke from the funnel drifting, calm sea",
+   "move": "in",
+   "seed": 26
   },
   {
    "s": 107,
@@ -686,8 +697,9 @@
   {
    "s": 108,
    "type": "illus",
-   "prompt": "Two shipowners in suits shaking hands on a quay in front of a freighter with tall rotors, seen from behind",
-   "move": "left"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. Two shipowners in suits shaking hands on a quay in front of a 1920s freighter with tall plain steel cylinders, seen from behind",
+   "move": "left",
+   "seed": 27
   },
   {
    "s": 109,
@@ -713,8 +725,9 @@
   {
    "s": 113,
    "type": "illus",
-   "prompt": "Barrels of marine fuel oil rolling up a gangway to a ship at a 1920s dock, dockers in caps",
-   "move": "left"
+   "prompt": "Fuel oil barrels and a pipe pumping oil into a ship's bunker on a 1920s harbour quay, dock workers in caps, steam and dusk light",
+   "move": "left",
+   "seed": 36
   },
   {
    "s": 114,
@@ -802,8 +815,9 @@
   {
    "s": 127,
    "type": "illus",
-   "prompt": "A modern cargo ship in a harbour at dusk, cranes and containers, a tall white cylinder on the deck",
-   "move": "in"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A modern cargo ship in a harbour at dusk, cranes and containers, a tall plain white steel cylinder tower standing on the deck",
+   "move": "in",
+   "seed": 37
   },
   {
    "s": 128,
@@ -815,15 +829,16 @@
   {
    "s": 129,
    "type": "illus",
-   "prompt": "A tanker at sea with two tall rotor sails rising above the deck, calm blue water, bright morning",
-   "label": "Maersk Pelican, 2018",
-   "move": "left"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A modern oil tanker at sea with two tall plain white steel cylinder towers standing on its deck, calm water, clear sky",
+   "move": "left",
+   "seed": 38
   },
   {
    "s": 130,
    "type": "illus",
-   "prompt": "A cargo ship with two tall tilting rotor sails, one tilted down to pass under a bridge, calm river",
-   "move": "right"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A modern cargo ship at sea with two tall plain white steel cylinder towers on deck, one tilted down on a hinge, clear sky",
+   "move": "right",
+   "seed": 39
   },
   {
    "s": 131,
@@ -855,8 +870,9 @@
   {
    "s": 134,
    "type": "illus",
-   "prompt": "A rotor ship sailing with the wind from the side, smoke from the funnel streaming away to leeward, waves",
-   "move": "right"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A cargo ship with two tall plain steel cylinder towers seen from the side, wind blowing across the deck from the side, flags stretched, spray on the sea",
+   "move": "right",
+   "seed": 40
   },
   {
    "s": 135,
@@ -866,15 +882,17 @@
   },
   {
    "s": 136,
-   "type": "photo",
-   "file": "ball-2.jpg",
-   "move": "out"
+   "type": "illus",
+   "prompt": "A golf ball in flight above a fairway, dimpled surface in sharp focus, a golfer in 1920s plus-fours watching it from far behind",
+   "move": "out",
+   "seed": 41
   },
   {
    "s": 137,
    "type": "illus",
-   "prompt": "A ship in rough waves held steady by two rotating cylinders below the waterline, sailors on deck",
-   "move": "left"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A steamship rolling in heavy swell, a smooth spinning steel cylinder sticking out sideways from its hull just below the waterline, water streaming past it",
+   "move": "left",
+   "seed": 42
   },
   {
    "s": 138,
@@ -916,8 +934,9 @@
   {
    "s": 144,
    "type": "illus",
-   "prompt": "A ship with two tall rotors sailing on a calm sea at sunrise, long shadows, birds in the sky",
-   "move": "in"
+   "prompt": "Rotors are plain smooth solid tall cylindrical steel towers like grain silos, no spokes, no blades, no fans, no wheels. A schooner with a single tall plain steel cylinder tower on its deck sailing on a calm sea at sunrise, long shadows, birds in the sky",
+   "move": "in",
+   "seed": 43
   },
   {
    "s": 145,
