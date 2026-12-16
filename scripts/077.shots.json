@@ -1,0 +1,932 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "shots": [
+  {
+   "s": 0,
+   "type": "illus",
+   "prompt": "A tall polished steel drum spinning fast on a vertical shaft in an open grass field, a cloth flag beside it snapping in strong wind, grass bent flat",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "words",
+   "lines": [
+    "IT PUSHES",
+    "SIDEWAYS"
+   ]
+  },
+  {
+   "s": 2,
+   "type": "photo",
+   "file": "rotor-13.jpg",
+   "move": "left"
+  },
+  {
+   "s": 3,
+   "type": "illus",
+   "prompt": "A puzzled sailor in a wool cap seen from behind, standing on a ship deck beside a tall bare steel cylinder, arms folded, gusty sea behind",
+   "move": "right"
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "Close view of a big canvas sail billowing full beside a plain bare steel drum on the same deck, rigging ropes in sharp focus",
+   "move": "in"
+  },
+  {
+   "s": 5,
+   "type": "illus",
+   "prompt": "A schooner mast with no sails hung, bare rigging and yards against the sky, a smooth steel cylinder standing on the deck below",
+   "move": "out"
+  },
+  {
+   "s": 6,
+   "type": "photo",
+   "file": "buckau-3.jpg",
+   "label": "1926",
+   "move": "left"
+  },
+  {
+   "s": 7,
+   "type": "photo",
+   "file": "rotor-8.jpg",
+   "move": "right"
+  },
+  {
+   "s": 8,
+   "type": "illus",
+   "prompt": "A tennis player in long white clothes in 1900s, mid-swing on a grass court, ball blurred at the racket, spectators in hats behind",
+   "move": "in"
+  },
+  {
+   "s": 9,
+   "type": "title",
+   "text": "WHAT HAPPENED TO THE ROTOR SHIP?",
+   "prompt": "Two tall steel rotor cylinders on the deck of an old three-masted schooner at sea under a heavy sky, dramatic low angle"
+  },
+  {
+   "s": 10,
+   "type": "illus",
+   "prompt": "The stone courtyard of an old Cambridge college with lawns, students in long gowns walking, a ball bouncing across the grass, afternoon light",
+   "move": "left"
+  },
+  {
+   "s": 11,
+   "type": "photo",
+   "file": "tennis-13.jpg",
+   "label": "Isaac Newton, 1672",
+   "move": "right"
+  },
+  {
+   "s": 12,
+   "type": "illus",
+   "prompt": "An 18th century soldier in a tricorn hat firing a long musket across a field, white smoke bursting from the muzzle, a lead ball flying away",
+   "move": "in"
+  },
+  {
+   "s": 13,
+   "type": "illus",
+   "prompt": "A 19th century physicist's workshop, a shiny brass cylinder on a thin spindle held in the stream of air from a large hand-cranked blower, wooden bench and brass instruments",
+   "move": "out"
+  },
+  {
+   "s": 14,
+   "type": "illus",
+   "prompt": "Close view of a spinning brass cylinder on a fine spindle swinging sideways on its mount, blur on the rim, wooden laboratory bench",
+   "move": "left"
+  },
+  {
+   "s": 15,
+   "type": "words",
+   "lines": [
+    "THE MAGNUS",
+    "EFFECT"
+   ]
+  },
+  {
+   "s": 16,
+   "type": "illus",
+   "prompt": "Several bearded scientists in dark frock coats gathered around a laboratory bench, puzzled, looking at a spinning brass cylinder, tall window light",
+   "move": "in"
+  },
+  {
+   "s": 17,
+   "type": "photo",
+   "file": "lab-4.jpg",
+   "move": "out"
+  },
+  {
+   "s": 18,
+   "type": "illus",
+   "prompt": "A brass cylinder and a small hand blower left forgotten on a dusty storeroom shelf, cobwebs, dim light from a small window",
+   "move": "left"
+  },
+  {
+   "s": 19,
+   "type": "illus",
+   "prompt": "A tall steel cylinder standing in a wind tunnel throat, a thin ribbon of smoke streaming past from the left",
+   "move": "right"
+  },
+  {
+   "s": 20,
+   "type": "photo",
+   "file": "lab-8.jpg",
+   "move": "in"
+  },
+  {
+   "s": 21,
+   "type": "illus",
+   "prompt": "Looking down from above at a spinning cylinder inside a wind tunnel, white smoke streams curving around its left and right sides",
+   "move": "out"
+  },
+  {
+   "s": 22,
+   "type": "illus",
+   "prompt": "Extreme close-up of a rough steel surface spinning, with a thin film of white smoke clinging to it",
+   "move": "left"
+  },
+  {
+   "s": 23,
+   "type": "illus",
+   "prompt": "A spinning metal cylinder in a wind tunnel, a thin layer of smoke dragged round with its surface",
+   "move": "right"
+  },
+  {
+   "s": 24,
+   "type": "illus",
+   "prompt": "Side view of smoke streaming fast and tight along one side of a spinning cylinder in a wind tunnel",
+   "move": "in"
+  },
+  {
+   "s": 25,
+   "type": "illus",
+   "prompt": "Side view of smoke slowing and swelling along the opposite side of a spinning cylinder in a wind tunnel",
+   "move": "out"
+  },
+  {
+   "s": 26,
+   "type": "words",
+   "lines": [
+    "FAST AIR HAS",
+    "LOWER PRESSURE"
+   ]
+  },
+  {
+   "s": 27,
+   "type": "photo",
+   "file": "lab-2.jpg",
+   "label": "Bernoulli's principle",
+   "move": "right"
+  },
+  {
+   "s": 28,
+   "type": "illus",
+   "prompt": "A tall steel cylinder in a wind tunnel leaning sideways on its wire mounts, tension wires taut, gauges on a bench beside it",
+   "move": "in"
+  },
+  {
+   "s": 29,
+   "type": "illus",
+   "prompt": "A tennis ball in flight over a grass court, fuzzy felt surface in sharp focus, a faint curve of dust behind it",
+   "move": "out"
+  },
+  {
+   "s": 30,
+   "type": "illus",
+   "prompt": "A tennis ball struck with topspin dropping toward the court just past the net, the player's racket following through, grass court",
+   "move": "left"
+  },
+  {
+   "s": 31,
+   "type": "illus",
+   "prompt": "A man standing at the foot of a gigantic fifty foot steel tower cylinder in a shipyard, tiny beside it, seen from behind",
+   "move": "right"
+  },
+  {
+   "s": 32,
+   "type": "illus",
+   "prompt": "A plaster aircraft wing section resting beside a round steel cylinder on a laboratory table, the two side by side in window light",
+   "move": "in"
+  },
+  {
+   "s": 33,
+   "type": "illus",
+   "prompt": "A cylinder in a wind tunnel with smoke bending the opposite way around it, spin reversed",
+   "move": "out"
+  },
+  {
+   "s": 34,
+   "type": "photo",
+   "file": "rotor-9.jpg",
+   "move": "left"
+  },
+  {
+   "s": 35,
+   "type": "words",
+   "lines": [
+    "NOW THE",
+    "PEOPLE"
+   ]
+  },
+  {
+   "s": 36,
+   "type": "illus",
+   "prompt": "A village schoolroom of the 1890s, a young teacher seen from behind writing on a blackboard, rows of children at wooden desks, window light",
+   "move": "in"
+  },
+  {
+   "s": 37,
+   "type": "illus",
+   "prompt": "An engineer at a large drafting table in a 1920s office, drawing instruments, rolled plans on a shelf, a stack of sealed envelopes",
+   "move": "out"
+  },
+  {
+   "s": 38,
+   "type": "photo",
+   "file": "wannsee-13.jpg",
+   "move": "left"
+  },
+  {
+   "s": 39,
+   "type": "photo",
+   "file": "rotor-5.jpg",
+   "label": "Wannsee",
+   "move": "right"
+  },
+  {
+   "s": 40,
+   "type": "illus",
+   "prompt": "Researchers in 1920s work coats around a small wind tunnel at Göttingen, a model ship with two cylinders inside the glass working section",
+   "move": "in"
+  },
+  {
+   "s": 41,
+   "type": "photo",
+   "file": "lab-13.jpg",
+   "move": "out"
+  },
+  {
+   "s": 42,
+   "type": "words",
+   "lines": [
+    "THERE IS",
+    "A CATCH"
+   ]
+  },
+  {
+   "s": 43,
+   "type": "illus",
+   "prompt": "A stern director in a dark suit seen from behind reading a letter at a heavy wooden desk in a university institute, a sealed envelope in front",
+   "move": "right"
+  },
+  {
+   "s": 44,
+   "type": "photo",
+   "file": "rotor-1.jpg",
+   "label": "Patent filed 1923",
+   "move": "in"
+  },
+  {
+   "s": 45,
+   "type": "photo",
+   "file": "buckau-5.jpg",
+   "move": "out"
+  },
+  {
+   "s": 46,
+   "type": "illus",
+   "prompt": "An old wooden windmill with four sail blades standing on a hill beside a field in the 1920s, steel cylinder tower beside it",
+   "move": "left"
+  },
+  {
+   "s": 47,
+   "type": "words",
+   "lines": [
+    "COULD A SHIP",
+    "USE THE PUSH?"
+   ]
+  },
+  {
+   "s": 49,
+   "type": "illus",
+   "prompt": "Wind rushing over the top rim of a tall spinning cylinder, a streak of smoke escaping around the top",
+   "move": "in"
+  },
+  {
+   "s": 50,
+   "type": "illus",
+   "prompt": "Engineers in 1920s work clothes looking up at a tall cylinder with a puzzled expression, smoke curling over its top",
+   "move": "out"
+  },
+  {
+   "s": 51,
+   "type": "illus",
+   "prompt": "Side view of a spinning cylinder in a wind tunnel, a dense smoke stream on one side and a thin one on the other",
+   "move": "left"
+  },
+  {
+   "s": 52,
+   "type": "illus",
+   "prompt": "Close view of smoke slipping around the top end of a spinning cylinder and spiralling away",
+   "move": "right"
+  },
+  {
+   "s": 53,
+   "type": "photo",
+   "file": "workshop-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 54,
+   "type": "illus",
+   "prompt": "A flat round steel disc fixed to the top of a tall cylinder, a welder at work on a platform, sparks falling",
+   "move": "out"
+  },
+  {
+   "s": 55,
+   "type": "illus",
+   "prompt": "Smoke streaming smoothly along the sides of a cylinder fitted with a flat round disc at the top, held back by the disc",
+   "move": "left"
+  },
+  {
+   "s": 56,
+   "type": "photo",
+   "file": "rotor-13.jpg",
+   "move": "right"
+  },
+  {
+   "s": 57,
+   "type": "illus",
+   "prompt": "A small electric motor with copper windings on a workbench in a 1920s laboratory, cables running to a switchboard",
+   "move": "in"
+  },
+  {
+   "s": 58,
+   "type": "illus",
+   "prompt": "A tall drum turning steadily on a ship's deck at dusk, two sailors on watch seen from behind, sea calm and glowing",
+   "move": "out"
+  },
+  {
+   "s": 59,
+   "type": "illus",
+   "prompt": "An engineer in a leather apron winding a copper coil on a small three-phase electric motor in a bright workshop",
+   "move": "left"
+  },
+  {
+   "s": 60,
+   "type": "words",
+   "lines": [
+    "A QUICK",
+    "GUESS"
+   ]
+  },
+  {
+   "s": 61,
+   "type": "illus",
+   "prompt": "A sailing ship and a ship with two tall steel cylinders sailing side by side on a grey sea, seen from the shore",
+   "move": "in"
+  },
+  {
+   "s": 62,
+   "type": "illus",
+   "prompt": "An old sailor shading his eyes with his hand, looking out toward the horizon from a ship's rail",
+   "move": "out"
+  },
+  {
+   "s": 63,
+   "type": "illus",
+   "prompt": "An old three-masted wooden schooner at anchor in a German harbour, furled sails, a small crane on the quay, morning light",
+   "move": "left"
+  },
+  {
+   "s": 64,
+   "type": "photo",
+   "file": "workshop-2.jpg",
+   "move": "right"
+  },
+  {
+   "s": 65,
+   "type": "illus",
+   "prompt": "A man tiny beside a tall steel cylinder on a ship deck, seen from behind, looking up, mast stumps around him",
+   "move": "in"
+  },
+  {
+   "s": 66,
+   "type": "illus",
+   "prompt": "Two engineers in overcoats at a desk comparing notes with a measuring tape, an old schooner model between them, window light",
+   "move": "out"
+  },
+  {
+   "s": 67,
+   "type": "compare",
+   "title": "HOW TALL WERE THE ROTORS?",
+   "left": [
+    "ONE SOURCE",
+    "15 m x 3 m"
+   ],
+   "right": [
+    "DLR ARTICLE",
+    "18 m x 2.8 m"
+   ]
+  },
+  {
+   "s": 68,
+   "type": "photo",
+   "file": "rotor-8.jpg",
+   "move": "right"
+  },
+  {
+   "s": 69,
+   "type": "illus",
+   "prompt": "A five-storey brick apartment building of the 1920s with a tall steel cylinder standing beside it reaching the same height",
+   "move": "in"
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "A large electric motor with copper windings fitted at the base of a tall steel cylinder inside a ship's hull, a worker oiling it",
+   "move": "out"
+  },
+  {
+   "s": 71,
+   "type": "words",
+   "lines": [
+    "ABOUT 140 TURNS",
+    "A MINUTE"
+   ]
+  },
+  {
+   "s": 72,
+   "type": "illus",
+   "prompt": "The polished steel rim of a big drum spinning fast, motion blur, a sailor's cap blown off in the wind beside it",
+   "move": "right"
+  },
+  {
+   "s": 73,
+   "type": "illus",
+   "prompt": "A schooner with two tall rotors sailing on a grey Baltic sea under a low sky, white wake behind",
+   "label": "October 1924",
+   "move": "in"
+  },
+  {
+   "s": 74,
+   "type": "illus",
+   "prompt": "Two men in long overcoats and hats on a ship's deck seen from behind, looking up at two tall steel rotors, sailors waiting nearby",
+   "label": "12 November 1924",
+   "move": "out"
+  },
+  {
+   "s": 75,
+   "type": "illus",
+   "prompt": "A small ship's diesel engine in a cramped engine room of the 1920s, an engineer with an oil can beside it",
+   "move": "left"
+  },
+  {
+   "s": 76,
+   "type": "photo",
+   "file": "buckau-3.jpg",
+   "move": "right"
+  },
+  {
+   "s": 77,
+   "type": "illus",
+   "prompt": "A schooner with two tall rotors pushing through North Sea waves in winter, spray over the bow, grey sky",
+   "label": "February 1925",
+   "move": "in"
+  },
+  {
+   "s": 78,
+   "type": "illus",
+   "prompt": "A ship with tall rotors rolling in heavy stormy seas, the drums steady and turning, spray over the deck",
+   "move": "out"
+  },
+  {
+   "s": 79,
+   "type": "illus",
+   "prompt": "Surprised sailors in oilskins on deck looking up at the turning rotors, wind in their coats",
+   "move": "left"
+  },
+  {
+   "s": 80,
+   "type": "compare",
+   "title": "CLOSEST TO THE WIND",
+   "left": [
+    "SAILING RIG",
+    "45 DEGREES"
+   ],
+   "right": [
+    "ROTOR SHIP",
+    "20-30 DEGREES"
+   ]
+  },
+  {
+   "s": 81,
+   "type": "illus",
+   "prompt": "A rotor ship tacking sharply upwind on a rough sea, wake curving, the rotors turning, seen from a nearby boat",
+   "move": "in"
+  },
+  {
+   "s": 82,
+   "type": "illus",
+   "prompt": "A rotor ship sailing close into the wind on a grey sea, a crew member steering the helm in oilskins",
+   "move": "out"
+  },
+  {
+   "s": 84,
+   "type": "illus",
+   "prompt": "A flat canvas sail at a poor angle, flapping and wrinkled, a sailor hauling on its rope on deck",
+   "move": "left"
+  },
+  {
+   "s": 85,
+   "type": "words",
+   "lines": [
+    "A DRUM HAS",
+    "NO ANGLE"
+   ]
+  },
+  {
+   "s": 86,
+   "type": "illus",
+   "prompt": "A ship's wheelhouse of the 1920s, a helmsman's hand on a brass control lever for the rotor motors, glass windows with sea beyond",
+   "move": "in"
+  },
+  {
+   "s": 87,
+   "type": "illus",
+   "prompt": "A ship with two tall rotors leaving a harbour, a crowd waving on the quay, smoke from a tug",
+   "move": "out"
+  },
+  {
+   "s": 88,
+   "type": "photo",
+   "file": "buckau-4.jpg",
+   "label": "New York, 1926",
+   "move": "left"
+  },
+  {
+   "s": 89,
+   "type": "illus",
+   "prompt": "A rotor ship crossing the open Atlantic under blue skies, calm swell, the rotors turning, a thin plume from the funnel",
+   "move": "right"
+  },
+  {
+   "s": 90,
+   "type": "illus",
+   "prompt": "An engineer in a suit looking skeptically at a fuel meter gauge beside a diesel engine, dim engine room",
+   "move": "in"
+  },
+  {
+   "s": 91,
+   "type": "words",
+   "lines": [
+    "A CLAIM, NOT",
+    "A PROVEN FACT"
+   ]
+  },
+  {
+   "s": 92,
+   "type": "illus",
+   "prompt": "A crowd of people on a New York pier in 1926, hats raised, watching a ship with two tall cylinders come in, photographers with box cameras",
+   "move": "left"
+  },
+  {
+   "s": 93,
+   "type": "illus",
+   "prompt": "A ship's crew leaning on the rail looking out to the Atlantic, seen from behind, evening light",
+   "move": "right"
+  },
+  {
+   "s": 94,
+   "type": "photo",
+   "file": "rotor-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 95,
+   "type": "illus",
+   "prompt": "Sailors at the foot of a tall rotor on deck, a small motor housing beside them, one touching the steel with his hand",
+   "move": "out"
+  },
+  {
+   "s": 96,
+   "type": "words",
+   "lines": [
+    "THE MOTOR NEVER",
+    "PUSHED THE SHIP"
+   ]
+  },
+  {
+   "s": 97,
+   "type": "illus",
+   "prompt": "Wind sweeping over a spinning steel tower on a ship deck, flag snapping, spray blowing across the sea",
+   "move": "right"
+  },
+  {
+   "s": 98,
+   "type": "photo",
+   "file": "rotor-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 99,
+   "type": "illus",
+   "prompt": "A busy 1920s cargo harbour, a freighter loading crates from the quay with cranes and workers, steam rising",
+   "move": "out"
+  },
+  {
+   "s": 100,
+   "type": "illus",
+   "prompt": "A shipyard slipway in Bremen at dawn, a huge empty hull frame, cranes and gantries on both sides",
+   "move": "left"
+  },
+  {
+   "s": 101,
+   "type": "photo",
+   "file": "rotor-10.jpg",
+   "label": "Barbara, 1926",
+   "move": "right"
+  },
+  {
+   "s": 102,
+   "type": "photo",
+   "file": "rotor-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 103,
+   "type": "photo",
+   "file": "rotor-11.jpg",
+   "move": "out"
+  },
+  {
+   "s": 104,
+   "type": "illus",
+   "prompt": "A tall rotor on a cargo ship deck lit by afternoon sun, details of the steel cladding and the round disc on top",
+   "move": "left"
+  },
+  {
+   "s": 105,
+   "type": "illus",
+   "prompt": "Two large diesel engines in a ship's engine room, polished cylinders and valves, engineers in boiler suits",
+   "move": "right"
+  },
+  {
+   "s": 106,
+   "type": "illus",
+   "prompt": "A cargo ship with three tall rotors with wind from the side, smoke from the funnel drifting, calm sea",
+   "move": "in"
+  },
+  {
+   "s": 107,
+   "type": "illus",
+   "prompt": "Dock workers loading crates of fruit onto a cargo ship in a Mediterranean harbour, bright sun, three tall rotors above the deck",
+   "move": "out"
+  },
+  {
+   "s": 108,
+   "type": "illus",
+   "prompt": "Two shipowners in suits shaking hands on a quay in front of a freighter with tall rotors, seen from behind",
+   "move": "left"
+  },
+  {
+   "s": 109,
+   "type": "illus",
+   "prompt": "An empty shipyard slipway with rusting cranes and no ship, long shadows, evening",
+   "move": "right"
+  },
+  {
+   "s": 110,
+   "type": "words",
+   "lines": [
+    "NOT PHYSICS.",
+    "MONEY."
+   ]
+  },
+  {
+   "s": 112,
+   "type": "photo",
+   "file": "depression-1.jpg",
+   "label": "1929",
+   "move": "out"
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "Barrels of marine fuel oil rolling up a gangway to a ship at a 1920s dock, dockers in caps",
+   "move": "left"
+  },
+  {
+   "s": 114,
+   "type": "photo",
+   "file": "diesel-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 115,
+   "type": "illus",
+   "prompt": "Mechanics greasing a bearing at the base of a tall steel rotor on a ship deck, tools and rags around them",
+   "move": "in"
+  },
+  {
+   "s": 116,
+   "type": "words",
+   "lines": [
+    "PAYS BACK ONLY",
+    "IF FUEL IS",
+    "EXPENSIVE"
+   ]
+  },
+  {
+   "s": 117,
+   "type": "illus",
+   "prompt": "A shipping manager seen from behind at a window overlooking a harbour full of smoking diesel freighters, rain on the glass",
+   "move": "left"
+  },
+  {
+   "s": 118,
+   "type": "illus",
+   "prompt": "A diesel freighter with a black funnel overtaking a slower rotor ship on a grey sea",
+   "move": "right"
+  },
+  {
+   "s": 119,
+   "type": "illus",
+   "prompt": "Workers unbolting a tall steel rotor from a ship deck with a crane lifting it away, dock gantries behind",
+   "move": "in"
+  },
+  {
+   "s": 120,
+   "type": "photo",
+   "file": "buckau-1.jpg",
+   "move": "out"
+  },
+  {
+   "s": 121,
+   "type": "illus",
+   "prompt": "An old three-masted schooner in a violent Caribbean storm, waves breaking over the bow, torn clouds",
+   "move": "left"
+  },
+  {
+   "s": 122,
+   "type": "illus",
+   "prompt": "An engineer seen from behind in a 1920s hangar office looking at a wooden propeller on a workbench, a monoplane wing behind",
+   "move": "right"
+  },
+  {
+   "s": 123,
+   "type": "illus",
+   "prompt": "A small single-seat helicopter with an open steel-tube frame and two intermeshing rotors on angled pylons, parked on a grass airfield, mechanic beside it",
+   "move": "in"
+  },
+  {
+   "s": 124,
+   "type": "illus",
+   "prompt": "The skyline of New York at dawn in 1961, a hazy harbour, ferries crossing the river",
+   "move": "out"
+  },
+  {
+   "s": 125,
+   "type": "illus",
+   "prompt": "An engineer in a flat cap seen from behind watching a big factory machine with moving gears and belts, thoughtful",
+   "move": "left"
+  },
+  {
+   "s": 126,
+   "type": "words",
+   "lines": [
+    "THE TOWERS",
+    "CAME BACK"
+   ]
+  },
+  {
+   "s": 127,
+   "type": "illus",
+   "prompt": "A modern cargo ship in a harbour at dusk, cranes and containers, a tall white cylinder on the deck",
+   "move": "in"
+  },
+  {
+   "s": 128,
+   "type": "photo",
+   "file": "rotor-15.jpg",
+   "label": "E-Ship 1, 2008",
+   "move": "out"
+  },
+  {
+   "s": 129,
+   "type": "illus",
+   "prompt": "A tanker at sea with two tall rotor sails rising above the deck, calm blue water, bright morning",
+   "label": "Maersk Pelican, 2018",
+   "move": "left"
+  },
+  {
+   "s": 130,
+   "type": "illus",
+   "prompt": "A cargo ship with two tall tilting rotor sails, one tilted down to pass under a bridge, calm river",
+   "move": "right"
+  },
+  {
+   "s": 131,
+   "type": "words",
+   "lines": [
+    "ABOUT 25%",
+    "FUEL SAVED"
+   ]
+  },
+  {
+   "s": 132,
+   "type": "photo",
+   "file": "rotor-7.jpg",
+   "move": "out"
+  },
+  {
+   "s": 133,
+   "type": "compare",
+   "title": "SAME ROTORS, DIFFERENT SAVINGS",
+   "left": [
+    "ONE SHIP",
+    "8 PERCENT"
+   ],
+   "right": [
+    "ANOTHER SHIP",
+    "25 PERCENT"
+   ]
+  },
+  {
+   "s": 134,
+   "type": "illus",
+   "prompt": "A rotor ship sailing with the wind from the side, smoke from the funnel streaming away to leeward, waves",
+   "move": "right"
+  },
+  {
+   "s": 135,
+   "type": "illus",
+   "prompt": "A baseball pitcher in an old wool uniform mid-throw in a ballpark, ball blurred, crowd in hats behind",
+   "move": "in"
+  },
+  {
+   "s": 136,
+   "type": "photo",
+   "file": "ball-2.jpg",
+   "move": "out"
+  },
+  {
+   "s": 137,
+   "type": "illus",
+   "prompt": "A ship in rough waves held steady by two rotating cylinders below the waterline, sailors on deck",
+   "move": "left"
+  },
+  {
+   "s": 138,
+   "type": "illus",
+   "prompt": "A rotor ship and a diesel ship side by side in an empty harbour at dusk, two different silhouettes",
+   "move": "right"
+  },
+  {
+   "s": 139,
+   "type": "photo",
+   "file": "rotor-9.jpg",
+   "move": "in"
+  },
+  {
+   "s": 140,
+   "type": "compare",
+   "title": "WHICH WOULD YOU BET ON?",
+   "left": [
+    "SPINNING",
+    "TOWERS"
+   ],
+   "right": [
+    "DIESEL",
+    "ENGINE"
+   ]
+  },
+  {
+   "s": 142,
+   "type": "illus",
+   "prompt": "A forgotten machine under a dusty canvas sheet in a quiet old workshop, shafts of light from high windows",
+   "move": "left"
+  },
+  {
+   "s": 143,
+   "type": "illus",
+   "prompt": "A hand switching off a workbench lamp over blueprints in a dim workshop at night, seen close",
+   "move": "right"
+  },
+  {
+   "s": 144,
+   "type": "illus",
+   "prompt": "A ship with two tall rotors sailing on a calm sea at sunrise, long shadows, birds in the sky",
+   "move": "in"
+  },
+  {
+   "s": 145,
+   "type": "words",
+   "lines": [
+    "SPIN MAKES AIR",
+    "FAST ONE SIDE",
+    "SLOW THE OTHER"
+   ]
+  }
+ ]
+}
