@@ -26,4 +26,7 @@ Technical explanation format (decided 2026-12-09 from the Polezero study, widene
 - 051 Widia carbide: investigation
 - 059 Red-hot cutting alloys: countdown
 - 003 Taylor-White process: rivalry
-- Next (057 diamond, Hardness Race 5/6): not rivalry or countdown (the last two). life-of-an-object is still unused and fits (one insert from powder to worn edge); otherwise investigation.
+- 057 Ceramic and CBN inserts (Hardness Race 5/6): life-of-an-object
+- 062 Sheffield grinders: investigation
+- 055 Gun drilling: cold-open-crisis
+- Next (058 PCD, Hardness Race 6/6, series finale; decided 2026-12-16): not investigation or cold-open-crisis (last two published), and not life-of-an-object (previous series part). Use rivalry: man-made diamond against carbide on aluminium and composites, with the tool-life test as the turning point, which closes the "diamond cannot cut steel" loop of part 5. Cold open on a physical event, not a court or patent scene. The title is a twist statement led by a person or an action, not a question (prompts/script-gen.md, 2026-12-16). After 058, the next free skeletons are countdown and explainer.
