@@ -15,6 +15,10 @@ on:
         description: "Delete the earlier YouTube upload of this id after the new one succeeds"
         type: boolean
         default: false
+      auto:
+        description: "Act like a scheduled run (skip if today already has a video). Used by the outside daily kick, since GitHub's own schedule here starts hours late or not at all (2026-12-15: none of the four fired)."
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,9 +43,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           EVENT: ${{ github.event_name }}
+          AUTO: ${{ github.event.inputs.auto }}
           RUN_ID: ${{ github.run_id }}
         run: |
-          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$EVENT" != "schedule" ] && [ "$AUTO" != "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           today=$(date -u +%F)
           since=$(date -u -d yesterday +%F)
           # count the video job, not the run: a run whose video job was skipped here still ends "success".
