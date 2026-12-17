@@ -56,7 +56,7 @@ jobs:
         run: |
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for id in ${{ github.event.inputs.ids }}; do git add out/$id/thumbnail.jpg out/$id/thumb-variants out/$id/thumb-compare.jpg 2>/dev/null || true; done
+          for id in ${{ github.event.inputs.ids }}; do git add out/$id/thumbnail.jpg out/$id/thumb-variants out/$id/thumb-compare.jpg out/$id/thumb-engines-used.json 2>/dev/null || true; done
           git add scripts topics.json 2>/dev/null || true
           git commit -m "photoreal thumbnails and plain titles" || true
           git pull --rebase --autostash -q origin main

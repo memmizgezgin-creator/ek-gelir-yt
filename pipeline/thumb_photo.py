@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import base64
 import io
+import json
 import os
 import re
 import time
@@ -232,9 +233,15 @@ def main() -> None:
     d = OUT / a.vid
     vdir = d / ("thumb-engines" if a.compare else "thumb-variants")
     vdir.mkdir(parents=True, exist_ok=True)
-    made = []
+    made, engines_used = [], {}
+    # Murat 2026-12-17: one of the 3 Test & Compare variants is FLUX.2 klein 4B (more photographic, about 160 neurons),
+    # the last variant that is not a patent drawing; without the Commons reference, which did not hold the object.
+    mix = os.environ.get("THUMB_MIX_ENGINE", "klein4b")
+    plain = [i for i, v in enumerate(vars_[:3], 1) if not v.get("patent")]
+    mix_idx = plain[-1] if (mix in ENGINES and mix != a.engine and not a.compare and len(plain) > 1) else None
     for i, v in enumerate(vars_[:3], 1):
         th = None
+        eng, ref = (mix, None) if i == mix_idx else (a.engine, v.get("ref"))
         if v.get("patent") and not a.compare:
             try:
                 th = compose_patent(patent_image(v["patent"]), v["text"])
@@ -243,7 +250,14 @@ def main() -> None:
                 log(f"{a.vid}: patent drawing failed ({e}), variant {i} uses its prompt")
         if th is None:
             try:
-                pic = cf_image(v["prompt"], a.engine, v.get("ref"))
+                try:
+                    pic = cf_image(v["prompt"], eng, ref)
+                except BudgetSpent:
+                    if eng == a.engine:
+                        raise
+                    log(f"{a.vid}: variant {i} {eng} over budget, uses {a.engine}")
+                    eng, ref = a.engine, v.get("ref")
+                    pic = cf_image(v["prompt"], eng, ref)
             except BudgetSpent:
                 if a.compare:
                     fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
@@ -253,9 +267,12 @@ def main() -> None:
         p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)
-        log(f"{a.vid}: {a.engine} variant {i} '{v['text']}'{' (ref)' if v.get('ref') and a.engine != 'schnell' else ''} saved")
+        log(f"{a.vid}: {eng} variant {i} '{v['text']}'{' (ref)' if ref and eng != 'schnell' else ''} saved")
+        if not a.compare:
+            engines_used[str(i)] = eng
     if a.compare:
         return
+    (d / "thumb-engines-used.json").write_text(json.dumps(engines_used) + "\n")   # which picture came from which model
     made[min(pick, len(made)) - 1].save(d / "thumbnail.jpg", quality=92)
     sheet = Image.new("RGB", (TW // 2 * len(made), TH // 2))
     for i, th in enumerate(made):
