@@ -329,5 +329,35 @@
     "hook": "THEN THE ORDERS STOPPED",
     "seconds": 54.0,
     "status": "pending"
+  },
+  {
+    "key": "081-1",
+    "id": "081",
+    "n": 1,
+    "file": "081-short-1.mp4",
+    "title": "How Did Wind Twist a Steel Road Deck 45 Degrees?",
+    "hook": "TWISTED 45 DEGREES",
+    "seconds": 53.3,
+    "status": "pending"
+  },
+  {
+    "key": "081-2",
+    "id": "081",
+    "n": 2,
+    "file": "081-short-2.mp4",
+    "title": "Why Did Steel Ropes Snap on a Swaying Road Deck?",
+    "hook": "STEEL ROPES SNAPPED",
+    "seconds": 50.6,
+    "status": "pending"
+  },
+  {
+    "key": "081-3",
+    "id": "081",
+    "n": 3,
+    "file": "081-short-3.mp4",
+    "title": "Why Did a Slimmer Steel Deck Gallop in Mild Wind?",
+    "hook": "SIX MILLION DOLLAR BRIDGE",
+    "seconds": 50.9,
+    "status": "pending"
   }
 ]
