@@ -20,9 +20,10 @@ put it into the thumbnail input[type=file] with a DataTransfer and dispatch a ch
 For each long video listed in out/*/upload.json with a folder out/<id>/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg
 that is not marked below as compared: Studio > video > Details > Thumbnail > Test & Compare, upload all three, start the test.
 From 2026-12-17 (Murat: two videos a week, more time for packaging) every new script also has title_2 and title_3 in its front matter. If Studio's Test & Compare offers titles (or title and thumbnail together), test the three titles as well: title with photo-1, title_2 with photo-2, title_3 with photo-3 when pairs are allowed, otherwise a separate title test after the thumbnail test ends. Write which kind of test ran next to the id below.
-Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 2026-12-13 with photo-1..3), 062 (2026-12-14), 055 (running 2026-12-15), 077 (2026-12-16). New videos produced after 2026-12-13 are the ones that need it.
+Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 2026-12-13 with photo-1..3), 062 (2026-12-14), 055 (running 2026-12-15), 077 (2026-12-16), 081 (saved 2026-12-17, starts when public). New videos produced after 2026-12-13 are the ones that need it.
 - 062 Sheffield: Test & Compare started 2026-12-14 (photo-1..3).
 - 055 Gun drill: public since 2026-12-15; a thumbnail A/B test with three template variants (THE DRILL STAYS STILL / OIL AT 1,000 PSI / THE 1877 PATENT) was already running on 2026-12-15, left as is (compared). End screen set 2026-12-14 (-> 062).
+- 081 Wind tear steel bridge (3Wz3CfY9WPo, planned): 2026-12-17 thumbnail test saved with photo-1..3 (Yalnızca küçük resim). Studio says "Test henüz başlamadı", it starts once the video is public. End screen set 2026-12-17 (Video, last 20 s, -> 077 Flettner ship).
 - 077 Flettner: Test & Compare started 2026-12-16 (photo-1 current, photo-2, photo-3). End screen set 2026-12-16 (-> 055 gun drill).
 - 2026-12-16 check: every long video has an end screen; all 20 Shorts have Related video set and the channel comment pinned.
 - End screens 2026-12-14: 062 -> 002 Mushet. Shorts 057-1, 057-2 related video -> 057 long (2026-12-14). Short 057-3 related video -> 057 long (2026-12-15).
@@ -59,5 +60,5 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 057-3 He Made the First Diamond, Then Got a Savings Bo | Fg6ytedh6g0 | zjvaMLbbuac | 057 | DONE 2026-12-16 (related + pinned) |
 | 062-1 Why Spinning Stone Wheels Exploded on Their Grin | Qg0ETQ1Tyec | c6-znLscF4w | 062 | DONE 2026-12-16 (related + pinned) |
 | 062-2 Who Blew Up Their Houses With Gunpowder? | PmkjVO0rQZQ | c6-znLscF4w | 062 | DONE 2026-12-16 (related + pinned) |
-| 062-3 Why Sheffield Grinders Died Before Thirty | VoWT5atma2U | c6-znLscF4w | 062 | todo |
+| 062-3 Why Sheffield Grinders Died Before Thirty | VoWT5atma2U | c6-znLscF4w | 062 | DONE 2026-12-17 (related + pinned) |
 <!-- /shorts-links -->
