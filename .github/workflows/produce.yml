@@ -185,7 +185,10 @@ jobs:
           f=$(ls scripts/$id-*.md | grep -v -- '-check.md' | head -1)
           if grep -q '^packaging:' "$f"; then echo "need=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "need=yes" >> "$GITHUB_OUTPUT"
-          { echo 'text<<EOP'; python pipeline/pack_prompt.py $id; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+          mkdir -p out/$id
+          # boredom scan (pipeline/pace_check.py): first 3 s, long intro, re-hook gaps, twist; the first pass fixes them
+          python pipeline/pace_check.py $id --out out/$id/pace-check.txt || true
+          { echo 'text<<EOP'; python pipeline/pack_prompt.py $id --scan out/$id/pace-check.txt; echo 'EOP'; } >> "$GITHUB_OUTPUT"
 
       - name: Packaging pass (Claude, Max subscription)
         if: steps.pack.outputs.need == 'yes'
@@ -206,7 +209,10 @@ jobs:
         run: |
           id=${{ steps.topic.outputs.id }}
           mkdir -p out/$id
-          python pipeline/title_check.py $id --out out/$id/title-check.txt
+          rc=0
+          python pipeline/title_check.py $id --out out/$id/title-check.txt || rc=1
+          python pipeline/pace_check.py $id --out out/$id/title-check.txt --append || rc=1
+          exit $rc
 
       - name: Packaging pass, second round with the check's problems
         id: pack2
@@ -232,11 +238,12 @@ jobs:
         run: |
           id=${{ steps.topic.outputs.id }}
           python pipeline/title_check.py $id --out out/$id/title-check.txt || echo "::warning::title check still reports problems after two packaging passes (out/$id/title-check.txt)"
+          python pipeline/pace_check.py $id --out out/$id/pace-check.txt || echo "::warning::pace check still marks spots after two packaging passes (out/$id/pace-check.txt)"
           git config --local --unset-all http.https://github.com/.extraheader || true
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts out/$id/title-check.txt
+          git add scripts out/$id/title-check.txt out/$id/pace-check.txt
           git commit -m "packaging $id: titles, thumbnail words, first 30 s" || true
           git pull --rebase --autostash -q origin main
           git push

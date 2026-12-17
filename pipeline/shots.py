@@ -216,7 +216,71 @@ MOVES = {
     "right": ("1.10", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
     "left": ("1.10", "(iw-iw/zoom)*(1-on/{n})", "ih/2-(ih/zoom/2)"),
     "still": ("1.0", "0", "0"),
+    # emphasis (2026-12-17): fast push-in from 1.00 to 1.15 in 0.6 s, then hold, on the shot under a key sentence
+    "punch": ("min(1.15,1+0.15*on/15)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
 }
+
+# Emphasis beats (Murat 2026-12-17, the "dopamine" retention pack): the shot list names a few key sentences in
+# "beats" (sentence indexes). On each the music bed drops out for BEAT_SECONDS just as the line starts and the
+# burned-in caption turns the accent colour. Shots with "punch": true get the fast push-in above.
+BEAT_SECONDS = 0.8
+BEAT_LEAD = 0.15            # the music stops this long before the line, so the silence is heard
+BEAT_RAMP = 0.06            # short ramps so the cut does not click
+BEAT_COLOUR = "#E08A2C"     # caption accent (thumbnail accent family, brighter for video)
+MAX_BEATS_PER_MIN = 1.0
+MIN_BEAT_GAP = 40.0
+
+
+def beat_times(spec: dict, sents: list[dict], duration: float) -> list[tuple[float, float, int]]:
+    """Validated beats: existing sentences, at least MIN_BEAT_GAP apart, at most one a minute on average."""
+    out: list[tuple[float, float, int]] = []
+    cap = max(1, int(duration / 60 * MAX_BEATS_PER_MIN))
+    for k in sorted({int(x) for x in spec.get("beats", []) if str(x).lstrip("-").isdigit()}):
+        if not 0 <= k < len(sents):
+            log(f"beat {k}: no such sentence, skipped")
+            continue
+        a = max(0.0, sents[k]["start"] - BEAT_LEAD)
+        if out and a - out[-1][0] < MIN_BEAT_GAP:
+            log(f"beat {k}: under {MIN_BEAT_GAP:.0f} s after the previous one, skipped")
+            continue
+        out.append((a, min(duration, a + BEAT_SECONDS), k))
+    if len(out) > cap:
+        log(f"beats: {len(out)} given, keeping the first {cap} (at most {MAX_BEATS_PER_MIN:g} a minute)")
+        out = out[:cap]
+    return out
+
+
+def music_gain_expr(beats: list[tuple[float, float, int]]) -> str:
+    """ffmpeg volume expression: 1 everywhere, 0 inside each beat, with BEAT_RAMP ramps."""
+    if not beats:
+        return "1"
+    r = BEAT_RAMP
+    dips = "+".join(f"clip(min((t-{a - r:.3f})/{r},({b + r:.3f}-t)/{r}),0,1)" for a, b, _ in beats)
+    return f"max(0,1-({dips}))"
+
+
+def accent_srt(src: Path, dst: Path, beats: list[tuple[float, float, int]], sents: list[dict]) -> Path:
+    """Copy of the captions where the cues of beat sentences are drawn in the accent colour (burn-in only)."""
+    if not beats or not src.exists():
+        return src
+    spans = [(sents[k]["start"] - 0.05, sents[k]["end"] + 0.05) for _, _, k in beats]
+
+    def secs(ts: str) -> float:
+        h, m, rest = ts.strip().split(":")
+        sec, ms = rest.split(",")
+        return int(h) * 3600 + int(m) * 60 + int(sec) + int(ms) / 1000
+
+    blocks = src.read_text(encoding="utf-8").strip().split("\n\n")
+    out = []
+    for b in blocks:
+        lines = b.splitlines()
+        if len(lines) >= 3 and "-->" in lines[1]:
+            t0, t1 = (secs(x) for x in lines[1].split("-->"))
+            if any(t0 >= a and t1 <= z for a, z in spans):
+                lines = lines[:2] + [f'<font color="{BEAT_COLOUR}">{x}</font>' for x in lines[2:]]
+        out.append("\n".join(lines))
+    dst.write_text("\n\n".join(out) + "\n", encoding="utf-8")
+    return dst
 
 
 MOTION = os.environ.get("MOTION", "parallax")
@@ -248,7 +312,7 @@ def shot_clip(s: dict, frame: Path, seconds: float, move: str, dst: Path, offset
         return ai_clip(ai, offset, seconds, dst)
     if s.get("_film"):
         film_clip(s["_film"], float(s.get("start", 0)) + offset, seconds, dst)
-    elif MOTION == "parallax" and s.get("_depth") and move != "still":
+    elif MOTION == "parallax" and s.get("_depth") and move not in ("still", "punch"):
         import motion
         motion.render(str(frame), str(dst), seconds, {"out": "in", "in": "in"}.get(move, move), W, H, FPS)
     else:
@@ -648,6 +712,8 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
             for j, p in enumerate(paths):
                 c = work / f"c{g + k + 1:03d}-{j}.mp4"
                 move = "still" if s["type"] in ("words", "compare") else s.get("move", ["in", "right", "out", "left"][(g + k) % 4])
+                if s.get("punch") and j == 0 and abs(a - s.get("_a0", a)) < 0.01:
+                    move = "punch"      # only the first piece of a split shot, so the push-in lands on the key line
                 shot_clip(s, p, length / len(paths), move, c, offset=(a - s.get("_a0", a)) + j * length / len(paths), vid=vid)
                 parts.append(c)
             if len(parts) > 1:
@@ -678,9 +744,14 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)])
 
     srt = OUT / vid / f"{vid}.srt"
+    beats = beat_times(spec, sents, duration)
+    burn = accent_srt(srt, work / "captions-accent.srt", beats, sents)
+    if beats:
+        log(f"emphasis beats at {', '.join(f'{a:.1f}s' for a, _, _ in beats)}; "
+            f"punch-ins: {sum(1 for x in spec['shots'] if x.get('punch'))}")
     style = ("FontName=DejaVu Sans,Bold=1,FontSize=17,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,"
              "BackColour=&H80000000,BorderStyle=4,Outline=1,Shadow=0,MarginV=38")
-    filt = [f"[0:v]subtitles={srt}:force_style='{style}'" + (f",scale=-2:{height}" if height != H else "") + "[vout]"]
+    filt = [f"[0:v]subtitles={burn}:force_style='{style}'" + (f",scale=-2:{height}" if height != H else "") + "[vout]"]
     audio_in = ["-i", str(OUT / vid / "narration.wav")]
     amap = "1:a"
     music = load_json(OUT / vid / "music.json", {})
@@ -688,7 +759,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
         audio_in += ["-stream_loop", "-1", "-i", music["file"]]
         filt.append(f"[2:a]atrim=0:{duration:.2f},afade=t=in:d=4,afade=t=out:st={max(0, duration - 6):.2f}:d=6,"
                     f"aresample=48000,aformat=channel_layouts=mono,loudnorm=I={VOICE_LUFS}:TP=-2:LRA=11,"
-                    f"volume={MUSIC_UNDER_VOICE_DB}dB[m]")
+                    f"volume={MUSIC_UNDER_VOICE_DB}dB,volume='{music_gain_expr(beats)}':eval=frame[m]")
         filt.append(f"[1:a]aresample=48000,aformat=channel_layouts=mono,loudnorm=I={VOICE_LUFS}:TP=-2:LRA=11,asplit[n1][n2]")
         filt.append(f"[m][n2]sidechaincompress=threshold=0.05:ratio={DUCK_RATIO}:attack=60:release=900[md]")
         filt.append(f"[n1][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I={MASTER_LUFS}:TP={MASTER_TP}:LRA=11,"

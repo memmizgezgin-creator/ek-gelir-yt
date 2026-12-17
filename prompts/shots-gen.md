@@ -19,6 +19,8 @@ Shot types:
 - "compare": {"title": "...", "left": ["LABEL", "VALUE"], "right": ["LABEL", "VALUE"]} only for a comparison the narration makes
 - "title": {"text": "WHAT HAPPENED TO X?", "prompt": "<background scene>"} once, at the end of the opening hook
 Optional on any still: "move": "in" | "out" | "left" | "right".
+Optional on any shot: "punch": true, a fast push-in from 1.00 to 1.15 in 0.6 s on the key line (see rule 7).
+Optional at the top level: "beats": [sentence indexes], see rule 7.
 
 Rules:
 1. Pace: a new shot every 3 to 5 seconds, and in the first 30 seconds a new shot on almost every sentence (2 to 3.5 seconds each). Sum the sentence lengths: aim for no shot longer than 6 seconds (cards up to 8). The first shot has "s": 0 and the "s" values strictly increase. Why: the channels that break out in our niche cut every 3 to 4.5 seconds with constant movement, and our 19 second static opening lost viewers (competitor study 2026-12-04, docs/competitors.md).
@@ -28,6 +30,9 @@ Rules:
 4. Illustrations show what the archive cannot: people at work, the moment of a discovery, what happens at the cutting edge, a factory at its peak. Be concrete about machines (for a lathe say "a metal lathe with a long bed, a chuck holding a spinning steel bar, the tool post and cutting tool", not just "machine"). No famous real person's face in an illustration; show them from behind or at a distance, and use their real photo when the narration names them.
 5. Labels and cards may only state facts that are in the narration.
 6. Use this style line (photoreal, decided by Murat 2026-12-04): Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text. Prompts describe a real scene a camera could have captured; no drawings, no illustration words.
+
+7. Emphasis plan (Murat 2026-12-17, the "dopamine" retention pack; time-coded so the renderer can do it): pick the key sentences of the episode: the title's question when it is asked, each re-hook question or tease, the reversal, the key number, the answer. On the shot that starts on each of them set "punch": true (about one every 45 to 90 seconds, never on two shots in a row). List the 6 to 12 strongest of them in "beats": on those the music drops out for 0.8 s as the line starts and the caption turns the accent colour (the renderer keeps them at least 40 s apart and at most one a minute on average). A words card on the key number or the answer is the on-screen highlight; keep using them within the card limit of rule 2.
+8. Result first: the first shot (s 0) is a close-up of the object in its end state, the thing sentence 1 describes (the blunted point, the twisting deck, the glowing edge), not a wide establishing view, a portrait or a map. Use an illustration if the archive has no such close-up.
 
 Write only scripts/{{ID}}.shots.json. Do not touch any other file.
 
