@@ -19,6 +19,7 @@ put it into the thumbnail input[type=file] with a DataTransfer and dispatch a ch
 ## 2. Test & Compare for every new long video (API has no Test & Compare)
 For each long video listed in out/*/upload.json with a folder out/<id>/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg
 that is not marked below as compared: Studio > video > Details > Thumbnail > Test & Compare, upload all three, start the test.
+From 2026-12-17 (Murat: two videos a week, more time for packaging) every new script also has title_2 and title_3 in its front matter. If Studio's Test & Compare offers titles (or title and thumbnail together), test the three titles as well: title with photo-1, title_2 with photo-2, title_3 with photo-3 when pairs are allowed, otherwise a separate title test after the thumbnail test ends. Write which kind of test ran next to the id below.
 Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 2026-12-13 with photo-1..3), 062 (2026-12-14), 055 (running 2026-12-15), 077 (2026-12-16). New videos produced after 2026-12-13 are the ones that need it.
 - 062 Sheffield: Test & Compare started 2026-12-14 (photo-1..3).
 - 055 Gun drill: public since 2026-12-15; a thumbnail A/B test with three template variants (THE DRILL STAYS STILL / OIL AT 1,000 PSI / THE 1877 PATENT) was already running on 2026-12-15, left as is (compared). End screen set 2026-12-14 (-> 062).

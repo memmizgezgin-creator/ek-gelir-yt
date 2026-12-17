@@ -2,9 +2,11 @@ name: produce
 
 on:
   schedule:
-    # One long video a day. GitHub starts this repo's schedules 10 to 17 hours late and sometimes not at all
-    # (2026-12-15: the 02:47 run had not started by 13:18), so there are four chances a day; the "due" job lets
-    # only the first one through, plus one retry after a failure. upload.py gives each video its own 15:30 day.
+    # Two long videos a week (Murat 2026-12-17, was one a day): Tuesday and Friday 15:30 Amsterdam (upload.py
+    # PUBLISH_WEEKDAYS). A new video is built only when no earlier one is still waiting for its publish time, so
+    # there is always exactly one finished video in hand and two to four days to spare for a retry.
+    # GitHub starts this repo's schedules 10 to 17 hours late and sometimes not at all, so there are four chances
+    # a day; the "due" job lets only the first one through, plus one retry after a failure.
     - cron: "47 2,8,14,20 * * *"
   workflow_dispatch:
     inputs:
@@ -32,12 +34,16 @@ concurrency:
 
 jobs:
   due:
-    # Scheduled runs only build when today (UTC) has no successful produce run yet and fewer than two failed ones
-    # (each failed run already spent part of the day's Cloudflare share). A manual run always builds.
+    # Scheduled runs only build when no finished video is still waiting for its publish time, today (UTC) has no
+    # successful produce run yet and fewer than two failed ones (each failed run already spent part of the day's
+    # Cloudflare share). A manual run always builds.
     runs-on: ubuntu-latest
     outputs:
       go: ${{ steps.check.outputs.go }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: out
       - id: check
         env:
           GH_TOKEN: ${{ github.token }}
@@ -47,6 +53,12 @@ jobs:
           RUN_ID: ${{ github.run_id }}
         run: |
           if [ "$EVENT" != "schedule" ] && [ "$AUTO" != "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          waiting=$(python3 -c "
+          import glob, json, datetime
+          now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S')
+          w = [f.split('/')[1] for f in glob.glob('out/*/upload.json') if (json.load(open(f)).get('publish_at') or '')[:19] > now]
+          print(' '.join(sorted(w)))")
+          if [ -n "$waiting" ]; then echo "already waiting for its publish time: $waiting"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           today=$(date -u +%F)
           since=$(date -u -d yesterday +%F)
           # count the video job, not the run: a run whose video job was skipped here still ends "success".
@@ -164,6 +176,71 @@ jobs:
           git pull --rebase --autostash -q origin main
           git push
 
+      # Packaging pass (Murat 2026-12-17: two videos a week, the saved time goes into title, thumbnail words and the
+      # first 30 s). Runs once per script (front matter "packaging:"), never fatal: a failure only skips the polish.
+      - name: Packaging pass needed?
+        id: pack
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          f=$(ls scripts/$id-*.md | grep -v -- '-check.md' | head -1)
+          if grep -q '^packaging:' "$f"; then echo "need=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "need=yes" >> "$GITHUB_OUTPUT"
+          { echo 'text<<EOP'; python pipeline/pack_prompt.py $id; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+
+      - name: Packaging pass (Claude, Max subscription)
+        if: steps.pack.outputs.need == 'yes'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.pack.outputs.text }}
+          claude_args: >-
+            --model opus
+            --max-turns 60
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      - name: Title and first-30-seconds check
+        id: tcheck
+        if: steps.pack.outputs.need == 'yes'
+        continue-on-error: true
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          mkdir -p out/$id
+          python pipeline/title_check.py $id --out out/$id/title-check.txt
+
+      - name: Packaging pass, second round with the check's problems
+        id: pack2
+        if: steps.pack.outputs.need == 'yes' && steps.tcheck.outcome == 'failure'
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          { echo 'text<<EOP'; python pipeline/pack_prompt.py $id out/$id/title-check.txt; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+
+      - name: Packaging pass, second round (Claude)
+        if: steps.pack.outputs.need == 'yes' && steps.tcheck.outcome == 'failure'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.pack2.outputs.text }}
+          claude_args: >-
+            --model opus
+            --max-turns 60
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      - name: Save packaging pass
+        if: steps.pack.outputs.need == 'yes'
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          python pipeline/title_check.py $id --out out/$id/title-check.txt || echo "::warning::title check still reports problems after two packaging passes (out/$id/title-check.txt)"
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts out/$id/title-check.txt
+          git commit -m "packaging $id: titles, thumbnail words, first 30 s" || true
+          git pull --rebase --autostash -q origin main
+          git push
+
       - name: Images (Wikimedia Commons, licensed only)
         run: |
           python pipeline/images.py ${{ steps.topic.outputs.id }}
@@ -275,7 +352,7 @@ jobs:
         run: echo "score=$(python -c "import json;print(json.load(open('out/${{ steps.topic.outputs.id }}/qa.json')).get('score',0))" 2>/dev/null || echo 0)" >> "$GITHUB_OUTPUT"
 
       - name: Frames (pass 3, only if the score is below 7)
-        if: steps.score.outputs.score < 6
+        if: steps.score.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}
@@ -283,12 +360,12 @@ jobs:
 
       - name: Visual check (pass 3, Claude) (Gemini free tier, tried first)
         id: gem_qa3
-        if: steps.score.outputs.score < 6 && env.HAS_GEMINI == 'true'
+        if: steps.score.outputs.score < 7 && env.HAS_GEMINI == 'true'
         continue-on-error: true
         run: python pipeline/llm_task.py qa ${{ steps.topic.outputs.id }}
 
       - name: Visual check (pass 3, Claude) [fallback]
-        if: (steps.score.outputs.score < 6) && (env.HAS_GEMINI != 'true' || steps.gem_qa3.outcome != 'success')
+        if: (steps.score.outputs.score < 7) && (env.HAS_GEMINI != 'true' || steps.gem_qa3.outcome != 'success')
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -299,7 +376,7 @@ jobs:
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
       - name: Frames (after pass 3)
-        if: steps.score.outputs.score < 6
+        if: steps.score.outputs.score < 7
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           FAL_KEY: ${{ secrets.FAL_KEY }}

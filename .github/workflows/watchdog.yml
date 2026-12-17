@@ -33,12 +33,12 @@ jobs:
             age_days=$(( (now - $(date -u -d "$last" +%s)) / 86400 ))
           fi
           echo "last success: ${last:-never}, $age_days days ago"
-          if [ "$age_days" -ge 2 ]; then   # one video a day since 2026-12-12
+          if [ "$age_days" -ge 5 ]; then   # two videos a week since 2026-12-17 (built the day after the previous one goes public)
             title="Pipeline silent: no successful video for $age_days days"
             open=$(gh issue list -R "$REPO" --state open --label pipeline-silent --json number --jq 'length')
             if [ "$open" = "0" ]; then
               gh label create pipeline-silent -R "$REPO" --color D93F0B 2>/dev/null || true
               gh issue create -R "$REPO" --label pipeline-silent --title "$title" \
-                --body "Expected 1 video a day. Last successful produce run: ${last:-never}. Check the Actions tab."
+                --body "Expected 2 videos a week (Tuesday and Friday). Last successful produce run: ${last:-never}. Check the Actions tab."
             fi
           fi

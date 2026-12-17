@@ -1,9 +1,9 @@
 name: shorts-post
 
-# Uploads the oldest waiting Short three times a day, so Shorts spread out instead of arriving in bursts.
+# Uploads the oldest waiting Short about once a day, so the 3 Shorts of each long video spread over the days until the next one.
 on:
   schedule:
-    - cron: "23 */2 * * *"   # GitHub skips many scheduled runs, so it checks every 2 hours; a Short goes out only if the last one is 7+ hours old (3 a day)
+    - cron: "23 */2 * * *"   # GitHub skips many scheduled runs, so it checks every 2 hours; a Short goes out only if the last one is 20+ hours old (about 1 a day: 3 Shorts per long video, 2 long videos a week, Murat 2026-12-17)
   workflow_dispatch:
     inputs:
       count:
@@ -34,7 +34,7 @@ jobs:
         id: next
         run: |
           n="${{ github.event.inputs.count || '1' }}"
-          gap=7; [ "${{ github.event_name }}" = "workflow_dispatch" ] && gap=0
+          gap=20; [ "${{ github.event_name }}" = "workflow_dispatch" ] && gap=0
           files=$(cd pipeline && python shorts.py due "$n" "$gap")
           echo "files=$files" >> "$GITHUB_OUTPUT"
           mkdir -p shorts/files
