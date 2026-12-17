@@ -17,8 +17,8 @@ Title alternatives (title_2, title_3) are checked in rows 2 and 3.
 | # | Claim in script | Status | Source / note |
 |---|---|---|---|
 | 1 | Title: "a 40 mph wind" tore a steel bridge apart | SOFTENED | S1 ("about 40 mph"); S2 measured 38 mph at 7:30 and 42 mph near the east end. Script says "forty mile an hour" in the title sentence and gives 38 and 42 in the story |
-| 2 | title_2: deck twisted 45 degrees | VERIFIED | S2 ("angles up to 45 degrees") |
-| 3 | title_3: wind turns a deck into a wing | SOFTENED | S3 (board: deck "acted like an airfoil"); script calls it "like a wing", not literally a wing |
+| 2 | title_2: "The Steel Bridge That Twisted 45 Degrees in the Wind" | VERIFIED | S2 ("angles up to 45 degrees") |
+| 3 | title_3: "How Can Wind Turn a Steel Bridge Into a Wing?" | SOFTENED | S3 (board: the solid girder and deck "acted like an airfoil"); the title asks how the bridge deck came to behave like a wing, and the script answers it as "like a wing", not literally a wing |
 | 4 | Bridge more than half a mile long (main span 2,800 ft) | VERIFIED | S1 (2,800 ft = 0.53 mile; total 5,939 ft) |
 | 5 | Twist, one edge up and the other down, for about an hour until the middle fell | SOFTENED | S2 (twisting from 10:03 to final fall 11:10); S1 (about 9:45 to 11:00). "About an hour" fits both |
 | 6 | Wind only fuel; solid deck acts like an airfoil (board) | VERIFIED | S3 |
@@ -74,3 +74,4 @@ Title alternatives (title_2, title_3) are checked in rows 2 and 3.
 | 56 | Thin deck lasted four months (1 July to 7 Nov 1940) | VERIFIED | S1, S5 |
 | 57 | Thumbnail text: "AN HOUR OF TWISTING" | SOFTENED | Same basis as row 5 |
 | 58 | Final line: thin deck twisted, the twist fed on the wind, nothing stopped it | VERIFIED | Summary of rows 7, 39 |
+| 59 | Thumbnail text 3: "5 DAYS OF WARNING" (wind tunnel tests finished 2 November, five days before the collapse) | VERIFIED | S1, same basis as row 23 |

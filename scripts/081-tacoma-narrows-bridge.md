@@ -2,8 +2,8 @@
 id: "081"
 slug: tacoma-narrows-bridge
 title: "Why Did a 40 mph Wind Tear a Steel Bridge Apart?"
-title_2: "The Steel Road That Twisted 45 Degrees in the Wind"
-title_3: "How Does Wind Turn a Bridge Deck Into a Wing?"
+title_2: "The Steel Bridge That Twisted 45 Degrees in the Wind"
+title_3: "How Can Wind Turn a Steel Bridge Into a Wing?"
 voice: bm_george
 speed: 1.0
 sources: https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940) | https://wsdot.wa.gov/tnbhistory/collapse.htm | https://wsdot.wa.gov/TNBhistory/bridges-failure.htm | https://en.wikipedia.org/wiki/Clark_Eldridge | https://en.wikipedia.org/wiki/Leon_Moisseiff | https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1950) | https://en.wikipedia.org/wiki/Aeroelasticity | https://ui.adsabs.harvard.edu/abs/2013JSV...332.3772M
@@ -13,18 +13,19 @@ thumb_text: ROAD LIKE|A WAVE
 thumb_prompt: A 1940 steel suspension bridge deck seen from the side on a grey windy morning, the long roadway rippling in a visible wave between two tall towers over a wide strait, a lone car on the deck, photorealistic archival photograph, bright overcast light, the rippling roadway is the single subject on the right half, no text, no lettering.
 thumb_text_2: AN HOUR|OF TWISTING
 thumb_prompt_2: A 1940 steel bridge roadway tilted at a steep angle, one edge high in the air and the other low, with a small car and two tiny men near the tilted curb, steel cables hanging from tall towers behind, seen from the side, bright overcast daylight, photorealistic archival photograph, the tilted deck is the single subject on the right half, no text, no lettering.
-thumb_text_3: THE MODEL|THAT WARNED
-thumb_prompt_3: A 1940 university engineer in shirtsleeves and tie crouches beside a long narrow wooden scale model of a suspension bridge deck inside a bright wind tunnel, a fan behind it, a thin ribbon fluttering to show the airflow, seen from the side, daylight from tall windows, no lettering on the model, photorealistic archival photograph, the model is the focal point on the right half.
+thumb_text_3: 5 DAYS|OF WARNING
+thumb_prompt_3: A long narrow wooden scale model of a 1940 suspension bridge deck between two small towers inside a bright wind tunnel, the model deck visibly twisted, a fan behind it, a thin ribbon fluttering to show the airflow, seen from the side, daylight from tall windows, no people, no lettering on the model, photorealistic archival photograph, the twisted model is the single subject on the right half.
 comment_question: The Tacoma Narrows deck was slimmer and cheaper than the state's own design, and it lasted four months. Was the thin deck a smart bet that went wrong, or a reckless gamble?
 comment_options: Smart bet | Reckless gamble
 skeleton: explainer
 tags: tacoma narrows bridge collapse, how did the tacoma narrows bridge collapse, galloping gertie, aeroelastic flutter explained, why bridges twist in wind, bridge failure wind tunnel, suspension bridge disaster 1940, engineering disasters
+packaging: reviewed 2026-12-17
 ---
 
 ## Why did a 40 mph wind break a bridge?
 images: collapse, opening, galloping
 
-A steel bridge more than half a mile long starts to twist, one edge of the road up, the other down, for about an hour, until its middle falls into the water.
+A steel bridge over half a mile long twists in the wind, one edge of the road up, then the other, until its middle falls into the water.
 
 Why did a forty mile an hour wind tear a steel bridge apart?
 
