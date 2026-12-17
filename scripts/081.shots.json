@@ -1,0 +1,1021 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "shots": [
+  {
+   "s": 0,
+   "type": "photo",
+   "file": "galloping-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "photo",
+   "file": "galloping-6.jpg",
+   "move": "out"
+  },
+  {
+   "s": 2,
+   "type": "title",
+   "text": "WHAT HAPPENED TO THE TACOMA NARROWS BRIDGE?",
+   "prompt": "A long steel suspension bridge twisting violently in a gray storm over a wide strait, one edge of the roadway lifted high, tall towers and sagging cables, 1940"
+  },
+  {
+   "s": 3,
+   "type": "illus",
+   "prompt": "A loose wooden window blind rattling in a steady breeze in a plain 1930s room, slats lifted, daylight streaming in",
+   "move": "right"
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "Extreme close-up of thin blind slats trembling and blurred by the breeze, a window frame behind",
+   "move": "in"
+  },
+  {
+   "s": 5,
+   "type": "illus",
+   "prompt": "A long empty steel bridge roadway on a windy morning, tall grass and a man's coat flapping at the railing, cables stretching away",
+   "move": "out"
+  },
+  {
+   "s": 6,
+   "type": "illus",
+   "prompt": "Two workmen in overcoats and caps leaning into a strong wind on a bridge walkway, hats held in hand, steel cables above them",
+   "move": "left"
+  },
+  {
+   "s": 7,
+   "type": "illus",
+   "prompt": "A boy flying a kite on a grassy hillside in a strong wind, the kite pulled high into the sky, 1930s clothes",
+   "move": "right"
+  },
+  {
+   "s": 8,
+   "type": "photo",
+   "file": "tunnel-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 9,
+   "type": "illus",
+   "prompt": "A flat solid slab model of a bridge deck tilted slightly on a pivot inside a small wooden wind tunnel, thin smoke streams passing it, engineer's hands at the edge",
+   "move": "out"
+  },
+  {
+   "s": 10,
+   "type": "illus",
+   "prompt": "Close-up of smoke threads bending around the tilted flat deck model in a wind tunnel, the model edge raised on one side",
+   "move": "left"
+  },
+  {
+   "s": 11,
+   "type": "words",
+   "lines": [
+    "A NEW PUSH",
+    "TWISTS IT MORE",
+    "THE TWIST",
+    "FEEDS ITSELF"
+   ]
+  },
+  {
+   "s": 12,
+   "type": "illus",
+   "prompt": "Two engineers in 1940 suits and ties watching a thin metal strip vibrate in a laboratory, a clamp holding one end",
+   "move": "in"
+  },
+  {
+   "s": 13,
+   "type": "illus",
+   "prompt": "A light breeze ruffling tall grass beside a steel bridge railing on a quiet morning",
+   "move": "out"
+  },
+  {
+   "s": 14,
+   "type": "illus",
+   "prompt": "A long thin steel ruler clamped at one end on a workshop bench vibrating up and down, blurred edge, vise and tools behind",
+   "move": "left"
+  },
+  {
+   "s": 15,
+   "type": "illus",
+   "prompt": "A campfire burning bright with wind-fanned flames in an open field, a man feeding it, evening light",
+   "move": "right"
+  },
+  {
+   "s": 16,
+   "type": "illus",
+   "prompt": "Steelworkers in caps standing on riveted girders high above a strait during construction of a suspension bridge deck in 1939, a partly finished tower behind",
+   "move": "in"
+  },
+  {
+   "s": 17,
+   "type": "photo",
+   "file": "galloping-2.jpg",
+   "label": "Opened 1 July 1940",
+   "move": "out"
+  },
+  {
+   "s": 18,
+   "type": "words",
+   "lines": [
+    "2,800 FEET",
+    "THIRD LONGEST",
+    "SUSPENSION SPAN"
+   ]
+  },
+  {
+   "s": 19,
+   "type": "illus",
+   "prompt": "Two engineers in suits studying a rolled set of blank blueprints on a drafting table in a 1938 office, a model of a deep steel truss beside them",
+   "move": "right"
+  },
+  {
+   "s": 20,
+   "type": "photo",
+   "file": "goldengate-12.jpg",
+   "move": "in"
+  },
+  {
+   "s": 21,
+   "type": "illus",
+   "prompt": "A long wooden ladder standing on its edge across two sawhorses in a workshop, a man pressing down on its middle, it does not flex",
+   "move": "out"
+  },
+  {
+   "s": 22,
+   "type": "illus",
+   "prompt": "A man trying to twist a long ladder lying on its edge between two sawhorses, the ladder staying rigid, workshop daylight",
+   "move": "left"
+  },
+  {
+   "s": 23,
+   "type": "illus",
+   "prompt": "Two state officials in suits at a wooden table in a 1938 government office, a sealed envelope and a ledger with blank pages between them",
+   "move": "right"
+  },
+  {
+   "s": 24,
+   "type": "words",
+   "lines": [
+    "$11 MILLION ASKED",
+    "NEARLY $6 MILLION",
+    "OFFERED"
+   ]
+  },
+  {
+   "s": 25,
+   "type": "illus",
+   "prompt": "A man in a 1930s suit seen from behind leaning over a drawing table with long bridge drawings, a shallow steel girder cross-section model in his hand",
+   "move": "out"
+  },
+  {
+   "s": 26,
+   "type": "illus",
+   "prompt": "A solid steel plate girder lying on timber blocks in a fabrication yard, riveted web plate and flange angles, workers in caps for scale",
+   "move": "left"
+  },
+  {
+   "s": 27,
+   "type": "illus",
+   "prompt": "An official's hand signing a document at a polished desk, another man in a suit standing by, window light",
+   "move": "right"
+  },
+  {
+   "s": 28,
+   "type": "words",
+   "lines": [
+    "THE BRIDGE COST",
+    "ABOUT $6.4 MILLION"
+   ]
+  },
+  {
+   "s": 29,
+   "type": "illus",
+   "prompt": "A steel surveyor's measuring tape stretched along the edge of a new bridge roadway, a workman in a cap holding the end",
+   "move": "out"
+  },
+  {
+   "s": 30,
+   "type": "photo",
+   "file": "collapse-3.jpg",
+   "move": "left"
+  },
+  {
+   "s": 31,
+   "type": "compare",
+   "title": "GIRDER DEPTH vs SPAN",
+   "left": [
+    "GIRDER DEPTH",
+    "8 FT"
+   ],
+   "right": [
+    "MAIN SPAN",
+    "2,800 FT"
+   ]
+  },
+  {
+   "s": 32,
+   "type": "illus",
+   "prompt": "A flat wooden ruler laid across two stacked books on a desk sagging under a finger, desk lamp light",
+   "move": "in"
+  },
+  {
+   "s": 33,
+   "type": "illus",
+   "prompt": "The same flat wooden ruler standing on its edge across two books, stiff and straight under a pressing finger",
+   "move": "out"
+  },
+  {
+   "s": 34,
+   "type": "words",
+   "lines": [
+    "THIS DECK WAS",
+    "THE FLAT RULER"
+   ]
+  },
+  {
+   "s": 35,
+   "type": "illus",
+   "prompt": "Workmen on the half-finished roadway of a suspension bridge in 1940, the road surface visibly rippling, a truck parked, cables overhead",
+   "move": "right"
+  },
+  {
+   "s": 36,
+   "type": "photo",
+   "file": "galloping-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 37,
+   "type": "words",
+   "lines": [
+    "THE NICKNAME:",
+    "GALLOPING GERTIE"
+   ]
+  },
+  {
+   "s": 38,
+   "type": "illus",
+   "prompt": "Looking along the roadway of a suspension bridge as the road surface rises and falls in a gentle wave, a car and workers in the distance, cables and a tower",
+   "move": "left"
+  },
+  {
+   "s": 39,
+   "type": "illus",
+   "prompt": "Engineers in hard hats and overcoats standing on a bridge deck looking up at the main cables, seen from behind, windy day",
+   "move": "right"
+  },
+  {
+   "s": 40,
+   "type": "illus",
+   "prompt": "A snapped steel cable end whipping loose beside a concrete anchor block on a bridge, frayed wire strands, workmen backing away",
+   "move": "in"
+  },
+  {
+   "s": 41,
+   "type": "illus",
+   "prompt": "Close-up of a hydraulic shock absorber cylinder on the front axle of a 1930s car, grease and bolts",
+   "move": "out"
+  },
+  {
+   "s": 42,
+   "type": "illus",
+   "prompt": "Workers in hoods and overalls sandblasting a steel bridge member, dust clouds, a steel cylinder with rubber seals nearby",
+   "move": "left"
+  },
+  {
+   "s": 43,
+   "type": "illus",
+   "prompt": "A university professor in a tweed jacket seen from behind at a laboratory desk with a small model bridge, books and instruments around him",
+   "move": "right"
+  },
+  {
+   "s": 44,
+   "type": "illus",
+   "prompt": "A long slender scale model of a suspension bridge on a laboratory table beside a short slice of deck model, wires and clamps, 1940 university lab",
+   "move": "in"
+  },
+  {
+   "s": 45,
+   "type": "photo",
+   "file": "tunnel-1.jpg",
+   "move": "out"
+  },
+  {
+   "s": 46,
+   "type": "words",
+   "lines": [
+    "TESTS FINISHED",
+    "2 NOVEMBER",
+    "5 DAYS BEFORE",
+    "THE COLLAPSE"
+   ]
+  },
+  {
+   "s": 47,
+   "type": "illus",
+   "prompt": "A narrow deck model in a wind tunnel with thin deflector vanes along its edge and a row of drilled holes in its girder, smoke streams passing",
+   "move": "right"
+  },
+  {
+   "s": 48,
+   "type": "illus",
+   "prompt": "The untouched roadway of a suspension bridge at dusk, empty, cables taut, wind-swept strait behind",
+   "move": "in"
+  },
+  {
+   "s": 49,
+   "type": "illus",
+   "prompt": "An engineer in shirtsleeves looking through a glass window into a wind tunnel at a swaying bridge model, a notebook in hand",
+   "move": "out"
+  },
+  {
+   "s": 50,
+   "type": "illus",
+   "prompt": "A slender bridge deck model swaying slowly up and down in a wind tunnel, long exposure blur, the engineer's silhouette beside it",
+   "move": "left"
+  },
+  {
+   "s": 51,
+   "type": "words",
+   "lines": [
+    "THE NUMBER KILLS",
+    "THE POPULAR",
+    "EXPLANATION"
+   ]
+  },
+  {
+   "s": 52,
+   "type": "illus",
+   "prompt": "A father pushing a small child on a wooden playground swing under trees, 1930s clothes",
+   "move": "in"
+  },
+  {
+   "s": 53,
+   "type": "illus",
+   "prompt": "A child on a swing swinging high in rhythm with a pushing hand, playground, trees",
+   "move": "out"
+  },
+  {
+   "s": 54,
+   "type": "illus",
+   "prompt": "Close-up of a man's hands pushing a child's back on a swing at the top of its arc, rope chains taut",
+   "move": "left"
+  },
+  {
+   "s": 55,
+   "type": "photo",
+   "file": "vortex-3.jpg",
+   "move": "right"
+  },
+  {
+   "s": 56,
+   "type": "words",
+   "lines": [
+    "NOW CHECK",
+    "THE NUMBERS"
+   ]
+  },
+  {
+   "s": 57,
+   "type": "illus",
+   "prompt": "The center span of a suspension bridge rising slowly in a long wave, seen from the tower, a car on it, calm gray morning",
+   "move": "out"
+  },
+  {
+   "s": 58,
+   "type": "compare",
+   "title": "BEAT OF THE MOTION",
+   "left": [
+    "BRIDGE",
+    "0.2 PER SECOND"
+   ],
+   "right": [
+    "WHIRLPOOLS",
+    "ABOUT 1 PER SECOND"
+   ]
+  },
+  {
+   "s": 59,
+   "type": "photo",
+   "file": "vortex-2.jpg",
+   "move": "right"
+  },
+  {
+   "s": 60,
+   "type": "illus",
+   "prompt": "A child waiting on a swing at the bottom of its arc, a hand about to push at the right moment, park trees",
+   "move": "in"
+  },
+  {
+   "s": 61,
+   "type": "photo",
+   "file": "galloping-6.jpg",
+   "move": "out"
+  },
+  {
+   "s": 62,
+   "type": "illus",
+   "prompt": "A thoughtful engineer in a 1940 suit seen from behind at a window looking out at a windy strait",
+   "move": "left"
+  },
+  {
+   "s": 63,
+   "type": "illus",
+   "prompt": "A suspension bridge in the distance across a gray strait on an overcast morning, wind whipping the water, tower tops in cloud",
+   "move": "right"
+  },
+  {
+   "s": 64,
+   "type": "photo",
+   "file": "galloping-5.jpg",
+   "label": "7 November 1940",
+   "move": "in"
+  },
+  {
+   "s": 65,
+   "type": "illus",
+   "prompt": "A cup anemometer spinning fast on a mast at the top of a bridge tower, overcast sky",
+   "move": "out"
+  },
+  {
+   "s": 66,
+   "type": "illus",
+   "prompt": "Two engineers in coats holding a hand anemometer on a bridge deck, coats flapping, east end of a long bridge behind them",
+   "move": "left"
+  },
+  {
+   "s": 67,
+   "type": "illus",
+   "prompt": "A 1930s sedan driving across a bridge roadway that rolls in waves, wide shot, cables and tower, gray morning",
+   "move": "right"
+  },
+  {
+   "s": 68,
+   "type": "words",
+   "lines": [
+    "THEN SOMETHING",
+    "CHANGED"
+   ]
+  },
+  {
+   "s": 69,
+   "type": "illus",
+   "prompt": "Looking up along a thick steel main cable of a suspension bridge toward the tower, vertical suspender ropes hanging from it",
+   "move": "out"
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "Close-up of a steel band clamped around a main cable at the middle of the span, bolts and a strap down to the deck",
+   "move": "left"
+  },
+  {
+   "s": 71,
+   "type": "illus",
+   "prompt": "Close-up of a thick steel cable sliding through a loosened steel band, dust and rust flakes falling, bolts loose",
+   "move": "right"
+  },
+  {
+   "s": 72,
+   "type": "words",
+   "lines": [
+    "FROM WAVES",
+    "TO TWISTING:",
+    "THE PIVOTAL EVENT"
+   ]
+  },
+  {
+   "s": 73,
+   "type": "photo",
+   "file": "newbridge-7.jpg",
+   "move": "out"
+  },
+  {
+   "s": 74,
+   "type": "illus",
+   "prompt": "Two hands wringing a white towel into a tight twist over a basin, kitchen daylight",
+   "move": "left"
+  },
+  {
+   "s": 75,
+   "type": "illus",
+   "prompt": "Looking along a suspension bridge roadway as it tilts, the left curb high in the air and the right side low, lamp posts leaning, cables whipping",
+   "move": "right"
+  },
+  {
+   "s": 76,
+   "type": "illus",
+   "prompt": "Looking down from a tower at a roadway twisted steeply sideways to a sharp angle, one edge far above the other, strait below",
+   "move": "in"
+  },
+  {
+   "s": 77,
+   "type": "photo",
+   "file": "galloping-3.jpg",
+   "move": "out"
+  },
+  {
+   "s": 78,
+   "type": "illus",
+   "prompt": "A man in a 1940 suit and hat seen from behind walking to a parked sedan with a small spaniel on the back seat at a bridge toll plaza",
+   "move": "left"
+  },
+  {
+   "s": 79,
+   "type": "illus",
+   "prompt": "A 1930s sedan tilting on a twisting road deck, thrown against the curb, a door open",
+   "move": "right"
+  },
+  {
+   "s": 80,
+   "type": "photo",
+   "file": "collapse-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 81,
+   "type": "illus",
+   "prompt": "A small spaniel alone on the back seat of a parked car on a tilting bridge deck, seen through the rear window from a distance",
+   "move": "out"
+  },
+  {
+   "s": 82,
+   "type": "illus",
+   "prompt": "A professor in an overcoat seen from behind filming with a 16mm hand camera on a tripod at the bridge approach, the bridge twisting behind him",
+   "move": "left"
+  },
+  {
+   "s": 83,
+   "type": "illus",
+   "prompt": "A man's hand reaching toward a frightened spaniel in the back seat of a car, the dog's teeth bared",
+   "move": "right"
+  },
+  {
+   "s": 84,
+   "type": "illus",
+   "prompt": "A man in an overcoat running along the approach roadway of a bridge, seen from behind, the deck twisting behind him",
+   "move": "in"
+  },
+  {
+   "s": 85,
+   "type": "illus",
+   "prompt": "A long slender bridge deck model twisting violently in a wind tunnel, two engineers in suits watching grimly through a window",
+   "move": "out"
+  },
+  {
+   "s": 87,
+   "type": "photo",
+   "file": "galloping-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 88,
+   "type": "illus",
+   "prompt": "Twisted steel girders with sheared bolts and hanging suspender cables on a bridge deck, a slab of concrete falling",
+   "move": "right"
+  },
+  {
+   "s": 89,
+   "type": "photo",
+   "file": "galloping-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 90,
+   "type": "illus",
+   "prompt": "A wide gray strait with wreckage in the water beneath a pair of standing bridge towers, dust and mist hanging in the air",
+   "move": "out"
+  },
+  {
+   "s": 91,
+   "type": "illus",
+   "prompt": "A scale model of a bridge deck in a wind tunnel with smoke streams, an engineer pointing at it, a second engineer taking notes",
+   "move": "left"
+  },
+  {
+   "s": 92,
+   "type": "words",
+   "lines": [
+    "STEP ONE",
+    "THE WIND MEETS",
+    "THE TILTED DECK"
+   ]
+  },
+  {
+   "s": 94,
+   "type": "illus",
+   "prompt": "A blunt solid-sided deck model in a wind tunnel, smoke piling against its flat side and swirling around it",
+   "move": "in"
+  },
+  {
+   "s": 95,
+   "type": "illus",
+   "prompt": "Close-up of smoke rolling around the blunt solid edge of a flat model deck, the air not slipping past",
+   "move": "out"
+  },
+  {
+   "s": 96,
+   "type": "photo",
+   "file": "tunnel-3.jpg",
+   "move": "left"
+  },
+  {
+   "s": 97,
+   "type": "illus",
+   "prompt": "A deck model twisting a little further in a wind tunnel, smoke streams pushing harder against the raised edge",
+   "move": "right"
+  },
+  {
+   "s": 99,
+   "type": "illus",
+   "prompt": "A deck model in a wind tunnel twisted at a steeper angle, smoke pushing hard on its raised side",
+   "move": "in"
+  },
+  {
+   "s": 100,
+   "type": "illus",
+   "prompt": "Close-up of the same model deck, edge lifted, smoke curling over it, engineer's hand on the frame",
+   "move": "out"
+  },
+  {
+   "s": 101,
+   "type": "illus",
+   "prompt": "A thin steel strip springing back through level and bending the other way, held in a vise, blurred motion",
+   "move": "left"
+  },
+  {
+   "s": 103,
+   "type": "illus",
+   "prompt": "A deck model at a new tilted angle in a wind tunnel, smoke streams meeting its other edge",
+   "move": "right"
+  },
+  {
+   "s": 104,
+   "type": "words",
+   "lines": [
+    "STEP FOUR,",
+    "THE KEY ONE"
+   ]
+  },
+  {
+   "s": 105,
+   "type": "illus",
+   "prompt": "A close-up of a riveted steel plate joint on a bridge girder flexing slightly, rust and shadow, a worker's glove resting on it",
+   "move": "out"
+  },
+  {
+   "s": 106,
+   "type": "illus",
+   "prompt": "A long thin steel strip vibrating in ever wider swings in a laboratory, blur at the tip",
+   "move": "left"
+  },
+  {
+   "s": 107,
+   "type": "photo",
+   "file": "flag-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 108,
+   "type": "illus",
+   "prompt": "The solid steel plate girder side of a bridge deck close up, calm and heavy, riveted seams",
+   "move": "in"
+  },
+  {
+   "s": 110,
+   "type": "illus",
+   "prompt": "A light, shallow, narrow bridge roadway seen end-on from the deck edge, two lanes with a thin railing, long and slender",
+   "move": "out"
+  },
+  {
+   "s": 111,
+   "type": "illus",
+   "prompt": "A heavy deep-truss steel bridge standing firm in a storm, rain streaks and gray clouds, cables unmoved",
+   "move": "left"
+  },
+  {
+   "s": 112,
+   "type": "compare",
+   "title": "WIND NEEDED FOR FLUTTER",
+   "left": [
+    "TYPICAL BRIDGE",
+    "ABOUT 100 MPH"
+   ],
+   "right": [
+    "THIS DECK",
+    "ABOUT 40 MPH"
+   ]
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "The middle of a bridge span where a cable band meets the deck strap, a gap opening, steel dust, bolts loose, seen from below",
+   "move": "in"
+  },
+  {
+   "s": 114,
+   "type": "illus",
+   "prompt": "Two engineers on a hillside overlooking a strait with a bridge in the distance, one pointing, notebooks in hand",
+   "move": "out"
+  },
+  {
+   "s": 115,
+   "type": "illus",
+   "prompt": "Wind blowing across the water of a wide strait, whitecaps and ripples, a bridge tower in the distance",
+   "move": "left"
+  },
+  {
+   "s": 116,
+   "type": "words",
+   "lines": [
+    "THE DECK",
+    "TORE ITSELF"
+   ]
+  },
+  {
+   "s": 117,
+   "type": "photo",
+   "file": "board-14.jpg",
+   "label": "Theodore von Kármán",
+   "move": "in"
+  },
+  {
+   "s": 118,
+   "type": "illus",
+   "prompt": "A bound government report with a plain cover on a walnut desk beside a typewriter, March 1941 office, window light",
+   "move": "out"
+  },
+  {
+   "s": 119,
+   "type": "words",
+   "lines": [
+    "THE PRINCIPAL CAUSE:",
+    "EXCESSIVE",
+    "FLEXIBILITY"
+   ]
+  },
+  {
+   "s": 120,
+   "type": "illus",
+   "prompt": "Two engineers in suits holding a slab model of a bridge deck section next to an aircraft wing section on a workshop bench",
+   "move": "right"
+  },
+  {
+   "s": 121,
+   "type": "photo",
+   "file": "tunnel-8.jpg",
+   "move": "in"
+  },
+  {
+   "s": 122,
+   "type": "illus",
+   "prompt": "A deep open steel truss bridge deck with air passing through its triangles, a worker standing on it for scale, bright sky",
+   "move": "out"
+  },
+  {
+   "s": 123,
+   "type": "illus",
+   "prompt": "An elderly man in a dark suit seen from behind sitting by a window in a study, 1943",
+   "move": "left"
+  },
+  {
+   "s": 124,
+   "type": "illus",
+   "prompt": "A young man standing alone in the doorway of a quiet study, seen from behind, a long shadow on the floor",
+   "move": "right"
+  },
+  {
+   "s": 125,
+   "type": "illus",
+   "prompt": "A hand lifting a reel of 16mm film from a desk, an old projector behind, dim room",
+   "move": "in"
+  },
+  {
+   "s": 126,
+   "type": "illus",
+   "prompt": "A hand-cranked 16mm film camera on a wooden tripod beside film reels in a dim 1940 room",
+   "move": "out"
+  },
+  {
+   "s": 127,
+   "type": "compare",
+   "title": "FRAME RATE",
+   "left": [
+    "FILMED AT",
+    "16 FRAMES/SEC"
+   ],
+   "right": [
+    "PLAYED AT",
+    "24 FRAMES/SEC"
+   ]
+  },
+  {
+   "s": 128,
+   "type": "illus",
+   "prompt": "Two engineers at drafting tables in a 1940s design office drawing a bridge, tall windows, models on shelves",
+   "move": "right"
+  },
+  {
+   "s": 129,
+   "type": "photo",
+   "file": "newbridge-3.jpg",
+   "label": "Opened 14 October 1950",
+   "move": "in"
+  },
+  {
+   "s": 130,
+   "type": "photo",
+   "file": "newbridge-1.jpg",
+   "move": "out"
+  },
+  {
+   "s": 131,
+   "type": "photo",
+   "file": "newbridge-2.jpg",
+   "move": "left"
+  },
+  {
+   "s": 132,
+   "type": "photo",
+   "file": "newbridge-8.jpg",
+   "move": "right"
+  },
+  {
+   "s": 133,
+   "type": "photo",
+   "file": "windtunnel-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 134,
+   "type": "words",
+   "lines": [
+    "FIRST SUSPENSION",
+    "BRIDGE WITH",
+    "HYDRAULIC DAMPERS"
+   ]
+  },
+  {
+   "s": 135,
+   "type": "illus",
+   "prompt": "Steelworkers in hard hats riveting a deep stiffening truss onto the side of a bridge deck, 1943, city skyline behind",
+   "move": "left"
+  },
+  {
+   "s": 136,
+   "type": "illus",
+   "prompt": "A long suspension bridge with a newly added deep steel truss along its roadway side, workmen on scaffolding, harbor behind",
+   "move": "right"
+  },
+  {
+   "s": 137,
+   "type": "photo",
+   "file": "goldengate-5.jpg",
+   "label": "Golden Gate Bridge",
+   "move": "in"
+  },
+  {
+   "s": 138,
+   "type": "illus",
+   "prompt": "Engineers in suits and ties around a full three-dimensional bridge model in a large wind tunnel, one with a clipboard",
+   "move": "out"
+  },
+  {
+   "s": 139,
+   "type": "words",
+   "lines": [
+    "ONE STEEL ROAD",
+    "THAT FLAPPED"
+   ]
+  },
+  {
+   "s": 140,
+   "type": "illus",
+   "prompt": "Two men in shirtsleeves at a kitchen table with coffee cups and a rough sketch, one gesturing, seen from the side",
+   "move": "right"
+  },
+  {
+   "s": 141,
+   "type": "illus",
+   "prompt": "A monoplane wing tip fluttering in a test, the metal skin blurred by vibration, engineers watching from the ground",
+   "move": "in"
+  },
+  {
+   "s": 142,
+   "type": "photo",
+   "file": "aircraft-12.jpg",
+   "move": "out"
+  },
+  {
+   "s": 143,
+   "type": "photo",
+   "file": "aircraft-2.jpg",
+   "label": "Handley Page bomber",
+   "move": "left"
+  },
+  {
+   "s": 144,
+   "type": "photo",
+   "file": "aircraft-14.jpg",
+   "move": "right"
+  },
+  {
+   "s": 145,
+   "type": "illus",
+   "prompt": "A thin aircraft wing tip tilting in a wind tunnel with wool tufts streaming from the surface, engineers watching",
+   "move": "in"
+  },
+  {
+   "s": 146,
+   "type": "illus",
+   "prompt": "A twin-engine aircraft on the ground with shaker rigs and wires on its wings, engineers in overalls with recording equipment",
+   "move": "out"
+  },
+  {
+   "s": 147,
+   "type": "illus",
+   "prompt": "Close-up of an aircraft elevator control surface with a small lead balance weight in its leading edge, a mechanic's hand",
+   "move": "left"
+  },
+  {
+   "s": 148,
+   "type": "photo",
+   "file": "tunnel-6.jpg",
+   "move": "right"
+  },
+  {
+   "s": 149,
+   "type": "photo",
+   "file": "opening-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 151,
+   "type": "illus",
+   "prompt": "A twisted steel bridge deck resting on the sea bed, encrusted and covered in marine life, fish swimming through the girders, green water",
+   "move": "out"
+  },
+  {
+   "s": 152,
+   "type": "illus",
+   "prompt": "A dusty window blind rattling slightly in an open sunny window, one slat tapping",
+   "move": "left"
+  },
+  {
+   "s": 153,
+   "type": "words",
+   "lines": [
+    "IT COMES DOWN",
+    "TO A BET"
+   ]
+  },
+  {
+   "s": 154,
+   "type": "illus",
+   "prompt": "A deep open lattice truss deck model beside a shallow solid plate girder model on a table, a man's hand pointing at the thin one",
+   "move": "in"
+  },
+  {
+   "s": 155,
+   "type": "compare",
+   "title": "THE THIN DECK WAS...",
+   "left": [
+    "SMART BET",
+    "THAT WENT WRONG"
+   ],
+   "right": [
+    "RECKLESS",
+    "GAMBLE"
+   ]
+  },
+  {
+   "s": 157,
+   "type": "illus",
+   "prompt": "A dim machine hall with a large engine flywheel and an engineer in a flat cap inspecting it by window light",
+   "move": "left"
+  },
+  {
+   "s": 158,
+   "type": "photo",
+   "file": "opening-3.jpg",
+   "move": "right"
+  },
+  {
+   "s": 159,
+   "type": "photo",
+   "file": "newbridge-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 160,
+   "type": "words",
+   "lines": [
+    "A THIN DECK",
+    "TWISTED",
+    "THE TWIST FED",
+    "ON THE WIND"
+   ]
+  }
+ ]
+}
