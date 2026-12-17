@@ -1,0 +1,42 @@
+name: retention
+
+# Audience retention curves of the long videos, matched to script sections -> docs/retention.md.
+# Needs YT_REFRESH_TOKEN with yt-analytics.readonly (same as reach.yml). Free.
+on:
+  schedule:
+    - cron: "11 6 * * 1"   # Mondays 06:11 UTC
+  workflow_dispatch:
+  push:
+    branches: ["claude/project-thread-3c8bo4"]
+    paths: ["pipeline/retention.py", ".github/workflows/retention.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retention
+  cancel-in-progress: false
+
+jobs:
+  retention:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: cd pipeline && python retention.py
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radar/retention.json docs/retention.md
+          git commit -m "retention: curves by section" || exit 0
+          git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

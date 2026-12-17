@@ -26,3 +26,4 @@ Do not touch any other file.
 - Never give the payoff in the Short. Build the tension to the last second and stop before the answer (see the open loop rule above).
 - Put the concrete physical scene (a tool glowing red and still cutting) by second 15 at the latest; the viewer stops leaving once the concrete scene starts.
 - Every Short links the matching long video (Related video, set in Studio) and its description starts with "Full story:" plus the long video URL.
+- Re-hook every 7 to 10 seconds (Murat 2026-12-17, the "dopamine" retention pack): inside the 47 to 55 seconds, pick a run where a new number, stake, failure or question lands at least every 7 to 10 seconds (check the sentence times). Skip runs with a 12 second stretch of plain explanation. The first sentence shows the object or the result itself, not a setup.
