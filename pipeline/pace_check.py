@@ -8,6 +8,10 @@ Marks, with time codes estimated at 145 words per minute (or real times from out
     the viewer (a sentence ending in "?") or an explicit tease ("but there was a catch", "that is not the strange
     part", "we will come back to", "the answer", "nobody expected", "it went wrong" ...).
   - tempo drops: a sentence over 32 words (hard to follow by ear), or 3 or more sentences in a row over 24 words.
+  - opening drift (our own retention data, docs/retention.md 2026-12-17): every long video loses its biggest single
+    chunk between 0:20 and 0:35, right on a framing sentence ("That moment started a long argument", "At stake was
+    who owned a heat treatment", "This is the story of", "the steel he made shaped metal cutting for generations").
+    Between 0:12 and 0:50 every sentence must be a concrete event, object or number; framing words are marked.
   - twist: at least one reversal line in the middle of the episode (between 25 % and 75 % of its length).
 
 Usage: python pipeline/pace_check.py <id> [--out file] [--append]
@@ -44,6 +48,10 @@ TEASE = [r"\bbut (there was|there is|it was|that was) (a|one) (catch|problem|sna
          r"\bthat is where\b", r"\bthen something\b", r"\bwhat (happened|came) next\b", r"\bthe real reason\b",
          r"\bbut why\b", r"\bthe question (is|was)\b", r"\bkeep that (number|in mind)\b", r"\bremember that\b",
          r"\bhold on\b", r"\bwait\b", r"\bit failed\b", r"\bbackfired\b"]
+DRIFT_FROM, DRIFT_TO = 12.0, 50.0
+DRIFT = (r"\b(argument|debate|story|stories|at stake|generations|century|centuries|decades|legacy|shaped|"
+         r"changed the world|forever|this film|this video|in this|part (one|two|three|four|five|six) of|"
+         r"this is the|answers? (it|that|this)|to answer that|we will follow|sounds impossible)\b")
 TWIST = [r"\bturned out\b", r"\bthe opposite\b", r"\bwas wrong\b", r"\bwere wrong\b", r"\bbackfired\b",
          r"\bnot what\b", r"\binstead\b", r"\bironically\b", r"\bthe twist\b", r"\bnobody expected\b",
          r"\bthe reverse\b", r"\bexactly backwards\b", r"\bupside down\b", r"\bit was not\b", r"\bit wasn't\b"]
@@ -104,6 +112,11 @@ def scan(sents: list[dict], title: str) -> tuple[list[str], dict]:
     if q is None or q["start"] > QUESTION_BY:
         problems.append(f"0:00-{fmt(QUESTION_BY)} no question to the viewer by second {QUESTION_BY:.0f}"
                         + (f" (first one at {fmt(q['start'])})" if q else ""))
+    for s in sents:
+        if DRIFT_FROM <= s["start"] <= DRIFT_TO and s["words"] > 3 and not s["text"].rstrip().endswith("?") and (
+                re.search(DRIFT, s["text"].lower()) or s["text"].startswith("And ")):
+            problems.append(f"{fmt(s['start'])} opening drift: a framing line in the window where every video loses "
+                            f"most (0:20-0:35); replace it with a concrete event, object or number: \"{s['text'][:100]}\"")
     # re-hook gaps
     loops = [s["start"] for s in sents if is_loop(s["text"])]
     marks = [0.0] + loops + [end]
