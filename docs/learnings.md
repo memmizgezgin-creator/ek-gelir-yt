@@ -219,3 +219,14 @@
 - Do not rely on illustrations to show rotor/cylinder towers on ships; use real photos or cards for ship shots.
 - Do not use modern military/sport photos or chart/diagram/magazine scans for modern-ship lines; illustrate the ship.
 - The QA sheet can lag the shot list; compare shots/ files against the list before judging.
+- Aircraft photos are not safe filler for wind-tunnel, airfoil or film-history lines; use a diagram or illustration.
+- Never use a document scan, catalogue card or bordered archive plate as a full shot; illustrate what it shows.
+- Smoke-tunnel model prompts come out as steamships; say "balsa deck, thin smoke streams, no funnels, no ships".
+- Do not put drawings, plates or signs on objects in illustration prompts; they garble.
+- Match bridge-motion lines to the real collapse film frames before using any archive plate or biplane photo.
+- Never use a medal, gear or machinery scan for a person or animal line; use a words card or illustrate the subject.
+- A closing side topic needs varied pictures; do not fill it with many photos of one aircraft type.
+- Say "no lettering" for books and reports in prompts; covers come out with garbled words.
+- Pipeline film clips can turn out as a car on a road, a blank wall or a title card; check them and illustrate non-collapse lines.
+- Keep aircraft photos to three in a row; illustrate flutter mechanisms (elevator link, balance weights) instead.
+- Smoke-tunnel deck prompts must say "no funnels, no ships, no chimney, no knobs".
