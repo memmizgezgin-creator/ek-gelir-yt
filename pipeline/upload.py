@@ -143,10 +143,11 @@ def taken_slots(skip: str = "") -> set[str]:
 
 
 def next_publish_slot(vid: str = "") -> str | None:
-    """Next free 15:30 Europe/Amsterdam at least 30 minutes away, as a UTC ISO string.
+    """Next free 15:30 Europe/Amsterdam on a publishing weekday, at least 30 minutes away, as a UTC ISO string.
     Studio: viewers are busiest 16:00 to 22:00 (weekends 17:00 to 21:00), so go live just before.
-    A day that already has a scheduled or published episode is skipped (one long video a day, 2026-12-15).
-    YT_SCHEDULE=off publishes immediately."""
+    Murat 2026-12-17: two long videos a week instead of one a day, more time for title, thumbnail and the first
+    30 s. PUBLISH_WEEKDAYS lists the days (Monday=0), default Tuesday and Friday. A day that already has a
+    scheduled or published episode is skipped. YT_SCHEDULE=off publishes immediately."""
     if os.environ.get("YT_SCHEDULE", "") == "off":
         return None
     from datetime import datetime, timedelta, timezone
@@ -156,10 +157,11 @@ def next_publish_slot(vid: str = "") -> str | None:
     slot = now.replace(hour=15, minute=30, second=0, microsecond=0)
     if slot < now + timedelta(minutes=30):
         slot += timedelta(days=1)
+    days = {int(d) for d in os.environ.get("PUBLISH_WEEKDAYS", "1,4").split(",") if d.strip().isdigit()} or {1, 4}
     taken = taken_slots(vid)
     while True:
         iso = slot.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-        if iso not in taken:
+        if slot.weekday() in days and iso not in taken:
             return iso
         slot = (slot + timedelta(days=1)).replace(hour=15, minute=30)   # replace() keeps 15:30 across DST
 

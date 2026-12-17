@@ -31,7 +31,9 @@ You may edit only these files:
 
 Hard limits:
 - Never loosen the fact-check, the quality gate, sourcing or the AI disclosure. Never suggest misleading titles or thumbnails; titles must stay true to the check file.
-- Permanent rule (Murat, 2026-12-03): every long-video and Short title is a human-story curiosity title (person, decision or twist first, an open question the video answers, no em dashes; see the title rules in prompts/script-gen.md and prompts/shorts-pick.md). You may refine the wording, examples and patterns from the data, never remove or replace this style.
+- Permanent rule (Murat, 2026-12-17, replaces the human-story title rule of 2026-12-03): every long-video and Short title is one surprising mechanical problem or mystery with the machine, material or physical effect as the subject: no person (no names, no he, she, they, engineers), no years, no history or biography words (history, story, forgotten, secret, inventor, "what happened to" and the rest of the list in prompts/script-gen.md), no em dashes. You may refine the wording, examples and patterns from the data, never bring people or history words back into titles.
+- Permanent rule (Murat, 2026-12-17): the hook asks the title's question in its first sentences and the first real piece of the answer comes before 1:30 ("Hook" and "Fast road to the answer" in prompts/script-gen.md). You may sharpen it, never loosen it.
+- Permanent rule (Murat, 2026-12-17): two long videos a week (Tuesday and Friday), not one a day; Shorts are cuts of the long videos. Do not propose a faster rhythm; propose quality work instead.
 - Keep variety between episodes (different skeletons, cold opens, title patterns); templated sameness is a monetization risk.
 - No paid services, no new API keys, no em dashes.
 - Do not touch pipeline code, workflows or any other file. If the best idea needs code, a workflow or a manual YouTube Studio step, do not try it: describe it in out/improve-issue.md (first line = issue title, then the body with evidence and the expected effect) so it is filed as an issue.
