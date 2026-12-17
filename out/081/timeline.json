@@ -1,0 +1,1084 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Why did a 40 mph wind break a bridge?",
+      "images": [
+        "collapse",
+        "opening",
+        "galloping"
+      ],
+      "start": 1.0,
+      "end": 82.449
+    },
+    {
+      "index": 2,
+      "title": "Why was the deck so thin?",
+      "images": [
+        "builders",
+        "drawing",
+        "girder"
+      ],
+      "start": 82.449,
+      "end": 191.552
+    },
+    {
+      "index": 3,
+      "title": "Why did the road ride like a wave?",
+      "images": [
+        "galloping",
+        "workers",
+        "model"
+      ],
+      "start": 191.552,
+      "end": 276.576
+    },
+    {
+      "index": 4,
+      "title": "Was it just a swing being pushed?",
+      "images": [
+        "swing",
+        "wind",
+        "vortex"
+      ],
+      "start": 276.576,
+      "end": 343.965
+    },
+    {
+      "index": 5,
+      "title": "What changed on the last morning?",
+      "images": [
+        "wreck",
+        "cable",
+        "ruins"
+      ],
+      "start": 343.965,
+      "end": 465.309
+    },
+    {
+      "index": 6,
+      "title": "How does a twist feed itself?",
+      "images": [
+        "airfoil",
+        "flag",
+        "tunnel"
+      ],
+      "start": 465.309,
+      "end": 557.246
+    },
+    {
+      "index": 7,
+      "title": "What did the investigators decide?",
+      "images": [
+        "board",
+        "report",
+        "film"
+      ],
+      "start": 557.246,
+      "end": 623.078
+    },
+    {
+      "index": 8,
+      "title": "What did the next bridge do differently?",
+      "images": [
+        "newbridge",
+        "trusses",
+        "goldengate"
+      ],
+      "start": 623.078,
+      "end": 696.379
+    },
+    {
+      "index": 9,
+      "title": "Where you see it today",
+      "images": [
+        "aircraft",
+        "windtunnel",
+        "ruins"
+      ],
+      "start": 696.379,
+      "end": 785.963
+    },
+    {
+      "index": 10,
+      "title": "Would you have built it thin?",
+      "images": [
+        "opening",
+        "collapse",
+        "newbridge"
+      ],
+      "start": 785.963,
+      "end": 828.102
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 9.725,
+      "text": "A steel bridge over half a mile long twists in the wind, one edge of the road up, then the other, until its middle falls into the water."
+    },
+    {
+      "section": 1,
+      "start": 10.875,
+      "end": 14.907,
+      "text": "Why did a forty mile an hour wind tear a steel bridge apart?"
+    },
+    {
+      "section": 1,
+      "start": 16.057,
+      "end": 24.1,
+      "text": "It sounds impossible, and this film answers it: a flat road deck, a twist that feeds itself, a steel clamp that slipped."
+    },
+    {
+      "section": 1,
+      "start": 25.25,
+      "end": 27.533,
+      "text": "You have heard the first step yourself."
+    },
+    {
+      "section": 1,
+      "start": 27.883,
+      "end": 31.787,
+      "text": "It is why a loose window blind rattles in a steady breeze."
+    },
+    {
+      "section": 1,
+      "start": 32.937,
+      "end": 35.369,
+      "text": "Here is the first piece of the answer."
+    },
+    {
+      "section": 1,
+      "start": 35.719,
+      "end": 38.769,
+      "text": "Wind does not only push a bridge sideways."
+    },
+    {
+      "section": 1,
+      "start": 39.119,
+      "end": 45.711,
+      "text": "When it meets a wide, flat, solid deck, it also pushes the deck up or down, the way it lifts a kite."
+    },
+    {
+      "section": 1,
+      "start": 46.061,
+      "end": 52.803,
+      "text": "The official board later said the solid deck acted like an airfoil, which is the plain word for a wing."
+    },
+    {
+      "section": 1,
+      "start": 53.953,
+      "end": 55.937,
+      "text": "Now tilt that deck a little."
+    },
+    {
+      "section": 1,
+      "start": 56.287,
+      "end": 58.697,
+      "text": "The wind pushes on it differently."
+    },
+    {
+      "section": 1,
+      "start": 59.047,
+      "end": 62.802,
+      "text": "If the new push twists it further, the twist feeds itself."
+    },
+    {
+      "section": 1,
+      "start": 63.152,
+      "end": 65.243,
+      "text": "Engineers call this flutter."
+    },
+    {
+      "section": 1,
+      "start": 65.593,
+      "end": 67.619,
+      "text": "It needs no giant gust."
+    },
+    {
+      "section": 1,
+      "start": 67.969,
+      "end": 72.3,
+      "text": "It needs wind, a deck that gives, and too little friction to stop it."
+    },
+    {
+      "section": 1,
+      "start": 73.45,
+      "end": 75.861,
+      "text": "So the wind was only the fuel."
+    },
+    {
+      "section": 1,
+      "start": 76.211,
+      "end": 80.499,
+      "text": "To see why this deck gave so easily, start with how it was built."
+    },
+    {
+      "section": 2,
+      "start": 82.449,
+      "end": 90.299,
+      "text": "The bridge crossed the Tacoma Narrows, a strait in Washington State, and opened on the first of July, 1940."
+    },
+    {
+      "section": 2,
+      "start": 90.649,
+      "end": 98.308,
+      "text": "Its main span was two thousand eight hundred feet, the third longest of any suspension bridge in the world at that time."
+    },
+    {
+      "section": 2,
+      "start": 99.458,
+      "end": 105.303,
+      "text": "The state's own engineers planned a deck stiffened by steel trusses twenty five feet deep."
+    },
+    {
+      "section": 2,
+      "start": 105.653,
+      "end": 109.173,
+      "text": "A truss is an open frame of steel triangles."
+    },
+    {
+      "section": 2,
+      "start": 109.523,
+      "end": 112.147,
+      "text": "Picture a ladder standing on its edge."
+    },
+    {
+      "section": 2,
+      "start": 112.497,
+      "end": 114.993,
+      "text": "It is very hard to bend or twist."
+    },
+    {
+      "section": 2,
+      "start": 116.143,
+      "end": 118.298,
+      "text": "But that plan was expensive."
+    },
+    {
+      "section": 2,
+      "start": 118.648,
+      "end": 124.749,
+      "text": "The state asked the federal government for eleven million dollars, and was offered nearly six million."
+    },
+    {
+      "section": 2,
+      "start": 125.899,
+      "end": 134.369,
+      "text": "Then a New York bridge engineer named Leon Moisseiff offered a cheaper answer: solid steel plate girders only eight feet deep."
+    },
+    {
+      "section": 2,
+      "start": 134.719,
+      "end": 144.703,
+      "text": "His reasoning came from deflection theory, which said that a long bridge could safely be flexible, because the main cables would carry much of the wind load."
+    },
+    {
+      "section": 2,
+      "start": 145.853,
+      "end": 148.69,
+      "text": "It was slimmer, it was cheaper, and it won."
+    },
+    {
+      "section": 2,
+      "start": 149.04,
+      "end": 152.731,
+      "text": "The bridge cost about six point four million dollars."
+    },
+    {
+      "section": 2,
+      "start": 153.881,
+      "end": 156.697,
+      "text": "Here is what that meant in plain numbers."
+    },
+    {
+      "section": 2,
+      "start": 157.047,
+      "end": 168.332,
+      "text": "The road was thirty nine feet wide on a span of two thousand eight hundred feet, a ratio of about one to seventy two, which the state's own history calls unprecedented."
+    },
+    {
+      "section": 2,
+      "start": 168.682,
+      "end": 173.653,
+      "text": "The girders were about one three hundred and fiftieth of the span in depth."
+    },
+    {
+      "section": 2,
+      "start": 174.803,
+      "end": 179.411,
+      "text": "Lay a flat ruler across two books and it sags and twists easily."
+    },
+    {
+      "section": 2,
+      "start": 179.761,
+      "end": 182.363,
+      "text": "Stand it on its edge and it is stiff."
+    },
+    {
+      "section": 2,
+      "start": 182.713,
+      "end": 184.697,
+      "text": "This deck was the flat ruler."
+    },
+    {
+      "section": 2,
+      "start": 185.847,
+      "end": 189.602,
+      "text": "And the bridge showed what that meant before it was even finished."
+    },
+    {
+      "section": 3,
+      "start": 191.552,
+      "end": 195.563,
+      "text": "Workers saw the road rise and fall in even a mild wind."
+    },
+    {
+      "section": 3,
+      "start": 195.913,
+      "end": 199.305,
+      "text": "They gave the bridge a nickname: Galloping Gertie."
+    },
+    {
+      "section": 3,
+      "start": 199.655,
+      "end": 208.103,
+      "text": "In mild to moderate wind, each half of the center span rose and fell several feet, about once every four or five seconds."
+    },
+    {
+      "section": 3,
+      "start": 209.253,
+      "end": 211.429,
+      "text": "So the owners tried to tame it."
+    },
+    {
+      "section": 3,
+      "start": 211.779,
+      "end": 218.989,
+      "text": "First came tie-down cables, steel ropes to hold the deck down, but they snapped shortly after they were installed."
+    },
+    {
+      "section": 3,
+      "start": 219.339,
+      "end": 224.182,
+      "text": "Then came hydraulic dampers, which work like the shock absorbers on a car."
+    },
+    {
+      "section": 3,
+      "start": 224.532,
+      "end": 229.14,
+      "text": "They were ineffective, because their seals were damaged during sandblasting."
+    },
+    {
+      "section": 3,
+      "start": 230.29,
+      "end": 233.874,
+      "text": "Next, a university professor tried to find out why."
+    },
+    {
+      "section": 3,
+      "start": 234.224,
+      "end": 245.104,
+      "text": "Professor Farquharson of the University of Washington built two models: a bridge one two hundredth of its size, and a slice of deck one twentieth of its size."
+    },
+    {
+      "section": 3,
+      "start": 245.454,
+      "end": 247.758,
+      "text": "He put them in a wind tunnel."
+    },
+    {
+      "section": 3,
+      "start": 248.908,
+      "end": 253.601,
+      "text": "His tests finished on the second of November, five days before the collapse."
+    },
+    {
+      "section": 3,
+      "start": 253.951,
+      "end": 259.455,
+      "text": "He proposed drilling holes in the girders or adding deflector vanes to steer the air."
+    },
+    {
+      "section": 3,
+      "start": 259.805,
+      "end": 261.789,
+      "text": "Neither was ever installed."
+    },
+    {
+      "section": 3,
+      "start": 262.939,
+      "end": 266.95,
+      "text": "But the tunnel gave him a number that would matter more than any fix."
+    },
+    {
+      "section": 3,
+      "start": 267.3,
+      "end": 269.86,
+      "text": "It was the beat of the bridge's wave."
+    },
+    {
+      "section": 3,
+      "start": 270.21,
+      "end": 274.626,
+      "text": "And that number kills the most popular explanation of this disaster."
+    },
+    {
+      "section": 4,
+      "start": 276.576,
+      "end": 284.107,
+      "text": "A popular early explanation says this: the wind pushed in rhythm with the bridge, the way you push a child on a swing."
+    },
+    {
+      "section": 4,
+      "start": 284.457,
+      "end": 286.377,
+      "text": "This is called resonance."
+    },
+    {
+      "section": 4,
+      "start": 286.727,
+      "end": 291.463,
+      "text": "Push at the swing's own beat, and a small push grows into a huge motion."
+    },
+    {
+      "section": 4,
+      "start": 292.613,
+      "end": 302.49,
+      "text": "For the bridge, the idea was that wind swirling off the deck, in small whirlpools called vortices, kicked at the same beat as the bridge's own motion."
+    },
+    {
+      "section": 4,
+      "start": 303.64,
+      "end": 305.155,
+      "text": "Now check the numbers."
+    },
+    {
+      "section": 4,
+      "start": 305.505,
+      "end": 314.017,
+      "text": "Farquharson measured the destructive motion at about 0.2 cycles a second, one slow wave every five seconds."
+    },
+    {
+      "section": 4,
+      "start": 314.367,
+      "end": 320.959,
+      "text": "But whirlpools shed at that wind speed would beat about once a second, around five times too fast."
+    },
+    {
+      "section": 4,
+      "start": 322.109,
+      "end": 325.821,
+      "text": "Later studies agreed: this was not simple resonance."
+    },
+    {
+      "section": 4,
+      "start": 326.171,
+      "end": 329.285,
+      "text": "A swing needs someone pushing at the right moment."
+    },
+    {
+      "section": 4,
+      "start": 329.635,
+      "end": 331.833,
+      "text": "This bridge was pushing itself."
+    },
+    {
+      "section": 4,
+      "start": 332.983,
+      "end": 335.031,
+      "text": "Quick guess before the next part."
+    },
+    {
+      "section": 4,
+      "start": 335.381,
+      "end": 342.015,
+      "text": "Do you think the bridge fell because the wind blew harder that morning, or because something in the bridge changed?"
+    },
+    {
+      "section": 5,
+      "start": 343.965,
+      "end": 348.467,
+      "text": "The seventh of November 1940 did not start as a storm."
+    },
+    {
+      "section": 5,
+      "start": 348.817,
+      "end": 352.849,
+      "text": "At seven thirty the wind measured thirty eight miles an hour."
+    },
+    {
+      "section": 5,
+      "start": 353.199,
+      "end": 357.743,
+      "text": "About two hours later, engineers measured forty two near the east end."
+    },
+    {
+      "section": 5,
+      "start": 358.893,
+      "end": 362.711,
+      "text": "So the bridge did what it always did, and rode in waves."
+    },
+    {
+      "section": 5,
+      "start": 363.061,
+      "end": 364.789,
+      "text": "Then something changed."
+    },
+    {
+      "section": 5,
+      "start": 365.939,
+      "end": 367.241,
+      "text": "Look at the cable."
+    },
+    {
+      "section": 5,
+      "start": 367.591,
+      "end": 372.263,
+      "text": "A steel band clamped the main cable to the deck at the middle of the span."
+    },
+    {
+      "section": 5,
+      "start": 372.613,
+      "end": 377.647,
+      "text": "A later study says the band loosened, and the cable began to slide through it."
+    },
+    {
+      "section": 5,
+      "start": 377.997,
+      "end": 383.565,
+      "text": "The official board called the shift from up and down waves to twisting the pivotal event."
+    },
+    {
+      "section": 5,
+      "start": 384.715,
+      "end": 387.275,
+      "text": "Now the road did not just roll."
+    },
+    {
+      "section": 5,
+      "start": 387.625,
+      "end": 390.911,
+      "text": "It twisted along its length, like wringing a towel."
+    },
+    {
+      "section": 5,
+      "start": 391.261,
+      "end": 394.994,
+      "text": "One edge rose as much as twenty eight feet, then the other."
+    },
+    {
+      "section": 5,
+      "start": 395.344,
+      "end": 397.883,
+      "text": "The tilt reached forty five degrees."
+    },
+    {
+      "section": 5,
+      "start": 398.233,
+      "end": 401.539,
+      "text": "Every five seconds, the deck went through another turn."
+    },
+    {
+      "section": 5,
+      "start": 402.689,
+      "end": 411.393,
+      "text": "At about ten o'clock, Leonard Coatsworth, a Tacoma newspaper editor, drove onto the span with his daughter's spaniel, Tubby, in the back."
+    },
+    {
+      "section": 5,
+      "start": 411.743,
+      "end": 414.559,
+      "text": "The tilting threw his car against the curb."
+    },
+    {
+      "section": 5,
+      "start": 414.909,
+      "end": 420.797,
+      "text": "He climbed out and crawled along the curb to the tower, then staggered to the toll plaza."
+    },
+    {
+      "section": 5,
+      "start": 421.147,
+      "end": 422.897,
+      "text": "He could not save the dog."
+    },
+    {
+      "section": 5,
+      "start": 424.047,
+      "end": 428.655,
+      "text": "Professor Farquharson had arrived around nine thirty and was filming."
+    },
+    {
+      "section": 5,
+      "start": 429.005,
+      "end": 434.231,
+      "text": "He tried to reach Tubby, but the terrified dog bit his finger, and he backed away."
+    },
+    {
+      "section": 5,
+      "start": 434.581,
+      "end": 438.016,
+      "text": "Then he ran about eleven hundred feet to safety."
+    },
+    {
+      "section": 5,
+      "start": 438.366,
+      "end": 448.03,
+      "text": "He later recalled what he and his team had said about their model: if that sort of motion ever occurred on the real bridge, it would be the end of the bridge."
+    },
+    {
+      "section": 5,
+      "start": 449.18,
+      "end": 450.119,
+      "text": "It was."
+    },
+    {
+      "section": 5,
+      "start": 450.469,
+      "end": 452.325,
+      "text": "Chunks of concrete fell."
+    },
+    {
+      "section": 5,
+      "start": 452.675,
+      "end": 455.107,
+      "text": "Girders twisted and bolts sheared."
+    },
+    {
+      "section": 5,
+      "start": 455.457,
+      "end": 460.385,
+      "text": "About an hour after the twisting began, the last of the center span fell."
+    },
+    {
+      "section": 5,
+      "start": 460.735,
+      "end": 463.359,
+      "text": "The only known casualty was Tubby."
+    },
+    {
+      "section": 6,
+      "start": 465.309,
+      "end": 468.466,
+      "text": "Now the full mechanism, one step at a time."
+    },
+    {
+      "section": 6,
+      "start": 469.616,
+      "end": 470.683,
+      "text": "Step one."
+    },
+    {
+      "section": 6,
+      "start": 471.033,
+      "end": 473.358,
+      "text": "The wind meets the tilted deck."
+    },
+    {
+      "section": 6,
+      "start": 473.708,
+      "end": 476.588,
+      "text": "A solid deck is shaped badly for wind."
+    },
+    {
+      "section": 6,
+      "start": 476.938,
+      "end": 479.178,
+      "text": "It does not slip the air past it."
+    },
+    {
+      "section": 6,
+      "start": 479.528,
+      "end": 482.131,
+      "text": "The air pushes on it like on a wing."
+    },
+    {
+      "section": 6,
+      "start": 483.281,
+      "end": 484.326,
+      "text": "Step two."
+    },
+    {
+      "section": 6,
+      "start": 484.676,
+      "end": 486.873,
+      "text": "The push twists the deck further."
+    },
+    {
+      "section": 6,
+      "start": 487.223,
+      "end": 489.634,
+      "text": "More twist means a bigger push."
+    },
+    {
+      "section": 6,
+      "start": 489.984,
+      "end": 491.605,
+      "text": "That is the feedback."
+    },
+    {
+      "section": 6,
+      "start": 492.755,
+      "end": 493.822,
+      "text": "Step three."
+    },
+    {
+      "section": 6,
+      "start": 494.172,
+      "end": 499.207,
+      "text": "The deck's own stiffness springs it back, and it swings past level the other way."
+    },
+    {
+      "section": 6,
+      "start": 499.557,
+      "end": 502.799,
+      "text": "The wind meets the new angle and pushes again."
+    },
+    {
+      "section": 6,
+      "start": 503.949,
+      "end": 505.613,
+      "text": "Step four, the key one."
+    },
+    {
+      "section": 6,
+      "start": 505.963,
+      "end": 511.723,
+      "text": "Every swing, the wind adds a little energy, and friction in the steel takes a little away."
+    },
+    {
+      "section": 6,
+      "start": 512.073,
+      "end": 516.148,
+      "text": "If the wind adds more than friction removes, the swings grow."
+    },
+    {
+      "section": 6,
+      "start": 516.498,
+      "end": 518.589,
+      "text": "A flag does this all day."
+    },
+    {
+      "section": 6,
+      "start": 518.939,
+      "end": 521.029,
+      "text": "A stiff bridge deck should not."
+    },
+    {
+      "section": 6,
+      "start": 522.179,
+      "end": 523.523,
+      "text": "Why did this one?"
+    },
+    {
+      "section": 6,
+      "start": 523.873,
+      "end": 528.609,
+      "text": "Because it was light, shallow, narrow, and held its motion with little to stop it."
+    },
+    {
+      "section": 6,
+      "start": 528.959,
+      "end": 535.701,
+      "text": "The state's history notes that flutter on a typical bridge needs a wind of around a hundred miles an hour."
+    },
+    {
+      "section": 6,
+      "start": 536.051,
+      "end": 540.659,
+      "text": "Farquharson's deck began to flutter in a wind of around forty."
+    },
+    {
+      "section": 6,
+      "start": 541.809,
+      "end": 546.843,
+      "text": "And the cable clamp slipping changed the bridge, so the twist found a way to start."
+    },
+    {
+      "section": 6,
+      "start": 547.193,
+      "end": 549.604,
+      "text": "That is the answer to the title."
+    },
+    {
+      "section": 6,
+      "start": 549.954,
+      "end": 551.917,
+      "text": "The wind did not tear it."
+    },
+    {
+      "section": 6,
+      "start": 552.267,
+      "end": 555.296,
+      "text": "The deck tore itself, with the wind feeding it."
+    },
+    {
+      "section": 7,
+      "start": 557.246,
+      "end": 563.689,
+      "text": "The federal government named a board of three: Othmar Ammann, Theodore von Kármán and Glen Woodruff."
+    },
+    {
+      "section": 7,
+      "start": 564.039,
+      "end": 567.281,
+      "text": "In March 1941 they reported."
+    },
+    {
+      "section": 7,
+      "start": 567.631,
+      "end": 572.389,
+      "text": "The principal cause, they said, was the bridge's excessive flexibility."
+    },
+    {
+      "section": 7,
+      "start": 572.739,
+      "end": 576.152,
+      "text": "The solid girder and deck acted like an airfoil."
+    },
+    {
+      "section": 7,
+      "start": 576.502,
+      "end": 584.182,
+      "text": "And the forces of wind on a bridge were poorly understood, so designs should be tested as models in a wind tunnel."
+    },
+    {
+      "section": 7,
+      "start": 585.332,
+      "end": 591.945,
+      "text": "The state's history adds that the original twenty five foot truss design would likely have been stable."
+    },
+    {
+      "section": 7,
+      "start": 593.095,
+      "end": 596.871,
+      "text": "Moisseiff, the designer, died in 1943."
+    },
+    {
+      "section": 7,
+      "start": 597.221,
+      "end": 600.528,
+      "text": "His son felt the failure contributed to his death."
+    },
+    {
+      "section": 7,
+      "start": 601.678,
+      "end": 603.235,
+      "text": "One last correction."
+    },
+    {
+      "section": 7,
+      "start": 603.585,
+      "end": 610.583,
+      "text": "The famous film was shot at sixteen frames a second, but copies were later played back as if it were twenty four."
+    },
+    {
+      "section": 7,
+      "start": 610.933,
+      "end": 617.098,
+      "text": "Most copies you have seen show the bridge moving about fifty percent faster than it really did."
+    },
+    {
+      "section": 7,
+      "start": 618.248,
+      "end": 621.128,
+      "text": "What changed in bridge building after that?"
+    },
+    {
+      "section": 8,
+      "start": 623.078,
+      "end": 627.451,
+      "text": "The new bridge opened on the fourteenth of October, 1950."
+    },
+    {
+      "section": 8,
+      "start": 627.801,
+      "end": 633.732,
+      "text": "It reused the old anchorages and pedestals, but the deck was nothing like the first one."
+    },
+    {
+      "section": 8,
+      "start": 634.882,
+      "end": 642.029,
+      "text": "It used an open stiffening truss thirty three feet deep, more than four times the depth of the old girders."
+    },
+    {
+      "section": 8,
+      "start": 642.379,
+      "end": 649.568,
+      "text": "The roadway was forty six feet wide, four lanes separated by open wind grates, so air could pass through."
+    },
+    {
+      "section": 8,
+      "start": 649.918,
+      "end": 655.209,
+      "text": "Scale models were tested in a wind tunnel at the University of Washington."
+    },
+    {
+      "section": 8,
+      "start": 655.559,
+      "end": 660.316,
+      "text": "And it was the first suspension bridge built with hydraulic motion dampers."
+    },
+    {
+      "section": 8,
+      "start": 661.466,
+      "end": 663.855,
+      "text": "Other bridges got stiffer too."
+    },
+    {
+      "section": 8,
+      "start": 664.205,
+      "end": 670.349,
+      "text": "The Bronx Whitestone Bridge in New York received fourteen foot trusses in 1943."
+    },
+    {
+      "section": 8,
+      "start": 670.699,
+      "end": 680.257,
+      "text": "The Golden Gate Bridge, which Moisseiff had consulted on, was retrofitted against twisting after the collapse and a windstorm in 1951."
+    },
+    {
+      "section": 8,
+      "start": 681.407,
+      "end": 690.153,
+      "text": "And now federally funded bridges must be analysed in a wind tunnel, using a three dimensional model, during preliminary design."
+    },
+    {
+      "section": 8,
+      "start": 690.503,
+      "end": 694.429,
+      "text": "That is the lasting lesson of one steel road that flapped."
+    },
+    {
+      "section": 9,
+      "start": 696.379,
+      "end": 700.88,
+      "text": "Here is where I come in, as an engineer talking to a curious friend."
+    },
+    {
+      "section": 9,
+      "start": 701.23,
+      "end": 703.726,
+      "text": "Flutter did not end with that bridge."
+    },
+    {
+      "section": 9,
+      "start": 704.876,
+      "end": 709.292,
+      "text": "It is the same trouble aircraft designers face, only with wings."
+    },
+    {
+      "section": 9,
+      "start": 709.642,
+      "end": 716.319,
+      "text": "The first recorded case was a Handley Page bomber in 1916, whose tail shook violently."
+    },
+    {
+      "section": 9,
+      "start": 716.669,
+      "end": 725.416,
+      "text": "Frederick Lanchester, a British engineer, recommended joining the left and right elevators with a rigid link, and the shaking stopped."
+    },
+    {
+      "section": 9,
+      "start": 725.766,
+      "end": 735.835,
+      "text": "Whether bridge and wing flutter are the same thing is still debated, but the idea is related: a flexible surface in moving air can feed itself."
+    },
+    {
+      "section": 9,
+      "start": 736.985,
+      "end": 746.5,
+      "text": "Today, a new aircraft is shaken on the ground to measure how its parts vibrate, and tested in flight, step by step, at higher and higher speeds."
+    },
+    {
+      "section": 9,
+      "start": 746.85,
+      "end": 751.629,
+      "text": "Control surfaces are balanced with small weights to keep flutter away."
+    },
+    {
+      "section": 9,
+      "start": 751.979,
+      "end": 756.629,
+      "text": "On a complex structure, flutter can be ruled out only by detailed tests."
+    },
+    {
+      "section": 9,
+      "start": 757.779,
+      "end": 758.867,
+      "text": "And the bridge?"
+    },
+    {
+      "section": 9,
+      "start": 759.217,
+      "end": 766.151,
+      "text": "The 1950 span still carries traffic westbound, beside a twin that opened in 2007."
+    },
+    {
+      "section": 9,
+      "start": 766.501,
+      "end": 775.546,
+      "text": "The old deck lies on the bottom of the Narrows as an artificial reef, and it is listed on the National Register of Historic Places."
+    },
+    {
+      "section": 9,
+      "start": 776.696,
+      "end": 784.013,
+      "text": "Next time a window blind rattles in a steady breeze, you are watching a very small, very harmless Galloping Gertie."
+    },
+    {
+      "section": 10,
+      "start": 785.963,
+      "end": 787.819,
+      "text": "So it comes down to a bet."
+    },
+    {
+      "section": 10,
+      "start": 788.169,
+      "end": 794.697,
+      "text": "The Tacoma Narrows deck was slimmer and cheaper than the state's own design, and it lasted four months."
+    },
+    {
+      "section": 10,
+      "start": 795.047,
+      "end": 799.378,
+      "text": "Was the thin deck a smart bet that went wrong, or a reckless gamble?"
+    },
+    {
+      "section": 10,
+      "start": 799.728,
+      "end": 801.307,
+      "text": "Tell me in the comments."
+    },
+    {
+      "section": 10,
+      "start": 802.457,
+      "end": 811.459,
+      "text": "If this story surprised you, the video on screen now goes deeper into another machine that worked, or failed, in a way nobody expected."
+    },
+    {
+      "section": 10,
+      "start": 811.809,
+      "end": 815.607,
+      "text": "Watch it next, and subscribe so you do not miss the next one."
+    },
+    {
+      "section": 10,
+      "start": 816.757,
+      "end": 821.215,
+      "text": "So why did a forty mile an hour wind tear a steel bridge apart?"
+    },
+    {
+      "section": 10,
+      "start": 821.565,
+      "end": 826.152,
+      "text": "A thin deck twisted, the twist fed on the wind, and nothing stopped it."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 828.102
+}
