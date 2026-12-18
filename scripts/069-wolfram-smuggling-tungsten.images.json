@@ -1,0 +1,174 @@
+{
+  "_exclude": [],
+  "_exclude_words": [
+    "relief",
+    "skyline",
+    "map",
+    "logo",
+    "football",
+    "bus",
+    "tram",
+    "locomotive",
+    "stamp",
+    "modern",
+    "2007",
+    "2023",
+    "ruins"
+  ],
+  "dullred": [
+    "Lathe turning steel red hot chip",
+    "Machinist at lathe turning steel 1940s",
+    "Lathe tool cutting steel sparks chip",
+    "Machine shop lathe operator 1930s"
+  ],
+  "lathechip": [
+    "Steel turning chips lathe",
+    "Machinist lathe operator war production",
+    "Lathe cutting steel chip curl",
+    "Machine shop workers lathe 1942"
+  ],
+  "toolbit": [
+    "Lathe tool bit high speed steel",
+    "Cutting tool bit lathe",
+    "Metal cutting tool lathe operator",
+    "High speed steel tool bit"
+  ],
+  "carbides": [
+    "High speed steel microstructure carbides",
+    "Tool steel hardening furnace",
+    "Steel heat treatment furnace worker",
+    "Hardening tool steel quench"
+  ],
+  "taylor": [
+    "Frederick Winslow Taylor",
+    "Bethlehem Steel works interior 1900",
+    "Bethlehem Steel machine shop",
+    "Maunsel White Bethlehem Steel"
+  ],
+  "map": [
+    "Wolframite tungsten ore",
+    "Tungsten ore miners 1940s",
+    "Scheelite tungsten ore",
+    "Tungsten mine workers sorting ore"
+  ],
+  "rockies": [
+    "Tungsten mine Colorado Boulder County",
+    "Tungsten ore miners Nevada 1940s",
+    "Scheelite tungsten ore mine California",
+    "Colorado mine miners 1940s"
+  ],
+  "panasqueira": [
+    "Panasqueira mine",
+    "Minas da Panasqueira wolfram",
+    "Wolframite crystals Panasqueira",
+    "Beira Baixa mine miners 1940s"
+  ],
+  "wolframfever": [
+    "Portugal wolfram 1940s miners",
+    "Volfrâmio Portugal Segunda Guerra Mundial mineiros",
+    "Portuguese villagers mining wolfram 1943",
+    "Wolframite Portugal ore sacks"
+  ],
+  "miners": [
+    "Miners with ore sacks 1940s",
+    "Portuguese miners 1940s",
+    "Tin and tungsten miners hand sorting ore",
+    "Hand sorting ore women miners 1940s"
+  ],
+  "lisbon": [
+    "Lisbon 1940s street",
+    "Lisbon Praça do Comércio 1940",
+    "Portugal 1941 Estado Novo",
+    "António de Oliveira Salazar 1940"
+  ],
+  "ledger": [
+    "British Ministry of Economic Warfare 1940",
+    "Blockade of Germany 1940 Royal Navy",
+    "Economic warfare Britain 1941",
+    "Gold bars Reichsbank 1940s"
+  ],
+  "sacks": [
+    "Ore sacks loaded wharf 1940s",
+    "Dockworkers loading sacks ship 1940s",
+    "Lisbon harbour 1940s ships",
+    "Cargo sacks truck 1940s"
+  ],
+  "moly": [
+    "Molybdenite ore",
+    "Climax molybdenum mine Colorado",
+    "Molybdenum mine 1940s",
+    "Molybdenum metal sample"
+  ],
+  "drills": [
+    "Twist drill bits high speed steel",
+    "Cleveland Twist Drill",
+    "Twist drill drilling steel",
+    "Drill press drilling steel 1940s"
+  ],
+  "shop": [
+    "War production machine shop 1942 workers",
+    "Tool room 1940s workers",
+    "Machine shop lathes 1943 war plant",
+    "Factory floor lathes World War II"
+  ],
+  "formulas": [
+    "High speed steel tool bits",
+    "Tool steel samples",
+    "Metalworking tools bench 1940s",
+    "Steel bars tool steel stock"
+  ],
+  "gears": [
+    "Sherman tank transmission factory",
+    "Tank factory workers 1942",
+    "Gear cutting machine 1940s",
+    "Gears machining war plant"
+  ],
+  "carbide": [
+    "Tungsten carbide cutting tip",
+    "Cemented carbide inserts",
+    "Carbide tipped lathe tool",
+    "Tungsten carbide powder"
+  ],
+  "widia": [
+    "Widia carbide Krupp",
+    "Krupp Essen factory machine shop",
+    "Krupp works interior 1930s",
+    "Carbide tipped tool 1930s"
+  ],
+  "lathe": [
+    "Lathe turning steel shell 1940s",
+    "Shell factory lathes World War II",
+    "Machinist turning shell casing",
+    "Lathe operator war plant 1942"
+  ],
+  "embargo": [
+    "Portugal 1944 wolfram embargo",
+    "Lisbon harbour 1944",
+    "Normandy landings June 1944",
+    "Allied diplomats Lisbon 1944"
+  ],
+  "port": [
+    "Port of Lisbon 1940s ships",
+    "Cargo ship Lisbon 1941",
+    "Porto docks 1940s",
+    "Cargo ships Portugal harbour"
+  ],
+  "workers": [
+    "Machine shop workers 1940s",
+    "Factory workers war production 1943",
+    "Tool and die makers 1940s",
+    "Machinists at lathes 1944"
+  ],
+  "inserts": [
+    "Carbide inserts milling",
+    "Indexable carbide insert",
+    "CNC lathe carbide insert cutting",
+    "Milling cutter carbide inserts"
+  ],
+  "tungsten": [
+    "Tungsten metal rod",
+    "Tungsten ingot",
+    "Tungsten sample metal",
+    "Wolfram metal bar"
+  ]
+}
