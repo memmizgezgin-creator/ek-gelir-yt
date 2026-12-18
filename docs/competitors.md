@@ -90,3 +90,6 @@ What they do that we did not:
 Their topics overlap our queue (053 Watt boring, 067 screw thread, 068 gear cutting, 070 Johansson blocks, 052 and 105 Maudslay, 021 Whitworth): those are on hold in topics.json.
 
 Applied (PR, 2026-12-14): riddle title rule, phenomenon-first hook, question chapters and a closing that answers the opening line, 1,900 to 2,300 words, light thumbnail template with a public-domain patent drawing as variant 3 (pipeline/thumb_photo.py, no Cloudflare neurons), a "precision" category at 40 percent of the queue with riddle working titles (pipeline/next.py, topics.json). Not applied: cadence (Murat's call), uploaded multi-language captions.
+
+## Inked Engineering teardown (2026-12-18)
+"You Can't Clamp a Ball. So How Did They Make It Perfectly Round?" 13:27, 680K views in one day, ~6.3K subscribers. Murat: what makes it watchable is the diagram-by-diagram analysis of how the machine works. Numbers: 2,262 words (168 wpm) vs 081 at 1,955 (143 wpm); one hard cut between 0:27 and 4:00 vs 081 at 215 shots, 3.85 s average; mechanism diagrams almost absent in 081. Rules taken over: prompts/script-gen.md (explainer bullet), prompts/shots-gen.md (rules 9 and 10, long hold is an A/B). Full notes: project files rakip-analizi/inked-ball/analiz.md.
