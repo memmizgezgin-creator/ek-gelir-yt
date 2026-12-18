@@ -1,11 +1,17 @@
 {
-  "description": "Lost Tool Archive tells the forgotten stories behind the tools that cut metal: Stellite, Mushet steel, high-speed steel, carbide, and the lathes, mills and drills that built modern industry, along with the people who made them.\n\nMade by a cutting tools specialist. Every episode is researched and fact-checked, with sources and image credits in the description. Illustrations are dramatized reconstructions; narration is synthetic.\n\nNew episodes every Monday, Wednesday and Friday.",
+  "description": "Lost Tool Archive explains the physical problems engineers had to solve, and the machines and materials that solved them. How do you cut hard steel with a tool that goes soft when it glows red? How do you harden a steel bar without water or oil? How did a bridge, a ship or a screw get built when the obvious way was impossible?\n\nCalm films, told slowly and plainly. No jargon needed: Stellite, carbide, high-speed steel and the lathes and mills behind them come in as examples, one step at a time.\n\nMade by a cutting tools specialist. Every episode is researched and fact-checked, with sources and image credits in the description. Illustrations are dramatized reconstructions; narration is synthetic.\n\nNew episodes every Tuesday and Friday.",
   "keywords": "\"cutting tools\" \"machining history\" \"machine tools\" \"industrial history\" metallurgy lathe carbide \"high speed steel\" \"tool steel\" machinist documentary engineering",
   "country": "NL",
   "defaultLanguage": "en",
   "trailer": "002",
   "playlists": {
-    "A": {"title": "Cutting Tool Materials: From Carbon Steel to Diamond", "description": "How every cutting tool material was born, why it won, and where it still works today."},
-    "R": {"title": "Machines That Built Industry", "description": "The lathes, mills, drills and odd machines behind modern manufacturing."}
+    "A": {
+      "title": "Cutting Tool Materials: From Carbon Steel to Diamond",
+      "description": "How every cutting tool material was born, why it won, and where it still works today."
+    },
+    "R": {
+      "title": "Machines That Built Industry",
+      "description": "The lathes, mills, drills and odd machines behind modern manufacturing."
+    }
   }
 }

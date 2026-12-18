@@ -37,7 +37,7 @@ def banner(drawing: Image.Image | None) -> bytes:
         img.paste(layer, ((W - d.width) // 2 + 420, (H - d.height) // 2), layer)
     dr = ImageDraw.Draw(img)
     t1, t2 = ImageFont.truetype(BOLD, 120), ImageFont.truetype(SANS, 38)
-    title, sub = "LOST TOOL ARCHIVE", "The forgotten history of cutting tools and the machines that built industry"
+    title, sub = "LOST TOOL ARCHIVE", "Impossible problems, solved by engineers"
     y = H // 2 - 110
     dr.text(((W - dr.textlength(title, font=t1)) / 2, y), title, font=t1, fill=INK)
     dr.line([(W / 2 - 300, y + 165), (W / 2 + 300, y + 165)], fill=ACCENT, width=5)
