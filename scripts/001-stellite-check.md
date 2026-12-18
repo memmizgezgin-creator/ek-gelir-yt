@@ -55,5 +55,6 @@ Sources
 | 38 | Stellite trademark acquired by Kennametal in 2012; Kennametal grew up making carbide tools | VERIFIED | S1; Kennametal's carbide origin is well documented |
 | 39 | Original draft line "He patented ... and later improved it by adding tungsten and molybdenum" | SOFTENED | S5 names tungsten in the ternary claim; molybdenum dropped from script |
 | 40 | Original draft "Widia ... in the 1920s" without year | SOFTENED | Now 1926 market launch, 1927 Leipzig |
+| 41 | Title (2026-12-18): ordinary tool steel goes soft when red hot; Stellite stayed hard and kept cutting (title, title_2, title_3) | VERIFIED | Row 13 (steel held its edge to about 600 C, Stellite red hard 600 to 1000 C), S5, S9 |
 
 Result: 0 unverified claims.

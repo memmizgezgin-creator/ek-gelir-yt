@@ -1,7 +1,9 @@
 ---
 id: "059"
 slug: red-hot-cutting-alloys
-title: "Why a Red-Hot Cutting Edge Stopped Meaning Failure"
+title: "Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?"
+title_2: "Why Does a Glowing Edge Keep Cutting Instead of Failing?"
+title_3: "You Can't Cut With an Edge That Glows. So How Do Modern Tools?"
 voice: bm_george
 speed: 0.92
 sources: https://en.wikipedia.org/wiki/High-speed_steel | https://en.wikipedia.org/wiki/Tempering_(metallurgy) | https://knifesteelnerds.com/2018/03/22/the-history-of-the-first-tool-steel/ | http://www.ipfonline.com/news/detail/industrynews/high_speed_steel_-_awe_inspiring_1/5134 | https://case-law.vlex.com/vid/haynes-stellite-co-v-887047899 | https://en.wikipedia.org/wiki/Stellite | https://en.wikipedia.org/wiki/Cemented_carbide | https://web.mae.ufl.edu/designlab/Advanced Manufacturing/Speeds and Feeds/Speeds and Feeds.htm | https://pmc.ncbi.nlm.nih.gov/articles/PMC9181757 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7430095 | https://en.wikipedia.org/wiki/Cutting_tool_(machining)
