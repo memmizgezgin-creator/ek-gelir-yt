@@ -1,6 +1,8 @@
 """Checks the title rules and the first 30 seconds of a script (Murat 2026-12-17).
 
-Title: one mechanical problem or mystery, the object as subject; no person, no year, no history words.
+Title: one physical impossibility or circular paradox and a question ("You Can't X. So How ...?", "To Make X, You
+Need X. So How?", "Why Does <action> <opposite result>?"), the object as subject; no person, no year, no history
+words; never a label for the object ("The <thing> That <does>"), 2026-12-18.
 Hook: the title's question is heard in the first sentences; no year in the first 30 seconds.
 
 Usage: python pipeline/title_check.py <id> [--out file]
@@ -44,8 +46,30 @@ def content(text: str) -> set[str]:
     return {stem(w) for w in words(text) if w not in STOP and len(w) > 2}
 
 
+FORMS = {
+    "a/b": re.compile(r"\bso how\b", re.I),
+    "c": re.compile(r"^(why|how)\s+(does|do|did|can|could|is|are|was|were)\b", re.I),
+}
+LABEL = re.compile(r"^(the|a|an)\s+.+\s+that\s+", re.I)
+
+
+def form(title: str) -> str:
+    for k, rx in FORMS.items():
+        if rx.search(title):
+            return k
+    return ""
+
+
 def check_title(title: str, label: str) -> list[str]:
     problems = []
+    if LABEL.match(title.strip()):
+        problems.append(f'{label}: label title "The <thing> That ..." names the object instead of posing an '
+                        f'impossibility; write "You Can\'t X. So How ...?" or "Why Does X ...?" ("{title}")')
+    elif not form(title):
+        problems.append(f'{label}: no impossibility question; use "<impossible fact>. So How ...?" or '
+                        f'"Why Does <action> <opposite result>?" ("{title}")')
+    if title and not title.strip().endswith("?"):
+        problems.append(f"{label}: must end with a question mark")
     low = " " + " ".join(words(title)) + " "
     for b in BANNED:
         if f" {b} " in low:
@@ -84,6 +108,10 @@ def main() -> None:
             problems += check_title(meta[k], k)
         else:
             problems.append(f"{k}: missing (Test & Compare needs 3 titles)")
+
+    forms = [form(meta.get(k, "")) for k in ("title", "title_2", "title_3") if meta.get(k)]
+    if len(forms) == 3 and len(set(forms)) < 2:
+        problems.append("titles: all three use the same form; mix 'So how' and 'Why does' for Test & Compare")
 
     hook = first_words(body, HOOK_WORDS)
     if re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", hook):

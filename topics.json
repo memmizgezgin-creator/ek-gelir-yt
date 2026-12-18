@@ -550,8 +550,13 @@
       "id": "069",
       "slug": "wolfram-smuggling-tungsten",
       "group": "R",
-      "title": "The Metal Smuggled Through Portugal That Kept Both Armies Cutting Steel",
+      "cat": "war",
+      "rank": 0,
+      "priority": true,
+      "title": "No Tungsten, No Fast Cutting Steel. So How Did a War Machine Keep Running?",
+      "working_title_old": "The Metal Smuggled Through Portugal That Kept Both Armies Cutting Steel",
       "status": "todo",
+      "brief": "Priority (Murat 2026-12-18, from the Short 'The country that ran out of tungsten in a war', 1,359 views, 64 percent stayed to watch, best Short of the channel). Riddle: high speed steel and carbide need tungsten, so what does a war economy do when the supply is cut? Mechanism first (what tungsten does in the tool, why nothing replaced it quickly), then the shortage, wolfram smuggling through Portugal and the substitutions (molybdenum steels, reduced-tungsten carbide). Source every number; people only where they change the story. Explainer skeleton, title per the 2026-12-18 rule (impossibility, then So how).",
       "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (12.7x) and Bessemer (17.6x): wartime industrial conflict around one material, applied to tungsten for high speed steel and carbide."
     },
     {
@@ -987,6 +992,18 @@
       "rank": 4,
       "title": "Why Does a Steel Chip Curl Instead of Just Breaking Off?",
       "brief": "Chip formation: shear plane, Ernst and Merchant's 1940s Cincinnati Milling studies, built-up edge, chip breakers on carbide inserts, why a blue chip means heat left with the chip and not the tool. Engineering riddle episode (prompts/script-gen.md). General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
+      "status": "todo"
+    },
+    {
+      "id": "115",
+      "slug": "why-hot-metal-stays-hard",
+      "group": "N",
+      "cat": "precision",
+      "rank": 0,
+      "priority": true,
+      "fmt": "explainer",
+      "title": "Steel Goes Soft When Red Hot. So Why Does One Alloy Stay Hard?",
+      "brief": "Priority (Murat 2026-12-18, from the Short 'The alloy that stayed hard when steel went soft', 1,168 views, 121 percent average viewed). Mechanism episode, not a second Stellite biography (001 already tells the history and 059 the red-hardness ranking): why steel softens with heat (carbon leaves the martensite, tempering), what is different in a cobalt-chromium-tungsten alloy and in carbide (stable carbides, no iron to temper), shown with diagrams. Do not repeat 001 or 059 scenes or their title form. Title per the 2026-12-18 rule.",
       "status": "todo"
     }
   ]

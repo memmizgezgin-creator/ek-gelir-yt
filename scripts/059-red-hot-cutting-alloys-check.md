@@ -86,5 +86,6 @@ Sources
 | 67 | Title word "stopped meaning failure" refers to a change over about a century | SOFTENED | 1900 (S4) to 1927 (S5) to carbide 1926 (S7); script says "a century ago" |
 | 68 | Earlier draft phrases removed: "Sheffield", "carbide brazed or clamped", "alumina first ceramic", "Stellite was cast", "Carbon steel is cheap, easy to grind" | REMOVED | Not in fetched sources; sentences deleted |
 | 69 | Ceramic dates (1905 alumina trials, wartime use), Widia Leipzig 1927 speed, 1969 Sandvik coating | REMOVED | Seen only in search snippets, not in a fetched page; deleted |
+| 70 | Title (2026-12-18): steel softens when red hot (title); a glowing edge kept cutting at Paris 1900 and in modern materials (title, title_2); title_3 "You Can't Cut With an Edge That Glows" is the shop convention of row 4, written as a statement of the old belief | VERIFIED / SOFTENED | Rows 1, 2, 3, 4; S3, S4, S5 |
 
 Result: 0 unverified claims.
