@@ -1,0 +1,280 @@
+{
+ "s": 6,
+ "type": "diagram",
+ "title": "Wind meets a flat deck",
+ "sub": "Road deck seen from the end, schematic",
+ "parts": [
+  {
+   "id": "deck",
+   "shape": "rect",
+   "box": [
+    28,
+    49,
+    72,
+    52
+   ]
+  },
+  {
+   "id": "deck_tilt",
+   "shape": "rect",
+   "box": [
+    28,
+    49,
+    72,
+    52
+   ],
+   "rot": -10
+  },
+  {
+   "id": "wind1",
+   "shape": "arrow",
+   "from": [
+    4,
+    45
+   ],
+   "to": [
+    25,
+    45
+   ]
+  },
+  {
+   "id": "wind2",
+   "shape": "arrow",
+   "from": [
+    4,
+    50.5
+   ],
+   "to": [
+    25,
+    50.5
+   ]
+  },
+  {
+   "id": "wind3",
+   "shape": "arrow",
+   "from": [
+    4,
+    56
+   ],
+   "to": [
+    25,
+    56
+   ]
+  },
+  {
+   "id": "lift",
+   "shape": "arrow",
+   "from": [
+    50,
+    46
+   ],
+   "to": [
+    50,
+    29
+   ]
+  },
+  {
+   "id": "push",
+   "shape": "arrow",
+   "from": [
+    34,
+    71
+   ],
+   "to": [
+    34,
+    59
+   ]
+  },
+  {
+   "id": "twist_r",
+   "shape": "arc",
+   "c": [
+    50,
+    51
+   ],
+   "r": 23,
+   "a0": 22,
+   "a1": -26,
+   "arrow": true
+  },
+  {
+   "id": "twist_l",
+   "shape": "arc",
+   "c": [
+    50,
+    51
+   ],
+   "r": 23,
+   "a0": 206,
+   "a1": 156,
+   "arrow": true
+  }
+ ],
+ "steps": [
+  {
+   "s": 6,
+   "show": [
+    "deck"
+   ],
+   "labels": [
+    {
+     "text": "A flat, solid road deck",
+     "at": [
+      50,
+      63
+     ],
+     "to": [
+      50,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "s": 7,
+   "show": [
+    "wind1",
+    "wind2",
+    "wind3",
+    "lift"
+   ],
+   "accent": [
+    "lift"
+   ],
+   "clear": true,
+   "labels": [
+    {
+     "text": "Wind",
+     "at": [
+      14,
+      40
+     ]
+    },
+    {
+     "text": "Lift, like a kite",
+     "at": [
+      53,
+      38
+     ],
+     "accent": true,
+     "anchor": "l"
+    }
+   ]
+  },
+  {
+   "s": 8,
+   "clear": true,
+   "labels": [
+    {
+     "text": "A solid deck acts like an airfoil|the plain word for a wing",
+     "at": [
+      50,
+      66
+     ]
+    }
+   ],
+   "show": []
+  },
+  {
+   "s": 9,
+   "hide": [
+    "deck",
+    "lift"
+   ],
+   "show": [
+    "deck_tilt"
+   ],
+   "clear": true,
+   "labels": [
+    {
+     "text": "Now tilt it a little",
+     "at": [
+      50,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "s": 10,
+   "show": [
+    "push"
+   ],
+   "accent": [
+    "push"
+   ],
+   "clear": true,
+   "labels": [
+    {
+     "text": "The wind pushes differently",
+     "at": [
+      50,
+      76
+     ],
+     "accent": true
+    }
+   ]
+  },
+  {
+   "s": 11,
+   "hide": [
+    "push"
+   ],
+   "show": [
+    "twist_r",
+    "twist_l"
+   ],
+   "accent": [
+    "twist_r",
+    "twist_l",
+    "deck_tilt"
+   ],
+   "clear": true,
+   "labels": [
+    {
+     "text": "A bigger twist, a bigger push",
+     "at": [
+      50,
+      76
+     ],
+     "accent": true
+    }
+   ]
+  },
+  {
+   "s": 14,
+   "hide": [
+    "twist_r",
+    "twist_l",
+    "wind1",
+    "wind2",
+    "wind3"
+   ],
+   "clear": true,
+   "labels": [
+    {
+     "text": "Wind",
+     "at": [
+      50,
+      66
+     ]
+    },
+    {
+     "text": "A deck that gives",
+     "at": [
+      50,
+      73
+     ]
+    },
+    {
+     "text": "Too little friction",
+     "at": [
+      50,
+      80
+     ]
+    }
+   ],
+   "show": []
+  }
+ ]
+}

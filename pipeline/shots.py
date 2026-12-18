@@ -6,6 +6,7 @@ Shot types (from <script>.shots.json):
   words    big keyword lines that appear one by one
   compare  two-column comparison card
   title    illustration background with a big title
+  diagram  step-by-step mechanism drawing on cream paper, labels on the narrated sentences (pipeline/diagram.py)
   film     public-domain archive film clip: {"file": "<archive.org id>.mp4", "start": <seconds>} from
            assets/<id>/films/ (tools/motion/archive_films.py), optional label
 Motion: MOTION=parallax (default) gives illustrations and full-frame photos real 2.5D depth movement
@@ -332,6 +333,7 @@ def clip(frame: Path, seconds: float, move: str, dst: Path) -> None:
 MAX_SHOT_SECONDS = 6.0
 MAX_CARD_SECONDS = 8.0
 HOOK_SECONDS = 30.0         # the first 30 s of the episode
+DIAGRAM_MAX_STEP = 20.0     # a diagram build step may hold this long (the next step adds a part and a label)
 HOOK_MAX_SHOT = 3.5         # no picture in the hook stays longer than this
 REFRAME_STEP = 4.5          # long shots are split into punch-in reframes about this long
 HOOK_REFRAME_STEP = 3.0
@@ -409,6 +411,10 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
         frames = words_frames(s["lines"])
     elif t == "compare":
         frames = [compare_frame(s["title"], s["left"], s["right"])]
+    elif t == "diagram":
+        import diagram
+        frames = diagram.frames(s)
+        s["_depth"] = False
     else:
         fail(f"shot {i + 1}: unknown shot type {t}")
     if s.get("label"):
@@ -443,7 +449,8 @@ def review_sheets(vid: str, items: list[tuple[int, Path, str, str]]) -> None:
 
 def report(vid: str, plan: list) -> dict:
     long_shots = [i + 1 for i, (s, a, b, _) in enumerate(plan)
-                  if b - a > (MAX_CARD_SECONDS if s["type"] in ("words", "compare", "title")
+                  if b - a > (DIAGRAM_MAX_STEP if s["type"] == "diagram"
+                              else MAX_CARD_SECONDS if s["type"] in ("words", "compare", "title")
                               else HOOK_MAX_SHOT if a < HOOK_SECONDS else MAX_SHOT_SECONDS) + 0.05]
     files: dict[str, int] = {}
     seen = set()
@@ -674,6 +681,17 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                 piece = {**s, "start": round((float(s.get("start", 0)) + j * 9.0) % room, 2), "_a0": a + j * step}
                 piece["_file"] = f"{Path(s['_film']).name}@{int(piece['start'])}"
                 expanded.append((piece, a + j * step, a + (j + 1) * step, paths))
+        elif s["type"] == "diagram":
+            # one clip per build step, each step starts on the sentence that names its part; the 0.5 s
+            # cross-dissolve between steps fades the new part and label in. Steps replace the 6 s shot limit.
+            import diagram
+            try:
+                st_starts = diagram.step_starts(s, sents, a, b)
+            except ValueError as e:
+                fail(f"shot {i + 1}: {e}")
+            for j, p in enumerate(paths):
+                end = st_starts[j + 1] if j + 1 < len(st_starts) else b
+                expanded.append((s, st_starts[j], end, [p]))
         elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
             # long cards change view (pull back / push in) so the screen never holds still past the limit
             k = math.ceil((b - a) / 6.0)
@@ -711,7 +729,7 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
             parts = []
             for j, p in enumerate(paths):
                 c = work / f"c{g + k + 1:03d}-{j}.mp4"
-                move = "still" if s["type"] in ("words", "compare") else s.get("move", ["in", "right", "out", "left"][(g + k) % 4])
+                move = "still" if s["type"] in ("words", "compare", "diagram") else s.get("move", ["in", "right", "out", "left"][(g + k) % 4])
                 if s.get("punch") and j == 0 and abs(a - s.get("_a0", a)) < 0.01:
                     move = "punch"      # only the first piece of a split shot, so the push-in lands on the key line
                 shot_clip(s, p, length / len(paths), move, c, offset=(a - s.get("_a0", a)) + j * length / len(paths), vid=vid)
