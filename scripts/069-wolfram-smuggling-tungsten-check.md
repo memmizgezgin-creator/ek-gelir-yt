@@ -1,4 +1,4 @@
-# Fact check: 069 Fast Tools Need Tungsten. So How Did War Factories Cut With Less?
+# Fact check: 069 You Can't Take Tungsten Out of a Drill. So How Did It Lose Two Thirds?
 
 Checked 2026-12-18 against the sources below (all fetched that day, except where a row says the figure comes from the script's own arithmetic). Status values: VERIFIED, SOFTENED (wording changed to match what sources support), REMOVED. Any line marked UNVERIFIED blocks upload.
 
@@ -19,14 +19,15 @@ Sources
 - [S14] https://histclo.com/essay/war/ww2/eco/raw/met/spe/ms-tung.html
 - [S15] https://patents.google.com/patent/US668270A/en (Taylor and White, Bethlehem, Pennsylvania)
 - [S16] scripts/051-widia-carbide-check.md row 1 (TIME, 28 January 1929, S3 there)
+- [S17] https://en.wikipedia.org/wiki/Cutting_tool_(machining) (fetched 2026-12-18 in the packaging pass)
 
 Title alternatives (title_2, title_3) are checked in rows 2 and 3.
 
 | # | Claim in script | Status | Source / note |
 |---|---|---|---|
-| 1 | Title: "Fast Tools Need Tungsten. So How Did War Factories Cut With Less?" (tungsten steels were the standard fast tool steel; wartime shortage led to alloys with less tungsten) | SOFTENED | S1 (T1 18 W, M2 6 W; "wartime material shortages... substituting molybdenum for tungsten"), S2, S3 (over 80 percent of US high-speed steel was tungsten type at the war's start). "Need" is the premise the film tests: the film shows tungsten was cut, not removed, so the title says "with less", not "without" |
-| 2 | title_2: the same tungsten cuts more steel as carbide than as alloy | VERIFIED | S12 ("tungsten in carbide cuts metal more efficiently than tungsten in high-speed steel") |
-| 3 | title_3: to cut steel fast you need tungsten; factories got it | SOFTENED | S14, S13, S6 (Germany had almost no tungsten of its own and got it from Portugal and Spain). Premise softened in the script: molybdenum steels cut with less tungsten (row 33) |
+| 1 | Title: "You Can't Take Tungsten Out of a Drill. So How Did It Lose Two Thirds?" (packaging pass 2026-12-18; was "Fast Tools Need Tungsten. So How Did War Factories Cut With Less?") | SOFTENED | S1 (T1 18 W, M2 6 W; wartime shortages led to molybdenum substitution, "M2 replacing T1"; M2 used for drill bits), S3 (Cleveland Twist Drill; War Production Board denied tool steel makers the tungsten). "Two thirds" is 18 down to 6 (row 44). "You can't" is the obvious premise the film states in the hook and overturns at "That answer is wrong" (rows 37 to 42); every wartime route the film shows still keeps some tungsten (M2 6 percent, carbide), and the tungsten-free arsenal steel never won industry acceptance (row 39). "A drill" stands for high-speed steel tools, whose main use is drills (row 7) |
+| 2 | title_2: "Why Does Pulling Most Tungsten Out of a Drill Not Make It Soft?" | SOFTENED | S1 (M2 6 W instead of T1 18 W; molybdenum high-speed steels 63 to 65 Rockwell), S4 (secondary carbides rich in W and Mo), S2 (1 Mo for every 1.5 W). "Most" is two thirds (row 44); "not soft" means the molybdenum steel keeps hot hardness, rows 37, 38, 45 |
+| 3 | title_3: "To Cut Steel, You Need Harder Steel. So How?" | VERIFIED | S17 ("Cutting tool materials must be harder than the material which is to be cut"). The film answers it with the hard carbide grit that keeps tool steel hard when hot (rows 12 to 16), the molybdenum route (rows 37 to 45) and carbide (rows 47, 48) |
 | 4 | Hook: a drill tip glows dull red and still cuts steel | VERIFIED | S2 ("nose of the tool getting dull red hot, but still going on cutting") |
 | 5 | In a war the tungsten ran short | VERIFIED | S1, S13 (shortage limited use), S14 |
 | 6 | No tank gears, gun barrels or engines without sharp tools | SOFTENED | General statement about machining; no number. Not a sourced claim |
@@ -88,4 +89,7 @@ Title alternatives (title_2, title_3) are checked in rows 2 and 3.
 | 62 | China produced about 67,000 of 85,000 tonnes in 2025, roughly four fifths | VERIFIED | S13 (67,000 of 85,000, about 79 percent) |
 | 63 | End screen: the carbide that once cost more than gold | VERIFIED | S16 (TIME, 1929: about twice the price of gold) |
 | 64 | Comment question: Portugal sold to both sides until the Allies forced a stop | VERIFIED | S6, S9 (Portugal sold to both; embargo under Allied threat of sanctions) |
-| 65 | Closing line: war factories cut with less by swapping in molybdenum and putting the tungsten into carbide | SOFTENED | Rows 38 to 50 together; the sources show both routes, none states it was Germany's or the Allies' complete answer |
+| 65 | Closing line: you can't take the tungsten out of a drill, but in the war drills lost two thirds of it to molybdenum, and carbide got more cutting from every pound | SOFTENED | Rows 1, 41, 44, 48 together; the sources show both routes, none states it was Germany's or the Allies' complete answer |
+| 66 | Hook: the metal that keeps that edge hard is tungsten | VERIFIED | S2, S5 (fine tungsten carbides; tungsten in solution delays softening), rows 11, 12, 16 |
+| 67 | Hook list: hard grit inside the steel, ore dug from people's own yards, a stand-in metal, a carbide tip | VERIFIED | Rows 12, 26, 37, 47 (each item is told later in the film) |
+| 68 | Thumbnail words: STILL CUTS RED HOT / 18% DOWN TO 6% / ONE METAL, SWAPPED | VERIFIED | Row 4 (still cutting at dull red), row 44 (T1 18 W, M2 6 W), rows 37, 38 (molybdenum stands in) |
