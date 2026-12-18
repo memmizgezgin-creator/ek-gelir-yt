@@ -50,8 +50,8 @@ def main() -> None:
         queued = [t for t in todo if t.get("cat")]
         def deficit(c):
             return mix.get(c, 0) * (len(have) + 1) - sum(1 for t in have if cat(t) == c)
-        # "priority": true (Murat 2026-12-18) jumps the mix: topics built on what already holds viewers go first
-        queued.sort(key=lambda t: (not t.get("priority"), -deficit(cat(t)), t.get("rank", 99), t["id"]))
+        # "pin": N (Murat 2026-12-18) fixes the order among queued topics, 1 first; "priority": true (Murat 2026-12-18) jumps the mix: topics built on what already holds viewers go first
+        queued.sort(key=lambda t: (t.get("pin", 99), not t.get("priority"), -deficit(cat(t)), t.get("rank", 99), t["id"]))
         def has_script(t):
             return any(not f.name.endswith("-check.md") for f in (ROOT / "scripts").glob(f"{t['id']}-*.md"))
         started = [t for t in todo if not t.get("cat") and has_script(t)]
