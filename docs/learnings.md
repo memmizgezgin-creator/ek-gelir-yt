@@ -230,3 +230,8 @@
 - Pipeline film clips can turn out as a car on a road, a blank wall or a title card; check them and illustrate non-collapse lines.
 - Keep aircraft photos to three in a row; illustrate flutter mechanisms (elevator link, balance weights) instead.
 - Smoke-tunnel deck prompts must say "no funnels, no ships, no chimney, no knobs".
+- Check knife/sword photos: a sword on a white background is not a kitchen knife.
+- Procedural diagrams with a bare box or one circle look empty; use a words card or illustration instead.
+- Add "no lettering, no numerals, plain unmarked machinery" to every machine-shop prompt; stamped text and years come out garbled.
+- Ask for a 'dark human hair, no feathers' in scale-comparison prompts; plain 'hair' draws a feather.
+- Compare cards need two clearly different sides; do not echo the same word on both.

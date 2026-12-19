@@ -61,8 +61,8 @@
   },
   {
    "s": 7,
-   "type": "photo",
-   "file": "knife-1.jpg",
+   "type": "illus",
+   "prompt": "A plain kitchen knife blade resting in glowing coals, the steel near the edge turning blue and straw-gold with heat, close-up, dim kitchen hearth No lettering, no numerals.",
    "move": "in"
   },
   {
@@ -135,8 +135,9 @@
   {
    "s": 18,
    "type": "illus",
-   "prompt": "Pile of glowing orange steel chips curling off a lathe tool, close-up, dark background",
-   "move": "right"
+   "prompt": "Pile of glowing orange steel chips curling off a lathe tool, close-up, dark background, plain unmarked tool No lettering, no numerals.",
+   "move": "right",
+   "seed": 11
   },
   {
    "s": 19,
@@ -168,14 +169,14 @@
   {
    "s": 24,
    "type": "illus",
-   "prompt": "A worn lathe tool tip glowing red with a blunt edge and a blue-grey chip, close-up, spiralling heat shimmer",
+   "prompt": "A thin steel chip curling in a tight spiral off a lathe tool, the spiral glowing orange at the tip and cooling to grey, close-up, dark workshop No lettering, no numerals.",
    "move": "right",
    "punch": true
   },
   {
    "s": 25,
-   "type": "photo",
-   "file": "lathe-2.jpg",
+   "type": "illus",
+   "prompt": "A lathe tool tip glowing orange in the cut, steel chip curling off, the tip starting to slump slightly, close-up, dark machine shop No lettering, no numerals.",
    "move": "in"
   },
   {
@@ -186,334 +187,10 @@
   },
   {
    "s": 28,
-   "type": "diagram",
-   "title": "WHAT MADE STEEL HARD",
-   "parts": [
-    {
-     "id": "fe",
-     "shape": "rect",
-     "box": [
-      30,
-      30,
-      70,
-      70
-     ]
-    },
-    {
-     "id": "c1",
-     "shape": "circle",
-     "c": [
-      40,
-      42
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "c2",
-     "shape": "circle",
-     "c": [
-      56,
-      38
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "c3",
-     "shape": "circle",
-     "c": [
-      48,
-      60
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "open",
-     "shape": "rect",
-     "box": [
-      26,
-      26,
-      74,
-      74
-     ]
-    },
-    {
-     "id": "quench",
-     "shape": "arrow",
-     "from": [
-      50,
-      18
-     ],
-     "to": [
-      50,
-      28
-     ]
-    },
-    {
-     "id": "flaws",
-     "shape": "line",
-     "from": [
-      36,
-      36
-     ],
-     "to": [
-      64,
-      64
-     ]
-    },
-    {
-     "id": "flaws2",
-     "shape": "line",
-     "from": [
-      36,
-      64
-     ],
-     "to": [
-      64,
-      36
-     ]
-    },
-    {
-     "id": "push",
-     "shape": "arrow",
-     "from": [
-      50,
-      16
-     ],
-     "to": [
-      50,
-      48
-     ]
-    }
-   ],
-   "steps": [
-    {
-     "s": 28,
-     "show": [
-      "fe"
-     ],
-     "labels": [
-      {
-       "text": "STEEL IS IRON",
-       "at": [
-        50,
-        78
-       ],
-       "to": [
-        50,
-        70
-       ]
-      }
-     ]
-    },
-    {
-     "s": 29,
-     "show": [
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "accent": [
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "A LITTLE CARBON",
-       "at": [
-        50,
-        78
-       ],
-       "to": [
-        48,
-        60
-       ]
-      }
-     ]
-    },
-    {
-     "s": 30,
-     "hide": [
-      "fe"
-     ],
-     "show": [
-      "open"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "HEAT OPENS THE IRON CRYSTAL",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 31,
-     "show": [
-      "quench"
-     ],
-     "accent": [
-      "quench"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "QUENCH: INTO WATER OR OIL",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 32,
-     "hide": [
-      "open",
-      "quench"
-     ],
-     "show": [
-      "fe",
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "accent": [
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "CARBON TRAPPED INSIDE",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 34,
-     "clear": true,
-     "show": [],
-     "accent": [
-      "fe"
-     ],
-     "labels": [
-      {
-       "text": "MARTENSITE",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 35,
-     "clear": true,
-     "show": [],
-     "quote": {
-      "text": "a highly strained body-centered tetragonal form",
-      "by": "STANDARD DESCRIPTION OF MARTENSITE"
-     }
-    },
-    {
-     "s": 36,
-     "clear": true,
-     "show": [],
-     "labels": [
-      {
-       "text": "WHY DOES THAT MAKE IT HARD?",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 37,
-     "hide": [
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "show": [
-      "flaws",
-      "flaws2"
-     ],
-     "accent": [
-      "flaws",
-      "flaws2"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "TINY FLAWS BLOCK EACH OTHER",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 38,
-     "clear": true,
-     "show": [],
-     "labels": [
-      {
-       "text": "A CROWDED LIFT: NOBODY CAN SHIFT AN ELBOW",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 39,
-     "show": [
-      "push"
-     ],
-     "accent": [
-      "push"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "A POINT BARELY GOES IN",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 40,
-     "clear": true,
-     "show": [],
-     "labels": [
-      {
-       "text": "HARDNESS = RESISTANCE TO BEING PUSHED",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    }
+   "type": "words",
+   "lines": [
+    "WHAT MADE",
+    "STEEL HARD?"
    ]
   },
   {
@@ -540,212 +217,11 @@
   },
   {
    "s": 45,
-   "type": "diagram",
-   "title": "TEMPERING: LETTING THE CARBON MOVE",
-   "parts": [
-    {
-     "id": "fe",
-     "shape": "rect",
-     "box": [
-      30,
-      30,
-      70,
-      70
-     ]
-    },
-    {
-     "id": "c1",
-     "shape": "circle",
-     "c": [
-      40,
-      42
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "c2",
-     "shape": "circle",
-     "c": [
-      56,
-      38
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "c3",
-     "shape": "circle",
-     "c": [
-      48,
-      60
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "crumb1",
-     "shape": "circle",
-     "c": [
-      40,
-      42
-     ],
-     "r": 2.6,
-     "fill": "metal"
-    },
-    {
-     "id": "crumb2",
-     "shape": "circle",
-     "c": [
-      56,
-      38
-     ],
-     "r": 2.6,
-     "fill": "metal"
-    },
-    {
-     "id": "cem",
-     "shape": "circle",
-     "c": [
-      48,
-      56
-     ],
-     "r": 4.5,
-     "fill": "metal"
-    },
-    {
-     "id": "heat",
-     "shape": "arrow",
-     "from": [
-      50,
-      86
-     ],
-     "to": [
-      50,
-      72
-     ]
-    },
-    {
-     "id": "cut",
-     "shape": "line",
-     "from": [
-      20,
-      40
-     ],
-     "to": [
-      80,
-      40
-     ]
-    }
-   ],
-   "steps": [
-    {
-     "s": 45,
-     "show": [
-      "fe",
-      "c1",
-      "c2",
-      "c3",
-      "heat"
-     ],
-     "accent": [
-      "heat"
-     ],
-     "labels": [
-      {
-       "text": "HEAT GIVES CARBON ENERGY",
-       "at": [
-        50,
-        80
-       ],
-       "to": [
-        50,
-        72
-       ]
-      }
-     ]
-    },
-    {
-     "s": 46,
-     "hide": [
-      "c1",
-      "c2",
-      "c3",
-      "heat"
-     ],
-     "show": [
-      "crumb1",
-      "crumb2"
-     ],
-     "accent": [
-      "crumb1",
-      "crumb2"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "CARBIDE CRUMBS",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 47,
-     "hide": [
-      "crumb1",
-      "crumb2"
-     ],
-     "show": [
-      "cem"
-     ],
-     "accent": [
-      "cem"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "CEMENTITE",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 48,
-     "clear": true,
-     "show": [],
-     "labels": [
-      {
-       "text": "THE STRAIN DRAINS AWAY",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    },
-    {
-     "s": 49,
-     "clear": true,
-     "show": [],
-     "accent": [
-      "fe"
-     ],
-     "labels": [
-      {
-       "text": "TEMPERING",
-       "at": [
-        50,
-        80
-       ]
-      }
-     ]
-    }
+   "type": "words",
+   "lines": [
+    "HEAT GIVES CARBON",
+    "THE ENERGY",
+    "TO MOVE"
    ]
   },
   {
@@ -762,8 +238,8 @@
   },
   {
    "s": 53,
-   "type": "photo",
-   "file": "quench-1.jpg",
+   "type": "illus",
+   "prompt": "A blacksmith with a visible face gently reheating a hardened knife blade over low coals on a hearth to soften it, 1800s forge, no spectacles, no lettering",
    "move": "right"
   },
   {
@@ -946,15 +422,16 @@
   },
   {
    "s": 62,
-   "type": "photo",
-   "file": "lathe-4.jpg",
+   "type": "illus",
+   "prompt": "A belt-driven 1890s lathe running slowly with a tool tip glowing faint red, a machinist with a visible face carefully watching, warm daylight workshop No lettering, no numerals.",
    "move": "in"
   },
   {
    "s": 63,
-   "type": "photo",
-   "file": "lathe-1.jpg",
-   "move": "right"
+   "type": "illus",
+   "prompt": "A lathe spinning a steel bar fast, the tool tip glowing bright red and drooping, blue-grey chips flying, 1890s machine shop No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "right",
+   "seed": 7
   },
   {
    "s": 64,
@@ -972,7 +449,7 @@
   {
    "s": 66,
    "type": "illus",
-   "prompt": "A steel worker in 1900 pulling a bright glowing tool steel bar from a furnace with long tongs, then a second furnace beside it at lower glow, steel works interior",
+   "prompt": "A steel worker in 1900 pulling a white-hot tool steel bar from a furnace with long tongs and holding it in a strong blast of cold air from a pipe, steel works interior, no signs on walls No lettering, no numerals, no marks, plain unmarked surfaces.",
    "move": "in"
   },
   {
@@ -983,8 +460,8 @@
   },
   {
    "s": 68,
-   "type": "photo",
-   "file": "lathe-5.jpg",
+   "type": "illus",
+   "prompt": "Wide view of an 1890s belt-driven machine shop, overhead line shafts and leather belts running fast, a lathe spinning a steel bar with blue chips, machinists watching, daylight windows No lettering, no numerals.",
    "move": "right"
   },
   {
@@ -997,8 +474,9 @@
   {
    "s": 70,
    "type": "illus",
-   "prompt": "A bar of dark air-cooled tool steel lying on an iron rack to cool in open air in a 1900 steel works, a worker in a cap watching",
-   "move": "right"
+   "prompt": "A bar of dark air-cooled tool steel lying on an iron rack to cool in open air in a 1900 steel works, a worker in a cap watching, bar is smooth and unstamped No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "right",
+   "seed": 5
   },
   {
    "s": 71,
@@ -1008,176 +486,11 @@
   },
   {
    "s": 72,
-   "type": "diagram",
-   "title": "WHY SOME METALS DELAY SOFTENING",
-   "parts": [
-    {
-     "id": "fe",
-     "shape": "rect",
-     "box": [
-      22,
-      40,
-      78,
-      66
-     ]
-    },
-    {
-     "id": "c1",
-     "shape": "circle",
-     "c": [
-      34,
-      50
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "c2",
-     "shape": "circle",
-     "c": [
-      48,
-      58
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "c3",
-     "shape": "circle",
-     "c": [
-      64,
-      48
-     ],
-     "r": 1.2,
-     "fill": "metal"
-    },
-    {
-     "id": "k1",
-     "shape": "circle",
-     "c": [
-      34,
-      50
-     ],
-     "r": 3.2,
-     "fill": "metal"
-    },
-    {
-     "id": "k2",
-     "shape": "circle",
-     "c": [
-      48,
-      58
-     ],
-     "r": 3.2,
-     "fill": "metal"
-    },
-    {
-     "id": "k3",
-     "shape": "circle",
-     "c": [
-      64,
-      48
-     ],
-     "r": 3.2,
-     "fill": "metal"
-    },
-    {
-     "id": "heat",
-     "shape": "arrow",
-     "from": [
-      50,
-      84
-     ],
-     "to": [
-      50,
-      70
-     ]
-    }
-   ],
-   "steps": [
-    {
-     "s": 72,
-     "show": [
-      "fe",
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "labels": [
-      {
-       "text": "IRON AND CARBON",
-       "at": [
-        50,
-        34
-       ]
-      }
-     ]
-    },
-    {
-     "s": 73,
-     "hide": [
-      "c1",
-      "c2",
-      "c3"
-     ],
-     "show": [
-      "k1",
-      "k2",
-      "k3"
-     ],
-     "accent": [
-      "k1",
-      "k2",
-      "k3"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "CHROMIUM, VANADIUM, MOLYBDENUM, TUNGSTEN",
-       "at": [
-        50,
-        34
-       ]
-      },
-      {
-       "text": "SMALL HARD CARBIDE CRYSTALS",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    },
-    {
-     "s": 75,
-     "show": [
-      "heat"
-     ],
-     "accent": [
-      "heat"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "CRYSTALS HOLD UNTIL MUCH HOTTER",
-       "at": [
-        50,
-        34
-       ]
-      }
-     ]
-    },
-    {
-     "s": 76,
-     "clear": true,
-     "show": [],
-     "quote": {
-      "text": "which delays softening until higher temperatures",
-      "by": "A STANDARD TEMPERING REFERENCE"
-     }
-    }
-   ],
-   "punch": true
+   "type": "words",
+   "lines": [
+    "THE FIRST SIGN",
+    "OF THE REAL ANSWER"
+   ]
   },
   {
    "s": 77,
@@ -1194,8 +507,9 @@
   {
    "s": 79,
    "type": "illus",
-   "prompt": "A tray of cobalt metal pieces and grey alloy bars on a workshop bench, plain surfaces, daylight",
-   "move": "right"
+   "prompt": "A shallow tray of raw cobalt metal lumps and plain grey alloy bars on a workshop bench, daylight, bars smooth and unmarked No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "right",
+   "seed": 5
   },
   {
    "s": 80,
@@ -1254,9 +568,9 @@
   },
   {
    "s": 90,
-   "type": "photo",
-   "file": "stellite-3.jpg",
-   "move": "left"
+   "type": "illus",
+   "prompt": "A bright silvery cast alloy rod and a small crucible on a 1900s foundry bench, a workman with a visible face holding the rod up to look at it, daylight, no spectacles, 1900s clothing No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "right"
   },
   {
    "s": 91,
@@ -1272,226 +586,17 @@
   },
   {
    "s": 93,
-   "type": "photo",
-   "file": "stellite-5.jpg",
+   "type": "illus",
+   "prompt": "A man's hands holding a small cast silvery tool bit up beside a lathe in a 1913 machine shop, a machinist with a visible face watching, daylight, no spectacles, 1910s clothing No lettering, no numerals, no marks, plain unmarked surfaces.",
    "move": "right"
   },
   {
    "s": 94,
-   "type": "diagram",
-   "title": "HOW A CAST ALLOY STAYS HARD",
-   "parts": [
-    {
-     "id": "mat",
-     "shape": "rect",
-     "box": [
-      25,
-      30,
-      75,
-      66
-     ]
-    },
-    {
-     "id": "g1",
-     "shape": "poly",
-     "pts": [
-      [
-       32,
-       40
-      ],
-      [
-       40,
-       38
-      ],
-      [
-       43,
-       46
-      ],
-      [
-       35,
-       50
-      ]
-     ],
-     "fill": "metal"
-    },
-    {
-     "id": "g2",
-     "shape": "poly",
-     "pts": [
-      [
-       52,
-       36
-      ],
-      [
-       62,
-       38
-      ],
-      [
-       64,
-       48
-      ],
-      [
-       54,
-       50
-      ]
-     ],
-     "fill": "metal"
-    },
-    {
-     "id": "g3",
-     "shape": "poly",
-     "pts": [
-      [
-       40,
-       54
-      ],
-      [
-       48,
-       52
-      ],
-      [
-       52,
-       60
-      ],
-      [
-       42,
-       62
-      ]
-     ],
-     "fill": "metal"
-    },
-    {
-     "id": "g4",
-     "shape": "poly",
-     "pts": [
-      [
-       60,
-       54
-      ],
-      [
-       68,
-       56
-      ],
-      [
-       67,
-       62
-      ],
-      [
-       58,
-       62
-      ]
-     ],
-     "fill": "metal"
-    }
-   ],
-   "steps": [
-    {
-     "s": 94,
-     "show": [
-      "mat"
-     ],
-     "labels": [
-      {
-       "text": "STELLITE: NOTHING IN IT WAS EVER QUENCHED",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    },
-    {
-     "s": 96,
-     "show": [
-      "g1",
-      "g2",
-      "g3",
-      "g4"
-     ],
-     "accent": [
-      "g1",
-      "g2",
-      "g3",
-      "g4"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "CARBON SETS AS CHROMIUM CARBIDE CRYSTALS",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    },
-    {
-     "s": 97,
-     "clear": true,
-     "show": [],
-     "labels": [
-      {
-       "text": "TUNGSTEN ADDS CARBIDE OF ITS OWN",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    },
-    {
-     "s": 98,
-     "clear": true,
-     "show": [],
-     "accent": [
-      "g1",
-      "g2",
-      "g3",
-      "g4"
-     ],
-     "labels": [
-      {
-       "text": "HARDNESS ALREADY BUILT INTO THE CRYSTALS",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    },
-    {
-     "s": 100,
-     "clear": true,
-     "show": [],
-     "accent": [
-      "mat"
-     ],
-     "labels": [
-      {
-       "text": "GRAVEL SET IN CONCRETE: THE GRAVEL DOES THE WORK",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    },
-    {
-     "s": 103,
-     "clear": true,
-     "show": [],
-     "labels": [
-      {
-       "text": "HEAT CANNOT RELEASE CARBON ALREADY IN A CRYSTAL",
-       "at": [
-        50,
-        76
-       ]
-      }
-     ]
-    }
-   ],
-   "sub": "MAGNIFIED SCHEMATIC"
+   "type": "words",
+   "lines": [
+    "WHY CAN IT",
+    "WORK RED HOT?"
+   ]
   },
   {
    "s": 104,
@@ -1509,8 +614,9 @@
   {
    "s": 106,
    "type": "illus",
-   "prompt": "A laboratory heat-test furnace glowing orange with a small coated metal sample on a tray, a researcher seen from behind, daylight",
-   "move": "left"
+   "prompt": "A laboratory heat-test furnace glowing orange with a small plain metal sample on a tray, a researcher in a white coat seen from behind, daylight, no marks on the sample No lettering, no numerals.",
+   "move": "left",
+   "seed": 7
   },
   {
    "s": 107,
@@ -1539,8 +645,9 @@
   {
    "s": 111,
    "type": "illus",
-   "prompt": "Industrial powder metallurgy workshop, grey tungsten carbide powder being scooped from a drum into a steel press die, daylight windows",
-   "move": "right"
+   "prompt": "Industrial powder metallurgy workshop, grey tungsten carbide powder in a plain drum beside a steel press die, daylight windows, plain smooth machinery No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "right",
+   "seed": 5
   },
   {
    "s": 112,
@@ -1581,14 +688,15 @@
   {
    "s": 118,
    "type": "illus",
-   "prompt": "A German factory yard in 1926 with workers carrying grey carbide tool tips in trays, Krupp-style steelworks chimneys behind, daylight",
+   "prompt": "A German factory yard in 1926 with workers carrying trays of grey carbide tool tips, steelworks chimneys behind, plain wooden trays with no writing, daylight No lettering, no numerals, no marks, plain unmarked surfaces.",
    "move": "right",
-   "label": "Krupp, 1926"
+   "label": "Krupp, 1926",
+   "seed": 5
   },
   {
    "s": 119,
-   "type": "photo",
-   "file": "carbideinsert-3.jpg",
+   "type": "illus",
+   "prompt": "Macro of a polished grey tungsten carbide surface made of tiny sharp-faced crystal grains, still and calm, shallow depth of field No lettering, no numerals.",
    "move": "in"
   },
   {
@@ -1605,181 +713,10 @@
   },
   {
    "s": 123,
-   "type": "diagram",
-   "title": "HARDNESS OF CARBIDE ON THE VICKERS SCALE",
-   "parts": [
-    {
-     "id": "ax",
-     "shape": "line",
-     "from": [
-      20,
-      76
-     ],
-     "to": [
-      80,
-      76
-     ]
-    },
-    {
-     "id": "b1",
-     "shape": "rect",
-     "box": [
-      28,
-      30,
-      40,
-      76
-     ]
-    },
-    {
-     "id": "b2",
-     "shape": "rect",
-     "box": [
-      46,
-      56,
-      58,
-      76
-     ]
-    },
-    {
-     "id": "b3",
-     "shape": "rect",
-     "box": [
-      62,
-      64,
-      74,
-      76
-     ]
-    },
-    {
-     "id": "l1",
-     "shape": "text",
-     "at": [
-      34,
-      80
-     ],
-     "text": "ROOM TEMP"
-    },
-    {
-     "id": "l2",
-     "shape": "text",
-     "at": [
-      52,
-      80
-     ],
-     "text": "FAST CUTTING"
-    }
+   "type": "words",
+   "lines": [
+    "NO."
    ],
-   "steps": [
-    {
-     "s": 123,
-     "show": [
-      "ax"
-     ],
-     "labels": [
-      {
-       "text": "NO. HERE IS THE REVERSAL",
-       "at": [
-        50,
-        20
-       ]
-      }
-     ]
-    },
-    {
-     "s": 125,
-     "show": [],
-     "clear": true,
-     "labels": [
-      {
-       "text": "A DIAMOND PYRAMID PRESSED INTO THE METAL",
-       "at": [
-        50,
-        20
-       ]
-      }
-     ]
-    },
-    {
-     "s": 126,
-     "show": [
-      "b1",
-      "l1"
-     ],
-     "accent": [
-      "b1"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "1,870",
-       "at": [
-        34,
-        26
-       ]
-      }
-     ]
-    },
-    {
-     "s": 127,
-     "show": [
-      "b2",
-      "l2"
-     ],
-     "accent": [
-      "b2"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "ABOUT 694",
-       "at": [
-        52,
-        52
-       ]
-      }
-     ]
-    },
-    {
-     "s": 128,
-     "clear": true,
-     "show": [],
-     "accent": [
-      "b2"
-     ],
-     "labels": [
-      {
-       "text": "A LOSS OF MORE THAN HALF",
-       "at": [
-        50,
-        20
-       ]
-      }
-     ]
-    },
-    {
-     "s": 129,
-     "hide": [
-      "b1",
-      "b2",
-      "l1",
-      "l2"
-     ],
-     "show": [
-      "b3"
-     ],
-     "clear": true,
-     "labels": [
-      {
-       "text": "SECOND GRADE: 1,460 TO 688",
-       "at": [
-        50,
-        20
-       ]
-      }
-     ]
-    }
-   ],
-   "sub": "A SMALLER DENT MEANS A BIGGER NUMBER",
    "punch": true
   },
   {
@@ -1816,8 +753,8 @@
   },
   {
    "s": 136,
-   "type": "photo",
-   "file": "lathe-11.jpg",
+   "type": "illus",
+   "prompt": "A split view workshop scene: a carbide tool tip glowing dull red in the cut on a spinning steel bar, a worker in a cap watching closely, 1920s machine shop No lettering, no numerals, no marks, plain unmarked surfaces.",
    "move": "in"
   },
   {
@@ -1839,7 +776,7 @@
   {
    "s": 139,
    "type": "illus",
-   "prompt": "A lathe edge inside the cut with a curling blue-grey steel chip and a carbide tool tip staying sharp, side view close-up",
+   "prompt": "A smooth steel tube being turned on a lathe, a plain tool bit shaving a thin steel curl, plain unmarked surfaces, workshop No lettering, no numerals.",
    "move": "left"
   },
   {
@@ -1893,20 +830,22 @@
   {
    "s": 148,
    "type": "illus",
-   "prompt": "Extreme macro of finely packed hard grey grains with a human hair lying across them for scale",
-   "move": "left"
+   "prompt": "Extreme macro of finely packed hard grey grains with a single fine dark human hair lying straight across them for scale, no feathers, no plant fibres No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "left",
+   "seed": 9
   },
   {
    "s": 149,
    "type": "illus",
-   "prompt": "A block of carbide alloy beside a human hair for scale, grey metallic block with a small amount of silvery glue visible, laboratory",
+   "prompt": "A grey carbide block beside a single fine human hair lying on a clean bench for scale, laboratory daylight, no feathers, no grass No lettering, no numerals.",
    "move": "in"
   },
   {
    "s": 150,
-   "type": "photo",
-   "file": "stellite-4.jpg",
-   "move": "right"
+   "type": "illus",
+   "prompt": "A bright silvery cobalt-alloy engine valve with a plain smooth stem standing in a hot orange test furnace opening, close-up, smooth unmarked metal No lettering, no numerals, no marks, plain unmarked surfaces.",
+   "move": "right",
+   "seed": 5
   },
   {
    "s": 151,
@@ -1967,20 +906,22 @@
   },
   {
    "s": 159,
-   "type": "photo",
-   "file": "knife-1.jpg",
+   "type": "illus",
+   "prompt": "A hardened steel blade lying on a bench showing bands of straw-yellow, purple and blue heat colour along its edge, close-up, daylight from a window No lettering, no numerals.",
    "move": "left"
   },
   {
    "s": 160,
-   "type": "illus",
-   "prompt": "A calm empty machine shop at dusk with a single lathe glowing under a lamp, inviting mood",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "A QUESTION",
+    "FOR YOU"
+   ]
   },
   {
    "s": 161,
    "type": "illus",
-   "prompt": "A cast Stellite tool bit with bright silvery cobalt alloy surfaces on a workshop bench, daylight, close-up",
+   "prompt": "A cast cobalt-alloy tool bit with bright silvery surfaces on a workshop bench, plain unmarked metal, daylight, close-up No lettering, no numerals.",
    "move": "in"
   },
   {
@@ -1994,20 +935,23 @@
    "type": "compare",
    "title": "RED-HOT EDGE: WHICH?",
    "left": [
-    "COBALT ALLOY",
-    "CARBIDE CRYSTALS"
+    "STELLITE",
+    "CARBIDE CRYSTALS IN COBALT"
    ],
    "right": [
     "CARBIDE",
-    "STONE-HARD GRAINS"
+    "STONE-HARD GRAINS IN GLUE"
    ],
    "punch": true
   },
   {
    "s": 165,
-   "type": "illus",
-   "prompt": "A calm workshop with a lathe in warm evening light, a small carbide tool tip glowing faintly red in the cut",
-   "move": "right"
+   "type": "words",
+   "lines": [
+    "NEXT: THE STORY",
+    "OF STELLITE",
+    "SUBSCRIBE"
+   ]
   },
   {
    "s": 166,
