@@ -1,0 +1,16 @@
+{
+  "_exclude": [],
+  "_exclude_words": ["skyline", "logo", "advertisement", "catalogue", "stamp", "map"],
+  "chip": ["steel turning chip lathe", "metal cutting chip curl lathe tool", "lathe turning steel shaft sparks", "machinist lathe tool chip close"],
+  "lathe": ["machine shop lathe operator 1910", "engine lathe turning steel", "belt driven lathe machine shop interior", "lathe machinist at work"],
+  "knife": ["knife blade heat treatment blue", "blacksmith tempering blade colour", "knife grinding wheel sparks", "steel blade tempering colors"],
+  "forge": ["blacksmith forge glowing steel bar", "forge heating steel interior", "glowing hot steel bar tongs", "smithy interior blacksmith at work"],
+  "quench": ["quenching hot steel in water", "hardening steel quench tank", "blacksmith quenching blade", "heat treatment furnace worker steel"],
+  "hsstool": ["high speed steel lathe tool bit", "Taylor White high speed steel tool", "Bethlehem Steel machine shop 1900", "Frederick Winslow Taylor machine shop"],
+  "drill": ["twist drill bit cutting steel", "drilling steel plate machine shop", "high speed steel drill bit close", "drill press machinist 1920"],
+  "stellite": ["Stellite cobalt alloy tool", "Elwood Haynes Kokomo", "Haynes Stellite Kokomo factory interior", "cobalt chromium alloy casting foundry"],
+  "valve": ["engine exhaust valve seat", "poppet valve internal combustion engine cutaway", "industrial valve seat hardfacing", "Starr-Edwards heart valve"],
+  "carbideinsert": ["cemented carbide insert lathe", "tungsten carbide cutting tool tip", "carbide tipped lathe tool", "indexable carbide insert turning"],
+  "sintering": ["sintering furnace powder metallurgy", "tungsten carbide powder pressing", "powder metallurgy press die", "sintered carbide production"],
+  "miningbit": ["tungsten carbide button bit rock drill", "rock drilling bit mining carbide", "tunnel boring cutter carbide", "mine drilling rig bit"]
+}
