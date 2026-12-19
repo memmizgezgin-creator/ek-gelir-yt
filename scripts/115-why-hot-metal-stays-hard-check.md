@@ -1,4 +1,4 @@
-# Fact check: 115 To Cut Steel Fast, a Tool Gets Red Hot. So How Does It Stay Hard?
+# Fact check: 115 To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?
 
 Checked 2026-12-19 against the sources below (all fetched unless noted). Status values: VERIFIED, SOFTENED (wording changed to match what sources support), REMOVED. No UNVERIFIED rows remain.
 
@@ -20,10 +20,11 @@ Title alternatives are rows 1 to 3. Titles are not a person-led or history claim
 
 | # | Claim in script | Status | Source / note |
 |---|---|---|---|
-| 1 | Title: tool gets red hot when cutting steel fast, yet stays hard | SOFTENED | S11 (edge 671 to 821 C modelled, "700 C and more"); S7 (glow from 525 C). "Red hot" = above the glow point. "Stays hard" is explained in section 8 as relative: carbide falls but stays above the work (S11, row 36 to 40) |
-| 2 | title_2: red-hot steel tool goes soft, carbide keeps cutting | VERIFIED | S1 (540 to 600 C: significant loss of hardness); S11 (carbide cutting at 670 to 820 C) |
-| 3 | title_3: steel cannot keep hardness at red heat, carbide does (relative) | SOFTENED | S1, S11 as above; hook and section 8 state carbide does lose hardness, so "keep" means "keeps enough to cut" |
+| 1 | Title (packaging 2026-12-19): to cut steel fast an edge must glow red and stay hard | SOFTENED | S11 (edge 671 to 821 C modelled, "700 C and more"); S7 (glow from 525 C). "Red hot" = above the glow point. "Stays hard" is explained in section 8 as relative: carbide falls but stays above the work (S11, row 36 to 40) |
+| 2 | title_2: you can't keep a glowing edge hard, yet it still cuts steel | VERIFIED | S1 (540 to 600 C: significant loss of hardness in steel); S11 (carbide also loses more than half its hardness at the modelled edge, about 694 HV, and still cuts at 670 to 820 C); S7 (glow from 525 C). Resolved in section 8: it stays harder than the work |
+| 3 | title_3: a glowing red edge still cuts through steel | VERIFIED | S11 (carbide edge 670 to 820 C while cutting steel, "700 C and more"); S7 (above 525 C = visible dull red) |
 | 4 | Hook: a lathe tool glows dull red and peels a ribbon off steel | SOFTENED | S11 and S7: edge temperatures above 525 C; the picture is a reconstruction, not footage |
+| 4a | Hook stake: a softened edge wears, and a worn edge runs even hotter | VERIFIED | S11 (edge rounding 30 to 60 um raised the peak from 771 to 821 C), row 14 and row 16 |
 | 5 | Red-hot steel is soft | VERIFIED | S1 (540 to 600 C: significant loss of strength and hardness) |
 | 6 | A knife left in a fire turns blue; blue is the warning | VERIFIED | S1 (dark blue 310 C, light blue 337 C) |
 | 7 | Hardness of steel is carbon locked in place; heat opens the lock | VERIFIED | S2 (carbon trapped by quench; heat lets cementite form), S1 |
@@ -90,7 +91,8 @@ Title alternatives are rows 1 to 3. Titles are not a person-led or history claim
 | 68 | HSS holds significant hardness to about 500 C; carbide edge works at 700 C and more | VERIFIED | S10, S11 |
 | 69 | Dry-wheel grinding to blue means about 300 C and the hardness has begun to drain | SOFTENED | S1 (dark blue 310 C; slight to progressive loss from about 150 C up) |
 | 70 | End-screen pointer: Stellite film and red-hot alloys film | VERIFIED | Internal: episodes 001 and 059 |
-| 71 | Duration about 14 minutes (pace_check 862 s), 1,942 words | VERIFIED | pipeline/pace_check.py |
+| 71 | Duration about 14 minutes (pace_check 867 s), 1,952 words after packaging 2026-12-19 | VERIFIED | pipeline/pace_check.py |
+| 72 | Thumb words: WORKS AT 700°C / HALF GONE, STILL BITES / A TIP LIKE DIAMOND | VERIFIED | S11 and row 68 (carbide edge works at 700 C and more); rows 55 to 57 (hardness falls by 53 to 63 percent, still cuts); S5 and row 52 (Widia, "like diamond"), S6 and row 49 (Mohs 9 to 9.5, diamond 10) |
 
 Notes
 - No thumb_patent set: the Taylor-White patent (US 668,270) page shows no drawing, and no drawing of a cutting tool could be confirmed on Commons or patentimages. thumb_prompt_3 is the fallback (period line drawing).

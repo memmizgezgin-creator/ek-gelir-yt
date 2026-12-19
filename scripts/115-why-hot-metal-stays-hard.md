@@ -1,24 +1,25 @@
 ---
 id: "115"
 slug: why-hot-metal-stays-hard
-title: "To Cut Steel Fast, a Tool Gets Red Hot. So How Does It Stay Hard?"
-title_2: "Why Does a Red-Hot Steel Tool Go Soft While Carbide Keeps Cutting?"
-title_3: "You Can't Keep Steel Hard at Red Heat. So How Does Carbide?"
+title: "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?"
+title_2: "You Can't Keep a Glowing Edge Hard. So How Does It Still Cut Steel?"
+title_3: "Why Does a Glowing Red Edge Still Cut Through Steel?"
 voice: bm_george
 speed: 1.12
 sources: Wikipedia, Tempering (metallurgy), en.wikipedia.org/wiki/Tempering_(metallurgy) | Wikipedia, Martensite, en.wikipedia.org/wiki/Martensite | Wikipedia, High-speed steel, en.wikipedia.org/wiki/High-speed_steel | Wikipedia, Stellite, en.wikipedia.org/wiki/Stellite | Wikipedia, Cemented carbide, en.wikipedia.org/wiki/Cemented_carbide | Wikipedia, Tungsten carbide, en.wikipedia.org/wiki/Tungsten_carbide | Wikipedia, Draper point, en.wikipedia.org/wiki/Draper_point | E. Haynes, Metal Alloy, US patent 1,057,423, 1913, patents.google.com/patent/US1057423A | F. W. Taylor and M. White, Metal-cutting tool and method of making same, US patent 668,270, 1901, patents.google.com/patent/US668270A | Total Materia, Heat treatment of high-speed steels, totalmateria.com/articles/heat-treatment-of-high-speed-steels | Hot hardness and cutting-edge temperature of WC-Co grades, pmc.ncbi.nlm.nih.gov/articles/PMC7602276 | Microstructure and wear of Stellite hardfacing, pmc.ncbi.nlm.nih.gov/articles/PMC5735657
 summary: Why steel goes soft when red hot, and how red hardness works, is the riddle of every fast cutting tool. This film follows the carbon locked inside hardened steel, what tempering does to it, why high-speed steel, the cobalt alloy Stellite and tungsten carbide hold their hardness at a glowing cutting edge, and where each still works today, from engine valves to mining bits.
 thumb_key: chip
-thumb_text: EDGE AT 700°C
-thumb_prompt: A close macro photograph of a steel lathe tool tip pressed against a turning steel bar, the tip and the long curling steel chip glowing dull orange-red, a few bright sparks, a plain machine shop blurred behind, photorealistic archival industrial photograph, bright even light, the glowing tool tip and chip are the single subject on the right half, no people, no text, no lettering.
-thumb_text_2: FIRST GLOW: 525°C
-thumb_prompt_2: A thick steel bar lying on a forge bench, one end just beginning to glow a faint dull red while the rest is still grey, side view, a blacksmith's tongs resting beside it, warm daylight from tall windows, photorealistic archival industrial photograph, the half-glowing bar is the single subject on the right half, no people, no text, no lettering.
-thumb_text_3: ONE SMALL TIP
+thumb_text: WORKS AT 700°C
+thumb_prompt: A close macro photograph of a small grey carbide insert clamped in a lathe tool holder, its cutting corner glowing dull orange-red where it presses into a turning steel bar, a curling steel chip peeling off the glowing corner, a plain machine shop blurred behind, photorealistic industrial macro photograph, bright even light, the glowing cutting corner is the single subject on the right half, no people, no hands, no text, no lettering.
+thumb_text_2: HALF GONE, STILL BITES
+thumb_prompt_2: Side view of a lathe at work, a large steel bar turning, a small tool tip pressed into it glowing orange-red at the very point of contact, a long glowing ribbon of steel chip curling away from the tip, the tiny glowing tip against the big bar shows the scale, photorealistic archival industrial photograph, bright even light, the glowing tool tip in the cut is the single subject on the right half, no people, no hands, no text, no lettering.
+thumb_text_3: A TIP LIKE DIAMOND
 thumb_prompt_3: An early twentieth century engineering line drawing of a lathe cutting tool, a small hard tip fixed on a thick steel shank, pressed against a turning round steel shaft with a curled chip leaving it, side view, fine black ink lines on aged cream paper, the small tip drawn large, public domain patent drawing style, the tool tip is the single subject on the right half, no people, no lettering, no numbers.
 comment_question: Stellite keeps its hardness with hard carbide crystals in a cobalt metal, carbide with stone-hard grains held by a cobalt glue. If you had to trust one on a red-hot edge, which would it be?
 comment_options: Cobalt alloy | Carbide
 skeleton: explainer
 tags: why steel gets soft when hot, red hardness explained, how tempering softens steel, why stellite stays hard at high temperature, how tungsten carbide cuts steel, hot hardness of cutting tools, high speed steel red hardness, history of stellite
+packaging: reviewed 2026-12-19
 ---
 
 ## How can a red-hot tool stay hard?
@@ -26,16 +27,18 @@ images: chip, lathe, knife
 
 A lathe tool glows dull red and still peels a ribbon off solid steel.
 
-To cut steel fast, the tool gets red hot, and red-hot steel is soft. So how does the tool stay hard? Let the edge soften and the part is ruined.
+To cut steel fast, an edge must glow red and stay hard. So how? Red-hot steel is soft. Let the edge go soft and it wears, and a worn edge runs even hotter.
 
-The answer starts with a trap. The hardness of steel is carbon, locked in place, and heat opens the lock. A knife left in a fire turns blue. That color is the warning.
+Trapped carbon, a blue blade, alloy steel, a cobalt metal, stone-hard grains in a glue.
+
+The hardness of steel is carbon, locked in place, and heat opens the lock. A kitchen knife left in a fire turns blue. That color is the warning.
 
 ## How hot does the cutting edge get?
 images: chip, lathe, forge
 
-Start with the heat itself. Steel begins to glow at about five hundred and twenty-five degrees Celsius, which is nearly a thousand degrees Fahrenheit. Below that point a hot bar gives off heat you cannot see. Above it, you see dull red. The scientist John Draper identified this in eighteen forty-seven, and the point still carries his name.
+Steel begins to glow at about five hundred and twenty-five degrees Celsius, which is nearly a thousand degrees Fahrenheit. Below that point a hot bar gives off heat you cannot see. Above it, you see dull red. The scientist John Draper identified this in eighteen forty-seven, and the point still carries his name. So how hot does a cutting edge run?
 
-Now look at a cutting edge. A lathe spins a bar of steel against a fixed tool. The tool shears off a thin chip, and all that shoving turns into heat, right at the tip.
+A lathe spins a bar of steel against a fixed tool. The tool shears off a thin chip, and all that shoving turns into heat, right at the tip.
 
 One study modelled a carbide tool cutting at one hundred and twenty to one hundred and eighty metres a minute. The edge reached between six hundred and seventy and eight hundred and twenty degrees Celsius. The authors write that process temperatures of seven hundred degrees and more occur in cutting. Could any tool steel really survive that?
 
