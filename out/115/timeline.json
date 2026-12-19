@@ -1,0 +1,1143 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "How can a red-hot tool stay hard?",
+      "images": [
+        "chip",
+        "lathe",
+        "knife"
+      ],
+      "start": 1.0,
+      "end": 38.209
+    },
+    {
+      "index": 2,
+      "title": "How hot does the cutting edge get?",
+      "images": [
+        "chip",
+        "lathe",
+        "forge"
+      ],
+      "start": 38.209,
+      "end": 132.547
+    },
+    {
+      "index": 3,
+      "title": "What makes steel hard in the first place?",
+      "images": [
+        "quench",
+        "forge",
+        "knife"
+      ],
+      "start": 132.547,
+      "end": 199.47
+    },
+    {
+      "index": 4,
+      "title": "What does heat do to the trap?",
+      "images": [
+        "quench",
+        "knife",
+        "forge"
+      ],
+      "start": 199.47,
+      "end": 274.103
+    },
+    {
+      "index": 5,
+      "title": "Why did the old limit break at a Paris fair?",
+      "images": [
+        "hsstool",
+        "forge",
+        "drill"
+      ],
+      "start": 274.103,
+      "end": 335.393
+    },
+    {
+      "index": 6,
+      "title": "How can alloy metals hold the carbon?",
+      "images": [
+        "hsstool",
+        "drill",
+        "forge"
+      ],
+      "start": 335.393,
+      "end": 404.794
+    },
+    {
+      "index": 7,
+      "title": "What if there is no iron to soften?",
+      "images": [
+        "stellite",
+        "lathe",
+        "valve"
+      ],
+      "start": 404.794,
+      "end": 492.782
+    },
+    {
+      "index": 8,
+      "title": "Why use stone-hard grains?",
+      "images": [
+        "carbideinsert",
+        "sintering",
+        "lathe"
+      ],
+      "start": 492.782,
+      "end": 559.165
+    },
+    {
+      "index": 9,
+      "title": "Does carbide really stay hard?",
+      "images": [
+        "carbideinsert",
+        "chip",
+        "sintering"
+      ],
+      "start": 559.165,
+      "end": 641.036
+    },
+    {
+      "index": 10,
+      "title": "Where you see it today",
+      "images": [
+        "miningbit",
+        "valve",
+        "carbideinsert"
+      ],
+      "start": 641.036,
+      "end": 735.379
+    },
+    {
+      "index": 11,
+      "title": "So how does it stay hard?",
+      "images": [
+        "stellite",
+        "carbideinsert",
+        "chip"
+      ],
+      "start": 735.379,
+      "end": 778.849
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 5.395,
+      "text": "A lathe tool glows dull red and still peels a ribbon off solid steel."
+    },
+    {
+      "section": 1,
+      "start": 6.545,
+      "end": 10.257,
+      "text": "To cut steel fast, an edge must glow red and stay hard."
+    },
+    {
+      "section": 1,
+      "start": 10.607,
+      "end": 11.503,
+      "text": "So how?"
+    },
+    {
+      "section": 1,
+      "start": 11.853,
+      "end": 13.623,
+      "text": "Red-hot steel is soft."
+    },
+    {
+      "section": 1,
+      "start": 13.973,
+      "end": 18.304,
+      "text": "Let the edge go soft and it wears, and a worn edge runs even hotter."
+    },
+    {
+      "section": 1,
+      "start": 19.454,
+      "end": 25.107,
+      "text": "Trapped carbon, a blue blade, alloy steel, a cobalt metal, stone-hard grains in a glue."
+    },
+    {
+      "section": 1,
+      "start": 26.257,
+      "end": 30.801,
+      "text": "The hardness of steel is carbon, locked in place, and heat opens the lock."
+    },
+    {
+      "section": 1,
+      "start": 31.151,
+      "end": 34.117,
+      "text": "A kitchen knife left in a fire turns blue."
+    },
+    {
+      "section": 1,
+      "start": 34.467,
+      "end": 36.259,
+      "text": "That color is the warning."
+    },
+    {
+      "section": 2,
+      "start": 38.209,
+      "end": 45.59,
+      "text": "Steel begins to glow at about five hundred and twenty-five degrees Celsius, which is nearly a thousand degrees Fahrenheit."
+    },
+    {
+      "section": 2,
+      "start": 45.94,
+      "end": 49.332,
+      "text": "Below that point a hot bar gives off heat you cannot see."
+    },
+    {
+      "section": 2,
+      "start": 49.682,
+      "end": 51.517,
+      "text": "Above it, you see dull red."
+    },
+    {
+      "section": 2,
+      "start": 51.867,
+      "end": 58.501,
+      "text": "The scientist John Draper identified this in eighteen forty-seven, and the point still carries his name."
+    },
+    {
+      "section": 2,
+      "start": 58.851,
+      "end": 61.262,
+      "text": "So how hot does a cutting edge run?"
+    },
+    {
+      "section": 2,
+      "start": 62.412,
+      "end": 65.74,
+      "text": "A lathe spins a bar of steel against a fixed tool."
+    },
+    {
+      "section": 2,
+      "start": 66.09,
+      "end": 71.231,
+      "text": "The tool shears off a thin chip, and all that shoving turns into heat, right at the tip."
+    },
+    {
+      "section": 2,
+      "start": 72.381,
+      "end": 79.208,
+      "text": "One study modelled a carbide tool cutting at one hundred and twenty to one hundred and eighty metres a minute."
+    },
+    {
+      "section": 2,
+      "start": 79.558,
+      "end": 85.19,
+      "text": "The edge reached between six hundred and seventy and eight hundred and twenty degrees Celsius."
+    },
+    {
+      "section": 2,
+      "start": 85.54,
+      "end": 91.385,
+      "text": "The authors write that process temperatures of seven hundred degrees and more occur in cutting."
+    },
+    {
+      "section": 2,
+      "start": 91.735,
+      "end": 94.189,
+      "text": "Could any tool steel really survive that?"
+    },
+    {
+      "section": 2,
+      "start": 95.339,
+      "end": 97.28,
+      "text": "Here is a nasty detail."
+    },
+    {
+      "section": 2,
+      "start": 97.63,
+      "end": 100.958,
+      "text": "The same study found that a duller edge runs hotter."
+    },
+    {
+      "section": 2,
+      "start": 101.308,
+      "end": 111.74,
+      "text": "Rounding the edge from thirty to sixty microns, about the width of a fine hair, raised the peak from seven hundred and seventy-one to eight hundred and twenty-one degrees."
+    },
+    {
+      "section": 2,
+      "start": 112.09,
+      "end": 115.567,
+      "text": "A little wear makes more heat, and more heat makes more wear."
+    },
+    {
+      "section": 2,
+      "start": 115.917,
+      "end": 117.645,
+      "text": "Where does that spiral stop?"
+    },
+    {
+      "section": 2,
+      "start": 118.795,
+      "end": 123.489,
+      "text": "So the tip works above the glow point, and a softening tip would make that worse."
+    },
+    {
+      "section": 2,
+      "start": 123.839,
+      "end": 126.249,
+      "text": "Plain hardened steel cannot live there."
+    },
+    {
+      "section": 2,
+      "start": 126.599,
+      "end": 127.431,
+      "text": "Why not?"
+    },
+    {
+      "section": 2,
+      "start": 127.781,
+      "end": 130.597,
+      "text": "To see it, you first need to know what made it hard."
+    },
+    {
+      "section": 3,
+      "start": 132.547,
+      "end": 135.214,
+      "text": "Steel is iron with a little carbon in it."
+    },
+    {
+      "section": 3,
+      "start": 135.564,
+      "end": 142.945,
+      "text": "Heat it far above the glow point and the iron crystal opens up and swallows the carbon, the way hot tea swallows sugar."
+    },
+    {
+      "section": 3,
+      "start": 144.095,
+      "end": 147.637,
+      "text": "Now quench it, which means plunge it into water or oil."
+    },
+    {
+      "section": 3,
+      "start": 147.987,
+      "end": 152.787,
+      "text": "The steel cools so fast that the carbon atoms have no time to move out."
+    },
+    {
+      "section": 3,
+      "start": 153.137,
+      "end": 158.513,
+      "text": "They stay trapped inside the iron, and the crystal is forced into a stretched, strained shape."
+    },
+    {
+      "section": 3,
+      "start": 158.863,
+      "end": 161.167,
+      "text": "Metallurgists call this martensite."
+    },
+    {
+      "section": 3,
+      "start": 161.517,
+      "end": 168.599,
+      "text": "One standard description is \"a highly strained body-centered tetragonal form,\" supersaturated with carbon."
+    },
+    {
+      "section": 3,
+      "start": 169.749,
+      "end": 171.456,
+      "text": "Why does that make it hard?"
+    },
+    {
+      "section": 3,
+      "start": 171.806,
+      "end": 175.753,
+      "text": "The strained crystal is full of tiny flaws that block each other."
+    },
+    {
+      "section": 3,
+      "start": 176.103,
+      "end": 179.452,
+      "text": "Think of a crowded lift where nobody can shift an elbow."
+    },
+    {
+      "section": 3,
+      "start": 179.802,
+      "end": 182.981,
+      "text": "Push a point into that crowd and it barely goes in."
+    },
+    {
+      "section": 3,
+      "start": 183.331,
+      "end": 186.125,
+      "text": "That resistance to being pushed is hardness."
+    },
+    {
+      "section": 3,
+      "start": 187.275,
+      "end": 190.646,
+      "text": "So the hardness is stored, like a spring held compressed."
+    },
+    {
+      "section": 3,
+      "start": 190.996,
+      "end": 193.001,
+      "text": "It is not a quality of iron."
+    },
+    {
+      "section": 3,
+      "start": 193.351,
+      "end": 196.039,
+      "text": "It is a state, and a state can be undone."
+    },
+    {
+      "section": 3,
+      "start": 196.389,
+      "end": 197.52,
+      "text": "What undoes it?"
+    },
+    {
+      "section": 4,
+      "start": 199.47,
+      "end": 202.563,
+      "text": "Heat gives the trapped carbon the energy to move."
+    },
+    {
+      "section": 4,
+      "start": 202.913,
+      "end": 207.884,
+      "text": "The atoms drift to flaws in the crystal and clump into tiny carbide crumbs."
+    },
+    {
+      "section": 4,
+      "start": 208.234,
+      "end": 212.693,
+      "text": "With more heat the crumbs turn into a stable compound called cementite."
+    },
+    {
+      "section": 4,
+      "start": 213.043,
+      "end": 218.227,
+      "text": "The martensite loses its carbon, the strain drains away, and the steel goes soft."
+    },
+    {
+      "section": 4,
+      "start": 218.577,
+      "end": 220.262,
+      "text": "This is called tempering."
+    },
+    {
+      "section": 4,
+      "start": 221.412,
+      "end": 223.972,
+      "text": "You might think softening is only a loss."
+    },
+    {
+      "section": 4,
+      "start": 224.322,
+      "end": 225.666,
+      "text": "It is the opposite."
+    },
+    {
+      "section": 4,
+      "start": 226.016,
+      "end": 230.219,
+      "text": "Fully hard steel is brittle, and a blade that hard can chip or snap."
+    },
+    {
+      "section": 4,
+      "start": 230.569,
+      "end": 232.873,
+      "text": "So blacksmiths soften it on purpose."
+    },
+    {
+      "section": 4,
+      "start": 233.223,
+      "end": 240.455,
+      "text": "Between about one hundred and fifty and two hundred degrees Celsius, a little brittleness goes and only a little hardness."
+    },
+    {
+      "section": 4,
+      "start": 240.805,
+      "end": 245.711,
+      "text": "Dark blue, the color on a heated blade, marks about three hundred and ten degrees."
+    },
+    {
+      "section": 4,
+      "start": 246.061,
+      "end": 253.763,
+      "text": "Between five hundred and forty and six hundred degrees, a tempering table lists a significant loss of strength and hardness."
+    },
+    {
+      "section": 4,
+      "start": 254.913,
+      "end": 258.177,
+      "text": "That is exactly the range of a working cutting edge."
+    },
+    {
+      "section": 4,
+      "start": 258.527,
+      "end": 263.007,
+      "text": "A plain hardened tool at the glow point is a spring with its catch released."
+    },
+    {
+      "section": 4,
+      "start": 264.157,
+      "end": 265.927,
+      "text": "Quick guess before we go on."
+    },
+    {
+      "section": 4,
+      "start": 266.277,
+      "end": 270.352,
+      "text": "If heat frees the carbon, what would you add to steel to hold it in place?"
+    },
+    {
+      "section": 4,
+      "start": 270.702,
+      "end": 272.153,
+      "text": "Say it in the comments."
+    },
+    {
+      "section": 5,
+      "start": 274.103,
+      "end": 276.919,
+      "text": "For a long time that heat set the speed limit."
+    },
+    {
+      "section": 5,
+      "start": 277.269,
+      "end": 280.042,
+      "text": "Run the lathe faster and the tool softened."
+    },
+    {
+      "section": 5,
+      "start": 280.392,
+      "end": 290.205,
+      "text": "Then, in eighteen ninety-nine and nineteen hundred, Frederick Taylor and Maunsel White, working at the Bethlehem Steel works in Pennsylvania, tried something that looked wrong."
+    },
+    {
+      "section": 5,
+      "start": 290.555,
+      "end": 296.443,
+      "text": "They heated tool steels to much higher temperatures than anyone thought wise before quenching them."
+    },
+    {
+      "section": 5,
+      "start": 297.593,
+      "end": 309.028,
+      "text": "Their patent claims heating to at least seventeen hundred and twenty-five degrees Fahrenheit, cooling fast, and then reheating the steel again at between seven hundred and twelve hundred and sixty."
+    },
+    {
+      "section": 5,
+      "start": 309.378,
+      "end": 314.221,
+      "text": "The result let cutting speed triple, from thirty to ninety feet of surface a minute."
+    },
+    {
+      "section": 5,
+      "start": 314.571,
+      "end": 317.856,
+      "text": "A shop could run the same lathe three times as fast."
+    },
+    {
+      "section": 5,
+      "start": 319.006,
+      "end": 324.254,
+      "text": "At the Paris Exposition of nineteen hundred, the demonstration caused a sensation."
+    },
+    {
+      "section": 5,
+      "start": 325.404,
+      "end": 328.22,
+      "text": "Their patent names air-hardening tool steel."
+    },
+    {
+      "section": 5,
+      "start": 328.57,
+      "end": 330.277,
+      "text": "What made that steel special?"
+    },
+    {
+      "section": 5,
+      "start": 330.627,
+      "end": 333.443,
+      "text": "Here is the first sign of the real answer."
+    },
+    {
+      "section": 6,
+      "start": 335.393,
+      "end": 338.87,
+      "text": "Some metals hold carbon more tightly than iron does."
+    },
+    {
+      "section": 6,
+      "start": 339.22,
+      "end": 346.559,
+      "text": "Chromium, vanadium, molybdenum and tungsten grab carbon and form their own carbides, which are small hard crystals."
+    },
+    {
+      "section": 6,
+      "start": 346.909,
+      "end": 350.749,
+      "text": "Those crystals do not let go until the steel is much hotter."
+    },
+    {
+      "section": 6,
+      "start": 351.099,
+      "end": 358.672,
+      "text": "A standard tempering reference says these metals precipitate with carbon, \"which delays softening until higher temperatures.\""
+    },
+    {
+      "section": 6,
+      "start": 359.822,
+      "end": 362.062,
+      "text": "High-speed steel is built on this."
+    },
+    {
+      "section": 6,
+      "start": 362.412,
+      "end": 368.769,
+      "text": "About ten percent of tungsten and molybdenum together is said to keep its hardness at the heat of cutting."
+    },
+    {
+      "section": 6,
+      "start": 369.119,
+      "end": 372.938,
+      "text": "Cobalt, added in some grades, increases heat resistance."
+    },
+    {
+      "section": 6,
+      "start": 373.288,
+      "end": 380.371,
+      "text": "The grade called M42 carries eight percent cobalt and is described as having superior red hardness."
+    },
+    {
+      "section": 6,
+      "start": 380.721,
+      "end": 384.049,
+      "text": "That is the trade word for keeping hardness while glowing."
+    },
+    {
+      "section": 6,
+      "start": 384.399,
+      "end": 390.863,
+      "text": "One heat-treatment reference says these steels hold significant hardness up to five hundred degrees Celsius."
+    },
+    {
+      "section": 6,
+      "start": 392.013,
+      "end": 393.421,
+      "text": "But it is still steel."
+    },
+    {
+      "section": 6,
+      "start": 393.771,
+      "end": 396.032,
+      "text": "It still has the iron and the trap."
+    },
+    {
+      "section": 6,
+      "start": 396.382,
+      "end": 398.11,
+      "text": "Delay is not escape."
+    },
+    {
+      "section": 6,
+      "start": 399.26,
+      "end": 402.844,
+      "text": "So could you build a cutting metal with almost no iron at all?"
+    },
+    {
+      "section": 7,
+      "start": 404.794,
+      "end": 409.231,
+      "text": "A man in Kokomo, Indiana, Elwood Haynes, tried exactly that."
+    },
+    {
+      "section": 7,
+      "start": 409.581,
+      "end": 416.813,
+      "text": "His alloy was cobalt-based, with chromium up to a third and tungsten up to nearly a fifth of it, and plenty of carbon."
+    },
+    {
+      "section": 7,
+      "start": 417.163,
+      "end": 418.507,
+      "text": "He called it Stellite."
+    },
+    {
+      "section": 7,
+      "start": 419.657,
+      "end": 422.431,
+      "text": "It turned out the alloy was never meant for lathes."
+    },
+    {
+      "section": 7,
+      "start": 422.781,
+      "end": 425.746,
+      "text": "Haynes first wanted cutlery that would not stain."
+    },
+    {
+      "section": 7,
+      "start": 426.096,
+      "end": 431.387,
+      "text": "He took patents on two alloys in nineteen oh seven and two more in nineteen twelve."
+    },
+    {
+      "section": 7,
+      "start": 431.737,
+      "end": 436.067,
+      "text": "His nineteen thirteen patent says the alloy \"makes excellent lathe tools.\""
+    },
+    {
+      "section": 7,
+      "start": 437.217,
+      "end": 438.753,
+      "text": "Why can it work red hot?"
+    },
+    {
+      "section": 7,
+      "start": 439.103,
+      "end": 441.109,
+      "text": "Nothing in it was ever quenched."
+    },
+    {
+      "section": 7,
+      "start": 441.459,
+      "end": 445.533,
+      "text": "As the molten alloy sets, the carbon does not hide inside iron."
+    },
+    {
+      "section": 7,
+      "start": 445.883,
+      "end": 451.665,
+      "text": "It forms hard chromium carbide crystals on its own, and tungsten adds carbide of its own."
+    },
+    {
+      "section": 7,
+      "start": 452.015,
+      "end": 454.895,
+      "text": "The hardness is already built into the crystals."
+    },
+    {
+      "section": 7,
+      "start": 455.245,
+      "end": 457.314,
+      "text": "There is no strained trap to open."
+    },
+    {
+      "section": 7,
+      "start": 458.464,
+      "end": 460.661,
+      "text": "Picture gravel set in concrete."
+    },
+    {
+      "section": 7,
+      "start": 461.011,
+      "end": 462.739,
+      "text": "The gravel does the work."
+    },
+    {
+      "section": 7,
+      "start": 463.089,
+      "end": 464.796,
+      "text": "The concrete just holds it."
+    },
+    {
+      "section": 7,
+      "start": 465.946,
+      "end": 469.594,
+      "text": "Heat cannot release carbon that is already part of a crystal."
+    },
+    {
+      "section": 7,
+      "start": 469.944,
+      "end": 474.424,
+      "text": "That is why Stellite does not need a quench, and why it does not lose a temper."
+    },
+    {
+      "section": 7,
+      "start": 475.574,
+      "end": 478.795,
+      "text": "So did Stellite finally stay hard at the glowing edge?"
+    },
+    {
+      "section": 7,
+      "start": 479.145,
+      "end": 480.041,
+      "text": "Not quite."
+    },
+    {
+      "section": 7,
+      "start": 480.391,
+      "end": 486.834,
+      "text": "One study of Stellite coatings found that hardness still decreased when they were heated to three hundred degrees."
+    },
+    {
+      "section": 7,
+      "start": 487.184,
+      "end": 490.832,
+      "text": "The real answer is stranger, and carbide shows it best."
+    },
+    {
+      "section": 8,
+      "start": 492.782,
+      "end": 494.489,
+      "text": "Stellite shows the idea."
+    },
+    {
+      "section": 8,
+      "start": 494.839,
+      "end": 496.737,
+      "text": "Carbide takes it all the way."
+    },
+    {
+      "section": 8,
+      "start": 497.087,
+      "end": 502.805,
+      "text": "Tungsten carbide is a compound of tungsten and carbon, and it is a crystal, not a trap."
+    },
+    {
+      "section": 8,
+      "start": 503.155,
+      "end": 512.371,
+      "text": "It rates about nine to nine and a half on the scale where diamond is ten, and it melts at around two thousand seven hundred and eighty degrees Celsius."
+    },
+    {
+      "section": 8,
+      "start": 512.721,
+      "end": 516.113,
+      "text": "A cutting edge at seven hundred is nowhere near that."
+    },
+    {
+      "section": 8,
+      "start": 517.263,
+      "end": 523.449,
+      "text": "On the Vickers scale, which we meet again in a moment, pure tungsten carbide reads around twenty-six hundred."
+    },
+    {
+      "section": 8,
+      "start": 523.799,
+      "end": 527.597,
+      "text": "But nobody melts and casts a compound that melts at that heat."
+    },
+    {
+      "section": 8,
+      "start": 527.947,
+      "end": 534.133,
+      "text": "So makers mix the powder with cobalt, press it, and bake it at fourteen hundred to sixteen hundred degrees."
+    },
+    {
+      "section": 8,
+      "start": 534.483,
+      "end": 538.771,
+      "text": "The cobalt melts, wets the grains, and sets as a metal glue around them."
+    },
+    {
+      "section": 8,
+      "start": 539.121,
+      "end": 546.247,
+      "text": "In nineteen twenty-six the German firm Krupp sold this under the name Widia, short for \"like diamond\" in German."
+    },
+    {
+      "section": 8,
+      "start": 547.397,
+      "end": 550.746,
+      "text": "Now the carbide grains hold no strained trap either."
+    },
+    {
+      "section": 8,
+      "start": 551.096,
+      "end": 553.784,
+      "text": "Nothing in them is waiting to be undone."
+    },
+    {
+      "section": 8,
+      "start": 554.134,
+      "end": 555.777,
+      "text": "So the problem is solved?"
+    },
+    {
+      "section": 8,
+      "start": 556.127,
+      "end": 557.215,
+      "text": "Look at the glue."
+    },
+    {
+      "section": 9,
+      "start": 559.165,
+      "end": 559.847,
+      "text": "No."
+    },
+    {
+      "section": 9,
+      "start": 560.197,
+      "end": 561.755,
+      "text": "Here is the reversal."
+    },
+    {
+      "section": 9,
+      "start": 562.105,
+      "end": 570.851,
+      "text": "One test measured grades of carbide on the Vickers scale, where a diamond pyramid is pressed into the metal and a smaller dent means a bigger number."
+    },
+    {
+      "section": 9,
+      "start": 571.201,
+      "end": 575.916,
+      "text": "At room temperature one grade measured one thousand eight hundred and seventy."
+    },
+    {
+      "section": 9,
+      "start": 576.266,
+      "end": 582.197,
+      "text": "At the temperature modelled for fast cutting, the edge was down to about six hundred and ninety-four."
+    },
+    {
+      "section": 9,
+      "start": 583.347,
+      "end": 585.715,
+      "text": "That is a loss of more than half."
+    },
+    {
+      "section": 9,
+      "start": 586.065,
+      "end": 591.163,
+      "text": "A second grade went from fourteen hundred and sixty to six hundred and eighty-eight."
+    },
+    {
+      "section": 9,
+      "start": 592.313,
+      "end": 594.084,
+      "text": "The cause is the glue."
+    },
+    {
+      "section": 9,
+      "start": 594.434,
+      "end": 600.962,
+      "text": "The study says that above six hundred degrees the cobalt binder gets plastic, meaning it starts to flow."
+    },
+    {
+      "section": 9,
+      "start": 601.312,
+      "end": 604.384,
+      "text": "A grade with less binder held its hardness better."
+    },
+    {
+      "section": 9,
+      "start": 604.734,
+      "end": 610.942,
+      "text": "The authors conclude that \"a low metal binder content is very favorable for high hot hardness.\""
+    },
+    {
+      "section": 9,
+      "start": 612.092,
+      "end": 614.353,
+      "text": "So carbide does not stay hard."
+    },
+    {
+      "section": 9,
+      "start": 614.703,
+      "end": 616.517,
+      "text": "It falls, like every metal."
+    },
+    {
+      "section": 9,
+      "start": 616.867,
+      "end": 620.152,
+      "text": "How can a tool that loses half its hardness still win?"
+    },
+    {
+      "section": 9,
+      "start": 621.302,
+      "end": 623.67,
+      "text": "The answer is a line, not a number."
+    },
+    {
+      "section": 9,
+      "start": 624.02,
+      "end": 627.668,
+      "text": "It simply starts so high that what is left is still enough."
+    },
+    {
+      "section": 9,
+      "start": 628.018,
+      "end": 633.671,
+      "text": "The tool only has to stay harder than the steel it cuts, and only while the edge is in the cut."
+    },
+    {
+      "section": 9,
+      "start": 634.021,
+      "end": 637.328,
+      "text": "A plain steel tool drops below that line at red heat."
+    },
+    {
+      "section": 9,
+      "start": 637.678,
+      "end": 639.086,
+      "text": "Carbide does not."
+    },
+    {
+      "section": 10,
+      "start": 641.036,
+      "end": 643.127,
+      "text": "Here is how a specialist sees it."
+    },
+    {
+      "section": 10,
+      "start": 643.477,
+      "end": 650.197,
+      "text": "Carbide inserts, the small tips that clamp onto a lathe or a milling cutter, do much of the cutting in machine shops."
+    },
+    {
+      "section": 10,
+      "start": 650.547,
+      "end": 654.365,
+      "text": "Carbide button bits chew through rock in mines and tunnels."
+    },
+    {
+      "section": 10,
+      "start": 654.715,
+      "end": 660.369,
+      "text": "Since the mid-nineteen-sixties, carbide rolls have also pressed hot and cold steel in mills."
+    },
+    {
+      "section": 10,
+      "start": 661.519,
+      "end": 664.484,
+      "text": "Look inside a carbide tip with a microscope."
+    },
+    {
+      "section": 10,
+      "start": 664.834,
+      "end": 666.562,
+      "text": "The grains are tiny."
+    },
+    {
+      "section": 10,
+      "start": 666.912,
+      "end": 675.744,
+      "text": "In the early years, grains between half a micron and three microns counted as fine, and modern grades reach twenty to fifty billionths of a metre."
+    },
+    {
+      "section": 10,
+      "start": 676.094,
+      "end": 684.905,
+      "text": "Even the coarse ones are many times thinner than a hair, and an alloy called Pobedit is about ninety percent carbide and ten percent cobalt glue."
+    },
+    {
+      "section": 10,
+      "start": 686.055,
+      "end": 688.785,
+      "text": "Stellite shows up where heat and wear meet."
+    },
+    {
+      "section": 10,
+      "start": 689.135,
+      "end": 692.186,
+      "text": "Which of its uses sits inside a human chest?"
+    },
+    {
+      "section": 10,
+      "start": 692.536,
+      "end": 697.827,
+      "text": "It faces valve seats in process plants and engines, and lines pumps and impellers."
+    },
+    {
+      "section": 10,
+      "start": 698.177,
+      "end": 704.491,
+      "text": "The cage of the Starr-Edwards artificial heart valve, first implanted in nineteen sixty, was made of it."
+    },
+    {
+      "section": 10,
+      "start": 705.641,
+      "end": 707.668,
+      "text": "Put the numbers side by side."
+    },
+    {
+      "section": 10,
+      "start": 708.018,
+      "end": 713.906,
+      "text": "High-speed steel is quoted as holding significant hardness to around five hundred degrees."
+    },
+    {
+      "section": 10,
+      "start": 714.256,
+      "end": 718.096,
+      "text": "A carbide edge works at seven hundred and more, and still cuts."
+    },
+    {
+      "section": 10,
+      "start": 719.246,
+      "end": 721.891,
+      "text": "Your own kitchen carries the same lesson."
+    },
+    {
+      "section": 10,
+      "start": 722.241,
+      "end": 728.983,
+      "text": "Grind a knife on a dry wheel until the edge turns blue, and the steel has reached about three hundred degrees."
+    },
+    {
+      "section": 10,
+      "start": 729.333,
+      "end": 733.429,
+      "text": "The color is a warning that hardness has already begun to drain."
+    },
+    {
+      "section": 11,
+      "start": 735.379,
+      "end": 737.171,
+      "text": "Here is a question for you."
+    },
+    {
+      "section": 11,
+      "start": 737.521,
+      "end": 741.659,
+      "text": "Stellite holds hardness with carbide crystals in a cobalt metal."
+    },
+    {
+      "section": 11,
+      "start": 742.009,
+      "end": 745.764,
+      "text": "Carbide holds it with stone-hard grains in a cobalt glue."
+    },
+    {
+      "section": 11,
+      "start": 746.114,
+      "end": 749.655,
+      "text": "If you had to trust one on a red-hot edge, which would it be?"
+    },
+    {
+      "section": 11,
+      "start": 750.005,
+      "end": 751.456,
+      "text": "Tell me in the comments."
+    },
+    {
+      "section": 11,
+      "start": 752.606,
+      "end": 760.329,
+      "text": "If this surprised you, the video on screen now tells the story of Stellite, and the next one ranks the red-hot cutting alloys."
+    },
+    {
+      "section": 11,
+      "start": 760.679,
+      "end": 764.369,
+      "text": "Watch one next, and subscribe so you do not miss the following one."
+    },
+    {
+      "section": 11,
+      "start": 765.519,
+      "end": 769.914,
+      "text": "A lathe tool glows dull red and still peels a ribbon off solid steel."
+    },
+    {
+      "section": 11,
+      "start": 770.264,
+      "end": 776.899,
+      "text": "Now you know how: the hardness is built into crystals that heat cannot unlock, and what is left is still enough."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 778.849
+}

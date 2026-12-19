@@ -1006,7 +1006,9 @@
       "fmt": "explainer",
       "title": "Steel Goes Soft When Red Hot. So Why Does One Alloy Stay Hard?",
       "brief": "Priority (Murat 2026-12-18, from the Short 'The alloy that stayed hard when steel went soft', 1,168 views, 121 percent average viewed). Mechanism episode, not a second Stellite biography (001 already tells the history and 059 the red-hardness ranking): why steel softens with heat (carbon leaves the martensite, tempering), what is different in a cobalt-chromium-tungsten alloy and in carbide (stable carbides, no iron to temper), shown with diagrams. Do not repeat 001 or 059 scenes or their title form. Title per the 2026-12-18 rule. Diagram episode: build it with the \"diagram\" shot type (prompts/shots-gen.md rules 9 and 10, long hold is the A/B), first diagram by about 0:28. Close with the spoken end-screen pointer to the Stellite video (001) and the red-hot alloys video (059), the two films this one continues; their viewers are who it is for.",
-      "status": "todo"
+      "status": "done",
+      "date": "2026-12-19",
+      "url": "https://youtu.be/HBp7TLWROVg"
     }
   ]
 }

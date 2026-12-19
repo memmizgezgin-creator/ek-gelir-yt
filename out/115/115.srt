@@ -1,0 +1,990 @@
+1
+00:00:01,000 --> 00:00:05,395
+A lathe tool glows dull red and still
+peels a ribbon off solid steel.
+
+2
+00:00:06,545 --> 00:00:10,257
+To cut steel fast, an edge must glow red
+and stay hard.
+
+3
+00:00:10,607 --> 00:00:11,503
+So how?
+
+4
+00:00:11,853 --> 00:00:13,623
+Red-hot steel is soft.
+
+5
+00:00:13,973 --> 00:00:18,304
+Let the edge go soft and it wears, and a
+worn edge runs even hotter.
+
+6
+00:00:19,454 --> 00:00:24,779
+Trapped carbon, a blue blade, alloy steel,
+a cobalt metal, stone-hard grains in a
+
+7
+00:00:24,779 --> 00:00:25,107
+glue.
+
+8
+00:00:26,257 --> 00:00:30,801
+The hardness of steel is carbon, locked in
+place, and heat opens the lock.
+
+9
+00:00:31,151 --> 00:00:34,117
+A kitchen knife left in a fire turns blue.
+
+10
+00:00:34,467 --> 00:00:36,259
+That color is the warning.
+
+11
+00:00:38,209 --> 00:00:43,333
+Steel begins to glow at about five hundred
+and twenty-five degrees Celsius, which is
+
+12
+00:00:43,333 --> 00:00:45,590
+nearly a thousand degrees Fahrenheit.
+
+13
+00:00:45,940 --> 00:00:49,332
+Below that point a hot bar gives off heat
+you cannot see.
+
+14
+00:00:49,682 --> 00:00:51,517
+Above it, you see dull red.
+
+15
+00:00:51,867 --> 00:00:57,020
+The scientist John Draper identified this
+in eighteen forty-seven, and the point
+
+16
+00:00:57,020 --> 00:00:58,501
+still carries his name.
+
+17
+00:00:58,851 --> 00:01:01,262
+So how hot does a cutting edge run?
+
+18
+00:01:02,412 --> 00:01:05,740
+A lathe spins a bar of steel against a
+fixed tool.
+
+19
+00:01:06,090 --> 00:01:10,995
+The tool shears off a thin chip, and all
+that shoving turns into heat, right at the
+
+20
+00:01:10,995 --> 00:01:11,231
+tip.
+
+21
+00:01:12,381 --> 00:01:17,517
+One study modelled a carbide tool cutting
+at one hundred and twenty to one hundred
+
+22
+00:01:17,517 --> 00:01:19,208
+and eighty metres a minute.
+
+23
+00:01:19,558 --> 00:01:24,221
+The edge reached between six hundred and
+seventy and eight hundred and twenty
+
+24
+00:01:24,221 --> 00:01:25,190
+degrees Celsius.
+
+25
+00:01:25,540 --> 00:01:30,017
+The authors write that process
+temperatures of seven hundred degrees and
+
+26
+00:01:30,017 --> 00:01:31,385
+more occur in cutting.
+
+27
+00:01:31,735 --> 00:01:34,189
+Could any tool steel really survive that?
+
+28
+00:01:35,339 --> 00:01:37,280
+Here is a nasty detail.
+
+29
+00:01:37,630 --> 00:01:40,958
+The same study found that a duller edge
+runs hotter.
+
+30
+00:01:41,308 --> 00:01:46,184
+Rounding the edge from thirty to sixty
+microns, about the width of a fine hair,
+
+31
+00:01:46,184 --> 00:01:50,567
+raised the peak from seven hundred and
+seventy-one to eight hundred and
+
+32
+00:01:50,567 --> 00:01:51,740
+twenty-one degrees.
+
+33
+00:01:52,090 --> 00:01:55,567
+A little wear makes more heat, and more
+heat makes more wear.
+
+34
+00:01:55,917 --> 00:01:57,645
+Where does that spiral stop?
+
+35
+00:01:58,795 --> 00:02:03,489
+So the tip works above the glow point, and
+a softening tip would make that worse.
+
+36
+00:02:03,839 --> 00:02:06,249
+Plain hardened steel cannot live there.
+
+37
+00:02:06,599 --> 00:02:07,431
+Why not?
+
+38
+00:02:07,781 --> 00:02:10,597
+To see it, you first need to know what
+made it hard.
+
+39
+00:02:12,547 --> 00:02:15,214
+Steel is iron with a little carbon in it.
+
+40
+00:02:15,564 --> 00:02:20,506
+Heat it far above the glow point and the
+iron crystal opens up and swallows the
+
+41
+00:02:20,506 --> 00:02:22,945
+carbon, the way hot tea swallows sugar.
+
+42
+00:02:24,095 --> 00:02:27,637
+Now quench it, which means plunge it into
+water or oil.
+
+43
+00:02:27,987 --> 00:02:32,787
+The steel cools so fast that the carbon
+atoms have no time to move out.
+
+44
+00:02:33,137 --> 00:02:37,646
+They stay trapped inside the iron, and the
+crystal is forced into a stretched,
+
+45
+00:02:37,646 --> 00:02:38,513
+strained shape.
+
+46
+00:02:38,863 --> 00:02:41,167
+Metallurgists call this martensite.
+
+47
+00:02:41,517 --> 00:02:46,778
+One standard description is "a highly
+strained body-centered tetragonal form,"
+
+48
+00:02:46,778 --> 00:02:48,599
+supersaturated with carbon.
+
+49
+00:02:49,749 --> 00:02:51,456
+Why does that make it hard?
+
+50
+00:02:51,806 --> 00:02:55,753
+The strained crystal is full of tiny flaws
+that block each other.
+
+51
+00:02:56,103 --> 00:02:59,452
+Think of a crowded lift where nobody can
+shift an elbow.
+
+52
+00:02:59,802 --> 00:03:02,981
+Push a point into that crowd and it barely
+goes in.
+
+53
+00:03:03,331 --> 00:03:06,125
+That resistance to being pushed is
+hardness.
+
+54
+00:03:07,275 --> 00:03:10,646
+So the hardness is stored, like a spring
+held compressed.
+
+55
+00:03:10,996 --> 00:03:13,001
+It is not a quality of iron.
+
+56
+00:03:13,351 --> 00:03:16,039
+It is a state, and a state can be undone.
+
+57
+00:03:16,389 --> 00:03:17,520
+What undoes it?
+
+58
+00:03:19,470 --> 00:03:22,563
+Heat gives the trapped carbon the energy
+to move.
+
+59
+00:03:22,913 --> 00:03:27,884
+The atoms drift to flaws in the crystal
+and clump into tiny carbide crumbs.
+
+60
+00:03:28,234 --> 00:03:32,693
+With more heat the crumbs turn into a
+stable compound called cementite.
+
+61
+00:03:33,043 --> 00:03:37,903
+The martensite loses its carbon, the
+strain drains away, and the steel goes
+
+62
+00:03:37,903 --> 00:03:38,227
+soft.
+
+63
+00:03:38,577 --> 00:03:40,262
+This is called tempering.
+
+64
+00:03:41,412 --> 00:03:43,972
+You might think softening is only a loss.
+
+65
+00:03:44,322 --> 00:03:45,666
+It is the opposite.
+
+66
+00:03:46,016 --> 00:03:50,219
+Fully hard steel is brittle, and a blade
+that hard can chip or snap.
+
+67
+00:03:50,569 --> 00:03:52,873
+So blacksmiths soften it on purpose.
+
+68
+00:03:53,223 --> 00:03:57,825
+Between about one hundred and fifty and
+two hundred degrees Celsius, a little
+
+69
+00:03:57,825 --> 00:04:00,455
+brittleness goes and only a little
+hardness.
+
+70
+00:04:00,805 --> 00:04:05,711
+Dark blue, the color on a heated blade,
+marks about three hundred and ten degrees.
+
+71
+00:04:06,061 --> 00:04:11,133
+Between five hundred and forty and six
+hundred degrees, a tempering table lists a
+
+72
+00:04:11,133 --> 00:04:13,763
+significant loss of strength and hardness.
+
+73
+00:04:14,913 --> 00:04:18,177
+That is exactly the range of a working
+cutting edge.
+
+74
+00:04:18,527 --> 00:04:23,007
+A plain hardened tool at the glow point is
+a spring with its catch released.
+
+75
+00:04:24,157 --> 00:04:25,927
+Quick guess before we go on.
+
+76
+00:04:26,277 --> 00:04:30,352
+If heat frees the carbon, what would you
+add to steel to hold it in place?
+
+77
+00:04:30,702 --> 00:04:32,153
+Say it in the comments.
+
+78
+00:04:34,103 --> 00:04:36,919
+For a long time that heat set the speed
+limit.
+
+79
+00:04:37,269 --> 00:04:40,042
+Run the lathe faster and the tool
+softened.
+
+80
+00:04:40,392 --> 00:04:44,904
+Then, in eighteen ninety-nine and nineteen
+hundred, Frederick Taylor and Maunsel
+
+81
+00:04:44,904 --> 00:04:49,190
+White, working at the Bethlehem Steel
+works in Pennsylvania, tried something
+
+82
+00:04:49,190 --> 00:04:50,205
+that looked wrong.
+
+83
+00:04:50,555 --> 00:04:55,122
+They heated tool steels to much higher
+temperatures than anyone thought wise
+
+84
+00:04:55,122 --> 00:04:56,443
+before quenching them.
+
+85
+00:04:57,593 --> 00:05:02,343
+Their patent claims heating to at least
+seventeen hundred and twenty-five degrees
+
+86
+00:05:02,343 --> 00:05:06,858
+Fahrenheit, cooling fast, and then
+reheating the steel again at between seven
+
+87
+00:05:06,858 --> 00:05:09,028
+hundred and twelve hundred and sixty.
+
+88
+00:05:09,378 --> 00:05:14,221
+The result let cutting speed triple, from
+thirty to ninety feet of surface a minute.
+
+89
+00:05:14,571 --> 00:05:17,856
+A shop could run the same lathe three
+times as fast.
+
+90
+00:05:19,006 --> 00:05:23,606
+At the Paris Exposition of nineteen
+hundred, the demonstration caused a
+
+91
+00:05:23,606 --> 00:05:24,254
+sensation.
+
+92
+00:05:25,404 --> 00:05:28,220
+Their patent names air-hardening tool
+steel.
+
+93
+00:05:28,570 --> 00:05:30,277
+What made that steel special?
+
+94
+00:05:30,627 --> 00:05:33,443
+Here is the first sign of the real answer.
+
+95
+00:05:35,393 --> 00:05:38,870
+Some metals hold carbon more tightly than
+iron does.
+
+96
+00:05:39,220 --> 00:05:43,984
+Chromium, vanadium, molybdenum and
+tungsten grab carbon and form their own
+
+97
+00:05:43,984 --> 00:05:46,559
+carbides, which are small hard crystals.
+
+98
+00:05:46,909 --> 00:05:50,749
+Those crystals do not let go until the
+steel is much hotter.
+
+99
+00:05:51,099 --> 00:05:55,985
+A standard tempering reference says these
+metals precipitate with carbon, "which
+
+100
+00:05:55,985 --> 00:05:58,672
+delays softening until higher
+temperatures."
+
+101
+00:05:59,822 --> 00:06:02,062
+High-speed steel is built on this.
+
+102
+00:06:02,412 --> 00:06:06,832
+About ten percent of tungsten and
+molybdenum together is said to keep its
+
+103
+00:06:06,832 --> 00:06:08,769
+hardness at the heat of cutting.
+
+104
+00:06:09,119 --> 00:06:12,938
+Cobalt, added in some grades, increases
+heat resistance.
+
+105
+00:06:13,288 --> 00:06:19,431
+The grade called M42 carries eight percent
+cobalt and is described as having superior
+
+106
+00:06:19,431 --> 00:06:20,371
+red hardness.
+
+107
+00:06:20,721 --> 00:06:24,049
+That is the trade word for keeping
+hardness while glowing.
+
+108
+00:06:24,399 --> 00:06:29,111
+One heat-treatment reference says these
+steels hold significant hardness up to
+
+109
+00:06:29,111 --> 00:06:30,863
+five hundred degrees Celsius.
+
+110
+00:06:32,013 --> 00:06:33,421
+But it is still steel.
+
+111
+00:06:33,771 --> 00:06:36,032
+It still has the iron and the trap.
+
+112
+00:06:36,382 --> 00:06:38,110
+Delay is not escape.
+
+113
+00:06:39,260 --> 00:06:42,844
+So could you build a cutting metal with
+almost no iron at all?
+
+114
+00:06:44,794 --> 00:06:49,231
+A man in Kokomo, Indiana, Elwood Haynes,
+tried exactly that.
+
+115
+00:06:49,581 --> 00:06:54,712
+His alloy was cobalt-based, with chromium
+up to a third and tungsten up to nearly a
+
+116
+00:06:54,712 --> 00:06:56,813
+fifth of it, and plenty of carbon.
+
+117
+00:06:57,163 --> 00:06:58,507
+He called it Stellite.
+
+118
+00:06:59,657 --> 00:07:02,431
+It turned out the alloy was never meant
+for lathes.
+
+119
+00:07:02,781 --> 00:07:05,746
+Haynes first wanted cutlery that would not
+stain.
+
+120
+00:07:06,096 --> 00:07:11,387
+He took patents on two alloys in nineteen
+oh seven and two more in nineteen twelve.
+
+121
+00:07:11,737 --> 00:07:16,067
+His nineteen thirteen patent says the
+alloy "makes excellent lathe tools."
+
+122
+00:07:17,217 --> 00:07:18,753
+Why can it work red hot?
+
+123
+00:07:19,103 --> 00:07:21,109
+Nothing in it was ever quenched.
+
+124
+00:07:21,459 --> 00:07:25,533
+As the molten alloy sets, the carbon does
+not hide inside iron.
+
+125
+00:07:25,883 --> 00:07:31,402
+It forms hard chromium carbide crystals on
+its own, and tungsten adds carbide of its
+
+126
+00:07:31,402 --> 00:07:31,665
+own.
+
+127
+00:07:32,015 --> 00:07:34,895
+The hardness is already built into the
+crystals.
+
+128
+00:07:35,245 --> 00:07:37,314
+There is no strained trap to open.
+
+129
+00:07:38,464 --> 00:07:40,661
+Picture gravel set in concrete.
+
+130
+00:07:41,011 --> 00:07:42,739
+The gravel does the work.
+
+131
+00:07:43,089 --> 00:07:44,796
+The concrete just holds it.
+
+132
+00:07:45,946 --> 00:07:49,594
+Heat cannot release carbon that is already
+part of a crystal.
+
+133
+00:07:49,944 --> 00:07:54,424
+That is why Stellite does not need a
+quench, and why it does not lose a temper.
+
+134
+00:07:55,574 --> 00:07:58,795
+So did Stellite finally stay hard at the
+glowing edge?
+
+135
+00:07:59,145 --> 00:08:00,041
+Not quite.
+
+136
+00:08:00,391 --> 00:08:05,010
+One study of Stellite coatings found that
+hardness still decreased when they were
+
+137
+00:08:05,010 --> 00:08:06,834
+heated to three hundred degrees.
+
+138
+00:08:07,184 --> 00:08:10,832
+The real answer is stranger, and carbide
+shows it best.
+
+139
+00:08:12,782 --> 00:08:14,489
+Stellite shows the idea.
+
+140
+00:08:14,839 --> 00:08:16,737
+Carbide takes it all the way.
+
+141
+00:08:17,087 --> 00:08:22,472
+Tungsten carbide is a compound of tungsten
+and carbon, and it is a crystal, not a
+
+142
+00:08:22,472 --> 00:08:22,805
+trap.
+
+143
+00:08:23,155 --> 00:08:28,070
+It rates about nine to nine and a half on
+the scale where diamond is ten, and it
+
+144
+00:08:28,070 --> 00:08:32,371
+melts at around two thousand seven hundred
+and eighty degrees Celsius.
+
+145
+00:08:32,721 --> 00:08:36,113
+A cutting edge at seven hundred is nowhere
+near that.
+
+146
+00:08:37,263 --> 00:08:41,960
+On the Vickers scale, which we meet again
+in a moment, pure tungsten carbide reads
+
+147
+00:08:41,960 --> 00:08:43,449
+around twenty-six hundred.
+
+148
+00:08:43,799 --> 00:08:47,597
+But nobody melts and casts a compound that
+melts at that heat.
+
+149
+00:08:47,947 --> 00:08:52,557
+So makers mix the powder with cobalt,
+press it, and bake it at fourteen hundred
+
+150
+00:08:52,557 --> 00:08:54,133
+to sixteen hundred degrees.
+
+151
+00:08:54,483 --> 00:08:58,771
+The cobalt melts, wets the grains, and
+sets as a metal glue around them.
+
+152
+00:08:59,121 --> 00:09:04,000
+In nineteen twenty-six the German firm
+Krupp sold this under the name Widia,
+
+153
+00:09:04,000 --> 00:09:06,247
+short for "like diamond" in German.
+
+154
+00:09:07,397 --> 00:09:10,746
+Now the carbide grains hold no strained
+trap either.
+
+155
+00:09:11,096 --> 00:09:13,784
+Nothing in them is waiting to be undone.
+
+156
+00:09:14,134 --> 00:09:15,777
+So the problem is solved?
+
+157
+00:09:16,127 --> 00:09:17,215
+Look at the glue.
+
+158
+00:09:19,165 --> 00:09:19,847
+No.
+
+159
+00:09:20,197 --> 00:09:21,755
+Here is the reversal.
+
+160
+00:09:22,105 --> 00:09:27,069
+One test measured grades of carbide on the
+Vickers scale, where a diamond pyramid is
+
+161
+00:09:27,069 --> 00:09:30,851
+pressed into the metal and a smaller dent
+means a bigger number.
+
+162
+00:09:31,201 --> 00:09:35,916
+At room temperature one grade measured one
+thousand eight hundred and seventy.
+
+163
+00:09:36,266 --> 00:09:40,773
+At the temperature modelled for fast
+cutting, the edge was down to about six
+
+164
+00:09:40,773 --> 00:09:42,197
+hundred and ninety-four.
+
+165
+00:09:43,347 --> 00:09:45,715
+That is a loss of more than half.
+
+166
+00:09:46,065 --> 00:09:51,163
+A second grade went from fourteen hundred
+and sixty to six hundred and eighty-eight.
+
+167
+00:09:52,313 --> 00:09:54,084
+The cause is the glue.
+
+168
+00:09:54,434 --> 00:09:59,314
+The study says that above six hundred
+degrees the cobalt binder gets plastic,
+
+169
+00:09:59,314 --> 00:10:00,962
+meaning it starts to flow.
+
+170
+00:10:01,312 --> 00:10:04,384
+A grade with less binder held its hardness
+better.
+
+171
+00:10:04,734 --> 00:10:10,017
+The authors conclude that "a low metal
+binder content is very favorable for high
+
+172
+00:10:10,017 --> 00:10:10,942
+hot hardness."
+
+173
+00:10:12,092 --> 00:10:14,353
+So carbide does not stay hard.
+
+174
+00:10:14,703 --> 00:10:16,517
+It falls, like every metal.
+
+175
+00:10:16,867 --> 00:10:20,152
+How can a tool that loses half its
+hardness still win?
+
+176
+00:10:21,302 --> 00:10:23,670
+The answer is a line, not a number.
+
+177
+00:10:24,020 --> 00:10:27,668
+It simply starts so high that what is left
+is still enough.
+
+178
+00:10:28,018 --> 00:10:33,010
+The tool only has to stay harder than the
+steel it cuts, and only while the edge is
+
+179
+00:10:33,010 --> 00:10:33,671
+in the cut.
+
+180
+00:10:34,021 --> 00:10:37,328
+A plain steel tool drops below that line
+at red heat.
+
+181
+00:10:37,678 --> 00:10:39,086
+Carbide does not.
+
+182
+00:10:41,036 --> 00:10:43,127
+Here is how a specialist sees it.
+
+183
+00:10:43,477 --> 00:10:48,343
+Carbide inserts, the small tips that clamp
+onto a lathe or a milling cutter, do much
+
+184
+00:10:48,343 --> 00:10:50,197
+of the cutting in machine shops.
+
+185
+00:10:50,547 --> 00:10:54,365
+Carbide button bits chew through rock in
+mines and tunnels.
+
+186
+00:10:54,715 --> 00:10:59,810
+Since the mid-nineteen-sixties, carbide
+rolls have also pressed hot and cold steel
+
+187
+00:10:59,810 --> 00:11:00,369
+in mills.
+
+188
+00:11:01,519 --> 00:11:04,484
+Look inside a carbide tip with a
+microscope.
+
+189
+00:11:04,834 --> 00:11:06,562
+The grains are tiny.
+
+190
+00:11:06,912 --> 00:11:11,968
+In the early years, grains between half a
+micron and three microns counted as fine,
+
+191
+00:11:11,968 --> 00:11:15,744
+and modern grades reach twenty to fifty
+billionths of a metre.
+
+192
+00:11:16,094 --> 00:11:20,744
+Even the coarse ones are many times
+thinner than a hair, and an alloy called
+
+193
+00:11:20,744 --> 00:11:24,905
+Pobedit is about ninety percent carbide
+and ten percent cobalt glue.
+
+194
+00:11:26,055 --> 00:11:28,785
+Stellite shows up where heat and wear
+meet.
+
+195
+00:11:29,135 --> 00:11:32,186
+Which of its uses sits inside a human
+chest?
+
+196
+00:11:32,536 --> 00:11:37,827
+It faces valve seats in process plants and
+engines, and lines pumps and impellers.
+
+197
+00:11:38,177 --> 00:11:43,143
+The cage of the Starr-Edwards artificial
+heart valve, first implanted in nineteen
+
+198
+00:11:43,143 --> 00:11:44,491
+sixty, was made of it.
+
+199
+00:11:45,641 --> 00:11:47,668
+Put the numbers side by side.
+
+200
+00:11:48,018 --> 00:11:52,847
+High-speed steel is quoted as holding
+significant hardness to around five
+
+201
+00:11:52,847 --> 00:11:53,906
+hundred degrees.
+
+202
+00:11:54,256 --> 00:11:58,096
+A carbide edge works at seven hundred and
+more, and still cuts.
+
+203
+00:11:59,246 --> 00:12:01,891
+Your own kitchen carries the same lesson.
+
+204
+00:12:02,241 --> 00:12:07,251
+Grind a knife on a dry wheel until the
+edge turns blue, and the steel has reached
+
+205
+00:12:07,251 --> 00:12:08,983
+about three hundred degrees.
+
+206
+00:12:09,333 --> 00:12:13,429
+The color is a warning that hardness has
+already begun to drain.
+
+207
+00:12:15,379 --> 00:12:17,171
+Here is a question for you.
+
+208
+00:12:17,521 --> 00:12:21,659
+Stellite holds hardness with carbide
+crystals in a cobalt metal.
+
+209
+00:12:22,009 --> 00:12:25,764
+Carbide holds it with stone-hard grains in
+a cobalt glue.
+
+210
+00:12:26,114 --> 00:12:29,655
+If you had to trust one on a red-hot edge,
+which would it be?
+
+211
+00:12:30,005 --> 00:12:31,456
+Tell me in the comments.
+
+212
+00:12:32,606 --> 00:12:37,734
+If this surprised you, the video on screen
+now tells the story of Stellite, and the
+
+213
+00:12:37,734 --> 00:12:40,329
+next one ranks the red-hot cutting alloys.
+
+214
+00:12:40,679 --> 00:12:44,369
+Watch one next, and subscribe so you do
+not miss the following one.
+
+215
+00:12:45,519 --> 00:12:49,914
+A lathe tool glows dull red and still
+peels a ribbon off solid steel.
+
+216
+00:12:50,264 --> 00:12:55,165
+Now you know how: the hardness is built
+into crystals that heat cannot unlock, and
+
+217
+00:12:55,165 --> 00:12:56,899
+what is left is still enough.
+
