@@ -1,0 +1,2034 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "beats": [
+  2,
+  13,
+  24,
+  44,
+  59,
+  72,
+  86,
+  105,
+  123,
+  137,
+  151,
+  163
+ ],
+ "shots": [
+  {
+   "s": 0,
+   "type": "illus",
+   "prompt": "Extreme close-up of a steel lathe cutting tool whose tip glows dull red, pressed against a spinning steel bar, a thin ribbon of steel peeling off, dark workshop",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "photo",
+   "file": "lathe-10.jpg",
+   "move": "right"
+  },
+  {
+   "s": 2,
+   "type": "words",
+   "lines": [
+    "SO HOW?",
+    "RED-HOT STEEL",
+    "IS SOFT"
+   ],
+   "punch": true
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "Close-up of a worn rounded cutting tool tip glowing bright orange-red against a spinning steel bar, small sparks, dark workshop",
+   "move": "left"
+  },
+  {
+   "s": 5,
+   "type": "words",
+   "lines": [
+    "TRAPPED CARBON",
+    "A BLUE BLADE",
+    "ALLOY STEEL",
+    "COBALT METAL"
+   ]
+  },
+  {
+   "s": 6,
+   "type": "illus",
+   "prompt": "A blacksmith's gloved hand holding a bar of steel with iron tongs in a glowing forge fire, workshop interior",
+   "move": "in"
+  },
+  {
+   "s": 7,
+   "type": "photo",
+   "file": "knife-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 8,
+   "type": "title",
+   "text": "HOW CAN RED STEEL STAY HARD?",
+   "prompt": "A cutting tool tip glowing dull red in a dark old workshop, dramatic rim light, mysterious mood"
+  },
+  {
+   "s": 9,
+   "type": "words",
+   "lines": [
+    "ABOUT 525 °C",
+    "STEEL BEGINS",
+    "TO GLOW"
+   ]
+  },
+  {
+   "s": 10,
+   "type": "illus",
+   "prompt": "A thick hot steel bar held in iron tongs in a dim workshop, no visible glow, faint heat shimmer in the air, a smith's hand",
+   "move": "right"
+  },
+  {
+   "s": 11,
+   "type": "illus",
+   "prompt": "The end of a steel bar glowing dull red in a dim workshop, close-up",
+   "move": "in"
+  },
+  {
+   "s": 12,
+   "type": "illus",
+   "prompt": "A mid-nineteenth-century scientist seen from behind in a dim room lit by daylight from one window, examining a heated iron bar glowing dull red held in tongs",
+   "move": "left",
+   "label": "John Draper, 1847"
+  },
+  {
+   "s": 13,
+   "type": "photo",
+   "file": "lathe-12.jpg",
+   "move": "in",
+   "punch": true
+  },
+  {
+   "s": 14,
+   "type": "photo",
+   "file": "lathe-11.jpg",
+   "move": "right"
+  },
+  {
+   "s": 15,
+   "type": "illus",
+   "prompt": "Close-up of a lathe tool shearing a thin steel chip from a spinning bar, the tip glowing orange-red where the chip leaves",
+   "move": "in"
+  },
+  {
+   "s": 16,
+   "type": "illus",
+   "prompt": "A lathe with a tool post and a small carbide-tipped cutting tool cutting a spinning steel bar fast, steel chips curling away, machine shop",
+   "move": "left"
+  },
+  {
+   "s": 17,
+   "type": "words",
+   "lines": [
+    "670–820 °C",
+    "AT THE CUTTING EDGE"
+   ]
+  },
+  {
+   "s": 18,
+   "type": "illus",
+   "prompt": "Pile of glowing orange steel chips curling off a lathe tool, close-up, dark background",
+   "move": "right"
+  },
+  {
+   "s": 19,
+   "type": "illus",
+   "prompt": "A machinist seen from behind looking at a glowing cutting tool tip on a lathe, workshop with tall windows",
+   "move": "in"
+  },
+  {
+   "s": 20,
+   "type": "illus",
+   "prompt": "Side view of a rounded dull cutting tool edge pressed into a steel bar, glowing hotter orange than the sharp edge beside it",
+   "move": "left"
+  },
+  {
+   "s": 22,
+   "type": "illus",
+   "prompt": "Extreme close-up of a cutting tool edge beside a single fine human hair for scale, shallow depth of field",
+   "move": "in"
+  },
+  {
+   "s": 23,
+   "type": "words",
+   "lines": [
+    "A LITTLE WEAR",
+    "MORE HEAT",
+    "MORE WEAR"
+   ]
+  },
+  {
+   "s": 24,
+   "type": "illus",
+   "prompt": "A worn lathe tool tip glowing red with a blunt edge and a blue-grey chip, close-up, spiralling heat shimmer",
+   "move": "right",
+   "punch": true
+  },
+  {
+   "s": 25,
+   "type": "photo",
+   "file": "lathe-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 26,
+   "type": "illus",
+   "prompt": "A plain hardened steel tool tip softening and drooping at red heat, glowing, pressed into a steel bar, close-up",
+   "move": "left"
+  },
+  {
+   "s": 28,
+   "type": "diagram",
+   "title": "WHAT MADE STEEL HARD",
+   "parts": [
+    {
+     "id": "fe",
+     "shape": "rect",
+     "box": [
+      30,
+      30,
+      70,
+      70
+     ]
+    },
+    {
+     "id": "c1",
+     "shape": "circle",
+     "c": [
+      40,
+      42
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "c2",
+     "shape": "circle",
+     "c": [
+      56,
+      38
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "c3",
+     "shape": "circle",
+     "c": [
+      48,
+      60
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "open",
+     "shape": "rect",
+     "box": [
+      26,
+      26,
+      74,
+      74
+     ]
+    },
+    {
+     "id": "quench",
+     "shape": "arrow",
+     "from": [
+      50,
+      18
+     ],
+     "to": [
+      50,
+      28
+     ]
+    },
+    {
+     "id": "flaws",
+     "shape": "line",
+     "from": [
+      36,
+      36
+     ],
+     "to": [
+      64,
+      64
+     ]
+    },
+    {
+     "id": "flaws2",
+     "shape": "line",
+     "from": [
+      36,
+      64
+     ],
+     "to": [
+      64,
+      36
+     ]
+    },
+    {
+     "id": "push",
+     "shape": "arrow",
+     "from": [
+      50,
+      16
+     ],
+     "to": [
+      50,
+      48
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "s": 28,
+     "show": [
+      "fe"
+     ],
+     "labels": [
+      {
+       "text": "STEEL IS IRON",
+       "at": [
+        50,
+        78
+       ],
+       "to": [
+        50,
+        70
+       ]
+      }
+     ]
+    },
+    {
+     "s": 29,
+     "show": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "accent": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "A LITTLE CARBON",
+       "at": [
+        50,
+        78
+       ],
+       "to": [
+        48,
+        60
+       ]
+      }
+     ]
+    },
+    {
+     "s": 30,
+     "hide": [
+      "fe"
+     ],
+     "show": [
+      "open"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "HEAT OPENS THE IRON CRYSTAL",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 31,
+     "show": [
+      "quench"
+     ],
+     "accent": [
+      "quench"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "QUENCH: INTO WATER OR OIL",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 32,
+     "hide": [
+      "open",
+      "quench"
+     ],
+     "show": [
+      "fe",
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "accent": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "CARBON TRAPPED INSIDE",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 34,
+     "clear": true,
+     "show": [],
+     "accent": [
+      "fe"
+     ],
+     "labels": [
+      {
+       "text": "MARTENSITE",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 35,
+     "clear": true,
+     "show": [],
+     "quote": {
+      "text": "a highly strained body-centered tetragonal form",
+      "by": "STANDARD DESCRIPTION OF MARTENSITE"
+     }
+    },
+    {
+     "s": 36,
+     "clear": true,
+     "show": [],
+     "labels": [
+      {
+       "text": "WHY DOES THAT MAKE IT HARD?",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 37,
+     "hide": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "show": [
+      "flaws",
+      "flaws2"
+     ],
+     "accent": [
+      "flaws",
+      "flaws2"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "TINY FLAWS BLOCK EACH OTHER",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 38,
+     "clear": true,
+     "show": [],
+     "labels": [
+      {
+       "text": "A CROWDED LIFT: NOBODY CAN SHIFT AN ELBOW",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 39,
+     "show": [
+      "push"
+     ],
+     "accent": [
+      "push"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "A POINT BARELY GOES IN",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 40,
+     "clear": true,
+     "show": [],
+     "labels": [
+      {
+       "text": "HARDNESS = RESISTANCE TO BEING PUSHED",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 41,
+   "type": "illus",
+   "prompt": "A heavy steel coil spring held tightly compressed in a vice on a workbench, workshop daylight",
+   "move": "in"
+  },
+  {
+   "s": 43,
+   "type": "words",
+   "lines": [
+    "HARDNESS IS A STATE",
+    "A STATE CAN BE",
+    "UNDONE"
+   ]
+  },
+  {
+   "s": 44,
+   "type": "illus",
+   "prompt": "A blacksmith holding a glowing blade over a forge, seen from behind, question mood, workshop",
+   "move": "right",
+   "punch": true
+  },
+  {
+   "s": 45,
+   "type": "diagram",
+   "title": "TEMPERING: LETTING THE CARBON MOVE",
+   "parts": [
+    {
+     "id": "fe",
+     "shape": "rect",
+     "box": [
+      30,
+      30,
+      70,
+      70
+     ]
+    },
+    {
+     "id": "c1",
+     "shape": "circle",
+     "c": [
+      40,
+      42
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "c2",
+     "shape": "circle",
+     "c": [
+      56,
+      38
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "c3",
+     "shape": "circle",
+     "c": [
+      48,
+      60
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "crumb1",
+     "shape": "circle",
+     "c": [
+      40,
+      42
+     ],
+     "r": 2.6,
+     "fill": "metal"
+    },
+    {
+     "id": "crumb2",
+     "shape": "circle",
+     "c": [
+      56,
+      38
+     ],
+     "r": 2.6,
+     "fill": "metal"
+    },
+    {
+     "id": "cem",
+     "shape": "circle",
+     "c": [
+      48,
+      56
+     ],
+     "r": 4.5,
+     "fill": "metal"
+    },
+    {
+     "id": "heat",
+     "shape": "arrow",
+     "from": [
+      50,
+      86
+     ],
+     "to": [
+      50,
+      72
+     ]
+    },
+    {
+     "id": "cut",
+     "shape": "line",
+     "from": [
+      20,
+      40
+     ],
+     "to": [
+      80,
+      40
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "s": 45,
+     "show": [
+      "fe",
+      "c1",
+      "c2",
+      "c3",
+      "heat"
+     ],
+     "accent": [
+      "heat"
+     ],
+     "labels": [
+      {
+       "text": "HEAT GIVES CARBON ENERGY",
+       "at": [
+        50,
+        80
+       ],
+       "to": [
+        50,
+        72
+       ]
+      }
+     ]
+    },
+    {
+     "s": 46,
+     "hide": [
+      "c1",
+      "c2",
+      "c3",
+      "heat"
+     ],
+     "show": [
+      "crumb1",
+      "crumb2"
+     ],
+     "accent": [
+      "crumb1",
+      "crumb2"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "CARBIDE CRUMBS",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 47,
+     "hide": [
+      "crumb1",
+      "crumb2"
+     ],
+     "show": [
+      "cem"
+     ],
+     "accent": [
+      "cem"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "CEMENTITE",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 48,
+     "clear": true,
+     "show": [],
+     "labels": [
+      {
+       "text": "THE STRAIN DRAINS AWAY",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 49,
+     "clear": true,
+     "show": [],
+     "accent": [
+      "fe"
+     ],
+     "labels": [
+      {
+       "text": "TEMPERING",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 50,
+   "type": "illus",
+   "prompt": "A blacksmith's workbench with a hardened steel knife blade beside a forge, questioning mood, daylight from a window",
+   "move": "in"
+  },
+  {
+   "s": 52,
+   "type": "illus",
+   "prompt": "A brittle hardened steel blade snapped in two on a workshop bench, close-up of the broken edge, daylight from a window",
+   "move": "left"
+  },
+  {
+   "s": 53,
+   "type": "photo",
+   "file": "quench-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 54,
+   "type": "diagram",
+   "title": "TEMPERING COLOURS AND TEMPERATURES",
+   "parts": [
+    {
+     "id": "ax",
+     "shape": "line",
+     "from": [
+      15,
+      75
+     ],
+     "to": [
+      85,
+      75
+     ]
+    },
+    {
+     "id": "low",
+     "shape": "rect",
+     "box": [
+      22,
+      60,
+      34,
+      75
+     ]
+    },
+    {
+     "id": "blue",
+     "shape": "rect",
+     "box": [
+      45,
+      50,
+      57,
+      75
+     ]
+    },
+    {
+     "id": "hot",
+     "shape": "rect",
+     "box": [
+      66,
+      66,
+      78,
+      75
+     ]
+    },
+    {
+     "id": "tl",
+     "shape": "text",
+     "at": [
+      28,
+      80
+     ],
+     "text": "150–200"
+    },
+    {
+     "id": "tb",
+     "shape": "text",
+     "at": [
+      51,
+      80
+     ],
+     "text": "310"
+    },
+    {
+     "id": "th",
+     "shape": "text",
+     "at": [
+      72,
+      80
+     ],
+     "text": "540–600"
+    }
+   ],
+   "steps": [
+    {
+     "s": 54,
+     "show": [
+      "ax",
+      "low",
+      "tl"
+     ],
+     "accent": [
+      "low"
+     ],
+     "labels": [
+      {
+       "text": "A LITTLE BRITTLENESS GOES, ONLY A LITTLE HARDNESS",
+       "at": [
+        50,
+        22
+       ]
+      }
+     ]
+    },
+    {
+     "s": 55,
+     "show": [
+      "blue",
+      "tb"
+     ],
+     "accent": [
+      "blue"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "DARK BLUE: ABOUT 310 °C",
+       "at": [
+        50,
+        22
+       ]
+      }
+     ]
+    },
+    {
+     "s": 56,
+     "show": [
+      "hot",
+      "th"
+     ],
+     "accent": [
+      "hot"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "SIGNIFICANT LOSS OF STRENGTH AND HARDNESS",
+       "at": [
+        50,
+        22
+       ]
+      }
+     ]
+    },
+    {
+     "s": 57,
+     "clear": true,
+     "show": [],
+     "accent": [
+      "hot",
+      "th"
+     ],
+     "labels": [
+      {
+       "text": "THE RANGE OF A WORKING CUTTING EDGE",
+       "at": [
+        50,
+        22
+       ]
+      }
+     ]
+    }
+   ],
+   "sub": "DEGREES CELSIUS"
+  },
+  {
+   "s": 58,
+   "type": "illus",
+   "prompt": "A hardened steel spring with its retaining catch just released, springing open, workshop bench close-up",
+   "move": "in"
+  },
+  {
+   "s": 59,
+   "type": "words",
+   "lines": [
+    "QUICK GUESS",
+    "WHAT HOLDS CARBON?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 60,
+   "type": "illus",
+   "prompt": "A thoughtful machinist seen from behind looking at a lathe in a dim workshop, hand on chin",
+   "move": "left"
+  },
+  {
+   "s": 62,
+   "type": "photo",
+   "file": "lathe-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 63,
+   "type": "photo",
+   "file": "lathe-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 64,
+   "type": "illus",
+   "prompt": "Two engineers in 1899 suits and bowler hats seen from behind in a large steel works, furnaces glowing, Pennsylvania, smoke and daylight",
+   "move": "left",
+   "label": "Bethlehem Steel works, 1899–1900"
+  },
+  {
+   "s": 65,
+   "type": "illus",
+   "prompt": "A tool steel bar glowing bright yellow-white in a furnace, tongs, intense heat, heavy steel works",
+   "move": "in"
+  },
+  {
+   "s": 66,
+   "type": "illus",
+   "prompt": "A steel worker in 1900 pulling a bright glowing tool steel bar from a furnace with long tongs, then a second furnace beside it at lower glow, steel works interior",
+   "move": "in"
+  },
+  {
+   "s": 67,
+   "type": "illus",
+   "prompt": "A lathe in a 1900 machine shop cutting steel at high speed, long blue steel chips flying, tool bit not glowing, machinists watching",
+   "move": "in"
+  },
+  {
+   "s": 68,
+   "type": "photo",
+   "file": "lathe-5.jpg",
+   "move": "right"
+  },
+  {
+   "s": 69,
+   "type": "illus",
+   "prompt": "A crowd of visitors in 1900 formal dress around a lathe demonstration at an exhibition hall, a hot steel shaving curling off a spinning bar, amazement",
+   "move": "left",
+   "label": "Paris Exposition, 1900"
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "A bar of dark air-cooled tool steel lying on an iron rack to cool in open air in a 1900 steel works, a worker in a cap watching",
+   "move": "right"
+  },
+  {
+   "s": 71,
+   "type": "illus",
+   "prompt": "A glowing red tool steel cutting bit held in a vice, mystery mood, close-up",
+   "move": "in"
+  },
+  {
+   "s": 72,
+   "type": "diagram",
+   "title": "WHY SOME METALS DELAY SOFTENING",
+   "parts": [
+    {
+     "id": "fe",
+     "shape": "rect",
+     "box": [
+      22,
+      40,
+      78,
+      66
+     ]
+    },
+    {
+     "id": "c1",
+     "shape": "circle",
+     "c": [
+      34,
+      50
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "c2",
+     "shape": "circle",
+     "c": [
+      48,
+      58
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "c3",
+     "shape": "circle",
+     "c": [
+      64,
+      48
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "k1",
+     "shape": "circle",
+     "c": [
+      34,
+      50
+     ],
+     "r": 3.2,
+     "fill": "metal"
+    },
+    {
+     "id": "k2",
+     "shape": "circle",
+     "c": [
+      48,
+      58
+     ],
+     "r": 3.2,
+     "fill": "metal"
+    },
+    {
+     "id": "k3",
+     "shape": "circle",
+     "c": [
+      64,
+      48
+     ],
+     "r": 3.2,
+     "fill": "metal"
+    },
+    {
+     "id": "heat",
+     "shape": "arrow",
+     "from": [
+      50,
+      84
+     ],
+     "to": [
+      50,
+      70
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "s": 72,
+     "show": [
+      "fe",
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "labels": [
+      {
+       "text": "IRON AND CARBON",
+       "at": [
+        50,
+        34
+       ]
+      }
+     ]
+    },
+    {
+     "s": 73,
+     "hide": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "show": [
+      "k1",
+      "k2",
+      "k3"
+     ],
+     "accent": [
+      "k1",
+      "k2",
+      "k3"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "CHROMIUM, VANADIUM, MOLYBDENUM, TUNGSTEN",
+       "at": [
+        50,
+        34
+       ]
+      },
+      {
+       "text": "SMALL HARD CARBIDE CRYSTALS",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    },
+    {
+     "s": 75,
+     "show": [
+      "heat"
+     ],
+     "accent": [
+      "heat"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "CRYSTALS HOLD UNTIL MUCH HOTTER",
+       "at": [
+        50,
+        34
+       ]
+      }
+     ]
+    },
+    {
+     "s": 76,
+     "clear": true,
+     "show": [],
+     "quote": {
+      "text": "which delays softening until higher temperatures",
+      "by": "A STANDARD TEMPERING REFERENCE"
+     }
+    }
+   ],
+   "punch": true
+  },
+  {
+   "s": 77,
+   "type": "illus",
+   "prompt": "A rack of finished high-speed steel lathe tool bits, square-section blocky bits with flat chisel tops, on a workshop shelf, daylight",
+   "move": "in"
+  },
+  {
+   "s": 78,
+   "type": "illus",
+   "prompt": "A high-speed steel lathe tool bit, glowing dull red at the tip, cutting steel in an early twentieth century workshop, close-up",
+   "move": "in"
+  },
+  {
+   "s": 79,
+   "type": "illus",
+   "prompt": "A tray of cobalt metal pieces and grey alloy bars on a workshop bench, plain surfaces, daylight",
+   "move": "right"
+  },
+  {
+   "s": 80,
+   "type": "words",
+   "lines": [
+    "M42: 8% COBALT",
+    "SUPERIOR RED",
+    "HARDNESS"
+   ]
+  },
+  {
+   "s": 81,
+   "type": "illus",
+   "prompt": "Steel cutting tool tip glowing orange-red while still shearing a steel chip, extreme close-up",
+   "move": "left"
+  },
+  {
+   "s": 82,
+   "type": "illus",
+   "prompt": "A lathe running high-speed steel tool bit cutting a bar, the tip glowing faint red, chips flying, 1920s workshop",
+   "move": "in"
+  },
+  {
+   "s": 83,
+   "type": "illus",
+   "prompt": "A hardened steel tool bit held in tongs, red at the tip, workshop bench, quiet moment",
+   "move": "left"
+  },
+  {
+   "s": 86,
+   "type": "illus",
+   "prompt": "A lathe tool with a bright cobalt-grey alloy tip cutting a steel bar in a workshop, nothing iron-looking, close-up",
+   "move": "in",
+   "punch": true
+  },
+  {
+   "s": 87,
+   "type": "photo",
+   "file": "stellite-2.jpg",
+   "move": "in",
+   "label": "Elwood Haynes, Kokomo, Indiana"
+  },
+  {
+   "s": 88,
+   "type": "illus",
+   "prompt": "Three ingots of a bright silvery cobalt-chromium alloy melting in a small foundry crucible in 1900s Indiana, pouring glow",
+   "move": "right"
+  },
+  {
+   "s": 89,
+   "type": "words",
+   "lines": [
+    "HE CALLED IT",
+    "STELLITE"
+   ]
+  },
+  {
+   "s": 90,
+   "type": "photo",
+   "file": "stellite-3.jpg",
+   "move": "left"
+  },
+  {
+   "s": 91,
+   "type": "illus",
+   "prompt": "A set of stainless table knives, forks and spoons laid on a clean cloth in an early 1900s workshop, bright and untarnished",
+   "move": "in"
+  },
+  {
+   "s": 92,
+   "type": "illus",
+   "prompt": "A man in 1907 clothes at a patent office desk signing sealed envelopes, plain bare wall behind, no writing visible, daylight",
+   "move": "in"
+  },
+  {
+   "s": 93,
+   "type": "photo",
+   "file": "stellite-5.jpg",
+   "move": "right"
+  },
+  {
+   "s": 94,
+   "type": "diagram",
+   "title": "HOW A CAST ALLOY STAYS HARD",
+   "parts": [
+    {
+     "id": "mat",
+     "shape": "rect",
+     "box": [
+      25,
+      30,
+      75,
+      66
+     ]
+    },
+    {
+     "id": "g1",
+     "shape": "poly",
+     "pts": [
+      [
+       32,
+       40
+      ],
+      [
+       40,
+       38
+      ],
+      [
+       43,
+       46
+      ],
+      [
+       35,
+       50
+      ]
+     ],
+     "fill": "metal"
+    },
+    {
+     "id": "g2",
+     "shape": "poly",
+     "pts": [
+      [
+       52,
+       36
+      ],
+      [
+       62,
+       38
+      ],
+      [
+       64,
+       48
+      ],
+      [
+       54,
+       50
+      ]
+     ],
+     "fill": "metal"
+    },
+    {
+     "id": "g3",
+     "shape": "poly",
+     "pts": [
+      [
+       40,
+       54
+      ],
+      [
+       48,
+       52
+      ],
+      [
+       52,
+       60
+      ],
+      [
+       42,
+       62
+      ]
+     ],
+     "fill": "metal"
+    },
+    {
+     "id": "g4",
+     "shape": "poly",
+     "pts": [
+      [
+       60,
+       54
+      ],
+      [
+       68,
+       56
+      ],
+      [
+       67,
+       62
+      ],
+      [
+       58,
+       62
+      ]
+     ],
+     "fill": "metal"
+    }
+   ],
+   "steps": [
+    {
+     "s": 94,
+     "show": [
+      "mat"
+     ],
+     "labels": [
+      {
+       "text": "STELLITE: NOTHING IN IT WAS EVER QUENCHED",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    },
+    {
+     "s": 96,
+     "show": [
+      "g1",
+      "g2",
+      "g3",
+      "g4"
+     ],
+     "accent": [
+      "g1",
+      "g2",
+      "g3",
+      "g4"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "CARBON SETS AS CHROMIUM CARBIDE CRYSTALS",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    },
+    {
+     "s": 97,
+     "clear": true,
+     "show": [],
+     "labels": [
+      {
+       "text": "TUNGSTEN ADDS CARBIDE OF ITS OWN",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    },
+    {
+     "s": 98,
+     "clear": true,
+     "show": [],
+     "accent": [
+      "g1",
+      "g2",
+      "g3",
+      "g4"
+     ],
+     "labels": [
+      {
+       "text": "HARDNESS ALREADY BUILT INTO THE CRYSTALS",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    },
+    {
+     "s": 100,
+     "clear": true,
+     "show": [],
+     "accent": [
+      "mat"
+     ],
+     "labels": [
+      {
+       "text": "GRAVEL SET IN CONCRETE: THE GRAVEL DOES THE WORK",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    },
+    {
+     "s": 103,
+     "clear": true,
+     "show": [],
+     "labels": [
+      {
+       "text": "HEAT CANNOT RELEASE CARBON ALREADY IN A CRYSTAL",
+       "at": [
+        50,
+        76
+       ]
+      }
+     ]
+    }
+   ],
+   "sub": "MAGNIFIED SCHEMATIC"
+  },
+  {
+   "s": 104,
+   "type": "illus",
+   "prompt": "A cast Stellite lathe tool bit with a bright silvery cutting edge beside a quench tub that stands unused, 1910s workshop",
+   "move": "in"
+  },
+  {
+   "s": 105,
+   "type": "illus",
+   "prompt": "A machinist at a lathe with a bright cast alloy tool bit, the tip glowing faintly red, close-up of the tip in the cut",
+   "move": "right",
+   "punch": true
+  },
+  {
+   "s": 106,
+   "type": "illus",
+   "prompt": "A laboratory heat-test furnace glowing orange with a small coated metal sample on a tray, a researcher seen from behind, daylight",
+   "move": "left"
+  },
+  {
+   "s": 107,
+   "type": "illus",
+   "prompt": "A heated Stellite-coated metal sample cooling on a laboratory bench next to a hardness tester, researcher seen from behind",
+   "move": "in"
+  },
+  {
+   "s": 108,
+   "type": "illus",
+   "prompt": "A glowing red hot piece of tungsten carbide tooling in a dark workshop, mystery mood",
+   "move": "in"
+  },
+  {
+   "s": 109,
+   "type": "illus",
+   "prompt": "A cast Stellite tool bit on a bench next to a grey sintered carbide tip, close-up",
+   "move": "right"
+  },
+  {
+   "s": 110,
+   "type": "illus",
+   "prompt": "Extreme close-up of a grey sintered tungsten carbide cutting tip with a sharp square corner, machine shop background blurred",
+   "move": "in"
+  },
+  {
+   "s": 111,
+   "type": "illus",
+   "prompt": "Industrial powder metallurgy workshop, grey tungsten carbide powder being scooped from a drum into a steel press die, daylight windows",
+   "move": "right"
+  },
+  {
+   "s": 112,
+   "type": "illus",
+   "prompt": "A rough industrial diamond beside a grey tungsten carbide block on a velvet-free plain workbench, side by side, daylight",
+   "move": "in"
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "A cutting edge glowing dull red against a spinning bar while a tungsten carbide block shows no change, side by side, workshop",
+   "move": "left"
+  },
+  {
+   "s": 114,
+   "type": "illus",
+   "prompt": "A laboratory diamond pyramid hardness tester pressing a tiny dent into grey carbide metal, close-up, plain machine",
+   "move": "in"
+  },
+  {
+   "s": 115,
+   "type": "illus",
+   "prompt": "A large furnace in an early twentieth century foundry with workers loading trays of pressed grey powder, glow of fire",
+   "move": "right"
+  },
+  {
+   "s": 116,
+   "type": "illus",
+   "prompt": "A press die squeezing grey metal powder in a heavy steel press, then a tray of pressed blocks going into a hot furnace, 1920s factory",
+   "move": "left"
+  },
+  {
+   "s": 117,
+   "type": "illus",
+   "prompt": "Molten cobalt metal flowing between tiny grey carbide grains, extreme macro, silvery liquid glue around hard crystals",
+   "move": "in"
+  },
+  {
+   "s": 118,
+   "type": "illus",
+   "prompt": "A German factory yard in 1926 with workers carrying grey carbide tool tips in trays, Krupp-style steelworks chimneys behind, daylight",
+   "move": "right",
+   "label": "Krupp, 1926"
+  },
+  {
+   "s": 119,
+   "type": "photo",
+   "file": "carbideinsert-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 120,
+   "type": "illus",
+   "prompt": "A single tungsten carbide crystal grain in extreme macro with sharp flat faces, calm and still, grey, shallow depth of field",
+   "move": "left"
+  },
+  {
+   "s": 121,
+   "type": "illus",
+   "prompt": "Close-up of a carbide-tipped lathe tool with a thin line of silvery cobalt around the tip grains, question mood",
+   "move": "left"
+  },
+  {
+   "s": 123,
+   "type": "diagram",
+   "title": "HARDNESS OF CARBIDE ON THE VICKERS SCALE",
+   "parts": [
+    {
+     "id": "ax",
+     "shape": "line",
+     "from": [
+      20,
+      76
+     ],
+     "to": [
+      80,
+      76
+     ]
+    },
+    {
+     "id": "b1",
+     "shape": "rect",
+     "box": [
+      28,
+      30,
+      40,
+      76
+     ]
+    },
+    {
+     "id": "b2",
+     "shape": "rect",
+     "box": [
+      46,
+      56,
+      58,
+      76
+     ]
+    },
+    {
+     "id": "b3",
+     "shape": "rect",
+     "box": [
+      62,
+      64,
+      74,
+      76
+     ]
+    },
+    {
+     "id": "l1",
+     "shape": "text",
+     "at": [
+      34,
+      80
+     ],
+     "text": "ROOM TEMP"
+    },
+    {
+     "id": "l2",
+     "shape": "text",
+     "at": [
+      52,
+      80
+     ],
+     "text": "FAST CUTTING"
+    }
+   ],
+   "steps": [
+    {
+     "s": 123,
+     "show": [
+      "ax"
+     ],
+     "labels": [
+      {
+       "text": "NO. HERE IS THE REVERSAL",
+       "at": [
+        50,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "s": 125,
+     "show": [],
+     "clear": true,
+     "labels": [
+      {
+       "text": "A DIAMOND PYRAMID PRESSED INTO THE METAL",
+       "at": [
+        50,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "s": 126,
+     "show": [
+      "b1",
+      "l1"
+     ],
+     "accent": [
+      "b1"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "1,870",
+       "at": [
+        34,
+        26
+       ]
+      }
+     ]
+    },
+    {
+     "s": 127,
+     "show": [
+      "b2",
+      "l2"
+     ],
+     "accent": [
+      "b2"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "ABOUT 694",
+       "at": [
+        52,
+        52
+       ]
+      }
+     ]
+    },
+    {
+     "s": 128,
+     "clear": true,
+     "show": [],
+     "accent": [
+      "b2"
+     ],
+     "labels": [
+      {
+       "text": "A LOSS OF MORE THAN HALF",
+       "at": [
+        50,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "s": 129,
+     "hide": [
+      "b1",
+      "b2",
+      "l1",
+      "l2"
+     ],
+     "show": [
+      "b3"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "SECOND GRADE: 1,460 TO 688",
+       "at": [
+        50,
+        20
+       ]
+      }
+     ]
+    }
+   ],
+   "sub": "A SMALLER DENT MEANS A BIGGER NUMBER",
+   "punch": true
+  },
+  {
+   "s": 130,
+   "type": "words",
+   "lines": [
+    "THE CAUSE",
+    "IS THE GLUE"
+   ]
+  },
+  {
+   "s": 131,
+   "type": "illus",
+   "prompt": "Macro view of hard grey grains in a softening silvery metal binder under intense red heat, the binder slumping and flowing between the grains",
+   "move": "in"
+  },
+  {
+   "s": 132,
+   "type": "illus",
+   "prompt": "Laboratory hot-hardness test rig with a small carbide sample glowing red in a furnace, a diamond indenter pressing on it, daylight",
+   "move": "right"
+  },
+  {
+   "s": 133,
+   "type": "illus",
+   "prompt": "Two carbide samples side by side in a laboratory, one with a thin silver binder line and one with a thick binder, researcher pointing, daylight",
+   "move": "right"
+  },
+  {
+   "s": 134,
+   "type": "illus",
+   "prompt": "A carbide lathe tool tip glowing red under load, close-up, drooping line of heat shimmer above it",
+   "move": "left"
+  },
+  {
+   "s": 136,
+   "type": "photo",
+   "file": "lathe-11.jpg",
+   "move": "in"
+  },
+  {
+   "s": 137,
+   "type": "words",
+   "lines": [
+    "THE ANSWER IS",
+    "A LINE, NOT",
+    "A NUMBER"
+   ],
+   "punch": true
+  },
+  {
+   "s": 138,
+   "type": "illus",
+   "prompt": "A tungsten carbide tip pressing into a steel bar on a lathe, the carbide pristine and the steel yielding, macro close-up",
+   "move": "right"
+  },
+  {
+   "s": 139,
+   "type": "illus",
+   "prompt": "A lathe edge inside the cut with a curling blue-grey steel chip and a carbide tool tip staying sharp, side view close-up",
+   "move": "left"
+  },
+  {
+   "s": 140,
+   "type": "illus",
+   "prompt": "A plain steel lathe tool bit glowing red and rounding off in the cut next to a steel bar, close-up",
+   "move": "in"
+  },
+  {
+   "s": 141,
+   "type": "illus",
+   "prompt": "A carbide lathe tool tip cutting steel at red heat, the tip clean and sharp, close-up, steel chip curling away",
+   "move": "right"
+  },
+  {
+   "s": 142,
+   "type": "photo",
+   "file": "lathe-12.jpg",
+   "move": "right"
+  },
+  {
+   "s": 143,
+   "type": "photo",
+   "file": "carbideinsert-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 144,
+   "type": "illus",
+   "prompt": "A tungsten carbide button drill bit grinding into rock in a mine tunnel, dust and rock chips, work lamps",
+   "move": "left"
+  },
+  {
+   "s": 145,
+   "type": "illus",
+   "prompt": "Large steel rolls in a rolling mill with hot red steel strip pressing between carbide rolls, mill hall, glowing heat",
+   "move": "in"
+  },
+  {
+   "s": 146,
+   "type": "illus",
+   "prompt": "A microscope view of tiny grey carbide grains in a lab, close-up through an eyepiece, laboratory daylight",
+   "move": "right"
+  },
+  {
+   "s": 147,
+   "type": "illus",
+   "prompt": "Extreme macro of tiny grey carbide grains packed together, fine texture, shallow depth of field",
+   "move": "in"
+  },
+  {
+   "s": 148,
+   "type": "illus",
+   "prompt": "Extreme macro of finely packed hard grey grains with a human hair lying across them for scale",
+   "move": "left"
+  },
+  {
+   "s": 149,
+   "type": "illus",
+   "prompt": "A block of carbide alloy beside a human hair for scale, grey metallic block with a small amount of silvery glue visible, laboratory",
+   "move": "in"
+  },
+  {
+   "s": 150,
+   "type": "photo",
+   "file": "stellite-4.jpg",
+   "move": "right"
+  },
+  {
+   "s": 151,
+   "type": "illus",
+   "prompt": "A medical operating theatre seen from a distance, a surgeon's hands over a patient's chest, 1960 era, soft light",
+   "move": "in",
+   "punch": true
+  },
+  {
+   "s": 152,
+   "type": "illus",
+   "prompt": "Stellite-faced engine valve seats and pump impellers on a workshop bench, bright cobalt alloy surfaces, daylight",
+   "move": "left"
+  },
+  {
+   "s": 153,
+   "type": "illus",
+   "prompt": "A surgeon's hands holding a small caged-ball artificial heart valve with a cobalt-alloy cage, operating theatre, 1960",
+   "move": "in",
+   "label": "Starr-Edwards valve, 1960"
+  },
+  {
+   "s": 154,
+   "type": "illus",
+   "prompt": "Two lathe tool tips side by side cutting steel, one glowing less red and one glowing brighter, workshop, close-up",
+   "move": "right"
+  },
+  {
+   "s": 155,
+   "type": "compare",
+   "title": "HOT HARDNESS",
+   "left": [
+    "HIGH-SPEED STEEL",
+    "~500 °C"
+   ],
+   "right": [
+    "CARBIDE EDGE",
+    "700 °C AND MORE"
+   ]
+  },
+  {
+   "s": 156,
+   "type": "illus",
+   "prompt": "A carbide-tipped lathe tool cutting steel in a workshop, tip glowing red, chips flying, close-up",
+   "move": "left"
+  },
+  {
+   "s": 157,
+   "type": "illus",
+   "prompt": "A kitchen at home with a carving knife on a table, daylight from a window, a hand reaching for it",
+   "move": "in"
+  },
+  {
+   "s": 158,
+   "type": "illus",
+   "prompt": "A knife being ground on a dry grinding wheel, the steel edge turning blue and sparks flying, close-up",
+   "move": "right"
+  },
+  {
+   "s": 159,
+   "type": "photo",
+   "file": "knife-1.jpg",
+   "move": "left"
+  },
+  {
+   "s": 160,
+   "type": "illus",
+   "prompt": "A calm empty machine shop at dusk with a single lathe glowing under a lamp, inviting mood",
+   "move": "in"
+  },
+  {
+   "s": 161,
+   "type": "illus",
+   "prompt": "A cast Stellite tool bit with bright silvery cobalt alloy surfaces on a workshop bench, daylight, close-up",
+   "move": "in"
+  },
+  {
+   "s": 162,
+   "type": "illus",
+   "prompt": "A grey tungsten carbide tool tip held by a clamp in a tool holder, stone-hard grains, macro, workshop",
+   "move": "right"
+  },
+  {
+   "s": 163,
+   "type": "compare",
+   "title": "RED-HOT EDGE: WHICH?",
+   "left": [
+    "COBALT ALLOY",
+    "CARBIDE CRYSTALS"
+   ],
+   "right": [
+    "CARBIDE",
+    "STONE-HARD GRAINS"
+   ],
+   "punch": true
+  },
+  {
+   "s": 165,
+   "type": "illus",
+   "prompt": "A calm workshop with a lathe in warm evening light, a small carbide tool tip glowing faintly red in the cut",
+   "move": "right"
+  },
+  {
+   "s": 166,
+   "type": "illus",
+   "prompt": "A lathe in a quiet workshop at evening with a faint red glow at the tool tip, calm closing mood",
+   "move": "left"
+  },
+  {
+   "s": 167,
+   "type": "illus",
+   "prompt": "Extreme close-up of a steel lathe cutting tool whose tip glows dull red peeling a ribbon off a spinning steel bar",
+   "move": "in"
+  },
+  {
+   "s": 168,
+   "type": "words",
+   "lines": [
+    "THE HARDNESS IS",
+    "BUILT INTO CRYSTALS",
+    "HEAT CANNOT UNLOCK"
+   ]
+  }
+ ]
+}
