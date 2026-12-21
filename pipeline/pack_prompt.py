@@ -21,7 +21,7 @@ if len(args) > 1 and Path(args[1]).exists():
 if scan and Path(scan).exists():
     found = Path(scan).read_text(encoding="utf-8").strip()
     if found and found != "ok":
-        extra += ("\nThe boredom scan (pipeline/pace_check.py, time codes at 145 words per minute) marked these "
+        extra += ("\nThe boredom scan (pipeline/pace_check.py, time codes at 150 words per minute) marked these "
                   "spots in the script as it is now. Job 4 below fixes them:\n" + found + "\n")
 text = (ROOT / "prompts" / "packaging-review.md").read_text(encoding="utf-8")
 print(text.replace("{{ID}}", vid).replace("{{DATE}}", datetime.date.today().isoformat())
