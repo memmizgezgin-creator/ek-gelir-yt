@@ -65,5 +65,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 062-3 Why Sheffield Grinders Died Before Thirty | VoWT5atma2U | c6-znLscF4w | 062 | DONE 2026-12-17 (related + pinned) |
 | 055-1 Ten Feet Deep in Steel and Nobody Can See the Dr | 8LNxmwZXxow | jQ9siWMwog0 | 055 | DONE 2026-12-18 (related + pinned) |
 | 055-2 He Failed for 20 Years Lowering Cannon Onto a Dr | 6n_uR88kqzc | jQ9siWMwog0 | 055 | DONE 2026-12-19 (related + pinned) |
+| 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | todo |
+| 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | todo |
 <!-- /shorts-links -->
 - 115 Steel goes soft when red hot (planned for Tue 2026-12-22, pinned first, then 069): when public set its end screen -> 001 Stellite and 059 Red-Hot (the two films it continues), and add 115 as a second end-screen video on 001 and 059 if Studio allows two elements. Related video of the 115 Shorts -> 115 long.

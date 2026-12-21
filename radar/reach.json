@@ -887,14 +887,14 @@
       }
     },
     "2026-12-15": {
-      "created": "2026-12-17T02:05:53.579756Z",
+      "created": "2026-12-19T17:22:33.079229Z",
       "videos": {
         "4myIWb2xDjY": [
           1,
           0.0
         ],
         "8Vr3nF9TPQM": [
-          46,
+          47,
           0.0
         ],
         "COO6fy2ifso": [
@@ -902,7 +902,7 @@
           0.0
         ],
         "Fg6ytedh6g0": [
-          7,
+          6,
           0.0
         ],
         "N_ToE69F6pg": [
@@ -914,7 +914,7 @@
           0.0
         ],
         "SPYmGPxfeLo": [
-          3,
+          5,
           0.0
         ],
         "SapjXU_nX7Y": [
@@ -926,7 +926,7 @@
           0.0
         ],
         "WDf2hU5lk54": [
-          5,
+          6,
           0.0
         ],
         "XmnagpyCF0o": [
@@ -934,7 +934,7 @@
           2.0
         ],
         "c6-znLscF4w": [
-          130,
+          134,
           6.0
         ],
         "cSekvueId70": [
@@ -946,8 +946,8 @@
           0.0
         ],
         "jQ9siWMwog0": [
-          1225,
-          18.0
+          1232,
+          20.0
         ],
         "lkEjSrF3w40": [
           24,
@@ -958,7 +958,7 @@
           0.0
         ],
         "zjvaMLbbuac": [
-          660,
+          662,
           13.0
         ]
       }
@@ -1122,6 +1122,196 @@
         "zjvaMLbbuac": [
           71,
           0.0
+        ]
+      }
+    },
+    "2026-12-18": {
+      "created": "2026-12-20T01:18:41.284682Z",
+      "videos": {
+        "3Wz3CfY9WPo": [
+          1099,
+          22.0
+        ],
+        "4myIWb2xDjY": [
+          1,
+          0.0
+        ],
+        "8LNxmwZXxow": [
+          18,
+          0.0
+        ],
+        "8Vr3nF9TPQM": [
+          26,
+          1.0
+        ],
+        "E7Ty7QVZlLc": [
+          1,
+          0.0
+        ],
+        "Fg6ytedh6g0": [
+          3,
+          0.0
+        ],
+        "N_ToE69F6pg": [
+          1,
+          0.0
+        ],
+        "OKYmxBINKYk": [
+          2,
+          0.0
+        ],
+        "PmkjVO0rQZQ": [
+          4,
+          0.0
+        ],
+        "Qg0ETQ1Tyec": [
+          5,
+          0.0
+        ],
+        "SPYmGPxfeLo": [
+          6,
+          0.0
+        ],
+        "U7Ck0FI9NVw": [
+          4,
+          0.0
+        ],
+        "VoWT5atma2U": [
+          17,
+          0.0
+        ],
+        "WDf2hU5lk54": [
+          5,
+          0.0
+        ],
+        "XmnagpyCF0o": [
+          15,
+          0.0
+        ],
+        "c6-znLscF4w": [
+          19,
+          0.0
+        ],
+        "cSekvueId70": [
+          5,
+          0.0
+        ],
+        "cXYQfGvkmws": [
+          24,
+          0.0
+        ],
+        "e9c3P3I8EVw": [
+          1,
+          0.0
+        ],
+        "i3et7vSlzw4": [
+          3,
+          0.0
+        ],
+        "jQ9siWMwog0": [
+          177,
+          5.0
+        ],
+        "lkEjSrF3w40": [
+          4,
+          0.0
+        ],
+        "oy2_y9Tkwko": [
+          1,
+          0.0
+        ],
+        "zjvaMLbbuac": [
+          48,
+          2.0
+        ]
+      }
+    },
+    "2026-12-19": {
+      "created": "2026-12-21T00:14:09.145705Z",
+      "videos": {
+        "3Wz3CfY9WPo": [
+          177,
+          4.0
+        ],
+        "4myIWb2xDjY": [
+          2,
+          0.0
+        ],
+        "6n_uR88kqzc": [
+          19,
+          0.0
+        ],
+        "8LNxmwZXxow": [
+          8,
+          0.0
+        ],
+        "8Vr3nF9TPQM": [
+          17,
+          0.0
+        ],
+        "E7Ty7QVZlLc": [
+          1,
+          0.0
+        ],
+        "Fg6ytedh6g0": [
+          1,
+          0.0
+        ],
+        "N_ToE69F6pg": [
+          2,
+          0.0
+        ],
+        "PmkjVO0rQZQ": [
+          5,
+          0.0
+        ],
+        "Qg0ETQ1Tyec": [
+          9,
+          1.0
+        ],
+        "SPYmGPxfeLo": [
+          1,
+          0.0
+        ],
+        "U7Ck0FI9NVw": [
+          2,
+          0.0
+        ],
+        "VoWT5atma2U": [
+          12,
+          0.0
+        ],
+        "WDf2hU5lk54": [
+          5,
+          0.0
+        ],
+        "XmnagpyCF0o": [
+          25,
+          0.0
+        ],
+        "c6-znLscF4w": [
+          15,
+          1.0
+        ],
+        "cSekvueId70": [
+          2,
+          0.0
+        ],
+        "cXYQfGvkmws": [
+          3,
+          1.0
+        ],
+        "jQ9siWMwog0": [
+          15,
+          0.0
+        ],
+        "lkEjSrF3w40": [
+          11,
+          0.0
+        ],
+        "zjvaMLbbuac": [
+          46,
+          2.0
         ]
       }
     }
