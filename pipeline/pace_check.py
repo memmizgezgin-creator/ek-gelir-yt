@@ -1,6 +1,6 @@
 """Boredom scan of a long-video script, before any audio exists (Murat 2026-12-17, "dopamine" retention pack).
 
-Marks, with time codes estimated at 145 words per minute (or real times from out/<id>/timeline.json when it exists):
+Marks, with time codes estimated at 150 words per minute (or real times from out/<id>/timeline.json when it exists):
   - first sentence: must land in about 3 seconds (<= 14 words) and start on the thing itself, not on a setup
     ("Imagine", "In 1900", "For centuries", "Every machine shop", "Have you ever", "Welcome", "Today").
   - long intro: the first section (the hook) runs over 45 s, or the title's question is not asked by about 15 s.
@@ -30,7 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import OUT, find_script, parse_script  # noqa: E402
 
-WPM = 145
+WPM = 150
 FIRST_MAX_WORDS = 14          # about 3 to 5 s spoken
 HOOK_SECTION_MAX = 45.0       # first section, seconds
 QUESTION_BY = 15.0            # the title's question is asked by about this second

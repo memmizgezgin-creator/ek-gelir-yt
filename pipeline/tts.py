@@ -1,4 +1,4 @@
-"""Narration: Kokoro (open source, runs locally on CPU, free).
+"""Narration: Kokoro (open source, runs locally on CPU, free). Chatterbox on DeepInfra only with TTS_ENGINE=chatterbox.
 
 Writes out/<id>/narration.wav, out/<id>/timeline.json and out/<id>/<id>.srt.
 Every sentence is synthesized separately so subtitle timings are exact.
@@ -9,6 +9,7 @@ import argparse
 import base64
 import io
 import os
+import subprocess
 import time
 
 import numpy as np
@@ -18,8 +19,17 @@ import soundfile as sf
 from common import MODELS, OUT, find_script, log, parse_script, save_json, speakable, split_sentences, fail
 
 SR = 24000
-PAUSE_SENT = 0.35
-PAUSE_PAR = 0.8
+# Narrator picked by ear by Murat, 2026-12-21 ("4-amerikan-michael"): a Kokoro blend, sentence-aware tempo
+# and pauses, light mastering. The script's "voice:" key is ignored; "speed:" still scales the tempo.
+NARRATOR = (("am_michael", 0.6), ("am_fenrir", 0.4))
+LANG = "en-us"
+BASE_SPEED = 0.95
+PAUSE_SENT = 0.25           # normal sentence break
+PAUSE_BEFORE_PUNCH = 0.55   # before a short line (8 words or fewer), so it lands
+PAUSE_QUESTION = 0.7
+PAUSE_PAR = 0.55
+MASTER = ("highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=1.5,"
+          "deesser=i=0.3,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200:makeup=2")
 PAUSE_SECTION = 1.6
 LEAD_IN = 1.0
 
@@ -93,11 +103,31 @@ def wrap_caption(text: str, width: int = 42) -> list[str]:
     return ["\n".join(lines[i:i + 2]) for i in range(0, len(lines), 2)]
 
 
+def sentence_speed(sent: str, speed: float) -> float:
+    """Short punch lines a bit slower, long ones a bit quicker."""
+    n = len(sent.split())
+    return BASE_SPEED * speed * (0.94 if n <= 8 else 1.02 if n >= 18 else 1.0)
+
+
+def pause_after(sent: str, nxt: str) -> float:
+    if sent.endswith("?"):
+        return PAUSE_QUESTION
+    return PAUSE_BEFORE_PUNCH if nxt and len(nxt.split()) <= 8 else PAUSE_SENT
+
+
+def master(audio: np.ndarray) -> np.ndarray:
+    """EQ, de-ess and gentle compression. Keeps the length, so the sentence timings stay exact."""
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                        "-af", MASTER, "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                       input=audio.astype(np.float32).tobytes(), capture_output=True, check=True)
+    return np.frombuffer(p.stdout, dtype=np.float32)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("vid")
     args = ap.parse_args()
-    if os.environ.get("TTS_ENGINE", "chatterbox") == "chatterbox":
+    if os.environ.get("TTS_ENGINE", "kokoro") == "chatterbox":
         try:
             return build(args.vid, True)
         except DeepInfraDown as e:
@@ -109,14 +139,13 @@ def build(vid: str, use_di: bool) -> None:
     from kokoro_onnx import Kokoro
 
     script = parse_script(find_script(vid))
-    voice = script.meta.get("voice", "bm_george")
     speed = float(script.meta.get("speed", 1.0))
-    lang = "en-gb" if voice.startswith("b") else "en-us"
     model = MODELS / "kokoro-v1.0.onnx"
     voices = MODELS / "voices-v1.0.bin"
     if not use_di and (not model.exists() or not voices.exists()):
         fail("Kokoro model files missing in models/ (run pipeline/get_models.sh)")
     kokoro = Kokoro(str(model), str(voices)) if not use_di else None
+    voice = None if use_di else sum(kokoro.get_voice_style(name) * w for name, w in NARRATOR)
 
     out_dir = OUT / script.vid
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -128,11 +157,12 @@ def build(vid: str, use_di: bool) -> None:
     for sec in script.sections:
         sec_start = t
         for pi, par in enumerate(sec.paragraphs):
-            for sent in split_sentences(par):
+            sents = split_sentences(par)
+            for si, sent in enumerate(sents):
                 if use_di:
                     audio, sr = di_sentence(speakable(sent)), SR
                 else:
-                    audio, sr = kokoro.create(speakable(sent), voice=voice, speed=speed, lang=lang)
+                    audio, sr = kokoro.create(speakable(sent), voice=voice, speed=sentence_speed(sent, speed), lang=LANG)
                 if sr != SR:
                     fail(f"unexpected sample rate {sr}")
                 audio = audio.astype(np.float32)
@@ -148,8 +178,9 @@ def build(vid: str, use_di: bool) -> None:
                                               "end": round(t + dur, 3), "text": sent})
                 chunks.append(audio)
                 t += dur
-                chunks.append(np.zeros(int(PAUSE_SENT * SR), dtype=np.float32))
-                t += PAUSE_SENT
+                gap = np.zeros(int(pause_after(sent, sents[si + 1] if si + 1 < len(sents) else "") * SR), dtype=np.float32)
+                chunks.append(gap)
+                t += len(gap) / SR
             if pi < len(sec.paragraphs) - 1:
                 chunks.append(np.zeros(int(PAUSE_PAR * SR), dtype=np.float32))
                 t += PAUSE_PAR
@@ -161,7 +192,7 @@ def build(vid: str, use_di: bool) -> None:
         )
         log(f"tts section {sec.index} '{sec.title}' {t - sec_start:.1f}s")
 
-    audio = np.concatenate(chunks)
+    audio = master(np.concatenate(chunks))
     peak = float(np.max(np.abs(audio))) or 1.0
     audio = (audio / peak * 0.89).astype(np.float32)
     sf.write(out_dir / "narration.wav", audio, SR)

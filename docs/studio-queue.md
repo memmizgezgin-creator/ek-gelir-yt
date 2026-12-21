@@ -25,6 +25,7 @@ Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 20
 - 055 Gun drill: public since 2026-12-15; a thumbnail A/B test with three template variants (THE DRILL STAYS STILL / OIL AT 1,000 PSI / THE 1877 PATENT) was already running on 2026-12-15, left as is (compared). End screen set 2026-12-14 (-> 062).
 - 081 Wind tear steel bridge (3Wz3CfY9WPo, planned): 2026-12-17 thumbnail test saved with photo-1..3 (Yalnızca küçük resim). Studio says "Test henüz başlamadı", it starts once the video is public. End screen set 2026-12-17 (Video, last 20 s, -> 077 Flettner ship).
 - 077 Flettner: Test & Compare started 2026-12-16 (photo-1 current, photo-2, photo-3). End screen set 2026-12-16 (-> 055 gun drill).
+- 2026-12-19 run: 055-2 related video -> 055 and pinned comment set. 115 (HBp7TLWROVg, planned 2026-12-22) has photo-1..3 but its Test & Compare was not started: the planned video shows no test controls yet. Start it once public.
 - 2026-12-18 run: 055-1 related video -> 055 and pinned comment set. End screens checked on 081, 077, 055, 062 (all present). Test & Compare: nothing pending (057 has no photo-1..3 variants).
 - 2026-12-16 check: every long video has an end screen; all 20 Shorts have Related video set and the channel comment pinned.
 - End screens 2026-12-14: 062 -> 002 Mushet. Shorts 057-1, 057-2 related video -> 057 long (2026-12-14). Short 057-3 related video -> 057 long (2026-12-15).
@@ -63,7 +64,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 062-2 Who Blew Up Their Houses With Gunpowder? | PmkjVO0rQZQ | c6-znLscF4w | 062 | DONE 2026-12-16 (related + pinned) |
 | 062-3 Why Sheffield Grinders Died Before Thirty | VoWT5atma2U | c6-znLscF4w | 062 | DONE 2026-12-17 (related + pinned) |
 | 055-1 Ten Feet Deep in Steel and Nobody Can See the Dr | 8LNxmwZXxow | jQ9siWMwog0 | 055 | DONE 2026-12-18 (related + pinned) |
-| 055-2 He Failed for 20 Years Lowering Cannon Onto a Dr | 6n_uR88kqzc | jQ9siWMwog0 | 055 | todo |
+| 055-2 He Failed for 20 Years Lowering Cannon Onto a Dr | 6n_uR88kqzc | jQ9siWMwog0 | 055 | DONE 2026-12-19 (related + pinned) |
 | 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | DONE 2026-12-21 (related + pinned) |
 | 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | DONE 2026-12-21 (related + pinned) |
 <!-- /shorts-links -->
