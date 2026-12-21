@@ -20,7 +20,7 @@ put it into the thumbnail input[type=file] with a DataTransfer and dispatch a ch
 For each long video listed in out/*/upload.json with a folder out/<id>/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg
 that is not marked below as compared: Studio > video > Details > Thumbnail > Test & Compare, upload all three, start the test.
 From 2026-12-17 (Murat: two videos a week, more time for packaging) every new script also has title_2 and title_3 in its front matter. If Studio's Test & Compare offers titles (or title and thumbnail together), test the three titles as well: title with photo-1, title_2 with photo-2, title_3 with photo-3 when pairs are allowed, otherwise a separate title test after the thumbnail test ends. Write which kind of test ran next to the id below.
-Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 2026-12-13 with photo-1..3), 062 (2026-12-14), 055 (running 2026-12-15), 077 (2026-12-16), 081 (saved 2026-12-17, starts when public). New videos produced after 2026-12-13 are the ones that need it.
+Then add the id to this list: compared = 001, 002, 003, 051, 059 (all started 2026-12-13 with photo-1..3), 062 (2026-12-14), 055 (running 2026-12-15), 077 (2026-12-16), 081 (saved 2026-12-17, starts when public). 115 (saved 2026-12-21 with photo-1..3, "Yalnızca küçük resim"; photo-1 is the existing cover, photo-2 and photo-3 uploaded; starts when public, 22 Dec 14:30 UTC). New videos produced after 2026-12-13 are the ones that need it.
 - 062 Sheffield: Test & Compare started 2026-12-14 (photo-1..3).
 - 055 Gun drill: public since 2026-12-15; a thumbnail A/B test with three template variants (THE DRILL STAYS STILL / OIL AT 1,000 PSI / THE 1877 PATENT) was already running on 2026-12-15, left as is (compared). End screen set 2026-12-14 (-> 062).
 - 081 Wind tear steel bridge (3Wz3CfY9WPo, planned): 2026-12-17 thumbnail test saved with photo-1..3 (Yalnızca küçük resim). Studio says "Test henüz başlamadı", it starts once the video is public. End screen set 2026-12-17 (Video, last 20 s, -> 077 Flettner ship).
@@ -65,7 +65,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 062-3 Why Sheffield Grinders Died Before Thirty | VoWT5atma2U | c6-znLscF4w | 062 | DONE 2026-12-17 (related + pinned) |
 | 055-1 Ten Feet Deep in Steel and Nobody Can See the Dr | 8LNxmwZXxow | jQ9siWMwog0 | 055 | DONE 2026-12-18 (related + pinned) |
 | 055-2 He Failed for 20 Years Lowering Cannon Onto a Dr | 6n_uR88kqzc | jQ9siWMwog0 | 055 | DONE 2026-12-19 (related + pinned) |
-| 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | todo |
-| 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | todo |
+| 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | DONE 2026-12-21 (related + pinned) |
+| 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | DONE 2026-12-21 (related + pinned) |
 <!-- /shorts-links -->
 - 115 Steel goes soft when red hot (planned for Tue 2026-12-22, pinned first, then 069): when public set its end screen -> 001 Stellite and 059 Red-Hot (the two films it continues), and add 115 as a second end-screen video on 001 and 059 if Studio allows two elements. Related video of the 115 Shorts -> 115 long.
