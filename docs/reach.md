@@ -94,3 +94,47 @@ SHORTS_CONTENT_LINKS and RELATED_VIDEO = viewers sent by a Short's related-video
 - Topic signal: all three winners are "a material that does what it should not" or "a country cut off from a strategic metal". Favour topics with that shape (scarcity, war shortage, a material paradox) when picking and when choosing Short runs.
 - 077 Flettner: Studio found no video yet on 16 Dec (it was scheduled for 14:30 UTC that day). Ask again on 17 Dec for the first 24 h: traffic sources and the retention drop points.
 - "Channels your audience watches": not enough data yet (channel created 2026-11-27).
+
+## Studio insight 2026-12-21
+
+Source: YouTube Studio, Lost Tool Archive account, read-only. Research tab, query "forgotten inventions", Shorts filter, all time (one category only this run).
+
+### Research outliers (other channels)
+- The 1800s Repeating Shim Wrench (Echoes of Honor): 8.2 Mn views, >100x channel baseline, 6 months. Tool object, mechanism angle.
+- Same Fall Time Explained (Curious as Hell): 62 Mn views, 28x, 9 months. Mechanism riddle.
+- How a Tiny Diamond Reads Music (Curious as Hell): 6.2 Mn views, 88x, 10 months. Mechanism riddle, precision object.
+- Safety device for cars in the early 1900s (Donny Donuts): 31 Mn views, >100x, 4 months. Object first, mechanism angle.
+- The Unusual Design of Soviet Keys (Daily Curiously): 18 Mn views, >100x, 3 weeks. Object first.
+- Old School Inventions that got us in Trouble, Part 4 (Mr. Reboot): 9.2 Mn views, 20x, 1 year. Object list.
+- Lost inventions of Nikola Tesla (Fusion Factz): 9.3 Mn views, >100x, 4 years. Person-led, not our format.
+- The Forgotten Engineering of Egypt (InterMind History): 2.9 Mn views, 12x, 1 year.
+- The Ancient Water Mill (Curious as Hell): 1.9 Mn views, 18x, 8 months.
+
+### Topic matches
+- Keyword check of the 104 todo titles in topics.json (wrench, diamond, stylus, tool, car, drill, tesla, tungsten and similar): no direct overlap with these outliers.
+- Closest: the machine and tool history queue (004 to 015). The mechanism-riddle pattern in the outliers matches our winners (Stellite, the steel that hardened in air, the tungsten shortage).
+- Suggestion only, topics.json not changed.
+
+### Ask Studio answers (21 Dec, Studio's own wording, condensed)
+Q1, long-form CTR around 2%:
+- CTR 2.08% over 23,748 long-form impressions since 27 Nov 2026.
+- 77% of impressions come from Suggested videos (CTR 1.56%). Browse features reach 3.75%.
+- The highest-impression video, "How Did a Steel Bar Harden Itself Without Water or Oil?", has 4,690 impressions at 1.45% and pulls the average down. "Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?" reaches 2.97%.
+- Studio advice on titles: put the hook in the first 45 to 50 characters. Several titles run 60 to 70+ characters and get cut off in Suggested. Vary the riddle structure, mix in concrete story titles (Sheffield Grinders 2.56%, Ship Crossed the Atlantic 2.53%).
+- Studio advice on thumbnails: one clear subject, high contrast, at most 2 to 3 large words, show the mystery and let the title carry the question.
+
+Q2, Shorts viewers not moving to long-form:
+- 25% of viewers watch both, 72% only Shorts, 3% only long-form.
+- Shorts: 7,887 views and 3,898 engaged views. Long-form: 1,997 views.
+- Studio advice: attach a Related Video to every Short, and end each Short with an open loop that points to the long video.
+
+Q3, best retention:
+- "How Did a Steel Bar Harden Itself Without Water or Oil?": 53.98% average viewed (10:04 of 18:40).
+- Retention 76.60% at 0:56 and 69.68% at 2:03. The lowest video, "The Overheated Steel That Tripled Cutting Speeds", has 31.37% overall, 48.62% at 0:55 and 41.28% at 2:01.
+- Curve stays above 60% past 6:30 and ends at 40.43%.
+- Studio names the difference: human intrigue before the technical detail (secrecy, Mushet in 1868) and a clear question early.
+
+### Suggestions (max 3, Murat decides)
+1. Keep long-form titles near the first 45 to 50 characters with the hook up front. Check the next 3 uploads' CTR against the 2.08% baseline.
+2. Confirm Related Video is set on every Short (the shorts funnel table in studio-queue.md). Studio says that is the only pointer Shorts viewers can act on.
+3. Consider one mechanism-riddle tool story from queue 004 to 015 next, since the shim wrench and tiny-diamond outliers show the object-plus-mechanism angle works.
