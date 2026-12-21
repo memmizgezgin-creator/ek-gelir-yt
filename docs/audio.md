@@ -15,4 +15,8 @@ Music: calm CC BY 4.0 tracks by Kevin MacLeod (music/tracks.json), credit line a
 References: YouTube loudness target and voice/music balance guidance from Descript, Sweetwater, Soundstripe and Storyblocks articles on audio levels for video.
 
 ## Voice
-Blind test 2026-11-27 (samples/voice-test): Murat picked Kokoro bm_george over Chatterbox Turbo. Kokoro stays, free.
+Kokoro, free. Set in pipeline/tts.py, the same for every episode (the script's `voice:` key is ignored).
+
+Murat picked it by ear on 2026-12-21 from four Kokoro samples: a blend of am_michael (0.6) and am_fenrir (0.4), base speed 0.95 (short lines slower, long ones quicker), longer pauses before punch lines and after questions, then high-pass, light EQ, de-esser and compression before the loudness pass. About 150 words per minute at `speed: 1.0`.
+
+Until then: bm_george (won a blind test against Chatterbox Turbo on 2026-11-27).

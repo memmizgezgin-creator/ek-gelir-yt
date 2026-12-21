@@ -254,9 +254,7 @@ jobs:
           PIXABAY_API_KEY="${{ secrets.PIXABAY_API_KEY }}" python pipeline/films.py ${{ steps.topic.outputs.id }} || true
           python pipeline/preview_assets.py ${{ steps.topic.outputs.id }}
 
-      - name: Narration (Chatterbox on DeepInfra, Kokoro fallback)
-        env:
-          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+      - name: Narration (Kokoro)
         run: |
           python pipeline/tts.py ${{ steps.topic.outputs.id }}
           cd pipeline && python shots.py ${{ steps.topic.outputs.id }} sentences
