@@ -12,13 +12,14 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import time
 from pathlib import Path
 
 import requests
 
-from common import ASSETS, OUT, load_json, log, save_json
+from common import ASSETS, OUT, find_script, load_json, log, parse_script, save_json
 from images import license_ok, strip_html, UA
 
 MAX_FILMS = 6
@@ -74,9 +75,20 @@ def pd_ok(md: dict) -> tuple[bool, str]:
     return False, ""
 
 
-def from_archive(dest: Path, credits: list[dict], want: int) -> int:
-    got, seen = 0, set()
-    for q in ARCHIVE_QUERIES:
+def topic_queries(vid: str) -> list[str]:
+    """archive.org searches from the script's "film_queries: a | b | c" front matter line."""
+    try:
+        words = parse_script(find_script(vid)).meta.get("film_queries", "")
+    except SystemExit:
+        return []
+    terms = [re.sub(r"[^\w \-]", "", t).strip() for t in words.split("|")]
+    return [f'(title:("{t}") OR subject:("{t}")) AND mediatype:movies' for t in terms if t][:6]
+
+
+def from_archive(dest: Path, credits: list[dict], want: int, queries: list[str] | None = None,
+                 per_query: int = MAX_FILMS, seen: set | None = None) -> int:
+    got, seen = 0, set() if seen is None else seen
+    for q in queries if queries is not None else ARCHIVE_QUERIES:
         if got >= want:
             break
         try:
@@ -87,8 +99,9 @@ def from_archive(dest: Path, credits: list[dict], want: int) -> int:
         except Exception as exc:
             log(f"archive.org search failed: {exc}")
             continue
+        before = got
         for d in docs:
-            if got >= want:
+            if got >= want or got - before >= per_query:
                 break
             ident = d["identifier"]
             ok, lic = pd_ok(d)
@@ -211,7 +224,11 @@ def main() -> None:
     if have:
         log(f"films already present: {have}")
     try:
-        n = from_archive(dest, film_credits, MAX_FILMS)
+        # films about the episode's subject first (at most 2 per search), then general workshop footage
+        seen: set = set()
+        n = from_archive(dest, film_credits, MAX_FILMS, topic_queries(vid), 2, seen)
+        if n < MAX_FILMS:
+            n += from_archive(dest, film_credits, MAX_FILMS - n, seen=seen)
         if n < MAX_FILMS:
             n += from_commons(dest, film_credits, MAX_FILMS - n)
         if n < MAX_FILMS:

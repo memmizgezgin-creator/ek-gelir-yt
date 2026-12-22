@@ -23,12 +23,24 @@ A step shows its "show" parts and "labels" on top of everything shown before; "c
 "hide" removes parts drawn earlier, "accent" lists the part ids drawn in the accent colour in that step only. A step starts on sentence "s"; the first
 step starts with the shot. Every step needs at least MIN_STEP seconds (shots.py checks it).
 
+Motion (Murat 2026-12-22: the competitor's drawings move). Optional "motion" on a part:
+  {"spin": 90}                  turns 90 degrees per second around "about": [x, y] (default the part's centre);
+                                positive is clockwise on screen
+  {"move": [dx, dy], "over": 3} travels dx, dy percent in 3 s from the moment the part appears, then stays;
+                                add "loop": true to repeat (a feeding tool, a particle, a falling chip)
+  {"flow": 1}                   dashes run along a line, arrow, arc or poly (chip flow, coolant, force, current);
+                                negative runs the other way
+  {"vibrate": 0.4}              shakes by 0.4 percent (heat, atoms, flutter)
+Keys can be combined. Extra shape "glow" {"c": [x, y], "r": r, "grow": 3}: red-orange heat that builds up over
+"grow" seconds and flickers.
+
 CLI preview (no narration needed):  python pipeline/diagram.py <spec.json> <out_dir>
 """
 from __future__ import annotations
 
 import json
 import math
+import subprocess
 import sys
 from pathlib import Path
 
@@ -146,8 +158,133 @@ def draw_part(cv: Canvas, p: dict, accent: bool) -> None:
             cv.arrowhead(pts[-4], pts[-1], ink, 34)
     elif shape == "text":
         cv.tracked(p["at"], p["text"].upper(), int(p.get("size", 30)), ink, 4)
+    elif shape == "glow":
+        cx, cy = cv.pt(p["c"])
+        r = int(p["r"] / 100 * W * SS * p.get("_k", 1.0))
+        if r > 2:
+            g = Image.radial_gradient("L").resize((2 * r, 2 * r))        # 0 at the centre, growing outwards
+            rim = max(1, g.getpixel((r, 0)))                            # its value on the circle, below 255
+            layer = Image.new("RGBA", g.size, (0, 0, 0, 0))
+            for colour, reach, strength in (((190, 40, 10), 1.0, 190), ((255, 135, 30), 0.65, 225), ((255, 232, 165), 0.3, 235)):
+                alpha = g.point(lambda v: int(max(0.0, 1 - v / (rim * reach)) * strength * p.get("_k", 1.0)))
+                spot = Image.new("RGBA", g.size, colour + (0,))
+                spot.putalpha(alpha)
+                layer.alpha_composite(spot)
+            cv.img.alpha_composite(layer, (int(cx) - r, int(cy) - r))
     else:
         raise ValueError(f"unknown diagram shape {shape}")
+
+
+MOTION_KEYS = {"spin", "about", "move", "over", "loop", "flow", "vibrate"}
+
+
+def moving(p: dict) -> bool:
+    return bool(p.get("motion")) or p.get("shape") == "glow"
+
+
+def outline(p: dict) -> list[tuple[float, float]]:
+    """The part's path in frame pixels (for flow dashes, spinning and centres)."""
+    def px(q):
+        return (q[0] / 100 * W, q[1] / 100 * H)
+    shape = p["shape"]
+    if shape == "rect":
+        x0, y0, x1, y1 = p["box"]
+        pts = [px(q) for q in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]
+        return _rot(pts, px(((x0 + x1) / 2, (y0 + y1) / 2)), p.get("rot", 0))
+    if shape == "poly":
+        return [px(q) for q in p["pts"]]
+    if shape in ("line", "arrow"):
+        return [px(p["from"]), px(p["to"])]
+    if shape == "arc":
+        cx, cy = px(p["c"])
+        r, a0, a1 = p["r"] / 100 * W, p["a0"], p["a1"]
+        n = max(12, int(abs(a1 - a0) / 3))
+        return [(cx + r * math.cos(math.radians(a0 + (a1 - a0) * k / n)), cy + r * math.sin(math.radians(a0 + (a1 - a0) * k / n)))
+                for k in range(n + 1)]
+    return [px(p["c"] if "c" in p else p["at"])]
+
+
+def posed(p: dict, t: float, born: float) -> dict:
+    """The part as it looks t seconds into the shot; born is when it appeared."""
+    m = p.get("motion") or {}
+    unknown = set(m) - MOTION_KEYS
+    if unknown:
+        raise ValueError(f"unknown motion key {sorted(unknown)} on part {p.get('id')}")
+    age = max(0.0, t - born)
+    q = dict(p)
+    if p["shape"] == "glow":
+        k = min(1.0, age / max(0.1, float(p.get("grow", 2))))
+        q["_k"] = max(0.05, k) * (1 + 0.05 * math.sin(t * 13) + 0.03 * math.sin(t * 29))
+    dx = dy = 0.0
+    if "move" in m:
+        f = age / max(0.1, float(m.get("over", 2)))
+        f = f % 1.0 if m.get("loop") else min(1.0, f)
+        dx, dy = m["move"][0] * f, m["move"][1] * f
+    if "vibrate" in m:
+        amp, phase = float(m["vibrate"]), sum(map(ord, str(p.get("id", ""))))
+        dx += amp * math.sin(t * 31 + phase)
+        dy += amp * math.cos(t * 27 + phase * 1.7)
+    turn = float(m.get("spin", 0)) * age
+
+    def pos(pt):
+        x, y = pt[0] / 100 * W, pt[1] / 100 * H
+        if turn:
+            about = m.get("about")
+            if about:
+                centre = (about[0] / 100 * W, about[1] / 100 * H)
+            else:
+                pts = outline(p)
+                centre = (sum(a for a, _ in pts) / len(pts), sum(b for _, b in pts) / len(pts))
+                if p["shape"] in ("circle", "arc"):
+                    centre = (p["c"][0] / 100 * W, p["c"][1] / 100 * H)
+            x, y = _rot([(x, y)], centre, turn)[0]
+        return [x / W * 100 + dx, y / H * 100 + dy]
+
+    if not (turn or dx or dy):
+        return q
+    if p["shape"] == "rect":
+        q.update(shape="poly", pts=[pos((x / W * 100, y / H * 100)) for x, y in outline(p)])
+    elif p["shape"] == "poly":
+        q["pts"] = [pos(a) for a in p["pts"]]
+    elif p["shape"] in ("line", "arrow"):
+        q["from"], q["to"] = pos(p["from"]), pos(p["to"])
+    elif p["shape"] == "arc":
+        about = m.get("about") or p["c"]
+        q["c"] = pos(p["c"]) if list(about) != list(p["c"]) else [p["c"][0] + dx, p["c"][1] + dy]
+        q["a0"], q["a1"] = p["a0"] + turn, p["a1"] + turn
+    else:
+        key = "c" if "c" in p else "at"
+        q[key] = pos(p[key])
+    return q
+
+
+def draw_flow(cv: Canvas, p: dict, t: float) -> None:
+    speed = float((p.get("motion") or {}).get("flow", 0))
+    if not speed:
+        return
+    pts = outline(p)
+    if p["shape"] in ("rect", "poly"):
+        pts = pts + [pts[0]]
+    if len(pts) < 2:
+        raise ValueError(f"flow needs a line, arrow, arc or poly (part {p.get('id')})")
+    dash, gap = 22.0, 30.0
+    at = (t * 130 * speed) % (dash + gap) - (dash + gap)
+    colour = (255, 238, 214) if int(p.get("w", 5)) >= 9 else ACCENT
+    width = max(4, int(p.get("w", 5)) - 1) * SS
+    run_len = 0.0
+    for a, b in zip(pts, pts[1:]):
+        seg = math.dist(a, b)
+        if seg <= 0:
+            continue
+        first = math.floor((run_len - at - dash) / (dash + gap)) + 1
+        start = at + first * (dash + gap)
+        while start < run_len + seg:
+            s0, s1 = max(0.0, start - run_len), min(seg, start + dash - run_len)
+            if s1 > s0:
+                line = [((a[0] + (b[0] - a[0]) * u / seg) * SS, (a[1] + (b[1] - a[1]) * u / seg) * SS) for u in (s0, s1)]
+                cv.d.line(line, fill=colour, width=width)
+            start += dash + gap
+        run_len += seg
 
 
 def draw_label(cv: Canvas, lb: dict, accent: bool) -> None:
@@ -188,14 +325,13 @@ def draw_quote(cv: Canvas, q: dict) -> None:
         cv.tracked((q.get("at", [50, 44])[0], y / (H * SS) * 100 + 3), q["by"].upper(), 24, GREY, 4)
 
 
-def frames(spec: dict) -> list[Image.Image]:
-    """One frame per step, each building on the previous one."""
+def states(spec: dict) -> list[dict]:
+    """What is on screen in every step: parts (in drawing order), accent, labels, quote."""
     parts = {p["id"]: p for p in spec.get("parts", [])}
-    bg = paper_bg()
     shown: list[str] = []
     labels: list[tuple[dict, bool]] = []
     out = []
-    for st in spec["steps"]:
+    for k, st in enumerate(spec["steps"]):
         for pid in st.get("show", []):
             if pid not in parts:
                 raise ValueError(f"diagram step shows unknown part {pid}")
@@ -206,24 +342,82 @@ def frames(spec: dict) -> list[Image.Image]:
                 shown.remove(pid)
         if st.get("clear"):
             labels = []
-        acc = set(st.get("accent", []))
+        labels = labels[-6:] + [(lb, False) for lb in st.get("labels", [])]
+        out.append({"parts": [parts[i] for i in shown], "accent": set(st.get("accent", [])),
+                    "labels": list(labels), "quote": st.get("quote"), "step": k})
+    return out
+
+
+def born_times(sts: list[dict], starts: list[float]) -> dict[str, float]:
+    born: dict[str, float] = {}
+    for st in sts:
+        for p in st["parts"]:
+            born.setdefault(p["id"], starts[st["step"]])
+    return born
+
+
+class Step:
+    """One build step. Still things are drawn once; moving parts are redrawn per frame between them and the labels."""
+
+    def __init__(self, spec: dict, st: dict, born: dict[str, float]) -> None:
+        self.born, self.accent = born, st["accent"]
+        self.movers = [p for p in st["parts"] if moving(p)]
         cv = Canvas()
         if spec.get("title"):
             cv.tracked((50, 8.5), spec["title"].upper(), 50, INK, 8)
         if spec.get("sub"):
             cv.tracked((50, 14.0), spec["sub"].upper(), 24, GREY, 5)
-        for pid in shown:
-            draw_part(cv, parts[pid], pid in acc)
-        labels = labels[-6:] + [(lb, False) for lb in st.get("labels", [])]
-        for lb, _ in labels:
-            draw_label(cv, lb, bool(set(lb.get("for", [])) & acc))
-        if st.get("quote"):
-            draw_quote(cv, st["quote"])
-        layer = cv.img.resize((W, H), Image.LANCZOS)
-        frame = bg.copy().convert("RGBA")
-        frame.alpha_composite(layer)
-        out.append(frame.convert("RGB"))
-    return out
+        for p in st["parts"]:
+            if not moving(p):
+                draw_part(cv, p, p["id"] in self.accent)
+        self.base = paper_bg().convert("RGBA")
+        self.base.alpha_composite(cv.img.resize((W, H), Image.LANCZOS))
+        top = Canvas()
+        for lb, _ in st["labels"]:
+            draw_label(top, lb, bool(set(lb.get("for", [])) & self.accent))
+        if st["quote"]:
+            draw_quote(top, st["quote"])
+        self.top = top.img.resize((W, H), Image.LANCZOS)
+
+    def frame(self, t: float) -> Image.Image:
+        img = self.base.copy()
+        if self.movers:
+            cv = Canvas()
+            for p in self.movers:
+                q = posed(p, t, self.born.get(p["id"], 0.0))
+                draw_part(cv, q, p["id"] in self.accent)
+                draw_flow(cv, q, t)
+            box = cv.img.getbbox()
+            if box:
+                box = (box[0] // SS * SS, box[1] // SS * SS, min(W * SS, box[2] + SS), min(H * SS, box[3] + SS))
+                part = cv.img.crop(box)
+                img.alpha_composite(part.reduce(SS), (box[0] // SS, box[1] // SS))
+        img.alpha_composite(self.top)
+        return img.convert("RGB")
+
+
+def frames(spec: dict) -> list[Image.Image]:
+    """One still per step (review sheets and validation), moving parts shown a little into their motion."""
+    sts = states(spec)
+    born = born_times(sts, [4.0 * k for k in range(len(sts))])
+    return [Step(spec, st, born).frame(4.0 * st["step"] + 2.5) for st in sts]
+
+
+def render_clip(spec: dict, k: int, starts: list[float], offset: float, seconds: float, dst: Path, fps: int = 25) -> bool:
+    """Moving clip of step k, starting `offset` seconds into the shot. False if nothing moves in this step."""
+    sts = states(spec)
+    step = Step(spec, sts[k], born_times(sts, starts))
+    if not step.movers:
+        return False
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                             "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                             "-pix_fmt", "yuv420p", str(dst)], stdin=subprocess.PIPE)
+    for i in range(max(2, int(round(seconds * fps)))):
+        proc.stdin.write(step.frame(offset + i / fps).tobytes())
+    proc.stdin.close()
+    if proc.wait():
+        raise RuntimeError(f"ffmpeg failed for diagram clip {dst}")
+    return True
 
 
 def step_starts(s: dict, sents: list[dict], a: float, b: float) -> list[float]:

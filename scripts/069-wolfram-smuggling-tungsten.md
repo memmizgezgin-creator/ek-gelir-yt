@@ -19,6 +19,7 @@ comment_question: Portugal sold tungsten to both sides until the Allies forced a
 comment_options: Fair neutral trade | Should have stopped
 skeleton: explainer
 tags: history of high-speed steel, why tungsten is used in tool steel, tungsten shortage world war 2, wolfram portugal world war 2, molybdenum vs tungsten high speed steel, history of tungsten carbide cutting tools, how high speed steel works, wartime tool steel substitution
+film_queries: tungsten mining | wolfram | steel mill war production | machine shop war production | submarine convoy
 packaging: reviewed 2026-12-18
 ---
 

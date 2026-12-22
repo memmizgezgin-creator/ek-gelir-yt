@@ -7,8 +7,8 @@ Shot types (from <script>.shots.json):
   compare  two-column comparison card
   title    illustration background with a big title
   diagram  step-by-step mechanism drawing on cream paper, labels on the narrated sentences (pipeline/diagram.py)
-  film     public-domain archive film clip: {"file": "<archive.org id>.mp4", "start": <seconds>} from
-           assets/<id>/films/ (tools/motion/archive_films.py), optional label
+  film     public-domain archive film clip, shown black and white: {"file": "<name from films.txt>", "start": <seconds>}
+           from assets/<id>/films/ (pipeline/films.py), optional label
 Motion: MOTION=parallax (default) gives illustrations and full-frame photos real 2.5D depth movement
 (pipeline/motion.py, Depth Anything V2 Small on CPU); MOTION=kenburns keeps the old zoom/pan.
 Illustrations use an AI video clip (out/<id>/ai/f<shot>.mp4, made by pipeline/aivideo.py on a RunPod GPU) when one exists.
@@ -310,7 +310,7 @@ MOTION = os.environ.get("MOTION", "parallax")
 def film_clip(src: str, start: float, seconds: float, dst: Path) -> None:
     """Real archive footage: cover-crop to 16:9, light grade and grain so mixed sources match."""
     vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
-          f"eq=contrast=1.06:saturation=0.85,noise=alls=6:allf=t,format=yuv420p")
+          f"hue=s=0,eq=contrast=1.06,noise=alls=6:allf=t,format=yuv420p")   # black and white (Murat 2026-12-22)
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", src, "-t", f"{seconds:.3f}",
          "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(dst)])
 
@@ -331,6 +331,10 @@ def shot_clip(s: dict, frame: Path, seconds: float, move: str, dst: Path, offset
     ai = OUT / vid / "ai" / f"f{s.get('_idx', 0):03d}.mp4" if vid and s.get("type") == "illus" and not s.get("_noai") else None
     if ai is not None and ai.exists():
         return ai_clip(ai, offset, seconds, dst)
+    if s.get("type") == "diagram" and "_step" in s:
+        import diagram
+        if diagram.render_clip(s, s["_step"], s["_starts"], offset, seconds, dst, FPS):
+            return
     if s.get("_film"):
         film_clip(s["_film"], float(s.get("start", 0)) + offset, seconds, dst)
     elif MOTION == "parallax" and s.get("_depth") and move not in ("still", "punch"):
@@ -419,7 +423,7 @@ def frames_for(vid: str, i: int, s: dict, spec: dict, used: dict, costs: list) -
         still.parent.mkdir(parents=True, exist_ok=True)
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(s.get('start', 0)) + 1:.2f}", "-i", str(f),
              "-frames:v", "1", str(still)])
-        frames = [cover(Image.open(still).convert("RGB"))]
+        frames = [ImageOps.grayscale(cover(Image.open(still).convert("RGB"))).convert("RGB")]
         s["_film"] = str(f)
         try:
             s["_dur"] = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -474,13 +478,14 @@ def report(vid: str, plan: list) -> dict:
                               else HOOK_MAX_SHOT if a < HOOK_SECONDS else MAX_SHOT_SECONDS) + 0.05]
     files: dict[str, int] = {}
     seen = set()
+    plan_shots = {s.get("_idx", id(s)) if s["type"] == "diagram" else id(s): s for s, _, _, _ in plan}
     for s, _, _, _ in plan:
         if s.get("_file") and id(s) not in seen:
             seen.add(id(s))
             files[s["_file"]] = files.get(s["_file"], 0) + 1
     reused = {f: c for f, c in files.items() if c > REPORT_REUSE}
     types: dict[str, int] = {}
-    for s in {id(s): s for s, _, _, _ in plan}.values():
+    for s in plan_shots.values():
         types[s["type"]] = types.get(s["type"], 0) + 1
     rep = {"shots": len(plan), "average_seconds": round((plan[-1][2] - plan[0][1]) / len(plan), 2),
            "longest_seconds": round(max(b - a for _, a, b, _ in plan), 2),
@@ -591,6 +596,8 @@ def film_spec(vid: str, spec: dict, starts: list[float], ends: list[float]) -> N
     """Moving footage fallback: photo shots that would repeat a picture too often, plus every 4th photo shot,
     become film shots cut from assets/<id>/films/ (distinct segments, round robin). In memory only, deterministic.
     No films on disk = nothing changes (Ken Burns stills)."""
+    if (OUT / vid / "assets" / "films.txt").exists() or any(x["type"] == "film" for x in spec["shots"]):
+        return                      # the picture editor saw the footage and chose; no random inserts
     fdir = ASSETS / vid / "films"
     films = sorted(p for p in fdir.glob("*") if p.is_file()) if fdir.exists() else []
     if not films:
@@ -711,7 +718,8 @@ def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int
                 fail(f"shot {i + 1}: {e}")
             for j, p in enumerate(paths):
                 end = st_starts[j + 1] if j + 1 < len(st_starts) else b
-                expanded.append((s, st_starts[j], end, [p]))
+                piece = {**s, "_step": j, "_starts": [x - a for x in st_starts], "_a0": a}
+                expanded.append((piece, st_starts[j], end, [p]))
         elif s["type"] in ("words", "compare", "title") and b - a > MAX_CARD_SECONDS:
             # long cards change view (pull back / push in) so the screen never holds still past the limit
             k = math.ceil((b - a) / 6.0)
