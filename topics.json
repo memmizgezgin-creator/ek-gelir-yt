@@ -558,7 +558,9 @@
       "working_title_old": "The Metal Smuggled Through Portugal That Kept Both Armies Cutting Steel",
       "status": "todo",
       "brief": "Priority (Murat 2026-12-18, from the Short 'The country that ran out of tungsten in a war', 1,359 views, 64 percent stayed to watch, best Short of the channel). Riddle: high speed steel and carbide need tungsten, so what does a war economy do when the supply is cut? Mechanism first (what tungsten does in the tool, why nothing replaced it quickly), then the shortage, wolfram smuggling through Portugal and the substitutions (molybdenum steels, reduced-tungsten carbide). Source every number; people only where they change the story. Explainer skeleton, title per the 2026-12-18 rule (impossibility, then So how).",
-      "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (12.7x) and Bessemer (17.6x): wartime industrial conflict around one material, applied to tungsten for high speed steel and carbide."
+      "why": "Dustrialize 'Why America Made Bullets by Dropping Molten Lead 200 Feet Down a Tower' (12.7x) and Bessemer (17.6x): wartime industrial conflict around one material, applied to tungsten for high speed steel and carbide.",
+      "fails": 1,
+      "last_fail": "2026-12-22"
     },
     {
       "id": "070",
