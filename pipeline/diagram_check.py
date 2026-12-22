@@ -16,7 +16,7 @@ from pathlib import Path
 
 import diagram
 from common import OUT, SCRIPTS, find_script, load_json, log, parse_script
-from shots import timing
+from shots import DIAGRAM_MAX_STEP, timing
 
 MIN_SCENES = 3       # diagram shots, one per mechanism section
 MIN_SHARE = 0.30     # share of the narration spent on diagrams
@@ -34,7 +34,11 @@ def check(spec: dict, sents: list[dict], duration: float) -> tuple[list[str], fl
             continue
         try:
             diagram.frames(s)
-            diagram.step_starts(s, sents, a, b)
+            st = diagram.step_starts(s, sents, a, b)
+            # the pace gate (verify.py) fails the build on a longer step, so it counts as broken here too
+            for k, (x, y) in enumerate(zip(st, st[1:] + [b]), 1):
+                if y - x > DIAGRAM_MAX_STEP + 0.05:
+                    raise ValueError(f"step {k} stays {y - x:.1f}s on screen (maximum {DIAGRAM_MAX_STEP:.0f}s): add a step")
         except Exception as e:   # any bad spec (missing key, wrong type) would also stop the render
             broken.append(f"shot {i}: {type(e).__name__}: {e}")
             continue
