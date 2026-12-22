@@ -1,0 +1,71 @@
+"""Explainer episodes must show the mechanism as step-by-step diagrams (shots-gen.md rule 9).
+
+The rule alone was not followed (115: 1 diagram shot out of 119, 86 AI illustrations), so produce.yml checks the
+shot list and sends it back once when diagrams are too few.
+
+    python pipeline/diagram_check.py <id> [--out report.txt]   exit 1: coverage too low or a broken diagram
+    python pipeline/diagram_check.py <id> --valid-only         exit 1: a broken diagram (the build would fail)
+
+Non-explainer scripts always pass. Needs out/<id>/timeline.json (tts.py).
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+import diagram
+from common import OUT, SCRIPTS, find_script, load_json, log, parse_script
+from shots import timing
+
+MIN_SCENES = 3       # diagram shots, one per mechanism section
+MIN_SHARE = 0.30     # share of the narration spent on diagrams
+
+
+def check(spec: dict, sents: list[dict], duration: float) -> tuple[list[str], float, int]:
+    """(broken diagram messages, diagram share of the narration, number of diagram shots)."""
+    broken, seconds, count = [], 0.0, 0
+    try:
+        starts, ends = timing(spec, sents, duration)
+    except SystemExit:
+        return ["shot starts are invalid (see the error above)"], 0.0, 0
+    for i, (s, a, b) in enumerate(zip(spec["shots"], starts, ends), 1):
+        if s.get("type") != "diagram":
+            continue
+        try:
+            diagram.frames(s)
+            diagram.step_starts(s, sents, a, b)
+        except Exception as e:   # any bad spec (missing key, wrong type) would also stop the render
+            broken.append(f"shot {i}: {type(e).__name__}: {e}")
+            continue
+        count += 1
+        seconds += b - a
+    return broken, seconds / duration if duration else 0.0, count
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("vid")
+    ap.add_argument("--out", default="")
+    ap.add_argument("--valid-only", action="store_true")
+    a = ap.parse_args()
+    if parse_script(find_script(a.vid)).meta.get("skeleton") != "explainer":
+        log(f"diagram check {a.vid}: not an explainer, skipped")
+        return
+    tl = load_json(OUT / a.vid / "timeline.json")
+    spec = load_json(SCRIPTS / f"{a.vid}.shots.json")
+    if not tl or not spec:
+        sys.exit(f"diagram check {a.vid}: timeline.json or shot list missing")
+    broken, share, count = check(spec, tl["sentences"], tl["duration"])
+    low = not a.valid_only and (count < MIN_SCENES or share < MIN_SHARE)
+    lines = [f"diagram check {a.vid}: {count} diagram scenes, {share:.0%} of the narration "
+             f"(minimum {MIN_SCENES} scenes and {MIN_SHARE:.0%})"] + broken
+    print("\n".join(lines))
+    if a.out:
+        Path(a.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
+    if broken or low:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
