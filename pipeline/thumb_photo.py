@@ -5,12 +5,15 @@ thumbnails read as cheap). Free: Cloudflare Workers AI FLUX makes the picture
     python pipeline/thumb_photo.py <id> [--set] [--engine schnell|klein4b|klein9b] [--compare]
 
 Variants come from config/thumbs-photo.json (id -> {"pick": 1, "variants": [{"text", "prompt", "patent"}...]}) or,
-for new videos, from the script front matter (thumb_text/thumb_prompt, _2, _3, and thumb_patent for variant 3).
+for new videos, from the script front matter (thumb_text/thumb_prompt, _2, and thumb_scene for variant 3).
 
 Template (competitor study 2026-12-14, docs/competitors.md): light, warm and the same on every video, so it stands
 out on YouTube's dark UI and on TV. A cream paper panel on the left with 2 to 4 big dark words (the last word in
-the accent colour), the picture on the right in a warm sepia grade. A variant with "patent" (thumb_patent) is a real
-patent drawing on paper instead of a FLUX picture: public domain, costs no Cloudflare neurons. Writes out/<id>/thumb-variants/photo-N.jpg,
+the accent colour), the picture on the right in a warm sepia grade.
+
+Variant 3 is the other look (2026-12-22, research: the patent drawing was unreadable on a phone and the winning
+channel uses a full-frame painted workshop scene with a big orange title): front matter thumb_scene, painted over the
+whole 16:9 frame in colour with the words large on top of it, so Test & Compare can decide between the two looks. Writes out/<id>/thumb-variants/photo-N.jpg,
 out/<id>/thumbnail.jpg (the picked one) and out/<id>/thumb-compare.jpg. --set uploads thumbnail.jpg to YouTube.
 """
 from __future__ import annotations
@@ -24,7 +27,7 @@ import re
 import time
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 import cf_budget
 from common import ASSETS, OUT, ROOT, fail, find_script, load_json, log, parse_script
@@ -39,6 +42,15 @@ PATENT_HOSTS = ("patentimages.storage.googleapis.com", "upload.wikimedia.org", "
 STYLE = ("Photorealistic documentary photograph, 1920s archival industrial photography, Kodak Tri-X 400 film grain, "
          "dramatic workshop lighting, high contrast, dark industrial background, the subject large on the right side of "
          "the frame, dark empty space on the left, no text, no letters, no numbers, no logos, not a cartoon, not an illustration")
+
+
+SCENE_STYLE = ("Richly painted editorial illustration in the style of a mid-century technical magazine cover, visible "
+               "brush strokes, warm furnace orange against deep teal shadows, strong clear light on the machine, workers "
+               "in caps and aprons at work around it, the machine very large and filling the right two thirds of the "
+               "frame, calm darker area with little detail in the upper left, wide 16:9 composition, "
+               "no text, no letters, no numbers, no logos, no frame, no border")
+TITLE_FONT = str(ROOT / "pipeline" / "fonts" / "Anton-Regular.ttf")   # OFL, pipeline/fonts/OFL.txt
+TITLE_ORANGE = (255, 138, 0)
 
 
 ENGINES = {"schnell": "flux-1-schnell", "klein4b": "flux-2-klein-4b", "klein9b": "flux-2-klein-9b"}
@@ -71,7 +83,7 @@ def archive_base(vid: str, n: int) -> Image.Image:
     return ImageOps.fit(Image.open(pics[(n - 1) % len(pics)]).convert("RGB"), (TW, TH), Image.LANCZOS)
 
 
-def cf_image(prompt: str, engine: str = "schnell", ref: str | None = None) -> Image.Image:
+def cf_image(prompt: str, engine: str = "schnell", ref: str | None = None, style: str = STYLE) -> Image.Image:
     """schnell: text only, square 1024. klein4b / klein9b (FLUX.2): native 1280x720 and an optional Commons
     reference photo (input_image_0) so the real object is drawn, not an invented one."""
     token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
@@ -82,7 +94,7 @@ def cf_image(prompt: str, engine: str = "schnell", ref: str | None = None) -> Im
     w, h = (1024, 1024) if engine == "schnell" else (TW, TH)
     if not cf_budget.reserve(ENGINES[engine], kind="thumb", width=w, height=h, ref_mp=0.2 if ref else 0.0):
         raise BudgetSpent(engine)
-    text = f"{prompt}. {STYLE}"
+    text = f"{prompt.rstrip('. ')}. {style}"
     files = None
     if engine != "schnell" and ref:
         text = f"The object in image 1 is the real historical subject; keep its shape and details. {text}"
@@ -175,6 +187,36 @@ def compose(img: Image.Image, words: str) -> Image.Image:
     return letter(canvas, words)
 
 
+def compose_scene(img: Image.Image, words: str) -> Image.Image:
+    """The picture over the whole frame, in colour, and the words huge in the upper left."""
+    base = img if img.size == (TW, TH) else (frame(img) if img.width == img.height else ImageOps.fit(img, (TW, TH), Image.LANCZOS))
+    base = base.crop((24, 14, TW - 24, TH - 14)).resize((TW, TH), Image.LANCZOS)   # FLUX sometimes paints a border
+    base = ImageEnhance.Contrast(ImageEnhance.Color(base).enhance(1.12)).enhance(1.06)
+    lines = lines_for(words)
+    d = ImageDraw.Draw(base)
+    size = 250
+    while size > 80:
+        f = ImageFont.truetype(TITLE_FONT, size)
+        if max(d.textlength(l, font=f) for l in lines) <= TW * 0.60 and size * 1.16 * len(lines) <= TH * 0.66:
+            break
+        size -= 4
+    f = ImageFont.truetype(TITLE_FONT, size)
+    step = int(size * 1.16)
+    # soft dark patch behind the words only, so the rest of the painting keeps its light
+    shade = Image.new("L", (TW, TH), 0)
+    wide = max(d.textlength(l, font=f) for l in lines)
+    ImageDraw.Draw(shade).rectangle((-120, -120, wide + 110, step * len(lines) + 90), fill=170)
+    shade = shade.filter(ImageFilter.GaussianBlur(70))
+    base = Image.composite(Image.new("RGB", (TW, TH), (12, 9, 8)), base, shade)
+    d = ImageDraw.Draw(base)
+    y = 30
+    for i, l in enumerate(lines):
+        d.text((46, y), l, font=f, fill=TITLE_ORANGE if i == len(lines) - 1 else (255, 246, 228),
+               stroke_width=max(6, size // 18), stroke_fill=(14, 10, 8))
+        y += step
+    return base
+
+
 def patent_image(src: str) -> Image.Image:
     """A patent drawing from Commons ("File:...") or Google Patents (https URL on an allowed host)."""
     if src.startswith("File:"):
@@ -213,9 +255,11 @@ def variants_for(vid: str) -> tuple[list[dict], int]:
         t, p = meta.get(f"thumb_text{suf}"), meta.get(f"thumb_prompt{suf}")
         if t and p:
             v = {"text": t.replace("|", " "), "prompt": p}
-            if suf == "_3" and meta.get("thumb_patent"):
-                v["patent"] = meta["thumb_patent"].strip()
             out.append(v)
+    if meta.get("thumb_scene"):
+        # the full-frame look takes the third slot, with the words of variant 1 so the test compares the pictures
+        words = meta.get("thumb_scene_text") or meta.get("thumb_text") or ""
+        out[2:] = [{"text": words.replace("|", " "), "prompt": meta["thumb_scene"], "scene": True}]
     if not out:
         fail(f"{vid}: no thumbnail variants in config/thumbs-photo.json or the script")
     return out, 1
@@ -228,7 +272,23 @@ def main() -> None:
     ap.add_argument("--engine", choices=list(ENGINES), default=os.environ.get("THUMB_ENGINE", "schnell"))
     ap.add_argument("--compare", action="store_true",
                     help="engine test: write out/<id>/thumb-engines/<engine>-N.jpg only, leave the live thumbnail alone")
+    ap.add_argument("--scene", action="store_true",
+                    help="only the full-frame variant: write out/<id>/thumb-engines/scene-<engine>-1.jpg")
     a = ap.parse_args()
+    if a.scene:
+        meta = parse_script(find_script(a.vid)).meta
+        if not meta.get("thumb_scene"):
+            fail(f"{a.vid}: no thumb_scene in the script front matter")
+        words = meta.get("thumb_scene_text") or meta.get("thumb_text", "")
+        try:
+            pic = cf_image(meta["thumb_scene"], a.engine, style=SCENE_STYLE)
+        except BudgetSpent:
+            fail(f"{a.vid}: Cloudflare budget spent for today")
+        dst = OUT / a.vid / "thumb-engines"
+        dst.mkdir(parents=True, exist_ok=True)
+        compose_scene(pic, words).save(dst / f"scene-{a.engine}-1.jpg", quality=92)
+        log(f"{a.vid}: full-frame scene saved")
+        return
     vars_, pick = variants_for(a.vid)
     d = OUT / a.vid
     vdir = d / ("thumb-engines" if a.compare else "thumb-variants")
@@ -249,21 +309,22 @@ def main() -> None:
             except Exception as e:   # a dead link must not stop the upload; fall back to the FLUX prompt
                 log(f"{a.vid}: patent drawing failed ({e}), variant {i} uses its prompt")
         if th is None:
+            style = SCENE_STYLE if v.get("scene") else STYLE
             try:
                 try:
-                    pic = cf_image(v["prompt"], eng, ref)
+                    pic = cf_image(v["prompt"], eng, ref, style)
                 except BudgetSpent:
                     if eng == a.engine:
                         raise
                     log(f"{a.vid}: variant {i} {eng} over budget, uses {a.engine}")
                     eng, ref = a.engine, v.get("ref")
-                    pic = cf_image(v["prompt"], eng, ref)
+                    pic = cf_image(v["prompt"], eng, ref, style)
             except BudgetSpent:
                 if a.compare:
                     fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
                 log(f"{a.vid}: variant {i} uses an archive photo (Cloudflare free share spent today)")
                 pic = archive_base(a.vid, i)
-            th = compose(pic, v["text"])
+            th = (compose_scene if v.get("scene") else compose)(pic, v["text"])
         p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)

@@ -47,7 +47,12 @@ jobs:
           fi
           echo "ids=$ids engines=$engines"
           for id in $ids; do
-            for e in $engines; do python pipeline/thumb_photo.py $id --engine $e --compare || echo "::warning::$id $e failed"; done
+            for e in $engines; do
+              case $e in   # scene-<engine>: only the full-frame painted variant
+                scene-*) python pipeline/thumb_photo.py $id --engine ${e#scene-} --scene || echo "::warning::$id $e failed" ;;
+                *) python pipeline/thumb_photo.py $id --engine $e --compare || echo "::warning::$id $e failed" ;;
+              esac
+            done
             python - "$id" "$engines" <<'PY'
           import sys
           from pathlib import Path

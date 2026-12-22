@@ -11,6 +11,7 @@ summary: The history of the Tacoma Narrows Bridge collapse explains how aeroelas
 thumb_key: bridge
 thumb_text: ROAD LIKE|A WAVE
 thumb_prompt: A 1940 steel suspension bridge deck seen from the side on a grey windy morning, the long roadway rippling in a visible wave between two tall towers over a wide strait, a lone car on the deck, photorealistic archival photograph, bright overcast light, the rippling roadway is the single subject on the right half, no text, no lettering.
+thumb_scene: The 1940 Tacoma Narrows suspension bridge deck twisting violently over dark water, one edge lifted high, a small car stranded on the tilted road, two men in hats running and gripping the kerb, tall steel towers and cables above
 thumb_text_2: AN HOUR|OF TWISTING
 thumb_prompt_2: A 1940 steel bridge roadway tilted at a steep angle, one edge high in the air and the other low, with a small car and two tiny men near the tilted curb, steel cables hanging from tall towers behind, seen from the side, bright overcast daylight, photorealistic archival photograph, the tilted deck is the single subject on the right half, no text, no lettering.
 thumb_text_3: 5 DAYS|OF WARNING

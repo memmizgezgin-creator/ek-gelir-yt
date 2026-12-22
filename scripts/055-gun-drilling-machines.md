@@ -9,6 +9,7 @@ summary: The history of gun drilling, the deep-hole drilling method that keeps a
 thumb_key: barrel
 thumb_text: THE DRILL|STAYS STILL
 thumb_prompt: A machinist in a flat cap and work apron, seen from the side, stands beside a long horizontal gun-barrel drilling lathe in a 1910s machine shop. A ten-foot round steel bar is spinning in the headstock chuck while a thin stationary hollow drill enters its end through a brass guide bushing, a fine jet of clear cutting oil and bright steel chips spraying into a drip pan below. Even daylight from high windows, well lit, warm tones, one clear subject on the right half, no text anywhere in the picture.
+thumb_scene: A 1910s arms factory, close view of a very long steel gun barrel spinning in a deep drilling lathe, a thin drill tube entering its open end on the right, golden cutting oil and bright curled steel chips gushing out of that end, two machinists in caps and aprons working the controls
 thumb_text_2: OIL AT|1,000 PSI
 thumb_prompt_2: Close macro photograph of the far end of a long round steel barrel blank in a 1910s shop, a small hole in its centre with a bright stream of cutting oil and curled blue steel chips flowing out of it onto a steel tray, the barrel end in sharp focus, soft warm window light, well lit, one clear subject centred on the right half, no text, no people.
 thumb_patent: https://patentimages.storage.googleapis.com/7b/5c/d4/103d1b80cecd37/US195882-drawings-page-1.png

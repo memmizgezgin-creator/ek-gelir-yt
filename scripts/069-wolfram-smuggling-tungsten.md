@@ -11,6 +11,7 @@ summary: The history of tungsten in high-speed steel explains why a war economy 
 thumb_key: drill
 thumb_text: STILL CUTS RED HOT
 thumb_prompt: A close macro photograph of a drill tip cutting into a steel bar, the tip and the long spiral steel chip glowing dull red, bright sparks, a workshop bench blurred behind, photorealistic archival industrial photograph, bright even light, the glowing drill tip is the single subject on the right half, no text, no lettering.
+thumb_scene: A wartime 1940s armaments workshop, a large drilling machine boring into a thick steel plate, the twist drill point glowing red orange with long spiral chips, two workers in caps and overalls, one holding a small lump of dark tungsten ore beside empty ore sacks
 thumb_text_2: 18% DOWN TO 6%
 thumb_prompt_2: A close macro photograph of one steel twist drill bit standing upright on a small heap of dark, heavy wolfram ore chunks, the bright ground spiral flutes catching the light, a plain workbench blurred behind, bright even light, photorealistic archival industrial photograph, the drill bit is the single subject on the right half, no people, no text, no lettering.
 thumb_text_3: ONE METAL, SWAPPED

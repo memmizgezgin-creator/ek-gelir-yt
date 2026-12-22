@@ -13,6 +13,7 @@ summary: The history of Stellite, the cobalt alloy cutting tool that came before
 thumb_key: lathe
 thumb_text: RED HOT|STILL|CUTTING
 thumb_prompt: A 1910s machinist with a big mustache, flat cap and leather apron leans back in total shock, huge eyes, jaw dropped, hands up. In front of him an old cast iron metal lathe turns a thick steel bar. The small cutting tool pressed against the bar glows bright orange-red like a hot coal, yet a long curling blue steel chip keeps peeling off, with sparks. Close-up, the glowing tool tip and the chip are the focal point.
+thumb_scene: A 1910s American machine shop, a huge cast iron lathe turning a thick steel bar, the small cutting tool glowing bright red orange where it bites the bar and peeling off a long curling blue steel chip with sparks, two machinists in caps and leather aprons leaning in to look, belts and pulleys overhead
 thumb_pick: 3
 thumb_text_2: THE WAR|METAL
 thumb_prompt_2: A 1916 munitions factory floor with long rows of belt-driven lathes. A foreman in a waistcoat and flat cap stares open-mouthed at a towering pile of freshly turned brass and steel artillery shells beside one lathe, whose small cutting tool glows orange-red as a curling chip flies off. Warm factory light through high windows, the shell pile and the glowing tool are the focal point.

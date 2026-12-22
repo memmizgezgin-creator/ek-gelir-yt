@@ -19,6 +19,7 @@ tags: Mushet steel, history of high speed steel, who invented high speed steel, 
 thumb_key: lathe
 thumb_text: HE NEVER|PATENTED IT
 thumb_prompt: A Victorian ironmaster with grey mutton chop sideburns and a waistcoat holds one finger to his lips in a sly secretive shh gesture, winking. In his other hand, held with tongs, a glowing orange steel tool bar cools by itself in the air. Behind him a confused blacksmith stares at an empty water quench bucket. Dim stone forge with wooden barrels. The ironmaster's face and the glowing bar are large and centered.
+thumb_scene: A Victorian Sheffield steel works at night, a glowing orange steel bar lying to cool alone on an iron bench in the open air, two forge workers in flat caps and aprons staring at it, a third holding long tongs, furnace mouth and chimneys behind, no water barrel in use
 thumb_pick: 2
 ---
 
