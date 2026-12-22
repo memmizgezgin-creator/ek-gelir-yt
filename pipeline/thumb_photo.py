@@ -190,6 +190,7 @@ def compose(img: Image.Image, words: str) -> Image.Image:
 def compose_scene(img: Image.Image, words: str) -> Image.Image:
     """The picture over the whole frame, in colour, and the words huge in the upper left."""
     base = img if img.size == (TW, TH) else (frame(img) if img.width == img.height else ImageOps.fit(img, (TW, TH), Image.LANCZOS))
+    base = base.crop((24, 14, TW - 24, TH - 14)).resize((TW, TH), Image.LANCZOS)   # FLUX sometimes paints a border
     base = ImageEnhance.Contrast(ImageEnhance.Color(base).enhance(1.12)).enhance(1.06)
     lines = lines_for(words)
     d = ImageDraw.Draw(base)
