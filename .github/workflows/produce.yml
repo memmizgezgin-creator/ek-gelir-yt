@@ -289,6 +289,37 @@ jobs:
             --max-turns 120
             --allowedTools "Read,Write,Edit,Glob,Grep"
 
+      # Explainer episodes must show the mechanism (pipeline/diagram_check.py). One repair pass; a repair that
+      # breaks a diagram is thrown away, so this never blocks the video.
+      - name: Diagram check
+        id: diag
+        if: steps.vprompts.outputs.shots == 'no'
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          if python pipeline/diagram_check.py $id --out out/$id/diagram-check.txt; then exit 0; fi
+          cp scripts/$id.shots.json /tmp/shots-before-fix.json
+          echo "fix=yes" >> "$GITHUB_OUTPUT"
+          { echo 'text<<EOP'; sed -e "s/{{ID}}/$id/g" prompts/shots-diagram-fix.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
+
+      - name: Diagram repair (Claude, Max subscription)
+        if: steps.diag.outputs.fix == 'yes'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.diag.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 120
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+
+      - name: Diagram recheck
+        if: steps.diag.outputs.fix == 'yes'
+        run: |
+          id=${{ steps.topic.outputs.id }}
+          python pipeline/diagram_check.py $id --valid-only || cp /tmp/shots-before-fix.json scripts/$id.shots.json
+          python pipeline/diagram_check.py $id --out out/$id/diagram-check.txt || echo "::warning::diagrams still below the target (out/$id/diagram-check.txt)"
+
       - name: Save shot list right away
         if: steps.vprompts.outputs.shots == 'no'
         run: |
@@ -297,6 +328,7 @@ jobs:
           git config user.name "ek-gelir-yt bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scripts/${{ steps.topic.outputs.id }}.shots.json
+          git add out/${{ steps.topic.outputs.id }}/diagram-check.txt 2>/dev/null || true
           git commit -m "shots ${{ steps.topic.outputs.id }}: shot list" || true
           git pull --rebase --autostash -q origin main
           git push

@@ -160,20 +160,40 @@ def words_frames(lines: list[str]) -> list[Image.Image]:
     return out
 
 
+def wrap_fit(d: ImageDraw.ImageDraw, text: str, size: int, width: int, max_lines: int,
+             height: int) -> tuple[list[str], int]:
+    """Largest size (down to 34) at which the text fits the box in at most max_lines lines."""
+    while True:
+        f = ImageFont.truetype(BOLD, size)
+        lines: list[str] = []
+        for w in text.split():
+            if lines and d.textlength(f"{lines[-1]} {w}", font=f) <= width:
+                lines[-1] = f"{lines[-1]} {w}"
+            else:
+                lines.append(w)
+        fits = len(lines) <= max_lines and len(lines) * size * 1.2 <= height
+        if size <= 34 or (fits and all(d.textlength(x, font=f) <= width for x in lines)):
+            return lines, size
+        size -= 4
+
+
 def compare_frame(title: str, left: list[str], right: list[str]) -> Image.Image:
     img = card_bg()
     d = ImageDraw.Draw(img)
-    centered(d, 150, title, ImageFont.truetype(BOLD, 84), (235, 230, 220))
+    lines, size = wrap_fit(d, title, 84, W - 160, 2, 200)
+    for k, line in enumerate(lines):
+        centered(d, 150 - (len(lines) - 1) * size // 2 + k * int(size * 1.15), line, ImageFont.truetype(BOLD, size), (235, 230, 220))
     d.line([(W // 2, 330), (W // 2, 900)], fill=(90, 80, 70), width=4)
-    fa = ImageFont.truetype(BOLD, 64)
-    size = 150
-    while size > 60 and max(d.textlength(x, font=ImageFont.truetype(BOLD, size)) for x in (left[1], right[1])) > W // 2 - 120:
-        size -= 6
-    fb = ImageFont.truetype(BOLD, size)
-    centered(d, 400, left[0], fa, (200, 200, 200), 0, W // 2)
-    centered(d, 560, left[1], fb, (230, 80, 50), 0, W // 2)
-    centered(d, 400, right[0], fa, (200, 200, 200), W // 2, W)
-    centered(d, 560, right[1], fb, (255, 200, 40), W // 2, W)
+    col = W // 2 - 120
+    for side, x0, color in ((left, 0, (230, 80, 50)), (right, W // 2, (255, 200, 40))):
+        y = 390
+        for text, start, fill, max_lines, height in ((side[0], 64, (200, 200, 200), 2, 160),
+                                                     (side[1], 150, color, 4, 420)):
+            lines, size = wrap_fit(d, text, start, col, max_lines, height)
+            for line in lines:
+                centered(d, y, line, ImageFont.truetype(BOLD, size), fill, x0, x0 + W // 2)
+                y += int(size * 1.2)
+            y += 60
     return img
 
 
