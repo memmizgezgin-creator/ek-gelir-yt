@@ -21,3 +21,10 @@ How we write for them
 - Large readable captions and cards; no fast-cut TikTok pacing on long videos.
 - Every Short ends on a "watch the full story" card with the part number and a subscribe ask.
 - Summary first sentence and tags carry plain search phrases ("history of high-speed steel").
+
+Update 2026-12-22 (Ask Studio 2026-12-21, docs/reach.md and docs/retention.md to 2026-12-20):
+- Format overlap: 72% watch only Shorts, 25% watch both, 3% only long videos. Shorts 7,887 views vs long 1,997 (28 days).
+- Long-video impressions: 77% come from Suggested (CTR 1.56%), Browse reaches 3.75%. We are mostly met next to someone else's video, so the title must make sense to a stranger who came for another topic.
+- Who stays: the two best-held long videos (002 54% viewed, about 10 minutes per view; 001 50%) open on a strange concrete fact and keep the human intrigue inside the mechanism. The weakest openings (055 and 077, 64% and 73% left at 0:30) spend the first 20 seconds on setup before the question.
+- Goal for 2027: from 1 February 2027 new YPP applicants need 1,000 subscribers and 8,000 watch hours in 365 days (or 20 million Shorts views in 90 days, out of reach for us). Watch hours come from long videos, so the long video and the Short-to-long funnel matter more than Shorts views. Seconds watched per view is the number to grow.
+- Shorts openers that work for this audience: a self-contained physical scene ("A drum is not a sail."); openers on a person, a date or a back-reference fail (1.0 to 9.0 views/day).

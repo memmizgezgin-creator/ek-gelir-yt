@@ -32,3 +32,10 @@ Teardown addendum (2026-12-18, Inked Engineering "You Can't Clamp a Ball. So How
 - 062 Sheffield grinders: investigation
 - 055 Gun drilling: cold-open-crisis
 - Next (058 PCD, Hardness Race 6/6, series finale; decided 2026-12-16): not investigation or cold-open-crisis (last two published), and not life-of-an-object (previous series part). Use rivalry: man-made diamond against carbide on aluminium and composites, with the tool-life test as the turning point, which closes the "diamond cannot cut steel" loop of part 5. Cold open on a physical event, not a court or patent scene. The title follows the 2026-12-17 rule: the mechanical problem with the object as subject, no person and no history words (prompts/script-gen.md). After 058, the next free skeletons are countdown and explainer.
+- 077 Flettner rotor ship: explainer
+- 081 Tacoma Narrows: explainer
+- 115 Why hot metal stays hard: explainer (public 2026-12-22)
+- 069 Tungsten smuggling: explainer (script written, next after 115)
+
+## Explainer pause (2026-12-22)
+Four explainers in a row (077, 081, 115, 069) is the templated sameness this file exists to prevent, and it already fills the 4-episode test (093 and 106 were the plan, 115 and 069 took their places). Interim result (docs/reach.md and docs/retention.md, 2026-12-21): 081 has the best opening of all ten long videos (85% still watching at 0:30, average 45.0% viewed), 077 the weakest middle (33.4% viewed, relative score 0.22 in the second half). Story-led 001 and 002 hold 50 to 53% and about 10 minutes per view. Rule until the test is judged: the next two episodes after 069 use a non-explainer skeleton (countdown, investigation or rivalry; not the skeleton of the episode before), even when the topic has "fmt": "explainer"; keep the explainer's diagram-per-mechanism and on-screen-label habits inside those skeletons. Judge the test when 115 and 069 have 7 days: average view duration in seconds and average % viewed of the four explainers against 001, 002, 051 and 059. Since 1 February 2027 new YPP applicants need 8,000 watch hours (blog.youtube), so seconds watched per view is the deciding number, not % alone.
