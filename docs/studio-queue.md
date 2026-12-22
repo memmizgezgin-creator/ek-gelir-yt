@@ -41,8 +41,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 
 | Short | Short id | Related video (long id) | Long video | Status |
 | --- | --- | --- | --- | --- |
-<!-- shorts-links -->
-| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | DONE 2026-12-16 (related + pinned) |
+<!-- shorts-links -->| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | DONE 2026-12-16 (related + pinned) |
 | 051-1 The cutting tool that cost twice the price of go | OKYmxBINKYk | lkEjSrF3w40 | 051 | DONE 2026-12-16 (related + pinned) |
 | 002-1 The steel that hardened itself in plain air | COO6fy2ifso | U7Ck0FI9NVw | 002 | DONE 2026-12-16 (related + pinned) |
 | 001-2 Hard on the bench, soft in the cut: the tool pro | Cj3oU3qIbbk | WDf2hU5lk54 | 001 | DONE 2026-12-16 (related + pinned) |
@@ -67,5 +66,6 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 055-2 He Failed for 20 Years Lowering Cannon Onto a Dr | 6n_uR88kqzc | jQ9siWMwog0 | 055 | DONE 2026-12-19 (related + pinned) |
 | 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | DONE 2026-12-21 (related + pinned) |
 | 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | DONE 2026-12-21 (related + pinned) |
+| 077-2 A Drum Spun at 50 MPH to Move a Ship | XDyLApAnnoA | cXYQfGvkmws | 077 | todo |
 <!-- /shorts-links -->
 - 115 Steel goes soft when red hot (planned for Tue 2026-12-22, pinned first, then 069): when public set its end screen -> 001 Stellite and 059 Red-Hot (the two films it continues), and add 115 as a second end-screen video on 001 and 059 if Studio allows two elements. Related video of the 115 Shorts -> 115 long.
