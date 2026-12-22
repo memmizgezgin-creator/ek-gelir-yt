@@ -19,6 +19,7 @@ comment_question: In 1929 carbide cost almost twice as much as gold per pound, y
 comment_options: Pay for carbide | Stay with HSS
 skeleton: investigation
 tags: Widia, history of tungsten carbide, who invented carbide inserts, history of carbide cutting tools, tungsten carbide, cemented carbide, Krupp, Osram, Karl Schröter, Carboloy, Kennametal, high speed steel, cutting tools, machining history, lathe, carbide inserts, metallurgy, industrial history
+thumb_scene: A 1920s German factory, a large lathe cutting a grey cast iron wheel with one small carbide tip brazed on a steel shank glowing at the point of contact, a shower of bright chips, two machinists in caps and long aprons beside it, tall factory windows behind
 ---
 
 ## Five hundred dollars a pound
