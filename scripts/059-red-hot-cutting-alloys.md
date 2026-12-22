@@ -13,6 +13,7 @@ thumb_sepia_prompt: "A machinist's hands holding a lathe tool against a turning 
 thumb_key: toolbit
 thumb_text: 1,000°C|STILL HARD
 thumb_prompt: A 1920s machinist in a flat cap and leather apron stares in total disbelief, eyes wide, eyebrows high, one hand pressed against his cheek. Close in front of him on the right, one small cobalt alloy lathe tool tip pressed against a turning steel bar glows bright orange-white like a hot coal, while a long blue steel chip curls cleanly off it. The glowing tool tip is the single focal point, large on the right of the frame.
+thumb_scene: An early 1900s exhibition machine hall, a massive lathe cutting a thick steel shaft so fast that the tool edge and the thick blue chip glow red orange, a crowd of men in suits and workers in aprons watching from close by
 thumb_text_2: 2X THE|SPEED
 thumb_prompt_2: A 1920s machine shop foreman in a waistcoat and flat cap staggers back with a startled face, hands raised, as one heavy belt-driven lathe throws a fast, thick spray of bright steel chips, with motion lines. The single lathe with its blurred spinning steel bar is the only focal point, large on the right, the rest of the shop dark and out of focus.
 thumb_text_3: STEEL VS|CERAMIC

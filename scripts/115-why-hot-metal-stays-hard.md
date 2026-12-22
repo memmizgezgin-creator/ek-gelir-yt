@@ -11,6 +11,7 @@ summary: Why steel goes soft when red hot, and how red hardness works, is the ri
 thumb_key: chip
 thumb_text: WORKS AT 700°C
 thumb_prompt: A close macro photograph of a small grey carbide insert clamped in a lathe tool holder, its cutting corner glowing dull orange-red where it presses into a turning steel bar, a curling steel chip peeling off the glowing corner, a plain machine shop blurred behind, photorealistic industrial macro photograph, bright even light, the glowing cutting corner is the single subject on the right half, no people, no hands, no text, no lettering.
+thumb_scene: A 1930s machine shop, a heavy lathe turning a large steel bar, the small carbide cutting tip glowing bright red orange in the cut with a long glowing chip curling away, two machinists in caps and aprons watching closely, one shielding their face from the heat
 thumb_text_2: HALF GONE, STILL BITES
 thumb_prompt_2: Side view of a lathe at work, a large steel bar turning, a small tool tip pressed into it glowing orange-red at the very point of contact, a long glowing ribbon of steel chip curling away from the tip, the tiny glowing tip against the big bar shows the scale, photorealistic archival industrial photograph, bright even light, the glowing tool tip in the cut is the single subject on the right half, no people, no hands, no text, no lettering.
 thumb_text_3: A TIP LIKE DIAMOND

@@ -9,6 +9,7 @@ summary: The history of the Flettner rotor ship explains how a spinning steel cy
 thumb_key: rotor
 thumb_text: STEEL, NOT CANVAS
 thumb_prompt: A 1925 three-masted schooner hull at sea in bright daylight, its masts replaced by two tall plain grey steel cylinders standing upright on deck like smokestacks, each with a flat round disc on top, side view, calm grey sea and pale sky behind, photorealistic archival photograph, one clear subject on the right half, no text, no lettering on the hull.
+thumb_scene: A 1920s harbour, a schooner with two enormous smooth grey steel cylinder towers standing on its deck, leaning into a rough sea with spray breaking over the bow, three sailors on deck looking small beneath the towers
 thumb_text_2: 50 FEET TALL
 thumb_prompt_2: Two male deck hands in flat caps and wool jackets stand at the foot of a plain steel cylinder about fifty feet tall on the deck of a 1920s ship, looking up at it, seen from the side so the tower dwarfs them, bright overcast daylight, plain unmarked surfaces, no lettering, photorealistic archival photograph, the tower is the single subject on the right half.
 thumb_patent: https://patentimages.storage.googleapis.com/4c/7e/24/2e238f2d5f1932/US1674169-drawings-page-1.png
