@@ -67,6 +67,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 055-2 He Failed for 20 Years Lowering Cannon Onto a Dr | 6n_uR88kqzc | jQ9siWMwog0 | 055 | DONE 2026-12-19 (related + pinned) |
 | 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | DONE 2026-12-21 (related + pinned) |
 | 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | DONE 2026-12-21 (related + pinned) |
-| 077-2 A Drum Spun at 50 MPH to Move a Ship | XDyLApAnnoA | cXYQfGvkmws | 077 | todo |
+| 077-2 A Drum Spun at 50 MPH to Move a Ship  cXYQfGvkmws | 077 | todo |
 <!-- /shorts-links -->
+- 2026-12-22 run: 077-2 related video -> 077 and pinned comment set. 115 end screen NOT set: the video picker only lists Shorts for "Stellite" and the long 001 title did not show up in search, so the change was discarded. Retry by picking 001 WDf2hU5lk54 from the picker grid (scroll it), then 059.
 - 115 Steel goes soft when red hot (planned for Tue 2026-12-22, pinned first, then 069): when public set its end screen -> 001 Stellite and 059 Red-Hot (the two films it continues), and add 115 as a second end-screen video on 001 and 059 if Studio allows two elements. Related video of the 115 Shorts -> 115 long.
