@@ -1,929 +1,909 @@
 {
- "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
- "shots": [
-  {
-   "s": 0,
-   "type": "illus",
-   "prompt": "Extreme close-up of a rough black steel drum bomb skimming the surface of dark night water, a fan of white spray thrown up behind it, moonlit ripples",
-   "move": "in"
-  },
-  {
-   "s": 1,
-   "type": "illus",
-   "prompt": "A heavy steel cylinder sinking into black water, streams of bubbles rising, moonlight fading in the deep"
-  },
-  {
-   "s": 2,
-   "type": "illus",
-   "prompt": "A hand trailing fingertips through perfectly calm dark water at dusk, soft ripples spreading, close-up",
-   "move": "in"
-  },
-  {
-   "s": 3,
-   "type": "photo",
-   "file": "wall-5.jpg"
-  },
-  {
-   "s": 4,
-   "type": "illus",
-   "prompt": "A four-engined Lancaster bomber at night flying low as a huge column of white water erupts directly beneath its belly"
-  },
-  {
-   "s": 5,
-   "type": "illus",
-   "prompt": "A dark steel drum sinking in still lake water short of a distant stone dam wall, widening rings on the surface, night"
-  },
-  {
-   "s": 6,
-   "type": "photo",
-   "file": "mine-10.jpg",
-   "move": "right"
-  },
-  {
-   "s": 7,
-   "type": "title",
-   "text": "WHY DOES A BOMB SKIP LIKE A PEBBLE?",
-   "prompt": "A flat pebble skipping across a calm grey pond at dusk, a fan of ripples behind it, a heavy bomber far away in the haze, Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text."
-  },
-  {
-   "s": 8,
-   "type": "illus",
-   "prompt": "A huge steel cylinder about five feet long lying on a wooden cradle in a wartime hangar, three workers in overalls standing beside it for scale"
-  },
-  {
-   "s": 9,
-   "type": "photo",
-   "file": "mine-1.jpg",
-   "move": "left"
-  },
-  {
-   "s": 10,
-   "type": "illus",
-   "prompt": "Two large 1940s lorries parked side by side in a field next to a huge black steel drum, workers standing for scale"
-  },
-  {
-   "s": 11,
-   "type": "illus",
-   "prompt": "A tall curved stone dam wall with two round towers holding back a full lake, seen from the lake side at dusk, still water"
-  },
-  {
-   "s": 12,
-   "type": "words",
-   "lines": [
-    "THE CLOCK",
-    "WAS SHORT",
-    "80 DAYS"
-   ]
-  },
-  {
-   "s": 14,
-   "type": "illus",
-   "prompt": "A giant black steel drum lying beside an ordinary white iron bathtub in a drawing office, engineers in shirtsleeves looking on, window light",
-   "punch": true
-  },
-  {
-   "s": 15,
-   "type": "illus",
-   "prompt": "A table with a few glass marbles beside a shallow tub of water, a pair of engineer's hands holding a marble above it"
-  },
-  {
-   "s": 16,
-   "type": "illus",
-   "prompt": "An iron ball and a light pebble skipping side by side across a long water tank in a laboratory, spray fans behind each"
-  },
-  {
-   "s": 17,
-   "type": "photo",
-   "file": "skipstone-1.jpg"
-  },
-  {
-   "s": 18,
-   "type": "illus",
-   "prompt": "A stone entering water at a steep angle, deep splash and a crown of water as it plunges straight down"
-  },
-  {
-   "s": 19,
-   "type": "illus",
-   "prompt": "A flat stone grazing the water at a very shallow angle, a thin sheet of ripples spreading, side view close-up"
-  },
-  {
-   "s": 20,
-   "type": "illus",
-   "prompt": "A stone thrown back up from the water surface, droplets frozen in the air around it, low camera at water level"
-  },
-  {
-   "s": 21,
-   "type": "illus",
-   "prompt": "Scientists in lab coats watching a flat stone skipping in a long glass-sided water tank, a high-speed camera on a tripod"
-  },
-  {
-   "s": 22,
-   "type": "words",
-   "lines": [
-    "ABOUT",
-    "20 DEGREES"
-   ]
-  },
-  {
-   "s": 23,
-   "type": "illus",
-   "prompt": "Underwater side view of a flat stone digging in at a steep angle and sinking, trailing bubbles"
-  },
-  {
-   "s": 24,
-   "type": "illus",
-   "prompt": "A flat stone sliding along the water surface leaving a long smooth wake, no bounce, low sun"
-  },
-  {
-   "s": 25,
-   "type": "illus",
-   "prompt": "An engineer in a 1940s suit seen from behind, standing at a long workshop bench with a tub of water and small models, window light"
-  },
-  {
-   "s": 26,
-   "type": "illus",
-   "prompt": "A marble skipping across the water in a bath, close-up, small splash rings, a man's hand just leaving the frame"
-  },
-  {
-   "s": 27,
-   "type": "photo",
-   "file": "skipstone-4.jpg"
-  },
-  {
-   "s": 28,
-   "type": "illus",
-   "prompt": "A flat stone held in a hand close above a calm lake surface, low sun, shallow angle"
-  },
-  {
-   "s": 29,
-   "type": "photo",
-   "file": "lancaster-1.jpg",
-   "move": "in"
-  },
-  {
-   "s": 30,
-   "type": "illus",
-   "prompt": "A black four-engined Lancaster bomber flying very low over dark water at night, a drum hanging just below its belly, four propellers visible, aerial side view",
-   "seed": 7301
-  },
-  {
-   "s": 31,
-   "type": "illus",
-   "prompt": "A child's flat stone skimming across a calm pond at dusk, three small splashes in a line, ripples spreading, low sun"
-  },
-  {
-   "s": 32,
-   "type": "illus",
-   "prompt": "A single stone resting on the muddy bottom of a pond, clear water above, sunbeams, no one in view",
-   "punch": true
-  },
-  {
-   "s": 33,
-   "type": "illus",
-   "prompt": "Close-up of massive stone blocks of a dam wall, thick and heavy, daylight"
-  },
-  {
-   "s": 34,
-   "type": "illus",
-   "prompt": "Pressure waves rippling outward through dark water, shimmering light on the surface"
-  },
-  {
-   "s": 35,
-   "type": "illus",
-   "prompt": "A bright burst of orange flame and smoke in the night sky high above a dark stone dam wall, a conventional bomb airburst, no mushroom cloud, the wall below untouched, 1943",
-   "seed": 7302
-  },
-  {
-   "s": 36,
-   "type": "illus",
-   "prompt": "An underwater explosion pressed against a stone dam wall, shock wave of white water and cracks racing through the stone"
-  },
-  {
-   "s": 37,
-   "type": "illus",
-   "prompt": "A government scientist in a lab coat seen from behind at a large test tank, a small underwater charge being lowered on a cable"
-  },
-  {
-   "s": 38,
-   "type": "illus",
-   "prompt": "A steel drum sinking down beside a dam wall in dark green water, beams of light fading with depth, bubbles",
-   "move": "in"
-  },
-  {
-   "s": 39,
-   "type": "illus",
-   "prompt": "A black steel drum sinking through dark murky water far below a surface glow, unclear how deep it is, bubbles rising, no text"
-  },
-  {
-   "s": 42,
-   "type": "illus",
-   "prompt": "Heavy steel anti-torpedo nets hanging from rows of floats across a dark reservoir in front of a stone dam wall with two towers, moonlight, 1943"
-  },
-  {
-   "s": 43,
-   "type": "illus",
-   "prompt": "A torpedo stopped dead by a heavy steel mesh net hanging in dark water, tangled in the mesh, underwater view"
-  },
-  {
-   "s": 44,
-   "type": "illus",
-   "prompt": "A grim 1940s engineer at a wooden desk under a brass lamp, hand-written calculation sheets and a small model drum on the desk, no electronics, no laptop, no lettering",
-   "seed": 7303
-  },
-  {
-   "s": 45,
-   "type": "compare",
-   "title": "THE SUMS",
-   "left": [
-    "IDEAL CHARGE",
-    "40 TONNES"
-   ],
-   "right": [
-    "ONE BOMBER",
-    "ABOUT 4"
-   ]
-  },
-  {
-   "s": 47,
-   "type": "illus",
-   "prompt": "Researchers in modern clothes standing around a long glass water tank in a university laboratory, a small concrete model dam in the tank, no lettering, no text",
-   "seed": 7304
-  },
-  {
-   "s": 48,
-   "type": "illus",
-   "prompt": "A small four-foot concrete model dam in a glass water tank with a burst of white bubbles and spray at its base, two onlookers behind the glass, no lettering, no signs, no text",
-   "seed": 7305
-  },
-  {
-   "s": 49,
-   "type": "illus",
-   "prompt": "A broken small concrete model dam wall lying split in a glass water tank, water spilling through the gap, close-up, no lettering"
-  },
-  {
-   "s": 50,
-   "type": "illus",
-   "prompt": "A Lancaster bomber low over the ground, heavily loaded, a huge steel drum slung beneath its belly, dawn, 1943"
-  },
-  {
-   "s": 51,
-   "type": "photo",
-   "file": "wall-6.jpg"
-  },
-  {
-   "s": 52,
-   "type": "illus",
-   "prompt": "Close-up of a huge steel drum hanging beneath a Lancaster fuselage on two metal arms, blurred with fast spin, hangar lights",
-   "move": "in"
-  },
-  {
-   "s": 53,
-   "type": "illus",
-   "prompt": "A steel drum pressed against the underwater face of a stone dam wall, deep green water, light beams fading, bubbles"
-  },
-  {
-   "s": 54,
-   "type": "words",
-   "lines": [
-    "THE ANSWER",
-    "WAS SPIN"
-   ]
-  },
-  {
-   "s": 56,
-   "type": "illus",
-   "prompt": "A heavy wooden cart wheel rolling along a dusty country road, side view, motion blur, 1940s"
-  },
-  {
-   "s": 57,
-   "type": "illus",
-   "prompt": "Close-up of the top of a rolling wooden barrel on a flat road, the top surface blurred forward, dust, low sun"
-  },
-  {
-   "s": 58,
-   "type": "illus",
-   "prompt": "A steel drum rolling forward down a gentle grass slope in a yard, grass flattening, sunny, 1940s"
-  },
-  {
-   "s": 59,
-   "type": "illus",
-   "prompt": "Two 1940s engineers watching a small steel drum model spinning on a bench rig, belt-driven, workshop, No lettering, no numerals, no text, plain unmarked machinery.",
-   "move": "left"
-  },
-  {
-   "s": 60,
-   "type": "illus",
-   "prompt": "A 1940s engineer reversing the belt on a small drum model on a bench rig, the drum spinning the other way, workshop, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 62,
-   "type": "illus",
-   "prompt": "A 1940s engineer in a suit, pipe in hand, pointing at a small drum model on a workshop bench, side view, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 63,
-   "type": "illus",
-   "prompt": "Close-up of a steel cylinder spinning backwards just above water, spray flicked up behind it, low sun"
-  },
-  {
-   "s": 64,
-   "type": "illus",
-   "prompt": "A 1940s golfer at the top of a swing on a green fairway, ball on the tee, soft morning light"
-  },
-  {
-   "s": 65,
-   "type": "words",
-   "lines": [
-    "BACKSPIN",
-    "DOES FOUR JOBS"
-   ]
-  },
-  {
-   "s": 66,
-   "type": "illus",
-   "prompt": "A golf ball with backspin soaring high in a blue sky above a long fairway, tiny dimples visible, low sun"
-  },
-  {
-   "s": 68,
-   "type": "illus",
-   "prompt": "Thin streams of white smoke curving over a spinning steel cylinder in a wind tunnel, balsa deck, no funnels, no ships, no knobs"
-  },
-  {
-   "s": 69,
-   "type": "illus",
-   "prompt": "A black steel drum settling flat onto the surface of moonlit water, small ripples spreading, a Lancaster bomber high above"
-  },
-  {
-   "s": 70,
-   "type": "illus",
-   "prompt": "Close-up of a spinning steel drum model on a workbench, blurred surface, shallow depth of field, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 72,
-   "type": "illus",
-   "prompt": "A brass toy gyroscope spinning upright and balanced on a wooden desk, warm lamp light, 1940s, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 73,
-   "type": "photo",
-   "file": "mine-7.jpg"
-  },
-  {
-   "s": 74,
-   "type": "illus",
-   "prompt": "A steel drum landing perfectly level on moonlit water, a wide symmetrical splash on both sides"
-  },
-  {
-   "s": 75,
-   "type": "illus",
-   "prompt": "A steel drum tumbling end over end into dark water, one end digging in, messy splash, night"
-  },
-  {
-   "s": 76,
-   "type": "illus",
-   "prompt": "A Lancaster bomber flying away low over dark water at night, a tall narrow column of white spray rising far behind it, moonlight, no smoke cloud",
-   "seed": 7306
-  },
-  {
-   "s": 77,
-   "type": "words",
-   "lines": [
-    "500 TURNS A MINUTE",
-    "MORE THAN 8",
-    "TURNS EVERY SECOND"
-   ],
-   "punch": true
-  },
-  {
-   "s": 79,
-   "type": "illus",
-   "prompt": "Ground crew standing puzzled beneath a Lancaster bomber looking up at a huge steel drum hanging under it, hangar, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 80,
-   "type": "photo",
-   "file": "lancaster-2.jpg"
-  },
-  {
-   "s": 82,
-   "type": "illus",
-   "prompt": "A black steel drum skipping across moonlit water in diminishing hops, each splash smaller, a stone dam wall with two towers ahead in the distance, night",
-   "seed": 7307
-  },
-  {
-   "s": 83,
-   "type": "illus",
-   "prompt": "A steel drum bouncing off a stone dam wall and drifting back out into the dark lake, ripples, night"
-  },
-  {
-   "s": 84,
-   "type": "illus",
-   "prompt": "A spinning steel drum gripping the stone face of a dam underwater, rolling down the wall, bubbles streaming, green water"
-  },
-  {
-   "s": 85,
-   "type": "illus",
-   "prompt": "Side view of a steel drum crawling slowly down a stone wall under dark water, bubbles, shafts of dim light"
-  },
-  {
-   "s": 86,
-   "type": "photo",
-   "file": "mine-2.jpg"
-  },
-  {
-   "s": 87,
-   "type": "illus",
-   "prompt": "A worried 1940s engineer in shirtsleeves looking at a small drum model on a bench, drawing board behind him, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 88,
-   "type": "words",
-   "lines": [
-    "NO.",
-    "THE PLAN BEGAN",
-    "AS A BALL"
-   ]
-  },
-  {
-   "s": 90,
-   "type": "photo",
-   "file": "mine-5.jpg"
-  },
-  {
-   "s": 91,
-   "type": "compare",
-   "title": "WHICH BOUNCED BETTER?",
-   "left": [
-    "BARE",
-    "CYLINDER"
-   ],
-   "right": [
-    "ROUND",
-    "BALL"
-   ]
-  },
-  {
-   "s": 93,
-   "type": "illus",
-   "prompt": "A wooden-shelled sphere smacking onto the surface of the sea, planks splintering and flying apart in a burst of spray"
-  },
-  {
-   "s": 95,
-   "type": "illus",
-   "prompt": "Workers in a hangar stripping wooden planks off a black steel drum, splintered wood on the floor, 1943, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 97,
-   "type": "photo",
-   "file": "wall-5.jpg"
-  },
-  {
-   "s": 98,
-   "type": "photo",
-   "file": "mine-3.jpg"
-  },
-  {
-   "s": 99,
-   "type": "illus",
-   "prompt": "Engineers in coats on a grey winter pebble beach watching a bomb splash far out at sea, binoculars, 1943"
-  },
-  {
-   "s": 100,
-   "type": "illus",
-   "prompt": "An exhausted 1940s engineer at a desk at night with drawings and a wall clock in lamplight, head in his hand, bare wall, no calendar, no paper on the wall, no lettering",
-   "seed": 7308
-  },
-  {
-   "s": 101,
-   "type": "illus",
-   "prompt": "A Lancaster bomber on an airfield with engineers swarming over it, dawn mist, 1943"
-  },
-  {
-   "s": 102,
-   "type": "photo",
-   "file": "lancaster-1.jpg"
-  },
-  {
-   "s": 103,
-   "type": "illus",
-   "prompt": "Underside of a Lancaster bomber with the bomb-bay doors removed, an open empty gap, workers on ladders, hangar, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 104,
-   "type": "photo",
-   "file": "mine-10.jpg",
-   "move": "in"
-  },
-  {
-   "s": 105,
-   "type": "illus",
-   "prompt": "Close-up of a small motor and a drive belt turning a heavy steel drum beneath a bomber, oil, steel, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 106,
-   "type": "photo",
-   "file": "lancaster-9.jpg"
-  },
-  {
-   "s": 108,
-   "type": "photo",
-   "file": "lancaster-4.png"
-  },
-  {
-   "s": 109,
-   "type": "illus",
-   "prompt": "The dark cockpit of a Lancaster at night, pilot's hands on the controls, faint green glow, instrument dials blank, no text"
-  },
-  {
-   "s": 110,
-   "type": "words",
-   "lines": [
-    "60 FEET UP",
-    "240 MILES AN HOUR"
-   ],
-   "punch": true
-  },
-  {
-   "s": 111,
-   "type": "illus",
-   "prompt": "A four-engined Lancaster bomber flying very low as a tiny silhouette against a huge stone dam wall twice its height, evening",
-   "seed": 7320
-  },
-  {
-   "s": 112,
-   "type": "illus",
-   "prompt": "A Lancaster bomber flying low and very fast across a flat field, grass streaming, speed blur, dusk"
-  },
-  {
-   "s": 113,
-   "type": "illus",
-   "prompt": "A huge steel drum spinning as a blur beneath a Lancaster fuselage, night, dim glow, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 114,
-   "type": "illus",
-   "prompt": "A steel drum smashing apart as it slams into the water, casing breaking, spray, night"
-  },
-  {
-   "s": 115,
-   "type": "illus",
-   "prompt": "The belly of a Lancaster bomber skimming just above black water, spray rising to its fuselage, about to crash, night"
-  },
-  {
-   "s": 116,
-   "type": "illus",
-   "prompt": "Pilot and flight engineer in a dark Lancaster cockpit, a faint dam wall silhouette ahead through the windscreen, night"
-  },
-  {
-   "s": 117,
-   "type": "illus",
-   "prompt": "A pilot looking down through a side window at dark water far below, moonlight on the surface, cockpit shadows",
-   "move": "in"
-  },
-  {
-   "s": 119,
-   "type": "illus",
-   "prompt": "Close-up of two small lamp housings fitted under the nose and the belly of a Lancaster bomber, hangar light, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 120,
-   "type": "illus",
-   "prompt": "A Lancaster flying low at night with two beams of light angled down that cross on the black water beneath it"
-  },
-  {
-   "s": 121,
-   "type": "illus",
-   "prompt": "View from a cockpit of two pools of light on dark water slowly sliding together into one, night"
-  },
-  {
-   "s": 122,
-   "type": "illus",
-   "prompt": "Gloved hands holding a hand-made wooden triangle sight with two pegs up to a window, a distant dam ahead, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 123,
-   "type": "illus",
-   "prompt": "A bomb aimer lying prone in the glass nose of a Lancaster holding a wooden triangle sight, a dam wall ahead in the moonlight"
-  },
-  {
-   "s": 124,
-   "type": "photo",
-   "file": "lancaster-11.jpg"
-  },
-  {
-   "s": 125,
-   "type": "illus",
-   "prompt": "A Lancaster flying low over a dark reservoir at night on a training run, two small spots of light merging on the water"
-  },
-  {
-   "s": 126,
-   "type": "illus",
-   "prompt": "A Lancaster flying low along a Derbyshire reservoir toward a dam with two stone towers, dusk, moorland hills"
-  },
-  {
-   "s": 127,
-   "type": "illus",
-   "prompt": "A bomb skipping several times across a grey sea, a line of splash rings stretching to the horizon, coast of Kent in haze"
-  },
-  {
-   "s": 128,
-   "type": "words",
-   "lines": [
-    "THE WEAPON WAS READY",
-    "AND SO WAS THE CLOCK"
-   ]
-  },
-  {
-   "s": 129,
-   "type": "illus",
-   "prompt": "A dark dam wall with two towers in moonlight ahead across a still lake, a long wait, tension, night"
-  },
-  {
-   "s": 130,
-   "type": "illus",
-   "prompt": "A full moon rising over a wartime bomber airfield at dusk, a four-engined Lancaster on the grass and crews walking out to it, 1943, no lettering",
-   "seed": 7309
-  },
-  {
-   "s": 131,
-   "type": "illus",
-   "prompt": "A reservoir full to the very rim of a curved stone dam wall, water almost spilling over the crest, moonlight on still water, hills behind, night",
-   "seed": 7310
-  },
-  {
-   "s": 132,
-   "type": "photo",
-   "file": "lancaster-13.jpg"
-  },
-  {
-   "s": 133,
-   "type": "photo",
-   "file": "lancaster-12.jpg"
-  },
-  {
-   "s": 134,
-   "type": "illus",
-   "prompt": "A loose line of four-engined Lancaster bombers flying very low over a moonlit sea, spray below them, four propellers each, night",
-   "seed": 7311
-  },
-  {
-   "s": 135,
-   "type": "illus",
-   "prompt": "The Möhne dam, a long stone wall with two towers, moonlit, with rows of heavy net floats on the reservoir in front"
-  },
-  {
-   "s": 136,
-   "type": "photo",
-   "file": "wall-5.jpg"
-  },
-  {
-   "s": 137,
-   "type": "illus",
-   "prompt": "A black steel drum skipping over a row of round net floats toward a stone dam wall, night, splashes, no animals",
-   "seed": 7312
-  },
-  {
-   "s": 138,
-   "type": "illus",
-   "prompt": "The flat end of a black steel drum with three small round brass plugs in a row, workshop light, plain unmarked metal, no lettering, no numerals, no text",
-   "seed": 7313
-  },
-  {
-   "s": 139,
-   "type": "words",
-   "lines": [
-    "THEN THE",
-    "WALL BROKE"
-   ]
-  },
-  {
-   "s": 140,
-   "type": "photo",
-   "file": "wall-1.jpg"
-  },
-  {
-   "s": 141,
-   "type": "illus",
-   "prompt": "A flood wave thirty feet high rolling down a narrow German river valley at night, tearing through trees and bridges, moonlight",
-   "seed": 7314
-  },
-  {
-   "s": 142,
-   "type": "words",
-   "lines": [
-    "NETS SKIPPED",
-    "SPIN HELD",
-    "STONE BROKE"
-   ]
-  },
-  {
-   "s": 143,
-   "type": "illus",
-   "prompt": "A stone dam wall broken open with water bursting through a wide gap at night, mist, moonlight"
-  },
-  {
-   "s": 144,
-   "type": "illus",
-   "prompt": "A wide grassy earth embankment dam intact at dawn, calm water behind it, mist"
-  },
-  {
-   "s": 145,
-   "type": "illus",
-   "prompt": "Flat clean cross-section cutaway of an earth embankment dam, sloping grass sides, a narrow dark concrete core in the centre, water on one side, no lettering",
-   "seed": 7315
-  },
-  {
-   "s": 146,
-   "type": "illus",
-   "prompt": "A lone ground crewman in a cap looking up at the grey dawn sky beside an empty bomber hardstand, a four-engined Lancaster missing from its place, 1943",
-   "seed": 7316
-  },
-  {
-   "s": 148,
-   "type": "photo",
-   "file": "lancaster-10.jpg"
-  },
-  {
-   "s": 149,
-   "type": "illus",
-   "prompt": "A flooded valley town at dawn, muddy brown water between brick houses up to the first floor windows, wreckage and debris, grey light, 1943",
-   "seed": 7317
-  },
-  {
-   "s": 150,
-   "type": "words",
-   "lines": [
-    "THE ENGINEERING",
-    "HAD WORKED"
-   ]
-  },
-  {
-   "s": 151,
-   "type": "illus",
-   "prompt": "A historian's desk with old black and white photographs of dams and blank-covered folders, lamp light, no lettering, no text on any paper or cover",
-   "seed": 7318
-  },
-  {
-   "s": 152,
-   "type": "photo",
-   "file": "skipstone-1.jpg"
-  },
-  {
-   "s": 153,
-   "type": "illus",
-   "prompt": "An engineer's workbench with a notebook, a pencil, a marble and a flat stone laid out side by side, window light, no lettering, no text",
-   "seed": 7319
-  },
-  {
-   "s": 154,
-   "type": "words",
-   "lines": [
-    "STILL WORKING",
-    "NEAR YOU"
-   ]
-  },
-  {
-   "s": 155,
-   "type": "words",
-   "lines": [
-    "WHERE DOES",
-    "THE FUSE IDEA",
-    "HIDE?"
-   ]
-  },
-  {
-   "s": 156,
-   "type": "photo",
-   "file": "mine-2.jpg"
-  },
-  {
-   "s": 158,
-   "type": "illus",
-   "prompt": "Macro close-up of a white golf ball showing its dimples, side light, shallow depth of field"
-  },
-  {
-   "s": 159,
-   "type": "illus",
-   "prompt": "A golfer at the finish of a drive, club wrapped over the shoulder, the ball leaving the tee blurred, fairway"
-  },
-  {
-   "s": 160,
-   "type": "compare",
-   "title": "SPIN, THEN AND NOW",
-   "left": [
-    "GOLF BALL",
-    "2,500 RPM"
-   ],
-   "right": [
-    "BOMB",
-    "500 RPM"
-   ]
-  },
-  {
-   "s": 161,
-   "type": "illus",
-   "prompt": "A brass gyroscope spinning on a desk, workshop, close-up"
-  },
-  {
-   "s": 162,
-   "type": "illus",
-   "prompt": "A spinning top standing perfectly upright on a table, motion blur, warm light"
-  },
-  {
-   "s": 163,
-   "type": "illus",
-   "prompt": "A smartphone with a blank dark screen held in a hand, tilted, no logo, no text"
-  },
-  {
-   "s": 164,
-   "type": "illus",
-   "prompt": "A small brass water-pressure fuse cut open to show a thin metal diaphragm inside, on a workbench, No lettering, no numerals, no text, plain unmarked machinery."
-  },
-  {
-   "s": 165,
-   "type": "illus",
-   "prompt": "A scuba diver descending in clear blue water, shafts of sunlight fading with depth, bubbles"
-  },
-  {
-   "s": 166,
-   "type": "words",
-   "lines": [
-    "AT 30 FEET",
-    "ALMOST DOUBLE",
-    "THE PRESSURE"
-   ]
-  },
-  {
-   "s": 167,
-   "type": "photo",
-   "file": "pressure-2.jpg"
-  },
-  {
-   "s": 168,
-   "type": "illus",
-   "prompt": "A golf ball, a smartphone with a blank screen and a dive watch lined up on a wooden table, soft light, no text"
-  },
-  {
-   "s": 169,
-   "type": "photo",
-   "file": "lancaster-7.jpg"
-  },
-  {
-   "s": 170,
-   "type": "words",
-   "lines": [
-    "TWO OF THREE",
-    "DAMS BROKE"
-   ]
-  },
-  {
-   "s": 171,
-   "type": "compare",
-   "title": "WAS THE RAID...",
-   "left": [
-    "SMART USE",
-    "OF MEN"
-   ],
-   "right": [
-    "COST",
-    "TOO MUCH"
-   ],
-   "punch": true
-  },
-  {
-   "s": 173,
-   "type": "photo",
-   "file": "lancaster-3.jpg"
-  },
-  {
-   "s": 174,
-   "type": "photo",
-   "file": "lancaster-6.jpg"
-  },
-  {
-   "s": 175,
-   "type": "words",
-   "lines": [
-    "WHY DOES A BOMB",
-    "SKIP LIKE A PEBBLE?"
-   ]
-  },
-  {
-   "s": 176,
-   "type": "photo",
-   "file": "wall-6.jpg"
-  }
- ],
- "beats": [
-  3,
-  14,
-  32,
-  53,
-  79,
-  91,
-  117,
-  129,
-  155,
-  171
- ]
+  "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+  "shots": [
+    {
+      "s": 0,
+      "type": "illus",
+      "prompt": "Extreme close-up of a rough black steel drum bomb skimming the surface of dark night water, a fan of white spray thrown up behind it, moonlit ripples",
+      "move": "in"
+    },
+    {
+      "s": 1,
+      "type": "illus",
+      "prompt": "A heavy steel cylinder sinking into black water, streams of bubbles rising, moonlight fading in the deep"
+    },
+    {
+      "s": 2,
+      "type": "illus",
+      "prompt": "A hand trailing fingertips through perfectly calm dark water at dusk, soft ripples spreading, close-up",
+      "move": "in"
+    },
+    {
+      "s": 3,
+      "type": "photo",
+      "file": "wall-5.jpg"
+    },
+    {
+      "s": 4,
+      "type": "illus",
+      "prompt": "A four-engined Lancaster bomber at night flying low as a huge column of white water erupts directly beneath its belly"
+    },
+    {
+      "s": 5,
+      "type": "illus",
+      "prompt": "A dark steel drum sinking in still lake water short of a distant stone dam wall, widening rings on the surface, night"
+    },
+    {
+      "s": 6,
+      "type": "photo",
+      "file": "mine-10.jpg",
+      "move": "right"
+    },
+    {
+      "s": 7,
+      "type": "title",
+      "text": "WHY DOES A BOMB SKIP LIKE A PEBBLE?",
+      "prompt": "A flat pebble skipping across a calm grey pond at dusk, a fan of ripples behind it, a heavy bomber far away in the haze, Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text."
+    },
+    {
+      "s": 8,
+      "type": "illus",
+      "prompt": "A huge steel cylinder about five feet long lying on a wooden cradle in a wartime hangar, three workers in overalls standing beside it for scale"
+    },
+    {
+      "s": 9,
+      "type": "photo",
+      "file": "mine-1.jpg",
+      "move": "left"
+    },
+    {
+      "s": 10,
+      "type": "illus",
+      "prompt": "Two large 1940s lorries parked side by side in a field next to a huge black steel drum, workers standing for scale"
+    },
+    {
+      "s": 11,
+      "type": "illus",
+      "prompt": "A tall curved stone dam wall with two round towers holding back a full lake, seen from the lake side at dusk, still water"
+    },
+    {
+      "s": 12,
+      "type": "words",
+      "lines": [
+        "THE CLOCK",
+        "WAS SHORT",
+        "80 DAYS"
+      ]
+    },
+    {
+      "s": 14,
+      "type": "illus",
+      "prompt": "A giant black steel drum lying beside an ordinary white iron bathtub in a drawing office, engineers in shirtsleeves looking on, window light",
+      "punch": true
+    },
+    {
+      "s": 15,
+      "type": "illus",
+      "prompt": "A table with a few glass marbles beside a shallow tub of water, a pair of engineer's hands holding a marble above it"
+    },
+    {
+      "s": 16,
+      "type": "illus",
+      "prompt": "An iron ball and a light pebble skipping side by side across a long water tank in a laboratory, spray fans behind each"
+    },
+    {
+      "s": 17,
+      "type": "photo",
+      "file": "skipstone-1.jpg"
+    },
+    {
+      "s": 18,
+      "type": "illus",
+      "prompt": "A stone entering water at a steep angle, deep splash and a crown of water as it plunges straight down"
+    },
+    {
+      "s": 19,
+      "type": "illus",
+      "prompt": "A flat stone grazing the water at a very shallow angle, a thin sheet of ripples spreading, side view close-up"
+    },
+    {
+      "s": 20,
+      "type": "illus",
+      "prompt": "A stone thrown back up from the water surface, droplets frozen in the air around it, low camera at water level"
+    },
+    {
+      "s": 21,
+      "type": "illus",
+      "prompt": "Scientists in lab coats watching a flat stone skipping in a long glass-sided water tank, a high-speed camera on a tripod"
+    },
+    {
+      "s": 22,
+      "type": "words",
+      "lines": [
+        "ABOUT",
+        "20 DEGREES"
+      ]
+    },
+    {
+      "s": 23,
+      "type": "illus",
+      "prompt": "Underwater side view of a flat stone digging in at a steep angle and sinking, trailing bubbles"
+    },
+    {
+      "s": 24,
+      "type": "illus",
+      "prompt": "A flat stone sliding along the water surface leaving a long smooth wake, no bounce, low sun"
+    },
+    {
+      "s": 25,
+      "type": "illus",
+      "prompt": "An engineer in a 1940s suit seen from behind, standing at a long workshop bench with a tub of water and small models, window light"
+    },
+    {
+      "s": 26,
+      "type": "illus",
+      "prompt": "A marble skipping across the water in a bath, close-up, small splash rings, a man's hand just leaving the frame"
+    },
+    {
+      "s": 27,
+      "type": "photo",
+      "file": "skipstone-4.jpg"
+    },
+    {
+      "s": 28,
+      "type": "illus",
+      "prompt": "A flat stone held in a hand close above a calm lake surface, low sun, shallow angle"
+    },
+    {
+      "s": 29,
+      "type": "photo",
+      "file": "lancaster-1.jpg",
+      "move": "in"
+    },
+    {
+      "s": 30,
+      "type": "photo",
+      "file": "lancaster-5.jpg"
+    },
+    {
+      "s": 31,
+      "type": "illus",
+      "prompt": "A child's flat stone skimming across a calm pond at dusk, three small splashes in a line, ripples spreading, low sun"
+    },
+    {
+      "s": 32,
+      "type": "illus",
+      "prompt": "A single stone resting on the muddy bottom of a pond, clear water above, sunbeams, no one in view",
+      "punch": true
+    },
+    {
+      "s": 33,
+      "type": "illus",
+      "prompt": "Close-up of massive stone blocks of a dam wall, thick and heavy, daylight"
+    },
+    {
+      "s": 34,
+      "type": "illus",
+      "prompt": "Pressure waves rippling outward through dark water, shimmering light on the surface"
+    },
+    {
+      "s": 35,
+      "type": "photo",
+      "file": "wall-2.jpg"
+    },
+    {
+      "s": 36,
+      "type": "illus",
+      "prompt": "An underwater explosion pressed against a stone dam wall, shock wave of white water and cracks racing through the stone"
+    },
+    {
+      "s": 37,
+      "type": "illus",
+      "prompt": "A government scientist in a lab coat seen from behind at a large test tank, a small underwater charge being lowered on a cable"
+    },
+    {
+      "s": 38,
+      "type": "illus",
+      "prompt": "A steel drum sinking down beside a dam wall in dark green water, beams of light fading with depth, bubbles",
+      "move": "in"
+    },
+    {
+      "s": 39,
+      "type": "illus",
+      "prompt": "A black steel drum sinking through dark murky water far below a surface glow, unclear how deep it is, bubbles rising, no text"
+    },
+    {
+      "s": 42,
+      "type": "illus",
+      "prompt": "Heavy steel anti-torpedo nets hanging from rows of floats across a dark reservoir in front of a stone dam wall with two towers, moonlight, 1943"
+    },
+    {
+      "s": 43,
+      "type": "illus",
+      "prompt": "A torpedo stopped dead by a heavy steel mesh net hanging in dark water, tangled in the mesh, underwater view"
+    },
+    {
+      "s": 44,
+      "type": "photo",
+      "file": "golf-1.png"
+    },
+    {
+      "s": 45,
+      "type": "compare",
+      "title": "THE SUMS",
+      "left": [
+        "IDEAL CHARGE",
+        "40 TONNES"
+      ],
+      "right": [
+        "ONE BOMBER",
+        "ABOUT 4"
+      ]
+    },
+    {
+      "s": 47,
+      "type": "photo",
+      "file": "golf-10.jpg"
+    },
+    {
+      "s": 48,
+      "type": "photo",
+      "file": "golf-11.jpg"
+    },
+    {
+      "s": 49,
+      "type": "illus",
+      "prompt": "A broken small concrete model dam wall lying split in a glass water tank, water spilling through the gap, close-up, no lettering"
+    },
+    {
+      "s": 50,
+      "type": "illus",
+      "prompt": "A Lancaster bomber low over the ground, heavily loaded, a huge steel drum slung beneath its belly, dawn, 1943"
+    },
+    {
+      "s": 51,
+      "type": "photo",
+      "file": "wall-6.jpg"
+    },
+    {
+      "s": 52,
+      "type": "illus",
+      "prompt": "Close-up of a huge steel drum hanging beneath a Lancaster fuselage on two metal arms, blurred with fast spin, hangar lights",
+      "move": "in"
+    },
+    {
+      "s": 53,
+      "type": "illus",
+      "prompt": "A steel drum pressed against the underwater face of a stone dam wall, deep green water, light beams fading, bubbles"
+    },
+    {
+      "s": 54,
+      "type": "words",
+      "lines": [
+        "THE ANSWER",
+        "WAS SPIN"
+      ]
+    },
+    {
+      "s": 56,
+      "type": "illus",
+      "prompt": "A heavy wooden cart wheel rolling along a dusty country road, side view, motion blur, 1940s"
+    },
+    {
+      "s": 57,
+      "type": "illus",
+      "prompt": "Close-up of the top of a rolling wooden barrel on a flat road, the top surface blurred forward, dust, low sun"
+    },
+    {
+      "s": 58,
+      "type": "illus",
+      "prompt": "A steel drum rolling forward down a gentle grass slope in a yard, grass flattening, sunny, 1940s"
+    },
+    {
+      "s": 59,
+      "type": "illus",
+      "prompt": "Two 1940s engineers watching a small steel drum model spinning on a bench rig, belt-driven, workshop, No lettering, no numerals, no text, plain unmarked machinery.",
+      "move": "left"
+    },
+    {
+      "s": 60,
+      "type": "illus",
+      "prompt": "A 1940s engineer reversing the belt on a small drum model on a bench rig, the drum spinning the other way, workshop, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 62,
+      "type": "illus",
+      "prompt": "A 1940s engineer in a suit, pipe in hand, pointing at a small drum model on a workshop bench, side view, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 63,
+      "type": "illus",
+      "prompt": "Close-up of a steel cylinder spinning backwards just above water, spray flicked up behind it, low sun"
+    },
+    {
+      "s": 64,
+      "type": "illus",
+      "prompt": "A 1940s golfer at the top of a swing on a green fairway, ball on the tee, soft morning light"
+    },
+    {
+      "s": 65,
+      "type": "words",
+      "lines": [
+        "BACKSPIN",
+        "DOES FOUR JOBS"
+      ]
+    },
+    {
+      "s": 66,
+      "type": "illus",
+      "prompt": "A golf ball with backspin soaring high in a blue sky above a long fairway, tiny dimples visible, low sun"
+    },
+    {
+      "s": 68,
+      "type": "illus",
+      "prompt": "Thin streams of white smoke curving over a spinning steel cylinder in a wind tunnel, balsa deck, no funnels, no ships, no knobs"
+    },
+    {
+      "s": 69,
+      "type": "illus",
+      "prompt": "A black steel drum settling flat onto the surface of moonlit water, small ripples spreading, a Lancaster bomber high above"
+    },
+    {
+      "s": 70,
+      "type": "illus",
+      "prompt": "Close-up of a spinning steel drum model on a workbench, blurred surface, shallow depth of field, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 72,
+      "type": "illus",
+      "prompt": "A brass toy gyroscope spinning upright and balanced on a wooden desk, warm lamp light, 1940s, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 73,
+      "type": "photo",
+      "file": "mine-7.jpg"
+    },
+    {
+      "s": 74,
+      "type": "illus",
+      "prompt": "A steel drum landing perfectly level on moonlit water, a wide symmetrical splash on both sides"
+    },
+    {
+      "s": 75,
+      "type": "illus",
+      "prompt": "A steel drum tumbling end over end into dark water, one end digging in, messy splash, night"
+    },
+    {
+      "s": 76,
+      "type": "photo",
+      "file": "lancaster-8.jpg"
+    },
+    {
+      "s": 77,
+      "type": "words",
+      "lines": [
+        "500 TURNS A MINUTE",
+        "MORE THAN 8",
+        "TURNS EVERY SECOND"
+      ],
+      "punch": true
+    },
+    {
+      "s": 79,
+      "type": "illus",
+      "prompt": "Ground crew standing puzzled beneath a Lancaster bomber looking up at a huge steel drum hanging under it, hangar, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 80,
+      "type": "photo",
+      "file": "lancaster-2.jpg"
+    },
+    {
+      "s": 82,
+      "type": "photo",
+      "file": "wall-3.jpg"
+    },
+    {
+      "s": 83,
+      "type": "illus",
+      "prompt": "A steel drum bouncing off a stone dam wall and drifting back out into the dark lake, ripples, night"
+    },
+    {
+      "s": 84,
+      "type": "illus",
+      "prompt": "A spinning steel drum gripping the stone face of a dam underwater, rolling down the wall, bubbles streaming, green water"
+    },
+    {
+      "s": 85,
+      "type": "illus",
+      "prompt": "Side view of a steel drum crawling slowly down a stone wall under dark water, bubbles, shafts of dim light"
+    },
+    {
+      "s": 86,
+      "type": "photo",
+      "file": "mine-2.jpg"
+    },
+    {
+      "s": 87,
+      "type": "illus",
+      "prompt": "A worried 1940s engineer in shirtsleeves looking at a small drum model on a bench, drawing board behind him, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 88,
+      "type": "words",
+      "lines": [
+        "NO.",
+        "THE PLAN BEGAN",
+        "AS A BALL"
+      ]
+    },
+    {
+      "s": 90,
+      "type": "photo",
+      "file": "mine-5.jpg"
+    },
+    {
+      "s": 91,
+      "type": "compare",
+      "title": "WHICH BOUNCED BETTER?",
+      "left": [
+        "BARE",
+        "CYLINDER"
+      ],
+      "right": [
+        "ROUND",
+        "BALL"
+      ]
+    },
+    {
+      "s": 93,
+      "type": "illus",
+      "prompt": "A wooden-shelled sphere smacking onto the surface of the sea, planks splintering and flying apart in a burst of spray"
+    },
+    {
+      "s": 95,
+      "type": "illus",
+      "prompt": "Workers in a hangar stripping wooden planks off a black steel drum, splintered wood on the floor, 1943, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 97,
+      "type": "photo",
+      "file": "wall-5.jpg"
+    },
+    {
+      "s": 98,
+      "type": "photo",
+      "file": "mine-3.jpg"
+    },
+    {
+      "s": 99,
+      "type": "illus",
+      "prompt": "Engineers in coats on a grey winter pebble beach watching a bomb splash far out at sea, binoculars, 1943"
+    },
+    {
+      "s": 100,
+      "type": "photo",
+      "file": "wall-4.jpg"
+    },
+    {
+      "s": 101,
+      "type": "illus",
+      "prompt": "A Lancaster bomber on an airfield with engineers swarming over it, dawn mist, 1943"
+    },
+    {
+      "s": 102,
+      "type": "photo",
+      "file": "lancaster-1.jpg"
+    },
+    {
+      "s": 103,
+      "type": "illus",
+      "prompt": "Underside of a Lancaster bomber with the bomb-bay doors removed, an open empty gap, workers on ladders, hangar, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 104,
+      "type": "photo",
+      "file": "mine-10.jpg",
+      "move": "in"
+    },
+    {
+      "s": 105,
+      "type": "illus",
+      "prompt": "Close-up of a small motor and a drive belt turning a heavy steel drum beneath a bomber, oil, steel, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 106,
+      "type": "photo",
+      "file": "lancaster-9.jpg"
+    },
+    {
+      "s": 108,
+      "type": "photo",
+      "file": "lancaster-4.png"
+    },
+    {
+      "s": 109,
+      "type": "illus",
+      "prompt": "The dark cockpit of a Lancaster at night, pilot's hands on the controls, faint green glow, instrument dials blank, no text"
+    },
+    {
+      "s": 110,
+      "type": "words",
+      "lines": [
+        "60 FEET UP",
+        "240 MILES AN HOUR"
+      ],
+      "punch": true
+    },
+    {
+      "s": 111,
+      "type": "photo",
+      "file": "lancaster-10.jpg"
+    },
+    {
+      "s": 112,
+      "type": "illus",
+      "prompt": "A Lancaster bomber flying low and very fast across a flat field, grass streaming, speed blur, dusk"
+    },
+    {
+      "s": 113,
+      "type": "illus",
+      "prompt": "A huge steel drum spinning as a blur beneath a Lancaster fuselage, night, dim glow, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 114,
+      "type": "illus",
+      "prompt": "A steel drum smashing apart as it slams into the water, casing breaking, spray, night"
+    },
+    {
+      "s": 115,
+      "type": "illus",
+      "prompt": "The belly of a Lancaster bomber skimming just above black water, spray rising to its fuselage, about to crash, night"
+    },
+    {
+      "s": 116,
+      "type": "illus",
+      "prompt": "Pilot and flight engineer in a dark Lancaster cockpit, a faint dam wall silhouette ahead through the windscreen, night"
+    },
+    {
+      "s": 117,
+      "type": "illus",
+      "prompt": "A pilot looking down through a side window at dark water far below, moonlight on the surface, cockpit shadows",
+      "move": "in"
+    },
+    {
+      "s": 119,
+      "type": "illus",
+      "prompt": "Close-up of two small lamp housings fitted under the nose and the belly of a Lancaster bomber, hangar light, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 120,
+      "type": "illus",
+      "prompt": "A Lancaster flying low at night with two beams of light angled down that cross on the black water beneath it"
+    },
+    {
+      "s": 121,
+      "type": "illus",
+      "prompt": "View from a cockpit of two pools of light on dark water slowly sliding together into one, night"
+    },
+    {
+      "s": 122,
+      "type": "illus",
+      "prompt": "Gloved hands holding a hand-made wooden triangle sight with two pegs up to a window, a distant dam ahead, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 123,
+      "type": "illus",
+      "prompt": "A bomb aimer lying prone in the glass nose of a Lancaster holding a wooden triangle sight, a dam wall ahead in the moonlight"
+    },
+    {
+      "s": 124,
+      "type": "photo",
+      "file": "lancaster-11.jpg"
+    },
+    {
+      "s": 125,
+      "type": "illus",
+      "prompt": "A Lancaster flying low over a dark reservoir at night on a training run, two small spots of light merging on the water"
+    },
+    {
+      "s": 126,
+      "type": "illus",
+      "prompt": "A Lancaster flying low along a Derbyshire reservoir toward a dam with two stone towers, dusk, moorland hills"
+    },
+    {
+      "s": 127,
+      "type": "illus",
+      "prompt": "A bomb skipping several times across a grey sea, a line of splash rings stretching to the horizon, coast of Kent in haze"
+    },
+    {
+      "s": 128,
+      "type": "words",
+      "lines": [
+        "THE WEAPON WAS READY",
+        "AND SO WAS THE CLOCK"
+      ]
+    },
+    {
+      "s": 129,
+      "type": "illus",
+      "prompt": "A dark dam wall with two towers in moonlight ahead across a still lake, a long wait, tension, night"
+    },
+    {
+      "s": 130,
+      "type": "photo",
+      "file": "lancaster-11.jpg"
+    },
+    {
+      "s": 131,
+      "type": "photo",
+      "file": "wall-1.jpg"
+    },
+    {
+      "s": 132,
+      "type": "photo",
+      "file": "lancaster-13.jpg"
+    },
+    {
+      "s": 133,
+      "type": "photo",
+      "file": "lancaster-12.jpg"
+    },
+    {
+      "s": 134,
+      "type": "photo",
+      "file": "lancaster-12.jpg"
+    },
+    {
+      "s": 135,
+      "type": "illus",
+      "prompt": "The Möhne dam, a long stone wall with two towers, moonlit, with rows of heavy net floats on the reservoir in front"
+    },
+    {
+      "s": 136,
+      "type": "photo",
+      "file": "wall-5.jpg"
+    },
+    {
+      "s": 137,
+      "type": "photo",
+      "file": "wall-2.jpg"
+    },
+    {
+      "s": 138,
+      "type": "photo",
+      "file": "golf-2.png"
+    },
+    {
+      "s": 139,
+      "type": "words",
+      "lines": [
+        "THEN THE",
+        "WALL BROKE"
+      ]
+    },
+    {
+      "s": 140,
+      "type": "photo",
+      "file": "wall-1.jpg"
+    },
+    {
+      "s": 141,
+      "type": "photo",
+      "file": "golf-3.png"
+    },
+    {
+      "s": 142,
+      "type": "words",
+      "lines": [
+        "NETS SKIPPED",
+        "SPIN HELD",
+        "STONE BROKE"
+      ]
+    },
+    {
+      "s": 143,
+      "type": "illus",
+      "prompt": "A stone dam wall broken open with water bursting through a wide gap at night, mist, moonlight"
+    },
+    {
+      "s": 144,
+      "type": "illus",
+      "prompt": "A wide grassy earth embankment dam intact at dawn, calm water behind it, mist"
+    },
+    {
+      "s": 145,
+      "type": "photo",
+      "file": "golf-4.png"
+    },
+    {
+      "s": 146,
+      "type": "photo",
+      "file": "lancaster-13.jpg"
+    },
+    {
+      "s": 148,
+      "type": "photo",
+      "file": "lancaster-10.jpg"
+    },
+    {
+      "s": 149,
+      "type": "photo",
+      "file": "golf-5.png"
+    },
+    {
+      "s": 150,
+      "type": "words",
+      "lines": [
+        "THE ENGINEERING",
+        "HAD WORKED"
+      ]
+    },
+    {
+      "s": 151,
+      "type": "photo",
+      "file": "golf-6.jpg"
+    },
+    {
+      "s": 152,
+      "type": "photo",
+      "file": "skipstone-1.jpg"
+    },
+    {
+      "s": 153,
+      "type": "photo",
+      "file": "marbles-1.jpg"
+    },
+    {
+      "s": 154,
+      "type": "words",
+      "lines": [
+        "STILL WORKING",
+        "NEAR YOU"
+      ]
+    },
+    {
+      "s": 155,
+      "type": "words",
+      "lines": [
+        "WHERE DOES",
+        "THE FUSE IDEA",
+        "HIDE?"
+      ]
+    },
+    {
+      "s": 156,
+      "type": "photo",
+      "file": "mine-2.jpg"
+    },
+    {
+      "s": 158,
+      "type": "illus",
+      "prompt": "Macro close-up of a white golf ball showing its dimples, side light, shallow depth of field"
+    },
+    {
+      "s": 159,
+      "type": "illus",
+      "prompt": "A golfer at the finish of a drive, club wrapped over the shoulder, the ball leaving the tee blurred, fairway"
+    },
+    {
+      "s": 160,
+      "type": "compare",
+      "title": "SPIN, THEN AND NOW",
+      "left": [
+        "GOLF BALL",
+        "2,500 RPM"
+      ],
+      "right": [
+        "BOMB",
+        "500 RPM"
+      ]
+    },
+    {
+      "s": 161,
+      "type": "illus",
+      "prompt": "A brass gyroscope spinning on a desk, workshop, close-up"
+    },
+    {
+      "s": 162,
+      "type": "illus",
+      "prompt": "A spinning top standing perfectly upright on a table, motion blur, warm light"
+    },
+    {
+      "s": 163,
+      "type": "illus",
+      "prompt": "A smartphone with a blank dark screen held in a hand, tilted, no logo, no text"
+    },
+    {
+      "s": 164,
+      "type": "illus",
+      "prompt": "A small brass water-pressure fuse cut open to show a thin metal diaphragm inside, on a workbench, No lettering, no numerals, no text, plain unmarked machinery."
+    },
+    {
+      "s": 165,
+      "type": "illus",
+      "prompt": "A scuba diver descending in clear blue water, shafts of sunlight fading with depth, bubbles"
+    },
+    {
+      "s": 166,
+      "type": "words",
+      "lines": [
+        "AT 30 FEET",
+        "ALMOST DOUBLE",
+        "THE PRESSURE"
+      ]
+    },
+    {
+      "s": 167,
+      "type": "photo",
+      "file": "pressure-2.jpg"
+    },
+    {
+      "s": 168,
+      "type": "illus",
+      "prompt": "A golf ball, a smartphone with a blank screen and a dive watch lined up on a wooden table, soft light, no text"
+    },
+    {
+      "s": 169,
+      "type": "photo",
+      "file": "lancaster-7.jpg"
+    },
+    {
+      "s": 170,
+      "type": "words",
+      "lines": [
+        "TWO OF THREE",
+        "DAMS BROKE"
+      ]
+    },
+    {
+      "s": 171,
+      "type": "compare",
+      "title": "WAS THE RAID...",
+      "left": [
+        "SMART USE",
+        "OF MEN"
+      ],
+      "right": [
+        "COST",
+        "TOO MUCH"
+      ],
+      "punch": true
+    },
+    {
+      "s": 173,
+      "type": "photo",
+      "file": "lancaster-3.jpg"
+    },
+    {
+      "s": 174,
+      "type": "photo",
+      "file": "lancaster-6.jpg"
+    },
+    {
+      "s": 175,
+      "type": "words",
+      "lines": [
+        "WHY DOES A BOMB",
+        "SKIP LIKE A PEBBLE?"
+      ]
+    },
+    {
+      "s": 176,
+      "type": "photo",
+      "file": "wall-6.jpg"
+    }
+  ],
+  "beats": [
+    3,
+    14,
+    32,
+    53,
+    79,
+    91,
+    117,
+    129,
+    155,
+    171
+  ]
 }

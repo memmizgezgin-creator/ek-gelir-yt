@@ -788,10 +788,12 @@
       "cat": "war",
       "title": "Why Did a Bomb Have to Spin Backwards to Skip Over Water?",
       "brief": "Barnes Wallis, Upkeep, Operation Chastise 1943. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
-      "status": "todo",
+      "status": "done",
       "fmt": "explainer",
       "rank": 1,
-      "working_title_old": "The Spinning Bomb That Skipped Over Water to Break Dams"
+      "working_title_old": "The Spinning Bomb That Skipped Over Water to Break Dams",
+      "date": "2026-12-23",
+      "url": "https://youtu.be/4Aaql9Gb_NA"
     },
     {
       "id": "094",

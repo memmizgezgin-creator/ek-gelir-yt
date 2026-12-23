@@ -1,0 +1,1169 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Why does a heavy bomb skip?",
+      "images": [
+        "bounce",
+        "lancaster",
+        "mine"
+      ],
+      "start": 1.0,
+      "end": 36.435
+    },
+    {
+      "index": 2,
+      "title": "What makes anything skip?",
+      "images": [
+        "marbles",
+        "skipstone",
+        "bounce"
+      ],
+      "start": 36.435,
+      "end": 145.337
+    },
+    {
+      "index": 3,
+      "title": "Why not just drop it on the dam?",
+      "images": [
+        "dam",
+        "nets",
+        "wall"
+      ],
+      "start": 145.337,
+      "end": 234.882
+    },
+    {
+      "index": 4,
+      "title": "Which way must it spin?",
+      "images": [
+        "spin",
+        "golf",
+        "mine"
+      ],
+      "start": 234.882,
+      "end": 361.414
+    },
+    {
+      "index": 5,
+      "title": "Why did the first casing break?",
+      "images": [
+        "sphere",
+        "chesil",
+        "models"
+      ],
+      "start": 361.414,
+      "end": 444.956
+    },
+    {
+      "index": 6,
+      "title": "How do you fly at exactly sixty feet?",
+      "images": [
+        "spotlight",
+        "lancaster",
+        "crew"
+      ],
+      "start": 444.956,
+      "end": 543.885
+    },
+    {
+      "index": 7,
+      "title": "What happened at the dams?",
+      "images": [
+        "raid",
+        "mohne",
+        "crew"
+      ],
+      "start": 543.885,
+      "end": 638.557
+    },
+    {
+      "index": 8,
+      "title": "Where you see it today",
+      "images": [
+        "golf",
+        "gyro",
+        "pressure"
+      ],
+      "start": 638.557,
+      "end": 713.112
+    },
+    {
+      "index": 9,
+      "title": "Who would you have backed?",
+      "images": [
+        "crew",
+        "mohne",
+        "lancaster"
+      ],
+      "start": 713.112,
+      "end": 747.407
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 5.971,
+      "text": "A bomb heavier than four tonnes bounces across black water, again and again."
+    },
+    {
+      "section": 1,
+      "start": 6.771,
+      "end": 7.795,
+      "text": "Steel sinks."
+    },
+    {
+      "section": 1,
+      "start": 8.345,
+      "end": 9.518,
+      "text": "Water is soft."
+    },
+    {
+      "section": 1,
+      "start": 9.768,
+      "end": 13.288,
+      "text": "So why does a bomb this heavy skip across it like a pebble?"
+    },
+    {
+      "section": 1,
+      "start": 14.538,
+      "end": 19.018,
+      "text": "Hit the water too hard and the bomb goes off under the plane that dropped it."
+    },
+    {
+      "section": 1,
+      "start": 19.268,
+      "end": 22.127,
+      "text": "Fall short and the target never feels a thing."
+    },
+    {
+      "section": 1,
+      "start": 22.927,
+      "end": 28.644,
+      "text": "More than eighty years ago, the answer was a spinning drum, two lamps and a hand-held triangle."
+    },
+    {
+      "section": 1,
+      "start": 29.444,
+      "end": 34.585,
+      "text": "You know the sound of a pebble skipping across a pond: three quick slaps, then a sink."
+    },
+    {
+      "section": 2,
+      "start": 36.435,
+      "end": 42.579,
+      "text": "Now make the pebble about five feet long and give it six thousand six hundred pounds of explosive."
+    },
+    {
+      "section": 2,
+      "start": 42.829,
+      "end": 46.627,
+      "text": "The whole weapon weighed nine thousand two hundred and fifty pounds."
+    },
+    {
+      "section": 2,
+      "start": 46.877,
+      "end": 49.671,
+      "text": "That is about as much as two large pickup trucks."
+    },
+    {
+      "section": 2,
+      "start": 50.471,
+      "end": 55.335,
+      "text": "The target was a stone wall a hundred and twenty feet high, holding back a lake."
+    },
+    {
+      "section": 2,
+      "start": 55.885,
+      "end": 57.144,
+      "text": "The clock was short."
+    },
+    {
+      "section": 2,
+      "start": 57.394,
+      "end": 61.682,
+      "text": "From the first go-ahead to the night of the raid, the team had eighty days."
+    },
+    {
+      "section": 2,
+      "start": 62.482,
+      "end": 66.045,
+      "text": "So where do you start with a skipping stone the size of a bathtub?"
+    },
+    {
+      "section": 2,
+      "start": 66.745,
+      "end": 69.433,
+      "text": "You start with the smallest version of the problem."
+    },
+    {
+      "section": 2,
+      "start": 69.683,
+      "end": 75.229,
+      "text": "A heavy thing skips for the same reason a light one does, and it has nothing to do with weight."
+    },
+    {
+      "section": 2,
+      "start": 76.029,
+      "end": 79.699,
+      "text": "Water pushes back hard on anything that hits it fast and flat."
+    },
+    {
+      "section": 2,
+      "start": 79.949,
+      "end": 83.533,
+      "text": "Hit the surface almost head on, and the stone punches through."
+    },
+    {
+      "section": 2,
+      "start": 83.783,
+      "end": 88.284,
+      "text": "Hit it at a very shallow angle, and the water has no time to give way."
+    },
+    {
+      "section": 2,
+      "start": 88.534,
+      "end": 93.355,
+      "text": "It acts like a hard floor for a split second, and the stone is thrown back up."
+    },
+    {
+      "section": 2,
+      "start": 94.155,
+      "end": 97.441,
+      "text": "Scientists later measured the best angle for a flat stone."
+    },
+    {
+      "section": 2,
+      "start": 97.691,
+      "end": 101.744,
+      "text": "It is about twenty degrees between the face of the stone and the water."
+    },
+    {
+      "section": 2,
+      "start": 101.994,
+      "end": 104.575,
+      "text": "Steeper than that, the stone digs in and sinks."
+    },
+    {
+      "section": 2,
+      "start": 105.125,
+      "end": 106.576,
+      "text": "Flatter, and it slides."
+    },
+    {
+      "section": 2,
+      "start": 107.376,
+      "end": 112.752,
+      "text": "So the engineer behind this bomb, Barnes Wallis of Vickers, began with marbles."
+    },
+    {
+      "section": 2,
+      "start": 113.002,
+      "end": 118.357,
+      "text": "He skipped them across water in a bath, then moved to bigger models, then bigger again."
+    },
+    {
+      "section": 2,
+      "start": 118.607,
+      "end": 124.409,
+      "text": "He was looking for the same two things a child looks for at the pond: a flat approach, and speed."
+    },
+    {
+      "section": 2,
+      "start": 125.209,
+      "end": 127.407,
+      "text": "That gave him the first part of the answer."
+    },
+    {
+      "section": 2,
+      "start": 127.657,
+      "end": 132.393,
+      "text": "Fly low, fly fast, and let the bomb meet the water at a shallow angle."
+    },
+    {
+      "section": 2,
+      "start": 133.193,
+      "end": 135.411,
+      "text": "But skipping was only half of the job."
+    },
+    {
+      "section": 2,
+      "start": 135.661,
+      "end": 140.461,
+      "text": "A pebble skipped across a pond ends up on the bottom, far from where you wanted."
+    },
+    {
+      "section": 2,
+      "start": 140.711,
+      "end": 143.037,
+      "text": "So what happens at the end of the last skip?"
+    },
+    {
+      "section": 3,
+      "start": 145.337,
+      "end": 147.598,
+      "text": "Because the dam was built to take a blow."
+    },
+    {
+      "section": 3,
+      "start": 147.848,
+      "end": 150.451,
+      "text": "And because of a trick the water plays on a blast."
+    },
+    {
+      "section": 3,
+      "start": 151.251,
+      "end": 157.309,
+      "text": "Set off a big bomb in the air above a dam, and most of the force spreads out into empty sky."
+    },
+    {
+      "section": 3,
+      "start": 157.559,
+      "end": 163.746,
+      "text": "Set it off deep in the water, right against the wall, and the water helps carry the blast into the stone."
+    },
+    {
+      "section": 3,
+      "start": 164.546,
+      "end": 170.519,
+      "text": "A government researcher had found that an underwater explosion works best when it touches its target."
+    },
+    {
+      "section": 3,
+      "start": 170.769,
+      "end": 175.463,
+      "text": "So the bomb had to sink beside the wall and go off about thirty feet down."
+    },
+    {
+      "section": 3,
+      "start": 176.013,
+      "end": 177.421,
+      "text": "Even that was a puzzle."
+    },
+    {
+      "section": 3,
+      "start": 177.671,
+      "end": 180.657,
+      "text": "How does a bomb in dark water know how deep it is?"
+    },
+    {
+      "section": 3,
+      "start": 181.907,
+      "end": 183.401,
+      "text": "That made two problems."
+    },
+    {
+      "section": 3,
+      "start": 183.651,
+      "end": 187.085,
+      "text": "First, the lake was guarded by heavy nets hung in the water."
+    },
+    {
+      "section": 3,
+      "start": 187.335,
+      "end": 189.938,
+      "text": "A torpedo could not get through them to the wall."
+    },
+    {
+      "section": 3,
+      "start": 190.488,
+      "end": 192.152,
+      "text": "Second, the sums were cruel."
+    },
+    {
+      "section": 3,
+      "start": 192.402,
+      "end": 196.498,
+      "text": "The ideal charge for a dam this size was about forty tonnes."
+    },
+    {
+      "section": 3,
+      "start": 197.048,
+      "end": 199.096,
+      "text": "One bomber could carry about four."
+    },
+    {
+      "section": 3,
+      "start": 199.896,
+      "end": 204.995,
+      "text": "Engineers at Cambridge tested the idea again in 2011 with a model."
+    },
+    {
+      "section": 3,
+      "start": 205.245,
+      "end": 212.413,
+      "text": "Fifty grams of explosive, set off underwater against a four-foot model dam, was enough to bring it down."
+    },
+    {
+      "section": 3,
+      "start": 212.963,
+      "end": 214.883,
+      "text": "The idea held at small scale."
+    },
+    {
+      "section": 3,
+      "start": 215.133,
+      "end": 217.735,
+      "text": "So there was no room to waste a single pound."
+    },
+    {
+      "section": 3,
+      "start": 217.985,
+      "end": 222.209,
+      "text": "The bomb had to skip over the nets, touch the wall, and sink beside it."
+    },
+    {
+      "section": 3,
+      "start": 222.459,
+      "end": 226.278,
+      "text": "Even then, the weapon needed one more trick to stay where it fell."
+    },
+    {
+      "section": 3,
+      "start": 227.078,
+      "end": 232.582,
+      "text": "What kept a heavy drum pressed against a wall, as it sank thirty feet through dark water?"
+    },
+    {
+      "section": 4,
+      "start": 234.882,
+      "end": 236.183,
+      "text": "The answer was spin."
+    },
+    {
+      "section": 4,
+      "start": 236.433,
+      "end": 238.716,
+      "text": "And it was the opposite of what you would guess."
+    },
+    {
+      "section": 4,
+      "start": 239.516,
+      "end": 241.884,
+      "text": "Think of a wheel rolling along the road."
+    },
+    {
+      "section": 4,
+      "start": 242.434,
+      "end": 244.354,
+      "text": "The top of the wheel moves forward."
+    },
+    {
+      "section": 4,
+      "start": 244.604,
+      "end": 249.873,
+      "text": "That is the natural way for a ball or a drum to turn when it rolls across something."
+    },
+    {
+      "section": 4,
+      "start": 250.423,
+      "end": 252.343,
+      "text": "The first designs spun that way."
+    },
+    {
+      "section": 4,
+      "start": 253.143,
+      "end": 254.765,
+      "text": "Then the spin was reversed."
+    },
+    {
+      "section": 4,
+      "start": 255.015,
+      "end": 259.388,
+      "text": "A Vickers colleague, George Edwards, is often credited with the change."
+    },
+    {
+      "section": 4,
+      "start": 259.638,
+      "end": 263.947,
+      "text": "The drum would turn backwards, with its top moving back toward the plane."
+    },
+    {
+      "section": 4,
+      "start": 264.497,
+      "end": 266.375,
+      "text": "The engineers called it backspin."
+    },
+    {
+      "section": 4,
+      "start": 266.625,
+      "end": 269.355,
+      "text": "It is the same spin a golfer puts on a ball."
+    },
+    {
+      "section": 4,
+      "start": 270.155,
+      "end": 271.883,
+      "text": "Backspin does four jobs."
+    },
+    {
+      "section": 4,
+      "start": 272.683,
+      "end": 273.835,
+      "text": "First, it lifts."
+    },
+    {
+      "section": 4,
+      "start": 274.085,
+      "end": 278.736,
+      "text": "A spinning object drags the air around with it, and that makes a push upward."
+    },
+    {
+      "section": 4,
+      "start": 279.286,
+      "end": 281.057,
+      "text": "It is called the Magnus effect."
+    },
+    {
+      "section": 4,
+      "start": 281.307,
+      "end": 287.707,
+      "text": "It keeps a golf ball in the air, and it let this bomb fall onto the water gently instead of slamming in."
+    },
+    {
+      "section": 4,
+      "start": 288.257,
+      "end": 290.283,
+      "text": "So does the spin do anything more?"
+    },
+    {
+      "section": 4,
+      "start": 290.983,
+      "end": 293.309,
+      "text": "It does, and it matters just as much."
+    },
+    {
+      "section": 4,
+      "start": 294.109,
+      "end": 296.199,
+      "text": "Second, it acts like a gyroscope."
+    },
+    {
+      "section": 4,
+      "start": 296.449,
+      "end": 302.785,
+      "text": "A fast spinning drum wants to keep its axis where it is, so it stays level and hits the water flat."
+    },
+    {
+      "section": 4,
+      "start": 303.335,
+      "end": 306.002,
+      "text": "A cylinder only bounces if it lands straight."
+    },
+    {
+      "section": 4,
+      "start": 306.252,
+      "end": 310.156,
+      "text": "Land it crooked, and one end digs in and the whole thing tumbles."
+    },
+    {
+      "section": 4,
+      "start": 310.956,
+      "end": 316.631,
+      "text": "Third, it makes the bomb fall behind the plane, so the blast does not reach the aircraft."
+    },
+    {
+      "section": 4,
+      "start": 317.431,
+      "end": 320.46,
+      "text": "The speed was about five hundred turns every minute."
+    },
+    {
+      "section": 4,
+      "start": 321.01,
+      "end": 323.378,
+      "text": "That is more than eight turns every second."
+    },
+    {
+      "section": 4,
+      "start": 323.628,
+      "end": 326.849,
+      "text": "So how do you spin a four-tonne drum before you let it go?"
+    },
+    {
+      "section": 4,
+      "start": 327.549,
+      "end": 328.744,
+      "text": "We will get to that."
+    },
+    {
+      "section": 4,
+      "start": 329.544,
+      "end": 331.315,
+      "text": "The fourth job comes last."
+    },
+    {
+      "section": 4,
+      "start": 331.565,
+      "end": 335.831,
+      "text": "The drum skips, loses speed, and reaches the wall almost gently."
+    },
+    {
+      "section": 4,
+      "start": 336.081,
+      "end": 339.537,
+      "text": "Without spin, it would bounce off and drift out into the lake."
+    },
+    {
+      "section": 4,
+      "start": 339.787,
+      "end": 347.531,
+      "text": "With backspin, the turning surface grips the stone and pulls the drum down the face, like a wheel running backwards down a wall."
+    },
+    {
+      "section": 4,
+      "start": 347.781,
+      "end": 352.389,
+      "text": "It crawled down instead of drifting away, until the water pressure set it off."
+    },
+    {
+      "section": 4,
+      "start": 352.639,
+      "end": 356.458,
+      "text": "So the obvious answer, spin it forward like a wheel, was wrong."
+    },
+    {
+      "section": 4,
+      "start": 357.258,
+      "end": 359.114,
+      "text": "Did this work on the first try?"
+    },
+    {
+      "section": 5,
+      "start": 361.414,
+      "end": 362.075,
+      "text": "No."
+    },
+    {
+      "section": 5,
+      "start": 362.625,
+      "end": 364.375,
+      "text": "The plan began as a ball."
+    },
+    {
+      "section": 5,
+      "start": 364.625,
+      "end": 371.537,
+      "text": "A round bomb was the picture in Wallis's head, and the first full-size design was a sphere in a wooden shell."
+    },
+    {
+      "section": 5,
+      "start": 372.337,
+      "end": 378.353,
+      "text": "Quick guess before we go on: do you think the bare cylinder bounced better or worse than the round one?"
+    },
+    {
+      "section": 5,
+      "start": 379.053,
+      "end": 380.567,
+      "text": "Hold on to your answer."
+    },
+    {
+      "section": 5,
+      "start": 381.367,
+      "end": 385.143,
+      "text": "At full size the wooden shell broke apart when it slapped the water."
+    },
+    {
+      "section": 5,
+      "start": 385.693,
+      "end": 387.251,
+      "text": "The pieces went everywhere."
+    },
+    {
+      "section": 5,
+      "start": 388.051,
+      "end": 389.608,
+      "text": "The fix was a surprise."
+    },
+    {
+      "section": 5,
+      "start": 390.158,
+      "end": 392.014,
+      "text": "The engineers took the shell off."
+    },
+    {
+      "section": 5,
+      "start": 392.264,
+      "end": 396.957,
+      "text": "The bare cylinder inside bounced just as well, and the spin kept it straight."
+    },
+    {
+      "section": 5,
+      "start": 397.757,
+      "end": 402.259,
+      "text": "Tests ran on the Dorset coast in December, and later on the Kent coast."
+    },
+    {
+      "section": 5,
+      "start": 402.809,
+      "end": 404.537,
+      "text": "Each test taught the same thing."
+    },
+    {
+      "section": 5,
+      "start": 404.787,
+      "end": 409.736,
+      "text": "The weapon was fragile at the moment it met the water, and the calendar kept running."
+    },
+    {
+      "section": 5,
+      "start": 410.536,
+      "end": 415.443,
+      "text": "Now the weapon needed a plane that could carry it, and that plane had to be rebuilt."
+    },
+    {
+      "section": 5,
+      "start": 415.993,
+      "end": 418.062,
+      "text": "A Lancaster bomber got the job."
+    },
+    {
+      "section": 5,
+      "start": 418.612,
+      "end": 420.703,
+      "text": "The bomb-bay doors were taken away."
+    },
+    {
+      "section": 5,
+      "start": 420.953,
+      "end": 424.323,
+      "text": "The drum hung partly below the fuselage on two arms."
+    },
+    {
+      "section": 5,
+      "start": 424.573,
+      "end": 429.672,
+      "text": "A small motor spun it up before release, to those five hundred turns a minute."
+    },
+    {
+      "section": 5,
+      "start": 430.222,
+      "end": 432.206,
+      "text": "The mid-upper gun turret came out."
+    },
+    {
+      "section": 5,
+      "start": 433.006,
+      "end": 434.286,
+      "text": "So the drum worked."
+    },
+    {
+      "section": 5,
+      "start": 434.536,
+      "end": 438.717,
+      "text": "But the aircraft had to be in exactly the right place, and in the dark."
+    },
+    {
+      "section": 5,
+      "start": 438.967,
+      "end": 443.106,
+      "text": "Which raised a problem nobody could solve with an instrument panel."
+    },
+    {
+      "section": 6,
+      "start": 444.956,
+      "end": 451.996,
+      "text": "The bomb had to be let go at about sixty feet above the water, at about two hundred and forty miles an hour."
+    },
+    {
+      "section": 6,
+      "start": 452.246,
+      "end": 454.23,
+      "text": "That is half the height of the wall ahead."
+    },
+    {
+      "section": 6,
+      "start": 454.48,
+      "end": 459.152,
+      "text": "At that speed the plane covers about three hundred and fifty feet every second."
+    },
+    {
+      "section": 6,
+      "start": 459.952,
+      "end": 466.608,
+      "text": "At release, the drum is already turning eight times a second, and the plane is nearly out of room to correct."
+    },
+    {
+      "section": 6,
+      "start": 466.858,
+      "end": 470.357,
+      "text": "Fly a little too high, and the drum smashes on landing."
+    },
+    {
+      "section": 6,
+      "start": 470.607,
+      "end": 473.508,
+      "text": "Fly a little too low, and the bomber hits the lake."
+    },
+    {
+      "section": 6,
+      "start": 473.758,
+      "end": 481.438,
+      "text": "Sixty feet leaves almost no room either way, and the crew had to hold it in the dark, with the dam wall growing ahead."
+    },
+    {
+      "section": 6,
+      "start": 481.688,
+      "end": 483.928,
+      "text": "So how does a pilot see his height at night?"
+    },
+    {
+      "section": 6,
+      "start": 485.178,
+      "end": 487.802,
+      "text": "The fix was a piece of simple geometry."
+    },
+    {
+      "section": 6,
+      "start": 488.352,
+      "end": 490.763,
+      "text": "Two spotlights were fitted to the aircraft."
+    },
+    {
+      "section": 6,
+      "start": 491.013,
+      "end": 495.962,
+      "text": "They were angled so that the two beams crossed on the water at exactly sixty feet."
+    },
+    {
+      "section": 6,
+      "start": 496.212,
+      "end": 499.561,
+      "text": "The pilot only had to make the two spots of light meet."
+    },
+    {
+      "section": 6,
+      "start": 500.361,
+      "end": 504.287,
+      "text": "The distance came from a hand-held sight, shaped like a triangle."
+    },
+    {
+      "section": 6,
+      "start": 504.537,
+      "end": 509.955,
+      "text": "The bomb aimer used it to judge the range to the dam, and let go at the right moment."
+    },
+    {
+      "section": 6,
+      "start": 510.755,
+      "end": 517.945,
+      "text": "A new squadron was formed on the twenty-first of March, nineteen forty-three, with about eight weeks to practise."
+    },
+    {
+      "section": 6,
+      "start": 518.195,
+      "end": 520.904,
+      "text": "The crews learned to hold the two spots together."
+    },
+    {
+      "section": 6,
+      "start": 521.154,
+      "end": 528.471,
+      "text": "They trained over a chain of dams in Derbyshire, because the towers on those walls looked like the towers on the targets."
+    },
+    {
+      "section": 6,
+      "start": 529.271,
+      "end": 536.333,
+      "text": "Three days before the raid, a test bomb bounced seven times across the sea off Kent, then sank and exploded."
+    },
+    {
+      "section": 6,
+      "start": 536.583,
+      "end": 539.121,
+      "text": "The weapon was ready, and so was the clock."
+    },
+    {
+      "section": 6,
+      "start": 539.921,
+      "end": 541.585,
+      "text": "Would it work on a real dam?"
+    },
+    {
+      "section": 7,
+      "start": 543.885,
+      "end": 546.915,
+      "text": "The night of the sixteenth of May was the one chosen."
+    },
+    {
+      "section": 7,
+      "start": 547.165,
+      "end": 550.727,
+      "text": "The lakes were full, which made the dams hold the most water."
+    },
+    {
+      "section": 7,
+      "start": 551.527,
+      "end": 557.181,
+      "text": "Nineteen Lancasters took off from Scampton, in Lincolnshire, and flew low across the sea."
+    },
+    {
+      "section": 7,
+      "start": 557.431,
+      "end": 560.503,
+      "text": "The raid was led by Guy Gibson, aged twenty-four."
+    },
+    {
+      "section": 7,
+      "start": 561.053,
+      "end": 562.781,
+      "text": "Would the first drops be enough?"
+    },
+    {
+      "section": 7,
+      "start": 564.031,
+      "end": 567.423,
+      "text": "At the first lake, the Möhne, the wall stood behind nets."
+    },
+    {
+      "section": 7,
+      "start": 567.673,
+      "end": 571.235,
+      "text": "Five aircraft dropped their bombs before the stone gave way."
+    },
+    {
+      "section": 7,
+      "start": 571.485,
+      "end": 575.475,
+      "text": "A good drop skipped over the nets, hit the wall, and sank beside it."
+    },
+    {
+      "section": 7,
+      "start": 575.725,
+      "end": 582.061,
+      "text": "Three pressure fuses were set to fire at thirty feet down, and a timer fuse was there as a backup."
+    },
+    {
+      "section": 7,
+      "start": 582.861,
+      "end": 584.162,
+      "text": "Then the wall broke."
+    },
+    {
+      "section": 7,
+      "start": 584.412,
+      "end": 588.913,
+      "text": "The gap was about seventy-seven metres wide and twenty-two metres deep."
+    },
+    {
+      "section": 7,
+      "start": 589.163,
+      "end": 592.683,
+      "text": "A wave about thirty-three feet high rolled down the valley."
+    },
+    {
+      "section": 7,
+      "start": 593.483,
+      "end": 597.345,
+      "text": "The nets had been skipped, the spin had held, and the stone had broken."
+    },
+    {
+      "section": 7,
+      "start": 597.895,
+      "end": 600.263,
+      "text": "A second dam, the Eder, also broke."
+    },
+    {
+      "section": 7,
+      "start": 600.813,
+      "end": 602.69,
+      "text": "But a third, the Sorpe, did not."
+    },
+    {
+      "section": 7,
+      "start": 602.94,
+      "end": 607.911,
+      "text": "It was a bank of earth with a concrete core, a very different structure, and it held."
+    },
+    {
+      "section": 7,
+      "start": 608.711,
+      "end": 609.969,
+      "text": "The cost was heavy."
+    },
+    {
+      "section": 7,
+      "start": 610.519,
+      "end": 612.759,
+      "text": "Eight of the nineteen bombers were lost."
+    },
+    {
+      "section": 7,
+      "start": 613.009,
+      "end": 617.681,
+      "text": "Fifty-three of the hundred and thirty-three airmen died, and three were captured."
+    },
+    {
+      "section": 7,
+      "start": 617.931,
+      "end": 627.275,
+      "text": "On the ground, at least fifteen hundred and seventy-nine people died in the floods, and more than a thousand of them were forced labourers brought from other countries."
+    },
+    {
+      "section": 7,
+      "start": 628.075,
+      "end": 629.633,
+      "text": "The engineering had worked."
+    },
+    {
+      "section": 7,
+      "start": 629.883,
+      "end": 633.488,
+      "text": "What the raid did to the war, historians still argue about."
+    },
+    {
+      "section": 7,
+      "start": 634.038,
+      "end": 636.257,
+      "text": "So where else does this physics turn up?"
+    },
+    {
+      "section": 8,
+      "start": 638.557,
+      "end": 641.074,
+      "text": "Here is how an engineer reads this story."
+    },
+    {
+      "section": 8,
+      "start": 641.324,
+      "end": 645.121,
+      "text": "Every part of the bouncing bomb is still working somewhere near you."
+    },
+    {
+      "section": 8,
+      "start": 645.671,
+      "end": 648.018,
+      "text": "Can you guess where the fuse idea hides?"
+    },
+    {
+      "section": 8,
+      "start": 649.268,
+      "end": 650.505,
+      "text": "Start with the spin."
+    },
+    {
+      "section": 8,
+      "start": 650.755,
+      "end": 655.449,
+      "text": "Backspin on a golf ball is why a good drive stays in the air for so long."
+    },
+    {
+      "section": 8,
+      "start": 655.699,
+      "end": 661.565,
+      "text": "The little dimples help the spinning ball drag air around it, and the lift cancels part of its weight."
+    },
+    {
+      "section": 8,
+      "start": 661.815,
+      "end": 666.061,
+      "text": "A drive leaves the club at about two and a half thousand turns a minute."
+    },
+    {
+      "section": 8,
+      "start": 666.311,
+      "end": 670.62,
+      "text": "The bomb turned five times slower, but it was a far heavier object."
+    },
+    {
+      "section": 8,
+      "start": 671.42,
+      "end": 672.7,
+      "text": "Then the gyroscope."
+    },
+    {
+      "section": 8,
+      "start": 672.95,
+      "end": 679.137,
+      "text": "A fast spinning body holds its direction, and that is the idea behind the bomb staying level."
+    },
+    {
+      "section": 8,
+      "start": 679.387,
+      "end": 686.277,
+      "text": "The phone in your pocket has a tiny vibrating version of the same trick, which tells it how it is being turned."
+    },
+    {
+      "section": 8,
+      "start": 687.077,
+      "end": 688.357,
+      "text": "Last is the fuse."
+    },
+    {
+      "section": 8,
+      "start": 688.607,
+      "end": 693.237,
+      "text": "Water pressure rises about one atmosphere for every ten metres of depth."
+    },
+    {
+      "section": 8,
+      "start": 693.487,
+      "end": 697.433,
+      "text": "At thirty feet, the pressure is almost double what it is at the surface."
+    },
+    {
+      "section": 8,
+      "start": 697.683,
+      "end": 705.235,
+      "text": "A dive computer measures exactly that with a small pressure sensor, and the same idea told the bomb how deep it was."
+    },
+    {
+      "section": 8,
+      "start": 706.035,
+      "end": 711.262,
+      "text": "So a golf ball, a phone and a dive computer all carry a piece of one old weapon."
+    },
+    {
+      "section": 9,
+      "start": 713.112,
+      "end": 715.928,
+      "text": "Eight of the nineteen bombers never came home."
+    },
+    {
+      "section": 9,
+      "start": 716.478,
+      "end": 718.505,
+      "text": "Two of the three dams were broken."
+    },
+    {
+      "section": 9,
+      "start": 718.755,
+      "end": 723.832,
+      "text": "Was the raid a smart use of men and aircraft, or a gamble that cost too much?"
+    },
+    {
+      "section": 9,
+      "start": 724.532,
+      "end": 725.833,
+      "text": "Tell us in the comments."
+    },
+    {
+      "section": 9,
+      "start": 726.633,
+      "end": 732.073,
+      "text": "If this surprised you, the video on screen now goes deeper into another engineering riddle."
+    },
+    {
+      "section": 9,
+      "start": 732.323,
+      "end": 735.971,
+      "text": "Watch it next, and subscribe so you do not miss the one after."
+    },
+    {
+      "section": 9,
+      "start": 736.771,
+      "end": 739.246,
+      "text": "Why does a bomb that heavy skip like a pebble?"
+    },
+    {
+      "section": 9,
+      "start": 739.946,
+      "end": 745.557,
+      "text": "It meets the water at a shallow angle, and backspin keeps it level, then pulls it down the wall."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 747.407
+}
