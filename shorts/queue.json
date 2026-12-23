@@ -413,5 +413,35 @@
     "hook": "800 DEGREES AT THE TIP",
     "seconds": 48.5,
     "status": "pending"
+  },
+  {
+    "key": "093-1",
+    "id": "093",
+    "n": 1,
+    "file": "093-short-1.mp4",
+    "title": "Why Does a Four Tonne Bomb Skip Like a Pebble?",
+    "hook": "STEEL SINKS, THIS SKIPPED",
+    "seconds": 54.9,
+    "status": "pending"
+  },
+  {
+    "key": "093-2",
+    "id": "093",
+    "n": 2,
+    "file": "093-short-2.mp4",
+    "title": "How Do You Hold Sixty Feet Above Black Water at Night?",
+    "hook": "SIXTY FEET, NO ROOM",
+    "seconds": 51.6,
+    "status": "pending"
+  },
+  {
+    "key": "093-3",
+    "id": "093",
+    "n": 3,
+    "file": "093-short-3.mp4",
+    "title": "How Can a Bomb Sink Beside a Wall Behind Nets?",
+    "hook": "FORTY TONNES, ONE BOMBER",
+    "seconds": 49.5,
+    "status": "pending"
   }
 ]
