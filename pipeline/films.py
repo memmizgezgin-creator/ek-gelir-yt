@@ -76,13 +76,25 @@ def pd_ok(md: dict) -> tuple[bool, str]:
 
 
 def topic_queries(vid: str) -> list[str]:
-    """archive.org searches from the script's "film_queries: a | b | c" front matter line."""
+    """archive.org searches from the script's "film_queries: a | b | c" front matter line.
+
+    All words of a term must match, in any order: an exact phrase of three or four words matches nothing
+    (093 "Lancaster bomber 1943": 0 results). Years are dropped. The first two words of each longer term
+    are tried after all the full terms, for when those find too little.
+    """
     try:
         words = parse_script(find_script(vid)).meta.get("film_queries", "")
     except SystemExit:
         return []
-    terms = [re.sub(r"[^\w \-]", "", t).strip() for t in words.split("|")]
-    return [f'(title:("{t}") OR subject:("{t}")) AND mediatype:movies' for t in terms if t][:6]
+    terms = []
+    for t in words.split("|"):
+        w = [x for x in re.sub(r"[^\w \-]", "", t).split() if len(x) > 2 and not x.isdigit()]
+        if w:
+            terms.append(w)
+    terms = terms[:6]
+    groups = [w for w in terms] + [w[:2] for w in terms if len(w) > 2]
+    queries = [" AND ".join(f'"{x}"' for x in w) for w in groups]
+    return [f"(title:({q}) OR subject:({q})) AND mediatype:movies" for q in dict.fromkeys(queries)]
 
 
 def from_archive(dest: Path, credits: list[dict], want: int, queries: list[str] | None = None,
@@ -99,6 +111,7 @@ def from_archive(dest: Path, credits: list[dict], want: int, queries: list[str] 
         except Exception as exc:
             log(f"archive.org search failed: {exc}")
             continue
+        log(f"archive.org {len(docs)} results: {q}")
         before = got
         for d in docs:
             if got >= want or got - before >= per_query:
