@@ -524,6 +524,18 @@ jobs:
         run: |
           { echo 'text<<EOP'; sed -e "s/{{ID}}/${{ steps.topic.outputs.id }}/g" prompts/localize.md; echo 'EOP'; } >> "$GITHUB_OUTPUT"
 
+      - name: Write localized titles (Claude, Max subscription)
+        if: steps.upload.outcome == 'success'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: ${{ steps.lp.outputs.text }}
+          claude_args: >-
+            --model sonnet
+            --max-turns 20
+            --allowedTools "Read,Write,Glob,Grep"
+
       - name: Localized titles on YouTube
         if: steps.upload.outcome == 'success'
         continue-on-error: true
