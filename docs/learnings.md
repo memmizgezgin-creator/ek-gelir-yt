@@ -235,3 +235,10 @@
 - Add "no lettering, no numerals, plain unmarked machinery" to every machine-shop prompt; stamped text and years come out garbled.
 - Ask for a 'dark human hair, no feathers' in scale-comparison prompts; plain 'hair' draws a feather.
 - Compare cards need two clearly different sides; do not echo the same word on both.
+- Side-topic photos (golf, dive computers) may play only under their own sentence, never as filler elsewhere.
+- When fewer than 40 photos fit the topic, illustrate with concrete period prompts instead of repeating or borrowing photos.
+- Maps, engravings and unrelated heritage plates in the asset pool are never usable as shots.
+- Say "four-engined Lancaster, four propellers" in bomber prompts; plain "bomber" gives twin-engined planes.
+- Explosion prompts need "no mushroom cloud" for conventional bombs.
+- Historic desk prompts need "no electronics, no laptop, no calendar".
+- Add "no animals" to skipping/splash prompts; a fish can appear.
