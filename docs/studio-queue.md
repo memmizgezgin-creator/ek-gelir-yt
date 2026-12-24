@@ -69,8 +69,9 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | DONE 2026-12-21 (related + pinned) |
 | 077-2 A Drum Spun at 50 MPH to Move a Ship  cXYQfGvkmws | 077 | todo |
 | 077-2 A Drum Spun at 50 MPH to Move a Ship | XDyLApAnnoA | cXYQfGvkmws | 077 | todo |
-| 077-3 Why Six More Rotor Ships Were Never Built | blzpgMLpH6k | cXYQfGvkmws | 077 | todo |
-| 081-1 How Did Wind Twist a Steel Road Deck 45 Degrees? | 9l3gpLCyGNk | 3Wz3CfY9WPo | 081 | todo |
+| 077-3 Why Six More Rotor Ships Were Never Built | blzpgMLpH6k | cXYQfGvkmws | 077 | related DONE 2026-12-24 (pin pending) |
+| 081-1 How Did Wind Twist a Steel Road Deck 45 Degrees? | 9l3gpLCyGNk | 3Wz3CfY9WPo | 081 | related DONE 2026-12-24 (pin pending) |
 <!-- /shorts-links -->
+- 2026-12-24 run: 081-1 and 077-3 related video set (pinned comment still to do). 115 end screen set -> 001 (Steel Tools Go Soft When Red Hot). 093 Test & Compare not started: Studio shows an error on the planned video, retry after its 25 Dec publish. 115 thumbnail test state not verified this run.
 - 2026-12-22 run: 077-2 related video -> 077 and pinned comment set. 115 end screen NOT set: the video picker only lists Shorts for "Stellite" and the long 001 title did not show up in search, so the change was discarded. Retry by picking 001 WDf2hU5lk54 from the picker grid (scroll it), then 059.
 - 115 Steel goes soft when red hot (planned for Tue 2026-12-22, pinned first, then 069): when public set its end screen -> 001 Stellite and 059 Red-Hot (the two films it continues), and add 115 as a second end-screen video on 001 and 059 if Studio allows two elements. Related video of the 115 Shorts -> 115 long.
