@@ -42,7 +42,8 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 
 | Short | Short id | Related video (long id) | Long video | Status |
 | --- | --- | --- | --- | --- |
-<!-- shorts-links -->| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | DONE 2026-12-16 (related + pinned) |
+<!-- shorts-links -->
+| 001-1 The alloy that stayed hard when steel went soft | e9c3P3I8EVw | WDf2hU5lk54 | 001 | DONE 2026-12-16 (related + pinned) |
 | 051-1 The cutting tool that cost twice the price of go | OKYmxBINKYk | lkEjSrF3w40 | 051 | DONE 2026-12-16 (related + pinned) |
 | 002-1 The steel that hardened itself in plain air | COO6fy2ifso | U7Ck0FI9NVw | 002 | DONE 2026-12-16 (related + pinned) |
 | 001-2 Hard on the bench, soft in the cut: the tool pro | Cj3oU3qIbbk | WDf2hU5lk54 | 001 | DONE 2026-12-16 (related + pinned) |
@@ -71,6 +72,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 077-2 A Drum Spun at 50 MPH to Move a Ship | XDyLApAnnoA | cXYQfGvkmws | 077 | todo |
 | 077-3 Why Six More Rotor Ships Were Never Built | blzpgMLpH6k | cXYQfGvkmws | 077 | related DONE 2026-12-24 (pin pending) |
 | 081-1 How Did Wind Twist a Steel Road Deck 45 Degrees? | 9l3gpLCyGNk | 3Wz3CfY9WPo | 081 | related DONE 2026-12-24 (pin pending) |
+| 081-2 Why Did Steel Ropes Snap on a Swaying Road Deck? | VhnHiLWFoaE | 3Wz3CfY9WPo | 081 | todo |
 <!-- /shorts-links -->
 - 2026-12-24 run: 081-1 and 077-3 related video set (pinned comment still to do). 115 end screen set -> 001 (Steel Tools Go Soft When Red Hot). 093 Test & Compare not started: Studio shows an error on the planned video, retry after its 25 Dec publish. 115 thumbnail test state not verified this run.
 - 2026-12-22 run: 077-2 related video -> 077 and pinned comment set. 115 end screen NOT set: the video picker only lists Shorts for "Stellite" and the long 001 title did not show up in search, so the change was discarded. Retry by picking 001 WDf2hU5lk54 from the picker grid (scroll it), then 059.
