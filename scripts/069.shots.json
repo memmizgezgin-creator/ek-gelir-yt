@@ -1,0 +1,3895 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "beats": [
+  3,
+  14,
+  22,
+  33,
+  50,
+  70,
+  88,
+  104,
+  127,
+  141,
+  157
+ ],
+ "shots": [
+  {
+   "s": 0,
+   "type": "illus",
+   "prompt": "Extreme close-up of a steel twist drill tip boring into a thick steel plate, the cutting edge glowing dull red, a bright spiral steel chip curling away and tiny sparks, dark workshop behind",
+   "punch": true
+  },
+  {
+   "s": 1,
+   "type": "photo",
+   "file": "tungsten-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 2,
+   "type": "words",
+   "lines": [
+    "YOU CAN'T TAKE",
+    "THE TUNGSTEN OUT",
+    "OF A DRILL"
+   ]
+  },
+  {
+   "s": 3,
+   "type": "title",
+   "text": "WHERE DID THE TUNGSTEN GO?",
+   "prompt": "A 1940s armaments workshop, a large drilling machine boring into a thick steel plate, the drill point glowing red-orange with long spiral chips, two workers in caps and overalls seen from behind, window light",
+   "punch": true
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "A bare wartime factory storeroom with rows of empty burlap ore sacks slumped on wooden pallets and an empty wooden bin, a man in overalls seen from behind looking into the bin, daylight from high windows",
+   "move": "in"
+  },
+  {
+   "s": 5,
+   "type": "film",
+   "file": "ia-fc-fc-3125.mp4",
+   "start": 9
+  },
+  {
+   "s": 6,
+   "type": "illus",
+   "prompt": "Extreme macro photograph of a polished and etched steel surface covered in tiny bright hard grains like fine grit, shallow depth of field",
+   "move": "in"
+  },
+  {
+   "s": 7,
+   "type": "illus",
+   "prompt": "Villagers with picks and shovels digging in a small whitewashed village backyard in 1943 Portugal, a basket of dark heavy stones beside them, olive trees behind",
+   "move": "left"
+  },
+  {
+   "s": 8,
+   "type": "photo",
+   "file": "moly-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 9,
+   "type": "photo",
+   "file": "inserts-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 10,
+   "type": "illus",
+   "prompt": "An open wooden machinist's toolbox on a workbench, a tray of steel twist drill bits of many sizes lying side by side, soft window light",
+   "move": "in"
+  },
+  {
+   "s": 11,
+   "type": "diagram",
+   "title": "STEEL DOES NOT SLICE",
+   "parts": [
+    {
+     "id": "work",
+     "shape": "poly",
+     "pts": [
+      [
+       10,
+       50
+      ],
+      [
+       46,
+       50
+      ],
+      [
+       46,
+       44
+      ],
+      [
+       90,
+       44
+      ],
+      [
+       90,
+       74
+      ],
+      [
+       10,
+       74
+      ]
+     ],
+     "fill": "metal"
+    },
+    {
+     "id": "tool",
+     "shape": "poly",
+     "pts": [
+      [
+       46,
+       50
+      ],
+      [
+       38,
+       32
+      ],
+      [
+       20,
+       32
+      ],
+      [
+       20,
+       50
+      ]
+     ],
+     "fill": "paper",
+     "motion": {
+      "move": [
+       3,
+       0
+      ],
+      "over": 3,
+      "loop": true
+     }
+    },
+    {
+     "id": "chip",
+     "shape": "arrow",
+     "from": [
+      47,
+      48
+     ],
+     "to": [
+      38,
+      35
+     ],
+     "motion": {
+      "flow": 1
+     }
+    },
+    {
+     "id": "shear",
+     "shape": "line",
+     "from": [
+      46,
+      50
+     ],
+     "to": [
+      58,
+      44
+     ],
+     "w": 8
+    },
+    {
+     "id": "heat",
+     "shape": "glow",
+     "c": [
+      46,
+      50
+     ],
+     "r": 5,
+     "grow": 4
+    }
+   ],
+   "steps": [
+    {
+     "s": 11,
+     "show": [
+      "work",
+      "tool"
+     ],
+     "labels": [
+      {
+       "text": "STEEL",
+       "at": [
+        70,
+        60
+       ]
+      },
+      {
+       "text": "CUTTING TOOL",
+       "at": [
+        26,
+        26
+       ],
+       "to": [
+        30,
+        34
+       ]
+      }
+     ]
+    },
+    {
+     "s": 12,
+     "show": [
+      "shear",
+      "chip",
+      "heat"
+     ],
+     "labels": [
+      {
+       "text": "IT SHEARS AND SLIDES",
+       "at": [
+        68,
+        32
+       ],
+       "to": [
+        50,
+        42
+       ],
+       "accent": true
+      },
+      {
+       "text": "HEAT AT THE EDGE",
+       "at": [
+        22,
+        62
+       ],
+       "to": [
+        44,
+        52
+       ]
+      }
+     ],
+     "accent": [
+      "shear",
+      "chip"
+     ],
+     "clear": true
+    },
+    {
+     "s": 13,
+     "show": [],
+     "labels": [
+      {
+       "text": "HEAT IS THE WHOLE PROBLEM",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "heat"
+     ],
+     "clear": true
+    },
+    {
+     "s": 14,
+     "show": [],
+     "labels": [
+      {
+       "text": "WHAT KEEPS AN EDGE HARD?",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "THE EDGE OF A CUTTING TOOL, SCHEMATIC"
+  },
+  {
+   "s": 15,
+   "type": "diagram",
+   "title": "HARDNESS BORROWED FROM THE QUENCH",
+   "parts": [
+    {
+     "id": "axx",
+     "shape": "line",
+     "from": [
+      15,
+      72
+     ],
+     "to": [
+      85,
+      72
+     ],
+     "w": 5
+    },
+    {
+     "id": "axy",
+     "shape": "line",
+     "from": [
+      15,
+      72
+     ],
+     "to": [
+      15,
+      22
+     ],
+     "w": 5
+    },
+    {
+     "id": "m290",
+     "shape": "line",
+     "from": [
+      44,
+      72
+     ],
+     "to": [
+      44,
+      34
+     ],
+     "w": 3,
+     "motion": {
+      "flow": 1
+     }
+    },
+    {
+     "id": "c0",
+     "shape": "line",
+     "from": [
+      16,
+      28
+     ],
+     "to": [
+      36,
+      29
+     ],
+     "w": 6
+    },
+    {
+     "id": "c1",
+     "shape": "line",
+     "from": [
+      36,
+      29
+     ],
+     "to": [
+      44,
+      34
+     ],
+     "w": 6
+    },
+    {
+     "id": "c2",
+     "shape": "line",
+     "from": [
+      44,
+      34
+     ],
+     "to": [
+      52,
+      50
+     ],
+     "w": 6
+    },
+    {
+     "id": "c3",
+     "shape": "line",
+     "from": [
+      52,
+      50
+     ],
+     "to": [
+      60,
+      68
+     ],
+     "w": 6
+    },
+    {
+     "id": "c4",
+     "shape": "line",
+     "from": [
+      60,
+      68
+     ],
+     "to": [
+      68,
+      71
+     ],
+     "w": 6
+    },
+    {
+     "id": "t0",
+     "shape": "line",
+     "from": [
+      16,
+      25
+     ],
+     "to": [
+      56,
+      26
+     ],
+     "w": 6
+    },
+    {
+     "id": "t1",
+     "shape": "line",
+     "from": [
+      56,
+      26
+     ],
+     "to": [
+      64,
+      31
+     ],
+     "w": 6
+    },
+    {
+     "id": "t2",
+     "shape": "line",
+     "from": [
+      64,
+      31
+     ],
+     "to": [
+      70,
+      45
+     ],
+     "w": 6
+    },
+    {
+     "id": "t3",
+     "shape": "line",
+     "from": [
+      70,
+      45
+     ],
+     "to": [
+      76,
+      62
+     ],
+     "w": 6
+    },
+    {
+     "id": "t4",
+     "shape": "line",
+     "from": [
+      76,
+      62
+     ],
+     "to": [
+      82,
+      70
+     ],
+     "w": 6
+    },
+    {
+     "id": "nose",
+     "shape": "glow",
+     "c": [
+      50,
+      52
+     ],
+     "r": 5,
+     "grow": 4
+    },
+    {
+     "id": "nosetool",
+     "shape": "poly",
+     "pts": [
+      [
+       40,
+       52
+      ],
+      [
+       50,
+       46
+      ],
+      [
+       62,
+       46
+      ],
+      [
+       62,
+       58
+      ],
+      [
+       40,
+       58
+      ]
+     ],
+     "fill": "metal"
+    }
+   ],
+   "steps": [
+    {
+     "s": 15,
+     "show": [
+      "axx",
+      "axy"
+     ],
+     "labels": [
+      {
+       "text": "HARDNESS",
+       "at": [
+        9,
+        18
+       ],
+       "anchor": "l"
+      },
+      {
+       "text": "HEAT",
+       "at": [
+        80,
+        78
+       ]
+      }
+     ]
+    },
+    {
+     "s": 16,
+     "show": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "labels": [
+      {
+       "text": "PLAIN CARBON STEEL",
+       "at": [
+        30,
+        22
+       ],
+       "anchor": "l"
+      },
+      {
+       "text": "THE HARDNESS DRAINS OUT",
+       "at": [
+        62,
+        56
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ]
+    },
+    {
+     "s": 17,
+     "show": [
+      "m290"
+     ],
+     "labels": [
+      {
+       "text": "ROUGHLY 290 °C",
+       "at": [
+        44,
+        78
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "m290"
+     ],
+     "clear": true
+    },
+    {
+     "s": 18,
+     "show": [],
+     "labels": [
+      {
+       "text": "RUN TOO FAST: THE EDGE HEATS ITSELF SOFT",
+       "at": [
+        50,
+        18
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 19,
+     "show": [],
+     "labels": [
+      {
+       "text": "THE FIRST PIECE OF THE ANSWER",
+       "at": [
+        50,
+        18
+       ],
+       "accent": true
+      }
+     ],
+     "hide": [
+      "m290"
+     ],
+     "clear": true
+    },
+    {
+     "s": 20,
+     "show": [
+      "t0",
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "labels": [
+      {
+       "text": "WITH TUNGSTEN: HARD AT A FAR HIGHER HEAT",
+       "at": [
+        50,
+        18
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "t0",
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "clear": true
+    },
+    {
+     "s": 21,
+     "show": [
+      "nosetool",
+      "nose"
+     ],
+     "labels": [
+      {
+       "text": "PARIS WORLD FAIR: THE NOSE GLOWED DULL RED",
+       "at": [
+        50,
+        18
+       ],
+       "accent": true
+      },
+      {
+       "text": "AND WENT ON CUTTING",
+       "at": [
+        50,
+        24
+       ]
+      }
+     ],
+     "accent": [
+      "nose"
+     ],
+     "hide": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "t0",
+      "t1",
+      "t2",
+      "t3",
+      "t4",
+      "axx",
+      "axy"
+     ],
+     "clear": true
+    },
+    {
+     "s": 22,
+     "show": [],
+     "labels": [
+      {
+       "text": "WHAT IS THE TUNGSTEN DOING IN THERE?",
+       "at": [
+        50,
+        18
+       ],
+       "accent": true
+      }
+     ],
+     "hide": [
+      "nosetool",
+      "nose"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "HARDNESS AGAINST HEAT, SCHEMATIC"
+  },
+  {
+   "s": 23,
+   "type": "diagram",
+   "title": "STONES IN A FIRM MATRIX",
+   "parts": [
+    {
+     "id": "matrix",
+     "shape": "rect",
+     "box": [
+      22,
+      30,
+      78,
+      70
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "g0",
+     "shape": "circle",
+     "c": [
+      28,
+      38
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g1",
+     "shape": "circle",
+     "c": [
+      36,
+      46
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g2",
+     "shape": "circle",
+     "c": [
+      44,
+      36
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g3",
+     "shape": "circle",
+     "c": [
+      52,
+      44
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g4",
+     "shape": "circle",
+     "c": [
+      60,
+      36
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g5",
+     "shape": "circle",
+     "c": [
+      68,
+      46
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g6",
+     "shape": "circle",
+     "c": [
+      32,
+      58
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g7",
+     "shape": "circle",
+     "c": [
+      41,
+      62
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g8",
+     "shape": "circle",
+     "c": [
+      50,
+      56
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g9",
+     "shape": "circle",
+     "c": [
+      58,
+      62
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g10",
+     "shape": "circle",
+     "c": [
+      66,
+      58
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g11",
+     "shape": "circle",
+     "c": [
+      72,
+      38
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g12",
+     "shape": "circle",
+     "c": [
+      26,
+      48
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g13",
+     "shape": "circle",
+     "c": [
+      47,
+      48
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g14",
+     "shape": "circle",
+     "c": [
+      63,
+      50
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "g15",
+     "shape": "circle",
+     "c": [
+      37,
+      52
+     ],
+     "r": 1.0,
+     "fill": "metal"
+    },
+    {
+     "id": "push",
+     "shape": "arrow",
+     "from": [
+      6,
+      50
+     ],
+     "to": [
+      20,
+      50
+     ],
+     "motion": {
+      "flow": 1,
+      "move": [
+       3,
+       0
+      ],
+      "over": 2,
+      "loop": true
+     }
+    }
+   ],
+   "steps": [
+    {
+     "s": 23,
+     "show": [
+      "matrix",
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5"
+     ],
+     "labels": [
+      {
+       "text": "TUNGSTEN HELPS FORM FINE CARBIDES",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      },
+      {
+       "text": "DURING THE LAST HEATING OF THE TOOL",
+       "at": [
+        50,
+        27
+       ]
+      }
+     ],
+     "accent": [
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5"
+     ]
+    },
+    {
+     "s": 24,
+     "show": [],
+     "labels": [
+      {
+       "text": "A CARBIDE IS A HARD COMPOUND",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      },
+      {
+       "text": "OF METAL AND CARBON",
+       "at": [
+        50,
+        27
+       ]
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 25,
+     "show": [
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g10",
+      "g11",
+      "g12",
+      "g13",
+      "g14",
+      "g15"
+     ],
+     "labels": [
+      {
+       "text": "A FINE GRIT SPREAD THROUGH THE METAL",
+       "at": [
+        50,
+        22
+       ]
+      },
+      {
+       "text": "TOO SMALL TO SEE",
+       "at": [
+        50,
+        27
+       ]
+      }
+     ],
+     "accent": [
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5",
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g10",
+      "g11",
+      "g12",
+      "g13",
+      "g14",
+      "g15"
+     ],
+     "clear": true
+    },
+    {
+     "s": 26,
+     "show": [],
+     "labels": [
+      {
+       "text": "HARD STONES",
+       "at": [
+        50,
+        22
+       ],
+       "to": [
+        44,
+        36
+       ],
+       "accent": true
+      },
+      {
+       "text": "FIRM MATRIX",
+       "at": [
+        50,
+        78
+       ],
+       "to": [
+        50,
+        68
+       ]
+      }
+     ],
+     "accent": [
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5",
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g10",
+      "g11",
+      "g12",
+      "g13",
+      "g14",
+      "g15"
+     ],
+     "clear": true
+    },
+    {
+     "s": 27,
+     "show": [
+      "push"
+     ],
+     "labels": [
+      {
+       "text": "THE EDGE PUSHES INTO STEEL",
+       "at": [
+        20,
+        34
+       ]
+      },
+      {
+       "text": "THE STONES CARRY THE LOAD",
+       "at": [
+        50,
+        78
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5",
+      "g6",
+      "g7",
+      "g8",
+      "g9",
+      "g10",
+      "g11",
+      "g12",
+      "g13",
+      "g14",
+      "g15",
+      "push"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "INSIDE A TOOL STEEL EDGE, GREATLY ENLARGED"
+  },
+  {
+   "s": 28,
+   "type": "diagram",
+   "title": "WHERE THE EDGE HOLDS",
+   "parts": [
+    {
+     "id": "bx",
+     "shape": "line",
+     "from": [
+      15,
+      72
+     ],
+     "to": [
+      85,
+      72
+     ],
+     "w": 5
+    },
+    {
+     "id": "by",
+     "shape": "line",
+     "from": [
+      15,
+      72
+     ],
+     "to": [
+      15,
+      20
+     ],
+     "w": 5
+    },
+    {
+     "id": "m540",
+     "shape": "line",
+     "from": [
+      69,
+      72
+     ],
+     "to": [
+      69,
+      24
+     ],
+     "w": 3,
+     "motion": {
+      "flow": 1
+     }
+    },
+    {
+     "id": "p0",
+     "shape": "line",
+     "from": [
+      16,
+      50
+     ],
+     "to": [
+      30,
+      48
+     ],
+     "w": 6
+    },
+    {
+     "id": "p1",
+     "shape": "line",
+     "from": [
+      30,
+      48
+     ],
+     "to": [
+      42,
+      42
+     ],
+     "w": 6
+    },
+    {
+     "id": "p2",
+     "shape": "line",
+     "from": [
+      42,
+      42
+     ],
+     "to": [
+      54,
+      30
+     ],
+     "w": 6
+    },
+    {
+     "id": "p3",
+     "shape": "line",
+     "from": [
+      54,
+      30
+     ],
+     "to": [
+      69,
+      24
+     ],
+     "w": 6
+    },
+    {
+     "id": "p4",
+     "shape": "line",
+     "from": [
+      69,
+      24
+     ],
+     "to": [
+      76,
+      36
+     ],
+     "w": 6
+    },
+    {
+     "id": "p5",
+     "shape": "line",
+     "from": [
+      76,
+      36
+     ],
+     "to": [
+      84,
+      62
+     ],
+     "w": 6
+    },
+    {
+     "id": "mat2",
+     "shape": "rect",
+     "box": [
+      22,
+      30,
+      78,
+      70
+     ]
+    },
+    {
+     "id": "a0",
+     "shape": "circle",
+     "c": [
+      30,
+      40
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a1",
+     "shape": "circle",
+     "c": [
+      38,
+      46
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a2",
+     "shape": "circle",
+     "c": [
+      46,
+      38
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a3",
+     "shape": "circle",
+     "c": [
+      54,
+      48
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a4",
+     "shape": "circle",
+     "c": [
+      62,
+      40
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a5",
+     "shape": "circle",
+     "c": [
+      70,
+      46
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a6",
+     "shape": "circle",
+     "c": [
+      34,
+      56
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a7",
+     "shape": "circle",
+     "c": [
+      44,
+      60
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a8",
+     "shape": "circle",
+     "c": [
+      56,
+      58
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "a9",
+     "shape": "circle",
+     "c": [
+      66,
+      56
+     ],
+     "r": 1.3,
+     "fill": "metal",
+     "motion": {
+      "vibrate": 0.5
+     }
+    },
+    {
+     "id": "hot",
+     "shape": "glow",
+     "c": [
+      50,
+      50
+     ],
+     "r": 12,
+     "grow": 5
+    }
+   ],
+   "steps": [
+    {
+     "s": 28,
+     "show": [
+      "bx",
+      "by",
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "m540"
+     ],
+     "labels": [
+      {
+       "text": "HARDNESS",
+       "at": [
+        9,
+        17
+       ],
+       "anchor": "l"
+      },
+      {
+       "text": "THE PEAK: ABOUT 540 °C",
+       "at": [
+        56,
+        18
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "m540"
+     ]
+    },
+    {
+     "s": 29,
+     "show": [],
+     "labels": [
+      {
+       "text": "CARBIDES RICH IN TUNGSTEN AND MOLYBDENUM",
+       "at": [
+        50,
+        78
+       ]
+      },
+      {
+       "text": "67 ON THE ROCKWELL SCALE",
+       "at": [
+        50,
+        82
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "clear": true
+    },
+    {
+     "s": 30,
+     "show": [
+      "mat2",
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9"
+     ],
+     "labels": [
+      {
+       "text": "TUNGSTEN IN SOLUTION",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      },
+      {
+       "text": "DOES A SECOND JOB",
+       "at": [
+        50,
+        27
+       ]
+      }
+     ],
+     "accent": [
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9"
+     ],
+     "hide": [
+      "bx",
+      "by",
+      "m540",
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ],
+     "clear": true
+    },
+    {
+     "s": 31,
+     "show": [
+      "hot"
+     ],
+     "labels": [
+      {
+       "text": "IT SLOWS THE SOFTENING WHEN THE TOOL GETS HOT",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "hot"
+     ],
+     "clear": true
+    },
+    {
+     "s": 32,
+     "show": [],
+     "labels": [
+      {
+       "text": "THE GRIT HOLDS, AND THE EDGE HOLDS WITH IT",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 33,
+     "show": [],
+     "labels": [
+      {
+       "text": "BUT HOW FAR CAN YOU PUSH IT?",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      }
+     ],
+     "hide": [
+      "hot"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "MODERN HIGH-SPEED STEEL, SCHEMATIC"
+  },
+  {
+   "s": 34,
+   "type": "film",
+   "file": "ia-SteelASy1936.mp4",
+   "start": 926
+  },
+  {
+   "s": 35,
+   "type": "photo",
+   "file": "taylor-5.jpg",
+   "label": "FREDERICK TAYLOR",
+   "move": "in"
+  },
+  {
+   "s": 36,
+   "type": "diagram",
+   "title": "FASTER, HOTTER, STEEL",
+   "parts": [
+    {
+     "id": "billet",
+     "shape": "rect",
+     "box": [
+      30,
+      40,
+      70,
+      56
+     ],
+     "fill": "metal"
+    },
+    {
+     "id": "bglow",
+     "shape": "glow",
+     "c": [
+      50,
+      48
+     ],
+     "r": 7,
+     "grow": 4
+    },
+    {
+     "id": "base",
+     "shape": "line",
+     "from": [
+      20,
+      76
+     ],
+     "to": [
+      80,
+      76
+     ],
+     "w": 5
+    },
+    {
+     "id": "b30",
+     "shape": "rect",
+     "box": [
+      28,
+      68,
+      40,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "b90",
+     "shape": "rect",
+     "box": [
+      52,
+      52,
+      64,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "whole",
+     "shape": "rect",
+     "box": [
+      20,
+      45,
+      80,
+      57
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "tshare",
+     "shape": "rect",
+     "box": [
+      20,
+      45,
+      30.8,
+      57
+     ],
+     "fill": "metal"
+    }
+   ],
+   "steps": [
+    {
+     "s": 36,
+     "show": [
+      "billet",
+      "bglow"
+     ],
+     "labels": [
+      {
+       "text": "HEATED FAR HOTTER THAN WAS USUAL",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "bglow"
+     ]
+    },
+    {
+     "s": 37,
+     "show": [
+      "base",
+      "b30",
+      "b90"
+     ],
+     "labels": [
+      {
+       "text": "30 FEET A MINUTE",
+       "at": [
+        34,
+        80
+       ]
+      },
+      {
+       "text": "90 FEET A MINUTE",
+       "at": [
+        58,
+        80
+       ],
+       "accent": true
+      },
+      {
+       "text": "CUTTING SPEED TRIPLED",
+       "at": [
+        50,
+        26
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "b90"
+     ],
+     "hide": [
+      "billet",
+      "bglow"
+     ],
+     "clear": true
+    },
+    {
+     "s": 38,
+     "show": [],
+     "labels": [
+      {
+       "text": "BUT THAT SPEED HAD A PRICE",
+       "at": [
+        50,
+        26
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 39,
+     "show": [
+      "whole",
+      "tshare"
+     ],
+     "labels": [
+      {
+       "text": "T1: EIGHTEEN PERCENT TUNGSTEN",
+       "at": [
+        50,
+        30
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "tshare"
+     ],
+     "hide": [
+      "base",
+      "b30",
+      "b90"
+     ],
+     "clear": true
+    },
+    {
+     "s": 40,
+     "show": [],
+     "labels": [
+      {
+       "text": "EVERY HUNDRED POUNDS OF STEEL",
+       "at": [
+        50,
+        30
+       ]
+      },
+      {
+       "text": "EIGHTEEN POUNDS ARE TUNGSTEN",
+       "at": [
+        50,
+        66
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "tshare"
+     ],
+     "clear": true
+    },
+    {
+     "s": 41,
+     "show": [],
+     "labels": [
+      {
+       "text": "NO TUNGSTEN, NO STEEL",
+       "at": [
+        50,
+        30
+       ],
+       "accent": true
+      }
+     ],
+     "hide": [
+      "tshare"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "THE FIRST FAMOUS TUNGSTEN TOOL STEEL"
+  },
+  {
+   "s": 42,
+   "type": "illus",
+   "prompt": "A long freight train of open ore wagons loaded with dark rock crossing a mountain viaduct at dawn, steam locomotive, 1940s",
+   "move": "right",
+   "punch": true
+  },
+  {
+   "s": 43,
+   "type": "film",
+   "file": "ia-SteelASy1936.mp4",
+   "start": 196
+  },
+  {
+   "s": 44,
+   "type": "illus",
+   "prompt": "A remote mountain mining camp in southern China in the 1930s, workers carrying baskets of dark ore down a stepped hillside path, thatched huts, misty valley",
+   "move": "in"
+  },
+  {
+   "s": 45,
+   "type": "illus",
+   "prompt": "A small timbered mine entrance high in the Rocky Mountains of Colorado in the 1940s, an ore cart on narrow rails, a few miners in hard hats and boots, pine slopes and snow",
+   "move": "left"
+  },
+  {
+   "s": 46,
+   "type": "words",
+   "lines": [
+    "GERMANY HAD",
+    "ALMOST NO TUNGSTEN"
+   ]
+  },
+  {
+   "s": 47,
+   "type": "photo",
+   "file": "panasqueira-4.jpg",
+   "label": "WOLFRAM",
+   "move": "in"
+  },
+  {
+   "s": 48,
+   "type": "illus",
+   "prompt": "A German machine shop in 1941, rows of lathes and drilling machines under factory skylights, machinists in work caps bent over their tools, seen from the side",
+   "move": "right"
+  },
+  {
+   "s": 49,
+   "type": "illus",
+   "prompt": "A long freight train of covered wagons and sacks crossing a flat landscape from Portugal toward the Spanish border in 1942, workers stacking sacks of dark ore on a rail platform",
+   "move": "left"
+  },
+  {
+   "s": 50,
+   "type": "words",
+   "lines": [
+    "ABOUT SIXTY PERCENT",
+    "OF WHAT GERMANY",
+    "NEEDED AT THE LEAST"
+   ],
+   "punch": true
+  },
+  {
+   "s": 51,
+   "type": "illus",
+   "prompt": "Rows of gold bars with completely blank polished surfaces stacked on steel shelves in a bank vault, soft light",
+   "move": "in"
+  },
+  {
+   "s": 52,
+   "type": "illus",
+   "prompt": "A heavy riveted steel bank vault door standing open in Lisbon in the 1940s, a corridor of shelves with blank polished gold bars behind it, a single guard seen from behind",
+   "move": "in"
+  },
+  {
+   "s": 53,
+   "type": "illus",
+   "prompt": "Close-up of a hand holding a heavy dark lump of wolfram ore, fingers closed around it, blurred sacks behind",
+   "move": "in"
+  },
+  {
+   "s": 54,
+   "type": "illus",
+   "prompt": "The Atlantic coast of Portugal in the 1940s, a small harbour with wooden fishing boats and a cargo steamer, white houses climbing a hillside, grey sea",
+   "move": "left"
+  },
+  {
+   "s": 55,
+   "type": "diagram",
+   "title": "PANASQUEIRA, CENTRAL PORTUGAL",
+   "parts": [
+    {
+     "id": "base",
+     "shape": "line",
+     "from": [
+      20,
+      76
+     ],
+     "to": [
+      80,
+      76
+     ],
+     "w": 5
+    },
+    {
+     "id": "e34",
+     "shape": "rect",
+     "box": [
+      30,
+      73,
+      42,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "e43",
+     "shape": "rect",
+     "box": [
+      54,
+      36,
+      66,
+      76
+     ],
+     "fill": "paper"
+    }
+   ],
+   "steps": [
+    {
+     "s": 55,
+     "show": [
+      "base",
+      "e34"
+     ],
+     "labels": [
+      {
+       "text": "1934: 750 PEOPLE",
+       "at": [
+        36,
+        67
+       ]
+      }
+     ]
+    },
+    {
+     "s": 56,
+     "show": [
+      "e43"
+     ],
+     "labels": [
+      {
+       "text": "1943: MORE THAN TEN THOUSAND",
+       "at": [
+        60,
+        30
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "e43"
+     ]
+    },
+    {
+     "s": 57,
+     "show": [],
+     "labels": [
+      {
+       "text": "ONE OF THE LARGEST WOLFRAM MINES IN THE WORLD",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "PEOPLE EMPLOYED AT THE MINE"
+  },
+  {
+   "s": 58,
+   "type": "illus",
+   "prompt": "Crowds of villagers climbing a hillside with picks, baskets and wheelbarrows, digging for dark ore in the Portuguese countryside in 1943, dust and sunlight",
+   "move": "in"
+  },
+  {
+   "s": 59,
+   "type": "illus",
+   "prompt": "A farmer in a wide-brimmed hat walking away from a plough and two oxen standing in an unfinished field, a hillside of diggers behind him, 1943",
+   "move": "right"
+  },
+  {
+   "s": 60,
+   "type": "illus",
+   "prompt": "A woman and a boy digging a hole beside a whitewashed farmhouse wall in a small Portuguese yard, a pile of dark stones beside them",
+   "move": "in"
+  },
+  {
+   "s": 61,
+   "type": "illus",
+   "prompt": "A night street scene in a Portuguese village in 1943, a man handing a heavy sack to two buyers beside a horse cart by lantern light, shadows on whitewashed walls",
+   "move": "in"
+  },
+  {
+   "s": 62,
+   "type": "illus",
+   "prompt": "Close-up of two men's hands exchanging a bundle of banknotes for a small heavy cloth bag in a dim tavern, a candle on the table",
+   "move": "in"
+  },
+  {
+   "s": 63,
+   "type": "illus",
+   "prompt": "A British buyer in a dark suit and bowler hat seen from behind, sitting at a desk in a Lisbon office with small samples of dark ore laid out on a tray, tall window light",
+   "move": "left"
+  },
+  {
+   "s": 64,
+   "type": "illus",
+   "prompt": "A mine manager in a jacket and tie standing alone at the top of a Portuguese mine shaft beside nearly empty ore wagons, looking at the tracks, 1941",
+   "move": "in"
+  },
+  {
+   "s": 65,
+   "type": "illus",
+   "prompt": "Close-up of a miner's hand slipping a lump of dark ore into a coat pocket in a dim mine tunnel, lantern light",
+   "move": "in"
+  },
+  {
+   "s": 66,
+   "type": "diagram",
+   "title": "WHAT A TON OF WOLFRAM COST",
+   "parts": [
+    {
+     "id": "base",
+     "shape": "line",
+     "from": [
+      15,
+      76
+     ],
+     "to": [
+      85,
+      76
+     ],
+     "w": 5
+    },
+    {
+     "id": "de",
+     "shape": "rect",
+     "box": [
+      20,
+      36,
+      32,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "br",
+     "shape": "rect",
+     "box": [
+      38,
+      72,
+      50,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "br2",
+     "shape": "rect",
+     "box": [
+      56,
+      50,
+      68,
+      76
+     ],
+     "fill": "paper"
+    }
+   ],
+   "steps": [
+    {
+     "s": 66,
+     "show": [
+      "base",
+      "de",
+      "br"
+     ],
+     "labels": [
+      {
+       "text": "GERMAN BUYERS: ABOUT £1,000",
+       "at": [
+        28,
+        30
+       ],
+       "accent": true
+      },
+      {
+       "text": "BRITISH: £100",
+       "at": [
+        44,
+        66
+       ]
+      }
+     ],
+     "accent": [
+      "de"
+     ]
+    },
+    {
+     "s": 67,
+     "show": [
+      "br2"
+     ],
+     "labels": [
+      {
+       "text": "BRITAIN RAISES ITS PRICE: £650",
+       "at": [
+        62,
+        44
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "br2"
+     ]
+    }
+   ],
+   "sub": "POUNDS PER TON, AS THE NARRATION GIVES THEM"
+  },
+  {
+   "s": 68,
+   "type": "illus",
+   "prompt": "A narrow dusty street in a Portuguese village in 1941, policemen in dark uniforms crouched behind a stone wall and men with sacks running between whitewashed houses, tense afternoon light",
+   "move": "in"
+  },
+  {
+   "s": 69,
+   "type": "words",
+   "lines": [
+    "QUICK QUESTION"
+   ]
+  },
+  {
+   "s": 70,
+   "type": "illus",
+   "prompt": "A factory manager in a suit seen from behind standing on a 1940s shop floor between three machines: a lathe, a drilling machine and a milling machine, tool steel bars on a rack, window light",
+   "move": "in",
+   "punch": true
+  },
+  {
+   "s": 71,
+   "type": "words",
+   "lines": [
+    "KEEP YOUR GUESS",
+    "FOR A FEW MINUTES"
+   ]
+  },
+  {
+   "s": 72,
+   "type": "illus",
+   "prompt": "A British officer in uniform seen from behind on a Lisbon quay, stacks of sacks of dark ore being loaded onto a cargo ship, cranes and gulls, 1941",
+   "move": "left"
+  },
+  {
+   "s": 73,
+   "type": "illus",
+   "prompt": "A long line of horse carts and lorries loaded with ore sacks leaving a warehouse yard in different directions, a clerk with a clipboard left behind looking on, Portugal 1942",
+   "move": "right"
+  },
+  {
+   "s": 74,
+   "type": "illus",
+   "prompt": "A quiet mountain border road in Spain at dawn with a lowered striped barrier and an empty customs hut, mist in the valley, tense and still",
+   "move": "in"
+  },
+  {
+   "s": 75,
+   "type": "illus",
+   "prompt": "A man in a trench coat handing a leather satchel of banknotes to a dealer across a table in a Lisbon tavern, 1942, evening light",
+   "move": "in"
+  },
+  {
+   "s": 76,
+   "type": "photo",
+   "file": "lisbon-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 77,
+   "type": "illus",
+   "prompt": "A freight train of ore wagons pulling out of a small Portuguese station eastward toward the border, a few rail workers watching from the platform, 1942",
+   "move": "right"
+  },
+  {
+   "s": 78,
+   "type": "illus",
+   "prompt": "A large brass balance scale in a warehouse with two equal heaps of dark wolfram ore in its two pans, sacks on the floor behind, soft window light",
+   "move": "in"
+  },
+  {
+   "s": 79,
+   "type": "illus",
+   "prompt": "Mule carts loaded with sacks of dark ore descending a dusty road from a hillside mine in northern Spain in the 1940s, a muleteer in a cap leading them",
+   "move": "left"
+  },
+  {
+   "s": 80,
+   "type": "diagram",
+   "title": "SPAIN'S TUNGSTEN EXPORTS",
+   "parts": [
+    {
+     "id": "base",
+     "shape": "line",
+     "from": [
+      15,
+      76
+     ],
+     "to": [
+      85,
+      76
+     ],
+     "w": 5
+    },
+    {
+     "id": "s40",
+     "shape": "rect",
+     "box": [
+      24,
+      74.5,
+      36,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "s43",
+     "shape": "rect",
+     "box": [
+      52,
+      30,
+      64,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "fifth0",
+     "shape": "rect",
+     "box": [
+      18.0,
+      44,
+      29.0,
+      58
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "fifth1",
+     "shape": "rect",
+     "box": [
+      31.5,
+      44,
+      42.5,
+      58
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "fifth2",
+     "shape": "rect",
+     "box": [
+      45.0,
+      44,
+      56.0,
+      58
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "fifth3",
+     "shape": "rect",
+     "box": [
+      58.5,
+      44,
+      69.5,
+      58
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "fifth4",
+     "shape": "rect",
+     "box": [
+      72.0,
+      44,
+      83.0,
+      58
+     ],
+     "fill": "paper"
+    }
+   ],
+   "steps": [
+    {
+     "s": 80,
+     "show": [
+      "base",
+      "s40"
+     ],
+     "labels": [
+      {
+       "text": "1940: £73,000",
+       "at": [
+        30,
+        69
+       ]
+      }
+     ]
+    },
+    {
+     "s": 81,
+     "show": [
+      "s43"
+     ],
+     "labels": [
+      {
+       "text": "1943: £15.7 MILLION",
+       "at": [
+        58,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "s43"
+     ]
+    },
+    {
+     "s": 82,
+     "show": [
+      "fifth0",
+      "fifth1",
+      "fifth2",
+      "fifth3",
+      "fifth4"
+     ],
+     "labels": [
+      {
+       "text": "ABOUT ONE FIFTH OF EVERYTHING SPAIN SOLD ABROAD",
+       "at": [
+        50,
+        30
+       ],
+       "accent": true
+      },
+      {
+       "text": "TUNGSTEN",
+       "at": [
+        23.5,
+        64
+       ],
+       "anchor": "c"
+      }
+     ],
+     "accent": [
+      "fifth0"
+     ],
+     "hide": [
+      "base",
+      "s40",
+      "s43"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "INCOME FROM TUNGSTEN EXPORTS"
+  },
+  {
+   "s": 83,
+   "type": "illus",
+   "prompt": "Two diplomats in dark suits seen from behind at a long polished table in a Lisbon government office in 1944, folders closed, window light",
+   "move": "in"
+  },
+  {
+   "s": 84,
+   "type": "illus",
+   "prompt": "A Portuguese government minister's study in 1944, a heavy desk with a closed folder and an inkwell, two men in suits standing by a tall window talking, pressured and serious",
+   "move": "in"
+  },
+  {
+   "s": 85,
+   "type": "illus",
+   "prompt": "A Spanish railway siding in 1944 with a single half-loaded ore wagon and a few sacks on the platform, a station master in a cap looking on, sparse",
+   "move": "left"
+  },
+  {
+   "s": 86,
+   "type": "film",
+   "file": "ia-SteelASy1936.mp4",
+   "start": 982
+  },
+  {
+   "s": 87,
+   "type": "film",
+   "file": "ia-fc-fc-3125.mp4",
+   "start": 307
+  },
+  {
+   "s": 88,
+   "type": "words",
+   "lines": [
+    "SO WHAT COULD",
+    "HE CHANGE?"
+   ]
+  },
+  {
+   "s": 89,
+   "type": "film",
+   "file": "ia-SteelASy1936.mp4",
+   "start": 589
+  },
+  {
+   "s": 90,
+   "type": "photo",
+   "file": "tungsten-2.jpg",
+   "move": "right"
+  },
+  {
+   "s": 91,
+   "type": "words",
+   "lines": [
+    "THAT ANSWER",
+    "IS WRONG"
+   ],
+   "punch": true
+  },
+  {
+   "s": 92,
+   "type": "diagram",
+   "title": "A STAND-IN FOR TUNGSTEN",
+   "parts": [
+    {
+     "id": "mx",
+     "shape": "rect",
+     "box": [
+      22,
+      32,
+      78,
+      68
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "mo0",
+     "shape": "circle",
+     "c": [
+      30,
+      40
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "mo1",
+     "shape": "circle",
+     "c": [
+      40,
+      52
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "mo2",
+     "shape": "circle",
+     "c": [
+      50,
+      42
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "mo3",
+     "shape": "circle",
+     "c": [
+      60,
+      56
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "mo4",
+     "shape": "circle",
+     "c": [
+      70,
+      44
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "mo5",
+     "shape": "circle",
+     "c": [
+      34,
+      60
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "mo6",
+     "shape": "circle",
+     "c": [
+      56,
+      38
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "w0",
+     "shape": "circle",
+     "c": [
+      36,
+      46
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "w1",
+     "shape": "circle",
+     "c": [
+      46,
+      60
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "w2",
+     "shape": "circle",
+     "c": [
+      64,
+      48
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "w3",
+     "shape": "circle",
+     "c": [
+      72,
+      58
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "w4",
+     "shape": "circle",
+     "c": [
+      44,
+      38
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "w5",
+     "shape": "circle",
+     "c": [
+      54,
+      50
+     ],
+     "r": 1.2,
+     "fill": "metal"
+    },
+    {
+     "id": "rm",
+     "shape": "rect",
+     "box": [
+      20,
+      38,
+      32,
+      52
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "rw",
+     "shape": "rect",
+     "box": [
+      48,
+      38,
+      66,
+      52
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "base",
+     "shape": "line",
+     "from": [
+      15,
+      76
+     ],
+     "to": [
+      85,
+      76
+     ],
+     "w": 5
+    },
+    {
+     "id": "m95",
+     "shape": "rect",
+     "box": [
+      28,
+      50,
+      40,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "t95",
+     "shape": "rect",
+     "box": [
+      56,
+      36,
+      68,
+      76
+     ],
+     "fill": "paper"
+    }
+   ],
+   "steps": [
+    {
+     "s": 92,
+     "show": [
+      "mx",
+      "mo0",
+      "mo1",
+      "mo2",
+      "mo3",
+      "mo4",
+      "mo5",
+      "mo6"
+     ],
+     "labels": [
+      {
+       "text": "MOLYBDENUM",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      },
+      {
+       "text": "FORMS THE SAME KIND OF HARD CARBIDES",
+       "at": [
+        50,
+        78
+       ]
+      }
+     ],
+     "accent": [
+      "mo0",
+      "mo1",
+      "mo2",
+      "mo3",
+      "mo4",
+      "mo5",
+      "mo6"
+     ]
+    },
+    {
+     "s": 93,
+     "show": [
+      "w0",
+      "w1",
+      "w2",
+      "w3",
+      "w4",
+      "w5"
+     ],
+     "labels": [
+      {
+       "text": "GRIT RICH IN BOTH METALS",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      },
+      {
+       "text": "ONE CAN STAND IN FOR THE OTHER",
+       "at": [
+        50,
+        78
+       ]
+      }
+     ],
+     "accent": [
+      "mo0",
+      "mo1",
+      "mo2",
+      "mo3",
+      "mo4",
+      "mo5",
+      "mo6",
+      "w0",
+      "w1",
+      "w2",
+      "w3",
+      "w4",
+      "w5"
+     ],
+     "clear": true
+    },
+    {
+     "s": 94,
+     "show": [
+      "rm",
+      "rw"
+     ],
+     "labels": [
+      {
+       "text": "ONE PART MOLYBDENUM",
+       "at": [
+        26,
+        34
+       ],
+       "accent": true
+      },
+      {
+       "text": "FOR ONE AND A HALF PARTS TUNGSTEN",
+       "at": [
+        62,
+        34
+       ]
+      }
+     ],
+     "accent": [
+      "rm"
+     ],
+     "hide": [
+      "mx",
+      "mo0",
+      "mo1",
+      "mo2",
+      "mo3",
+      "mo4",
+      "mo5",
+      "mo6",
+      "w0",
+      "w1",
+      "w2",
+      "w3",
+      "w4",
+      "w5"
+     ],
+     "clear": true
+    },
+    {
+     "s": 95,
+     "show": [
+      "base",
+      "m95",
+      "t95"
+     ],
+     "labels": [
+      {
+       "text": "AN AMERICAN ARSENAL, EARLY THIRTIES",
+       "at": [
+        50,
+        22
+       ]
+      },
+      {
+       "text": "9.5 PERCENT MOLYBDENUM",
+       "at": [
+        34,
+        80
+       ],
+       "accent": true
+      },
+      {
+       "text": "18 PERCENT TUNGSTEN",
+       "at": [
+        62,
+        80
+       ]
+      }
+     ],
+     "accent": [
+      "m95"
+     ],
+     "hide": [
+      "rm",
+      "rw"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "THE SAME KIND OF HARD CARBIDES"
+  },
+  {
+   "s": 96,
+   "type": "photo",
+   "file": "shop-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 97,
+   "type": "illus",
+   "prompt": "A 1933 steel laboratory, a metallurgist in a long coat seen from behind pouring a small test melt from a crucible beside a furnace, bright sparks, rows of tool bit samples on a bench",
+   "move": "in",
+   "punch": true
+  },
+  {
+   "s": 98,
+   "type": "photo",
+   "file": "moly-9.jpg",
+   "move": "in"
+  },
+  {
+   "s": 99,
+   "type": "film",
+   "file": "ia-fc-fc-4518.mp4",
+   "start": 57
+  },
+  {
+   "s": 100,
+   "type": "words",
+   "lines": [
+    "HERE IS",
+    "THE TWIST"
+   ]
+  },
+  {
+   "s": 101,
+   "type": "illus",
+   "prompt": "A man in a suit passing a plain sealed envelope with no writing across a wooden desk to another man in 1942, a government office, side view, window light",
+   "move": "in"
+  },
+  {
+   "s": 102,
+   "type": "words",
+   "lines": [
+    "OVER 80 PERCENT",
+    "STILL HAD TUNGSTEN"
+   ]
+  },
+  {
+   "s": 103,
+   "type": "film",
+   "file": "ia-fc-fc-4518.mp4",
+   "start": 210
+  },
+  {
+   "s": 104,
+   "type": "words",
+   "lines": [
+    "HOW DID A DRILL",
+    "LOSE TWO THIRDS?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 105,
+   "type": "photo",
+   "file": "moly-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 106,
+   "type": "diagram",
+   "title": "T1 AGAINST M2",
+   "parts": [
+    {
+     "id": "base",
+     "shape": "line",
+     "from": [
+      12,
+      76
+     ],
+     "to": [
+      88,
+      76
+     ],
+     "w": 5
+    },
+    {
+     "id": "t1w",
+     "shape": "rect",
+     "box": [
+      18,
+      36,
+      28,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "m2w",
+     "shape": "rect",
+     "box": [
+      52,
+      62.7,
+      60,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "m2m",
+     "shape": "rect",
+     "box": [
+      62,
+      65,
+      70,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "m2v",
+     "shape": "rect",
+     "box": [
+      72,
+      71.6,
+      80,
+      76
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "div",
+     "shape": "line",
+     "from": [
+      40,
+      30
+     ],
+     "to": [
+      40,
+      78
+     ],
+     "w": 3
+    }
+   ],
+   "steps": [
+    {
+     "s": 106,
+     "show": [
+      "base",
+      "div"
+     ],
+     "labels": [
+      {
+       "text": "OLD T1",
+       "at": [
+        23,
+        80
+       ]
+      },
+      {
+       "text": "M2",
+       "at": [
+        66,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 107,
+     "show": [
+      "t1w"
+     ],
+     "labels": [
+      {
+       "text": "18 TUNGSTEN, NO MOLYBDENUM",
+       "at": [
+        24,
+        28
+       ],
+       "accent": true
+      }
+     ],
+     "accent": [
+      "t1w"
+     ]
+    },
+    {
+     "s": 108,
+     "show": [
+      "m2w",
+      "m2m",
+      "m2v"
+     ],
+     "labels": [
+      {
+       "text": "6 TUNGSTEN",
+       "at": [
+        56,
+        57
+       ]
+      },
+      {
+       "text": "5 MOLYBDENUM",
+       "at": [
+        66,
+        60
+       ]
+      },
+      {
+       "text": "2 VANADIUM",
+       "at": [
+        76,
+        66
+       ]
+      }
+     ],
+     "accent": [
+      "m2w",
+      "m2m",
+      "m2v"
+     ],
+     "clear": true
+    },
+    {
+     "s": 109,
+     "show": [],
+     "labels": [
+      {
+       "text": "A THIRD OF THE TUNGSTEN",
+       "at": [
+        66,
+        26
+       ],
+       "accent": true
+      },
+      {
+       "text": "FOR THE SAME KIND OF JOB",
+       "at": [
+        66,
+        32
+       ]
+      }
+     ],
+     "accent": [
+      "m2w"
+     ],
+     "clear": true
+    },
+    {
+     "s": 110,
+     "show": [],
+     "labels": [
+      {
+       "text": "63 TO 65 ON THE ROCKWELL SCALE",
+       "at": [
+        66,
+        26
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 111,
+     "show": [],
+     "labels": [
+      {
+       "text": "IT WAS NOT A FREE SWAP",
+       "at": [
+        50,
+        22
+       ],
+       "accent": true
+      }
+     ],
+     "hide": [
+      "t1w",
+      "m2w",
+      "m2m",
+      "m2v",
+      "div",
+      "base"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "TWO RECIPES, SIDE BY SIDE"
+  },
+  {
+   "s": 112,
+   "type": "illus",
+   "prompt": "A 1916 machine shop with belt-driven lathes under overhead line shafts and leather belts, machinists in aprons turning plain steel tools, oil lamps and window light, dusty air",
+   "move": "right"
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "A close view of a spinning steel bar in a lathe with a carbide-tipped tool cutting a thin blue chip, bright light, sparks, hands of a machinist at the handwheel",
+   "move": "in"
+  },
+  {
+   "s": 114,
+   "type": "photo",
+   "file": "inserts-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 115,
+   "type": "diagram",
+   "title": "CEMENTED CARBIDE",
+   "parts": [
+    {
+     "id": "binder",
+     "shape": "rect",
+     "box": [
+      24,
+      34,
+      76,
+      70
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "cg00",
+     "shape": "circle",
+     "c": [
+      30,
+      42
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg01",
+     "shape": "circle",
+     "c": [
+      38,
+      42
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg02",
+     "shape": "circle",
+     "c": [
+      46,
+      42
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg03",
+     "shape": "circle",
+     "c": [
+      54,
+      42
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg04",
+     "shape": "circle",
+     "c": [
+      62,
+      42
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg05",
+     "shape": "circle",
+     "c": [
+      70,
+      42
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg10",
+     "shape": "circle",
+     "c": [
+      30,
+      52
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg11",
+     "shape": "circle",
+     "c": [
+      38,
+      52
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg12",
+     "shape": "circle",
+     "c": [
+      46,
+      52
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg13",
+     "shape": "circle",
+     "c": [
+      54,
+      52
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg14",
+     "shape": "circle",
+     "c": [
+      62,
+      52
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg15",
+     "shape": "circle",
+     "c": [
+      70,
+      52
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg20",
+     "shape": "circle",
+     "c": [
+      30,
+      62
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg21",
+     "shape": "circle",
+     "c": [
+      38,
+      62
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg22",
+     "shape": "circle",
+     "c": [
+      46,
+      62
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg23",
+     "shape": "circle",
+     "c": [
+      54,
+      62
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg24",
+     "shape": "circle",
+     "c": [
+      62,
+      62
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "cg25",
+     "shape": "circle",
+     "c": [
+      70,
+      62
+     ],
+     "r": 2.4,
+     "fill": "metal"
+    },
+    {
+     "id": "edgeheat",
+     "shape": "glow",
+     "c": [
+      78,
+      52
+     ],
+     "r": 6,
+     "grow": 4
+    }
+   ],
+   "steps": [
+    {
+     "s": 115,
+     "show": [
+      "binder",
+      "cg00",
+      "cg01",
+      "cg02",
+      "cg03",
+      "cg04",
+      "cg05",
+      "cg10",
+      "cg11",
+      "cg12",
+      "cg13",
+      "cg14",
+      "cg15",
+      "cg20",
+      "cg21",
+      "cg22",
+      "cg23",
+      "cg24",
+      "cg25"
+     ],
+     "labels": [
+      {
+       "text": "TUNGSTEN CARBIDE GRAINS",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      },
+      {
+       "text": "HELD TOGETHER BY A METAL BINDER",
+       "at": [
+        50,
+        78
+       ]
+      }
+     ],
+     "accent": [
+      "cg00",
+      "cg01",
+      "cg02",
+      "cg03",
+      "cg04",
+      "cg05",
+      "cg10",
+      "cg11",
+      "cg12",
+      "cg13",
+      "cg14",
+      "cg15",
+      "cg20",
+      "cg21",
+      "cg22",
+      "cg23",
+      "cg24",
+      "cg25"
+     ]
+    },
+    {
+     "s": 116,
+     "show": [],
+     "labels": [
+      {
+       "text": "TUNGSTEN IN CARBIDE CUTS MORE EFFICIENTLY",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      },
+      {
+       "text": "THAN TUNGSTEN IN HIGH-SPEED STEEL",
+       "at": [
+        50,
+        78
+       ]
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 117,
+     "show": [
+      "edgeheat"
+     ],
+     "labels": [
+      {
+       "text": "A CARBIDE EDGE TAKES MORE HEAT",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      },
+      {
+       "text": "AT THE CUTTING POINT",
+       "at": [
+        50,
+        78
+       ]
+      }
+     ],
+     "accent": [
+      "edgeheat"
+     ],
+     "clear": true
+    },
+    {
+     "s": 118,
+     "show": [],
+     "labels": [
+      {
+       "text": "MORE CUTTING FROM EACH POUND",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "hide": [
+      "edgeheat"
+     ],
+     "clear": true
+    },
+    {
+     "s": 119,
+     "show": [],
+     "labels": [
+      {
+       "text": "DID CARBIDE SIMPLY BEAT STEEL EVERYWHERE?",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 120,
+     "show": [],
+     "labels": [
+      {
+       "text": "NOT QUITE",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 121,
+     "show": [],
+     "labels": [
+      {
+       "text": "NOT A CURE FOR EVERYTHING",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      }
+     ],
+     "clear": true
+    },
+    {
+     "s": 122,
+     "show": [],
+     "labels": [
+      {
+       "text": "HARD, BRITTLE GRAINS",
+       "at": [
+        50,
+        24
+       ],
+       "accent": true
+      },
+      {
+       "text": "HELD BY A TOUGHER METAL BINDER",
+       "at": [
+        50,
+        78
+       ]
+      }
+     ],
+     "accent": [
+      "cg00",
+      "cg01",
+      "cg02",
+      "cg03",
+      "cg04",
+      "cg05",
+      "cg10",
+      "cg11",
+      "cg12",
+      "cg13",
+      "cg14",
+      "cg15",
+      "cg20",
+      "cg21",
+      "cg22",
+      "cg23",
+      "cg24",
+      "cg25"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "TUNGSTEN CARBIDE GRAINS IN A METAL BINDER, ENLARGED"
+  },
+  {
+   "s": 123,
+   "type": "photo",
+   "file": "inserts-6.jpg",
+   "move": "right"
+  },
+  {
+   "s": 124,
+   "type": "illus",
+   "prompt": "A lump of heavy dark ore resting on a workbench beside a polished steel artillery shell in a 1940s workshop, side window light",
+   "move": "in"
+  },
+  {
+   "s": 125,
+   "type": "photo",
+   "file": "workers-15.jpg",
+   "move": "in"
+  },
+  {
+   "s": 126,
+   "type": "illus",
+   "prompt": "A British tank in the Libyan desert in February 1941 with a clean small hole punched through its armour plate, the crew standing back and staring at it, sand and sun-bleached sky",
+   "move": "in"
+  },
+  {
+   "s": 127,
+   "type": "words",
+   "lines": [
+    "LATHE TOOL",
+    "OR SHELL?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 128,
+   "type": "photo",
+   "file": "workers-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 129,
+   "type": "illus",
+   "prompt": "A 1943 American arsenal workbench with a few armor-piercing shells in a row, a worker's gloved hand holding a dark dense core beside them, tools and shelves behind",
+   "move": "in"
+  },
+  {
+   "s": 130,
+   "type": "illus",
+   "prompt": "A heavy iron mine gate wrapped in a chain and padlock at dusk, empty ore wagons standing on rails behind it, bare hillside, quiet",
+   "move": "in"
+  },
+  {
+   "s": 131,
+   "type": "photo",
+   "file": "gears-11.jpg",
+   "label": "5 JUNE 1944",
+   "move": "in"
+  },
+  {
+   "s": 132,
+   "type": "illus",
+   "prompt": "A Spanish railway station in 1944 with an ore train standing idle, the platform empty and a few sacks piled beside it, a station master in uniform checking a pocket watch",
+   "move": "in"
+  },
+  {
+   "s": 133,
+   "type": "words",
+   "lines": [
+    "20 TONNES, TWO MONTHS",
+    "THEN 40 AFTER THAT"
+   ]
+  },
+  {
+   "s": 134,
+   "type": "illus",
+   "prompt": "A crowd of miners in caps and rough clothes standing idle outside a closed mine gate in Portugal in 1944, tools on their shoulders, looking at the gate, grey light",
+   "move": "in"
+  },
+  {
+   "s": 135,
+   "type": "illus",
+   "prompt": "A quiet warehouse in 1945 stacked with unsold sacks of ore under dusty window light, a single watchman seen from behind sitting on a crate",
+   "move": "right"
+  },
+  {
+   "s": 136,
+   "type": "illus",
+   "prompt": "A bare German tool crib in 1944, empty shelves where tool bits once stood, a few worn tools on a bench, dim light through a high window",
+   "move": "in"
+  },
+  {
+   "s": 137,
+   "type": "words",
+   "lines": [
+    "WHAT THE RECORD SHOWS:",
+    "THE SHAPE OF",
+    "THE PROBLEM"
+   ]
+  },
+  {
+   "s": 139,
+   "type": "illus",
+   "prompt": "Workers carrying sacks of ore in single file through one narrow arched doorway in a harbour warehouse wall, light streaming through the door, 1943",
+   "move": "in"
+  },
+  {
+   "s": 140,
+   "type": "illus",
+   "prompt": "A massive riveted iron warehouse door being pulled shut by two men, a thin strip of light closing, sacks of ore piled in the foreground",
+   "move": "in"
+  },
+  {
+   "s": 141,
+   "type": "words",
+   "lines": [
+    "WHO HOLDS THE",
+    "TUNGSTEN TODAY?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 142,
+   "type": "illus",
+   "prompt": "An open steel toolbox on a workshop bench with trays of drill bits, taps and reamers, soft light",
+   "move": "in"
+  },
+  {
+   "s": 143,
+   "type": "illus",
+   "prompt": "A tidy row of high-speed steel drill bits, taps and reamers laid side by side on a bench, polished flutes catching the light, shallow depth of field",
+   "move": "right"
+  },
+  {
+   "s": 144,
+   "type": "illus",
+   "prompt": "Extreme close-up of the polished spiral flute of a steel twist drill bit with a fine even surface, shallow depth of field",
+   "move": "in"
+  },
+  {
+   "s": 145,
+   "type": "compare",
+   "title": "ROCKWELL HARDNESS",
+   "left": [
+    "M2 STEEL",
+    "63 TO 65"
+   ],
+   "right": [
+    "MODERN STUDY",
+    "67"
+   ]
+  },
+  {
+   "s": 146,
+   "type": "illus",
+   "prompt": "A steel twist drill boring through a thick steel plate on a drilling machine, the plate held in a vise, curls of steel chips, the drill tip glowing faintly red",
+   "move": "in"
+  },
+  {
+   "s": 147,
+   "type": "photo",
+   "file": "inserts-4.jpg",
+   "move": "in"
+  },
+  {
+   "s": 148,
+   "type": "photo",
+   "file": "inserts-1.jpg",
+   "move": "left"
+  },
+  {
+   "s": 149,
+   "type": "photo",
+   "file": "tungsten-2.jpg",
+   "move": "in"
+  },
+  {
+   "s": 150,
+   "type": "words",
+   "lines": [
+    "MELTING POINT",
+    "3,422 °C",
+    "HIGHEST OF ANY METAL"
+   ]
+  },
+  {
+   "s": 151,
+   "type": "photo",
+   "file": "tungsten-1.jpg",
+   "move": "left"
+  },
+  {
+   "s": 152,
+   "type": "photo",
+   "file": "inserts-3.jpg",
+   "move": "in"
+  },
+  {
+   "s": 153,
+   "type": "diagram",
+   "title": "THE SUPPLY RIDDLE",
+   "parts": [
+    {
+     "id": "tot",
+     "shape": "rect",
+     "box": [
+      18,
+      44,
+      82,
+      58
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "chn",
+     "shape": "rect",
+     "box": [
+      18,
+      44,
+      68.6,
+      58
+     ],
+     "fill": "paper"
+    }
+   ],
+   "steps": [
+    {
+     "s": 153,
+     "show": [
+      "tot"
+     ],
+     "labels": [
+      {
+       "text": "THE SUPPLY RIDDLE IS NOT OVER",
+       "at": [
+        50,
+        28
+       ],
+       "accent": true
+      }
+     ]
+    },
+    {
+     "s": 154,
+     "show": [
+      "chn"
+     ],
+     "labels": [
+      {
+       "text": "WORLD MINED: ABOUT 85,000 TONNES",
+       "at": [
+        50,
+        30
+       ]
+      },
+      {
+       "text": "CHINA: ABOUT 67,000",
+       "at": [
+        43,
+        64
+       ],
+       "accent": true
+      },
+      {
+       "text": "ROUGHLY FOUR FIFTHS",
+       "at": [
+        75,
+        64
+       ]
+      }
+     ],
+     "accent": [
+      "chn"
+     ],
+     "clear": true
+    }
+   ],
+   "sub": "TUNGSTEN MINED IN THE WORLD, 2025"
+  },
+  {
+   "s": 155,
+   "type": "illus",
+   "prompt": "A machinist standing at a lathe in a modern factory looking at an almost empty tray of cutting inserts in his hand, thoughtful, bright overhead light",
+   "move": "in"
+  },
+  {
+   "s": 156,
+   "type": "illus",
+   "prompt": "A Portuguese harbour quay in 1944 with sacks of ore on the dock, a cargo ship at each end of the quay loading, customs officers watching, grey light",
+   "move": "left"
+  },
+  {
+   "s": 157,
+   "type": "compare",
+   "title": "WHAT DO YOU THINK?",
+   "left": [
+    "VOTE A",
+    "FAIR NEUTRAL TRADE"
+   ],
+   "right": [
+    "VOTE B",
+    "SHOULD HAVE STOPPED"
+   ],
+   "punch": true
+  },
+  {
+   "s": 159,
+   "type": "photo",
+   "file": "inserts-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 160,
+   "type": "illus",
+   "prompt": "Extreme close-up of a steel twist drill tip glowing dull red as it cuts a steel plate, a fine spiral chip curling away, dark background",
+   "move": "in"
+  },
+  {
+   "s": 161,
+   "type": "illus",
+   "prompt": "A steel twist drill bit standing upright beside a small heap of dark wolfram ore and a small block of grey carbide, plain workbench, soft side light",
+   "move": "in"
+  },
+  {
+   "s": 162,
+   "type": "illus",
+   "prompt": "A silhouette of a steel drill bit standing on a workbench against a window at dusk, a small glowing orange tip catching the last light, quiet",
+   "move": "in"
+  }
+ ]
+}
