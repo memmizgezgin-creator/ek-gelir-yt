@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checks": {
+    "duration": {
+      "ok": true,
+      "detail": "12.89 min"
+    },
+    "sync": {
+      "ok": true,
+      "detail": "video 773.40s, audio 773.39s"
+    },
+    "resolution": {
+      "ok": true,
+      "detail": "1920x1080"
+    },
+    "images": {
+      "ok": true,
+      "detail": "161 licensed images (minimum 10, text cards alone do not pass)"
+    },
+    "licenses": {
+      "ok": true,
+      "detail": "161 images, missing records: none"
+    },
+    "fact_check": {
+      "ok": true,
+      "detail": "0 unverified claims"
+    },
+    "pace": {
+      "ok": true,
+      "detail": "198 shots, average 3.91s, too long none, overused none, cards 17% (max 25%)"
+    },
+    "illustrations": {
+      "ok": true,
+      "detail": "70 (max 170)"
+    },
+    "visual_qa": {
+      "ok": true,
+      "detail": "score 7.0 (minimum 6)"
+    }
+  }
+}

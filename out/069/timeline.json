@@ -1,0 +1,1107 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Why do fast tools need tungsten?",
+      "images": [
+        "dullred",
+        "lathechip",
+        "toolbit"
+      ],
+      "start": 1.0,
+      "end": 50.299
+    },
+    {
+      "index": 2,
+      "title": "What does tungsten change in the edge?",
+      "images": [
+        "dullred",
+        "carbides",
+        "taylor"
+      ],
+      "start": 50.299,
+      "end": 173.475
+    },
+    {
+      "index": 3,
+      "title": "Where did the tungsten come from?",
+      "images": [
+        "map",
+        "rockies",
+        "panasqueira"
+      ],
+      "start": 173.475,
+      "end": 235.955
+    },
+    {
+      "index": 4,
+      "title": "Why did miners dig in their own yards?",
+      "images": [
+        "wolframfever",
+        "miners",
+        "panasqueira"
+      ],
+      "start": 235.955,
+      "end": 316.097
+    },
+    {
+      "index": 5,
+      "title": "Could one side simply buy it all?",
+      "images": [
+        "lisbon",
+        "ledger",
+        "sacks"
+      ],
+      "start": 316.097,
+      "end": 391.545
+    },
+    {
+      "index": 6,
+      "title": "Can a cheaper metal do the same job?",
+      "images": [
+        "moly",
+        "drills",
+        "shop"
+      ],
+      "start": 391.545,
+      "end": 476.635
+    },
+    {
+      "index": 7,
+      "title": "What does the swap look like in numbers?",
+      "images": [
+        "formulas",
+        "gears",
+        "shop"
+      ],
+      "start": 476.635,
+      "end": 517.08
+    },
+    {
+      "index": 8,
+      "title": "Is there a second way to save tungsten?",
+      "images": [
+        "carbide",
+        "widia",
+        "lathe"
+      ],
+      "start": 517.08,
+      "end": 593.259
+    },
+    {
+      "index": 9,
+      "title": "What happened when Portugal said stop?",
+      "images": [
+        "embargo",
+        "port",
+        "workers"
+      ],
+      "start": 593.259,
+      "end": 657.447
+    },
+    {
+      "index": 10,
+      "title": "Where you see it today",
+      "images": [
+        "drills",
+        "inserts",
+        "tungsten"
+      ],
+      "start": 657.447,
+      "end": 739.911
+    },
+    {
+      "index": 11,
+      "title": "So how did a war keep cutting?",
+      "images": [
+        "drills",
+        "gears",
+        "workers"
+      ],
+      "start": 739.911,
+      "end": 773.378
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 4.499,
+      "text": "A drill tip glows dull red, and it is still cutting steel."
+    },
+    {
+      "section": 1,
+      "start": 5.299,
+      "end": 7.901,
+      "text": "The metal that keeps that edge hard is tungsten."
+    },
+    {
+      "section": 1,
+      "start": 8.151,
+      "end": 10.306,
+      "text": "You can't take the tungsten out of a drill."
+    },
+    {
+      "section": 1,
+      "start": 10.556,
+      "end": 13.329,
+      "text": "So how did a drill in a war lose two thirds of it?"
+    },
+    {
+      "section": 1,
+      "start": 14.579,
+      "end": 16.457,
+      "text": "In a war, the tungsten ran short."
+    },
+    {
+      "section": 1,
+      "start": 16.707,
+      "end": 21.635,
+      "text": "Without sharp drills there are no tank gears, no gun barrels and no engines."
+    },
+    {
+      "section": 1,
+      "start": 22.435,
+      "end": 24.184,
+      "text": "Hard grit inside the steel."
+    },
+    {
+      "section": 1,
+      "start": 24.734,
+      "end": 26.739,
+      "text": "Ore dug from people's own yards."
+    },
+    {
+      "section": 1,
+      "start": 27.289,
+      "end": 28.527,
+      "text": "A stand-in metal."
+    },
+    {
+      "section": 1,
+      "start": 29.077,
+      "end": 30.165,
+      "text": "A carbide tip."
+    },
+    {
+      "section": 1,
+      "start": 30.965,
+      "end": 33.269,
+      "text": "You may own a drill bit made of this steel."
+    },
+    {
+      "section": 1,
+      "start": 34.069,
+      "end": 36.223,
+      "text": "Steel does not slice like cheese."
+    },
+    {
+      "section": 1,
+      "start": 36.473,
+      "end": 42.212,
+      "text": "It shears and slides across the tool, and much of that effort turns into heat right at the edge."
+    },
+    {
+      "section": 1,
+      "start": 42.762,
+      "end": 44.49,
+      "text": "Heat is the whole problem."
+    },
+    {
+      "section": 1,
+      "start": 45.29,
+      "end": 47.999,
+      "text": "So what keeps an edge hard once it is that hot?"
+    },
+    {
+      "section": 2,
+      "start": 50.299,
+      "end": 54.075,
+      "text": "Plain carbon steel is hard, but its hardness is borrowed."
+    },
+    {
+      "section": 2,
+      "start": 54.625,
+      "end": 57.271,
+      "text": "Heat it again and the hardness drains out."
+    },
+    {
+      "section": 2,
+      "start": 57.521,
+      "end": 63.537,
+      "text": "In a simple high-carbon tool steel that starts at roughly two hundred and ninety degrees Celsius."
+    },
+    {
+      "section": 2,
+      "start": 63.787,
+      "end": 69.184,
+      "text": "A carbon steel edge that runs too fast heats itself soft, and the cut is over."
+    },
+    {
+      "section": 2,
+      "start": 69.984,
+      "end": 72.075,
+      "text": "Here is the first piece of the answer."
+    },
+    {
+      "section": 2,
+      "start": 72.325,
+      "end": 76.165,
+      "text": "Add tungsten, and the edge keeps its hardness at a far higher heat."
+    },
+    {
+      "section": 2,
+      "start": 76.415,
+      "end": 83.839,
+      "text": "When a tungsten steel tool was shown at a world fair in Paris, the nose of the tool glowed dull red and went on cutting."
+    },
+    {
+      "section": 2,
+      "start": 84.639,
+      "end": 86.729,
+      "text": "So what is the tungsten doing in there?"
+    },
+    {
+      "section": 2,
+      "start": 87.979,
+      "end": 92.758,
+      "text": "During the last heating of the tool, tungsten helps form very fine carbides."
+    },
+    {
+      "section": 2,
+      "start": 93.008,
+      "end": 96.315,
+      "text": "A carbide is a hard compound of metal and carbon."
+    },
+    {
+      "section": 2,
+      "start": 96.565,
+      "end": 102.09,
+      "text": "In a good tool steel, the carbides are a fine grit spread through the metal, too small to see."
+    },
+    {
+      "section": 2,
+      "start": 102.34,
+      "end": 105.327,
+      "text": "Think of tiny hard stones set in a firm matrix."
+    },
+    {
+      "section": 2,
+      "start": 105.577,
+      "end": 109.054,
+      "text": "When the edge pushes into steel, the stones carry the load."
+    },
+    {
+      "section": 2,
+      "start": 109.854,
+      "end": 116.681,
+      "text": "One study of a modern high-speed steel found the peak at about five hundred and forty degrees Celsius."
+    },
+    {
+      "section": 2,
+      "start": 116.931,
+      "end": 124.013,
+      "text": "Those carbides were rich in tungsten and molybdenum, and the steel reached sixty-seven on the Rockwell hardness scale."
+    },
+    {
+      "section": 2,
+      "start": 124.813,
+      "end": 127.352,
+      "text": "Tungsten in solution does a second job."
+    },
+    {
+      "section": 2,
+      "start": 127.602,
+      "end": 130.162,
+      "text": "It slows the softening when the tool gets hot."
+    },
+    {
+      "section": 2,
+      "start": 130.412,
+      "end": 132.929,
+      "text": "So the grit holds, and the edge holds with it."
+    },
+    {
+      "section": 2,
+      "start": 133.479,
+      "end": 135.207,
+      "text": "But how far can you push it?"
+    },
+    {
+      "section": 2,
+      "start": 135.907,
+      "end": 138.83,
+      "text": "Two men in Pennsylvania wanted to find out."
+    },
+    {
+      "section": 2,
+      "start": 139.63,
+      "end": 146.649,
+      "text": "The first famous tungsten tool steel came from Frederick Taylor and Maunsel White, at a steelworks in Pennsylvania."
+    },
+    {
+      "section": 2,
+      "start": 146.899,
+      "end": 149.8,
+      "text": "They heated the steel far hotter than was usual."
+    },
+    {
+      "section": 2,
+      "start": 150.05,
+      "end": 153.591,
+      "text": "Cutting speed tripled, from thirty feet a minute to ninety."
+    },
+    {
+      "section": 2,
+      "start": 154.391,
+      "end": 155.991,
+      "text": "But that speed had a price."
+    },
+    {
+      "section": 2,
+      "start": 156.241,
+      "end": 160.231,
+      "text": "One classic grade, called T1, was eighteen percent tungsten."
+    },
+    {
+      "section": 2,
+      "start": 160.481,
+      "end": 164.534,
+      "text": "In every hundred pounds of that steel, eighteen pounds were tungsten."
+    },
+    {
+      "section": 2,
+      "start": 165.334,
+      "end": 169.046,
+      "text": "So a factory that could not get tungsten could not make this steel."
+    },
+    {
+      "section": 2,
+      "start": 169.596,
+      "end": 171.175,
+      "text": "Where did the tungsten come from?"
+    },
+    {
+      "section": 3,
+      "start": 173.475,
+      "end": 175.245,
+      "text": "Not from where the factories were."
+    },
+    {
+      "section": 3,
+      "start": 175.495,
+      "end": 178.397,
+      "text": "The largest deposits in the world were in China."
+    },
+    {
+      "section": 3,
+      "start": 178.647,
+      "end": 184.876,
+      "text": "The United States had small mines in the Rocky Mountains, which gave very little when the war began."
+    },
+    {
+      "section": 3,
+      "start": 185.676,
+      "end": 188.3,
+      "text": "Germany had almost no tungsten of its own."
+    },
+    {
+      "section": 3,
+      "start": 188.55,
+      "end": 194.161,
+      "text": "Across Europe the metal is called wolfram, and Portugal was the main European source."
+    },
+    {
+      "section": 3,
+      "start": 194.961,
+      "end": 197.947,
+      "text": "So the German shops leaned on Portugal and Spain."
+    },
+    {
+      "section": 3,
+      "start": 198.197,
+      "end": 208.523,
+      "text": "Portugal alone shipped over two thousand metric tons of wolfram a year to Germany, from the start of 1941 to the middle of 1944."
+    },
+    {
+      "section": 3,
+      "start": 208.773,
+      "end": 215.237,
+      "text": "That was about sixty percent of what Germany needed at the least, and the rest had to come from somewhere else."
+    },
+    {
+      "section": 3,
+      "start": 216.037,
+      "end": 217.914,
+      "text": "Germany often paid in gold."
+    },
+    {
+      "section": 3,
+      "start": 218.164,
+      "end": 226.377,
+      "text": "One estimate puts Portugal's German gold receipts, from all trade, at no less than about one hundred and twenty-four tons."
+    },
+    {
+      "section": 3,
+      "start": 227.177,
+      "end": 228.991,
+      "text": "Hold on to the wolfram number."
+    },
+    {
+      "section": 3,
+      "start": 229.241,
+      "end": 234.105,
+      "text": "It is why a tiny country on the Atlantic coast mattered more than its size."
+    },
+    {
+      "section": 4,
+      "start": 235.955,
+      "end": 243.229,
+      "text": "At Panasqueira, in central Portugal, the mine employed seven hundred and fifty people in 1934."
+    },
+    {
+      "section": 4,
+      "start": 243.779,
+      "end": 247.726,
+      "text": "By 1943 it employed more than ten thousand."
+    },
+    {
+      "section": 4,
+      "start": 247.976,
+      "end": 251.539,
+      "text": "It had become one of the largest wolfram mines in the world."
+    },
+    {
+      "section": 4,
+      "start": 252.339,
+      "end": 255.837,
+      "text": "So the country caught what the Portuguese called wolfram fever."
+    },
+    {
+      "section": 4,
+      "start": 256.387,
+      "end": 258.009,
+      "text": "Farmers left their fields."
+    },
+    {
+      "section": 4,
+      "start": 258.559,
+      "end": 260.415,
+      "text": "People dug in their own yards."
+    },
+    {
+      "section": 4,
+      "start": 260.665,
+      "end": 267.769,
+      "text": "By 1943 tens of thousands of people were mining wolfram or trading it on the black market."
+    },
+    {
+      "section": 4,
+      "start": 268.569,
+      "end": 270.766,
+      "text": "Here is how the black market started."
+    },
+    {
+      "section": 4,
+      "start": 271.016,
+      "end": 275.069,
+      "text": "Britain had formed a company to buy the ore before Germany could."
+    },
+    {
+      "section": 4,
+      "start": 275.319,
+      "end": 280.866,
+      "text": "In January 1941 the manager of Panasqueira saw his output falling."
+    },
+    {
+      "section": 4,
+      "start": 281.416,
+      "end": 282.824,
+      "text": "The reason was simple."
+    },
+    {
+      "section": 4,
+      "start": 283.074,
+      "end": 291.266,
+      "text": "Workers were stealing ore and selling it to German buyers for about one thousand British pounds a ton, while the British paid a hundred."
+    },
+    {
+      "section": 4,
+      "start": 292.066,
+      "end": 295.714,
+      "text": "So Britain raised its price to six hundred and fifty pounds."
+    },
+    {
+      "section": 4,
+      "start": 295.964,
+      "end": 300.7,
+      "text": "In the village of Alvarenga, police and wolfram buyers even had a shootout."
+    },
+    {
+      "section": 4,
+      "start": 301.5,
+      "end": 302.908,
+      "text": "Quick question for you."
+    },
+    {
+      "section": 4,
+      "start": 303.158,
+      "end": 311.841,
+      "text": "When the tungsten got scarce, what do you think the factories did first: slow the machines, accept shorter tool life, or change the steel?"
+    },
+    {
+      "section": 4,
+      "start": 312.541,
+      "end": 314.247,
+      "text": "Keep your guess for a few minutes."
+    },
+    {
+      "section": 5,
+      "start": 316.097,
+      "end": 320.684,
+      "text": "Britain tried to buy as much as it could, so that little was left for Germany."
+    },
+    {
+      "section": 5,
+      "start": 321.234,
+      "end": 323.005,
+      "text": "But it could not buy all of it."
+    },
+    {
+      "section": 5,
+      "start": 323.255,
+      "end": 327.393,
+      "text": "Buying every ton might have provoked a German invasion of Portugal."
+    },
+    {
+      "section": 5,
+      "start": 328.193,
+      "end": 330.22,
+      "text": "So Britain paid up and kept buying."
+    },
+    {
+      "section": 5,
+      "start": 330.47,
+      "end": 337.041,
+      "text": "Salazar, who ran Portugal, decided that all wolfram would be sold at a fixed price to the government."
+    },
+    {
+      "section": 5,
+      "start": 337.291,
+      "end": 343.456,
+      "text": "That let Portugal keep exporting part of its output to Germany, and so avoid a German attack."
+    },
+    {
+      "section": 5,
+      "start": 343.706,
+      "end": 352.026,
+      "text": "In 1942 Portugal went further and set a strict quota system that divided its supplies equally among the warring sides."
+    },
+    {
+      "section": 5,
+      "start": 352.826,
+      "end": 355.173,
+      "text": "Spain tells the same story in numbers."
+    },
+    {
+      "section": 5,
+      "start": 355.423,
+      "end": 360.799,
+      "text": "Its income from tungsten exports was seventy-three thousand pounds in 1940."
+    },
+    {
+      "section": 5,
+      "start": 361.049,
+      "end": 365.379,
+      "text": "By 1943 it was fifteen point seven million pounds."
+    },
+    {
+      "section": 5,
+      "start": 365.629,
+      "end": 369.405,
+      "text": "Tungsten was about one fifth of everything Spain sold abroad."
+    },
+    {
+      "section": 5,
+      "start": 370.205,
+      "end": 371.571,
+      "text": "Then the Allies pushed."
+    },
+    {
+      "section": 5,
+      "start": 371.821,
+      "end": 377.453,
+      "text": "In January 1944 they pressed Portugal to stop all sales to Germany."
+    },
+    {
+      "section": 5,
+      "start": 377.703,
+      "end": 381.201,
+      "text": "Spain cut its sales to Germany to forty tons a month."
+    },
+    {
+      "section": 5,
+      "start": 382.001,
+      "end": 384.903,
+      "text": "But a factory manager cannot wait for a treaty."
+    },
+    {
+      "section": 5,
+      "start": 385.453,
+      "end": 387.309,
+      "text": "The lathe has to cut tomorrow."
+    },
+    {
+      "section": 5,
+      "start": 387.859,
+      "end": 389.245,
+      "text": "So what could he change?"
+    },
+    {
+      "section": 6,
+      "start": 391.545,
+      "end": 393.081,
+      "text": "He could change the steel."
+    },
+    {
+      "section": 6,
+      "start": 393.331,
+      "end": 398.067,
+      "text": "The obvious answer is the one from the start: you can't take the tungsten out."
+    },
+    {
+      "section": 6,
+      "start": 398.317,
+      "end": 401.368,
+      "text": "That answer is wrong, and the proof was a decade old."
+    },
+    {
+      "section": 6,
+      "start": 402.168,
+      "end": 406.691,
+      "text": "Molybdenum is another metal that forms the same kind of hard carbides."
+    },
+    {
+      "section": 6,
+      "start": 406.941,
+      "end": 413.575,
+      "text": "The grit in a modern high-speed steel is rich in both metals, which is why one can stand in for the other."
+    },
+    {
+      "section": 6,
+      "start": 413.825,
+      "end": 419.777,
+      "text": "Books on high-speed steel say it replaces tungsten at roughly one part for every one and a half."
+    },
+    {
+      "section": 6,
+      "start": 420.027,
+      "end": 427.665,
+      "text": "In the early thirties, an American arsenal tried nine and a half percent molybdenum in place of eighteen percent tungsten."
+    },
+    {
+      "section": 6,
+      "start": 428.215,
+      "end": 430.135,
+      "text": "Nobody in industry wanted it."
+    },
+    {
+      "section": 6,
+      "start": 430.935,
+      "end": 438.423,
+      "text": "Then, in 1933, a man named Joseph Emmons at the Cleveland Twist Drill company found the recipe."
+    },
+    {
+      "section": 6,
+      "start": 438.673,
+      "end": 442.982,
+      "text": "Mostly molybdenum, with a little tungsten, ten percent of the steel in all."
+    },
+    {
+      "section": 6,
+      "start": 443.232,
+      "end": 447.52,
+      "text": "The company ordered more than a million dollars' worth, on faith in him."
+    },
+    {
+      "section": 6,
+      "start": 448.32,
+      "end": 449.536,
+      "text": "Here is the twist."
+    },
+    {
+      "section": 6,
+      "start": 450.086,
+      "end": 451.665,
+      "text": "The push came from an order."
+    },
+    {
+      "section": 6,
+      "start": 451.915,
+      "end": 457.824,
+      "text": "When America entered the war, more than eighty percent of its high-speed steel still had tungsten in it."
+    },
+    {
+      "section": 6,
+      "start": 458.074,
+      "end": 464.879,
+      "text": "The War Production Board then denied the tool steel makers the tungsten, and molybdenum steels took over."
+    },
+    {
+      "section": 6,
+      "start": 465.679,
+      "end": 468.495,
+      "text": "So how did a drill lose two thirds of its tungsten?"
+    },
+    {
+      "section": 6,
+      "start": 469.195,
+      "end": 474.785,
+      "text": "A stand-in metal took over most of its job, in an alloy that used a third of the tungsten."
+    },
+    {
+      "section": 7,
+      "start": 476.635,
+      "end": 478.939,
+      "text": "Set the two recipes side by side."
+    },
+    {
+      "section": 7,
+      "start": 479.189,
+      "end": 483.327,
+      "text": "The old T1 steel carries eighteen tungsten and no molybdenum."
+    },
+    {
+      "section": 7,
+      "start": 483.577,
+      "end": 489.487,
+      "text": "The steel called M2 carries six tungsten and five molybdenum, plus two percent vanadium."
+    },
+    {
+      "section": 7,
+      "start": 490.287,
+      "end": 493.487,
+      "text": "That is a third of the tungsten for the same kind of job."
+    },
+    {
+      "section": 7,
+      "start": 493.737,
+      "end": 499.262,
+      "text": "Molybdenum steels of this type reach sixty-three to sixty-five on the Rockwell scale."
+    },
+    {
+      "section": 7,
+      "start": 500.062,
+      "end": 501.577,
+      "text": "It was not a free swap."
+    },
+    {
+      "section": 7,
+      "start": 501.827,
+      "end": 509.144,
+      "text": "In the first world war, a tungsten shortage had forced many users of high-speed steel back to plain carbon steel."
+    },
+    {
+      "section": 7,
+      "start": 509.944,
+      "end": 512.184,
+      "text": "But there was a second way to save the metal."
+    },
+    {
+      "section": 7,
+      "start": 512.734,
+      "end": 515.23,
+      "text": "It was hiding in a different tool altogether."
+    },
+    {
+      "section": 8,
+      "start": 517.08,
+      "end": 522.371,
+      "text": "Cemented carbide is tungsten carbide grains held together by a metal binder."
+    },
+    {
+      "section": 8,
+      "start": 522.621,
+      "end": 527.549,
+      "text": "Tungsten in carbide cuts metal more efficiently than tungsten in high-speed steel."
+    },
+    {
+      "section": 8,
+      "start": 527.799,
+      "end": 531.191,
+      "text": "A carbide edge also takes more heat at the cutting point."
+    },
+    {
+      "section": 8,
+      "start": 531.441,
+      "end": 537.115,
+      "text": "So a country short of tungsten could get more cutting out of each pound by putting it into carbide."
+    },
+    {
+      "section": 8,
+      "start": 537.915,
+      "end": 540.667,
+      "text": "So did carbide simply beat steel everywhere?"
+    },
+    {
+      "section": 8,
+      "start": 541.367,
+      "end": 542.349,
+      "text": "Not quite."
+    },
+    {
+      "section": 8,
+      "start": 542.899,
+      "end": 545.181,
+      "text": "Carbide is not a cure for everything."
+    },
+    {
+      "section": 8,
+      "start": 545.431,
+      "end": 554.839,
+      "text": "Its grains are hard and brittle, held together by a tougher metal binder, so shops kept steel tools for the jobs that carbide could not take."
+    },
+    {
+      "section": 8,
+      "start": 555.089,
+      "end": 559.164,
+      "text": "German factories used carbide for metal cutting for that reason."
+    },
+    {
+      "section": 8,
+      "start": 559.964,
+      "end": 562.353,
+      "text": "The same tungsten was wanted somewhere else."
+    },
+    {
+      "section": 8,
+      "start": 562.603,
+      "end": 566.187,
+      "text": "Germany also used it for the cores of anti-tank shells."
+    },
+    {
+      "section": 8,
+      "start": 566.437,
+      "end": 573.669,
+      "text": "In February 1941, a German round with a tungsten carbide core surprised the British in Libya."
+    },
+    {
+      "section": 8,
+      "start": 574.469,
+      "end": 577.563,
+      "text": "So which job came first, the lathe tool or the shell?"
+    },
+    {
+      "section": 8,
+      "start": 578.263,
+      "end": 580.161,
+      "text": "America faced the same choice."
+    },
+    {
+      "section": 8,
+      "start": 580.411,
+      "end": 588.219,
+      "text": "Its tungsten core rounds only came in small numbers from the spring of 1943, because the supply was limited."
+    },
+    {
+      "section": 8,
+      "start": 589.019,
+      "end": 591.409,
+      "text": "But the supply was about to be cut for good."
+    },
+    {
+      "section": 9,
+      "start": 593.259,
+      "end": 604.139,
+      "text": "On the fifth of June, 1944, just before the Normandy landings, Portugal declared a complete embargo on wolfram, to both the Allies and the Axis."
+    },
+    {
+      "section": 9,
+      "start": 604.689,
+      "end": 607.227,
+      "text": "Spain had already agreed to cut its sales."
+    },
+    {
+      "section": 9,
+      "start": 607.477,
+      "end": 613.493,
+      "text": "A secret deal of early May capped them at twenty tonnes for each of two months, and forty after that."
+    },
+    {
+      "section": 9,
+      "start": 614.293,
+      "end": 618.901,
+      "text": "The embargo put about a hundred thousand Portuguese workers out of work."
+    },
+    {
+      "section": 9,
+      "start": 619.151,
+      "end": 627.023,
+      "text": "Wolfram prices fell sharply at the end of the war, and only rose again in 1950, because of the Korean War."
+    },
+    {
+      "section": 9,
+      "start": 627.823,
+      "end": 634.522,
+      "text": "I could not find reliable figures for how bare the German tool shops were by then, so I will not guess."
+    },
+    {
+      "section": 9,
+      "start": 635.072,
+      "end": 636.693,
+      "text": "So what does the record show?"
+    },
+    {
+      "section": 9,
+      "start": 637.393,
+      "end": 638.844,
+      "text": "The shape of the problem."
+    },
+    {
+      "section": 9,
+      "start": 639.094,
+      "end": 645.729,
+      "text": "Tungsten was wanted for shell cores, for carbide tools and for steel, and it came through one narrow door."
+    },
+    {
+      "section": 9,
+      "start": 645.979,
+      "end": 652.912,
+      "text": "When that door closed, the metal behind it was a question for the whole world, and that question has not gone away."
+    },
+    {
+      "section": 9,
+      "start": 653.462,
+      "end": 655.147,
+      "text": "Who holds the tungsten today?"
+    },
+    {
+      "section": 10,
+      "start": 657.447,
+      "end": 658.706,
+      "text": "Look in a toolbox."
+    },
+    {
+      "section": 10,
+      "start": 658.956,
+      "end": 668.897,
+      "text": "The drill bits, taps and reamers are very likely high-speed steel, and M2, the steel that began replacing T1, is one of the common grades."
+    },
+    {
+      "section": 10,
+      "start": 669.147,
+      "end": 673.755,
+      "text": "Its carbides are small and evenly spread, which gives it wear resistance."
+    },
+    {
+      "section": 10,
+      "start": 674.005,
+      "end": 680.789,
+      "text": "It measures sixty-three to sixty-five on the Rockwell scale, close to the sixty-seven of the modern study."
+    },
+    {
+      "section": 10,
+      "start": 681.039,
+      "end": 689.658,
+      "text": "A drill that stays sharp through a steel plate uses the trick the Paris tool showed: carbides that hold the edge hard while it runs hot."
+    },
+    {
+      "section": 10,
+      "start": 690.458,
+      "end": 693.957,
+      "text": "Look at a lathe or a milling machine in a modern factory."
+    },
+    {
+      "section": 10,
+      "start": 694.207,
+      "end": 700.287,
+      "text": "The cutting tip is often a carbide insert, a small block of tungsten carbide with a binder."
+    },
+    {
+      "section": 10,
+      "start": 701.087,
+      "end": 703.433,
+      "text": "Tungsten itself is a strange metal."
+    },
+    {
+      "section": 10,
+      "start": 703.683,
+      "end": 710.233,
+      "text": "Its melting point is three thousand four hundred and twenty-two degrees Celsius, the highest of any metal."
+    },
+    {
+      "section": 10,
+      "start": 710.483,
+      "end": 713.981,
+      "text": "It is about one and seven tenths times as dense as lead."
+    },
+    {
+      "section": 10,
+      "start": 714.231,
+      "end": 718.349,
+      "text": "Cemented carbides take about half or more of all the tungsten used."
+    },
+    {
+      "section": 10,
+      "start": 719.149,
+      "end": 721.261,
+      "text": "But the supply riddle is not over."
+    },
+    {
+      "section": 10,
+      "start": 721.511,
+      "end": 730.727,
+      "text": "In 2025, China produced about sixty-seven thousand of the eighty-five thousand tonnes mined in the world, roughly four fifths."
+    },
+    {
+      "section": 10,
+      "start": 730.977,
+      "end": 737.611,
+      "text": "A factory today still has the same question as in the war: what do we cut with if the metal stops coming?"
+    },
+    {
+      "section": 11,
+      "start": 739.911,
+      "end": 744.285,
+      "text": "Portugal sold tungsten to both sides until the Allies forced a stop."
+    },
+    {
+      "section": 11,
+      "start": 744.535,
+      "end": 749.697,
+      "text": "Was selling to everyone fair trade for a neutral country, or should it have stopped sooner?"
+    },
+    {
+      "section": 11,
+      "start": 750.397,
+      "end": 751.699,
+      "text": "Tell me in the comments."
+    },
+    {
+      "section": 11,
+      "start": 752.499,
+      "end": 759.027,
+      "text": "If this surprised you, the video on screen now goes deeper into the carbide that once cost more than gold."
+    },
+    {
+      "section": 11,
+      "start": 759.577,
+      "end": 761.817,
+      "text": "Watch it next, and subscribe for more."
+    },
+    {
+      "section": 11,
+      "start": 762.617,
+      "end": 764.771,
+      "text": "You can't take the tungsten out of a drill."
+    },
+    {
+      "section": 11,
+      "start": 765.021,
+      "end": 771.528,
+      "text": "But in the war, drills lost two thirds of it to molybdenum, and carbide got more cutting from every pound."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 773.378
+}
