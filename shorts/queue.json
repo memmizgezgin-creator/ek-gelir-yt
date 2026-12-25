@@ -455,5 +455,35 @@
     "hook": "FORTY TONNES, ONE BOMBER",
     "seconds": 49.5,
     "status": "pending"
+  },
+  {
+    "key": "069-1",
+    "id": "069",
+    "n": 1,
+    "file": "069-short-1.mp4",
+    "title": "How Does a Glowing Red Drill Tip Keep Cutting Steel?",
+    "hook": "GLOWING RED, STILL CUTTING",
+    "seconds": 53.7,
+    "status": "pending"
+  },
+  {
+    "key": "069-2",
+    "id": "069",
+    "n": 2,
+    "file": "069-short-2.mp4",
+    "title": "Why Did Ore Sell for Ten Times Its Price Overnight?",
+    "hook": "DUG UP THEIR YARDS",
+    "seconds": 53.9,
+    "status": "pending"
+  },
+  {
+    "key": "069-3",
+    "id": "069",
+    "n": 3,
+    "file": "069-short-3.mp4",
+    "title": "Why Did One Metal Have to Choose Between Lathes and Shells?",
+    "hook": "SHELL OR LATHE TOOL?",
+    "seconds": 47.7,
+    "status": "pending"
   }
 ]
