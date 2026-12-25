@@ -22,8 +22,8 @@
   },
   {
    "s": 1,
-   "type": "photo",
-   "file": "tungsten-1.jpg",
+   "type": "illus",
+   "prompt": "A 1900s steelworks forge, a tool steel cutting bit held in tongs glowing cherry red against a dark furnace, sparks, a worker's gloved hands, no text",
    "move": "in"
   },
   {
@@ -45,8 +45,9 @@
   {
    "s": 4,
    "type": "illus",
-   "prompt": "A bare wartime factory storeroom with rows of empty burlap ore sacks slumped on wooden pallets and an empty wooden bin, a man in overalls seen from behind looking into the bin, daylight from high windows",
-   "move": "in"
+   "prompt": "A bare wartime factory storeroom with rows of empty plain burlap sacks slumped on wooden pallets and an empty wooden bin with no markings, a man in overalls seen from behind looking into the bin, daylight from high windows, no writing anywhere",
+   "move": "in",
+   "seed": 7
   },
   {
    "s": 5,
@@ -74,8 +75,8 @@
   },
   {
    "s": 9,
-   "type": "photo",
-   "file": "inserts-1.jpg",
+   "type": "illus",
+   "prompt": "Close-up of a small carbide-tipped steel lathe tool bit with a bright hard tip brazed on its end, held in a machinist's fingers beside a lathe, 1940s workshop, soft window light",
    "move": "right"
   },
   {
@@ -1837,8 +1838,9 @@
   {
    "s": 45,
    "type": "illus",
-   "prompt": "A small timbered mine entrance high in the Rocky Mountains of Colorado in the 1940s, an ore cart on narrow rails, a few miners in hard hats and boots, pine slopes and snow",
-   "move": "left"
+   "prompt": "A small timbered mine entrance high in the Rocky Mountains of Colorado in the 1940s, an ore cart on narrow rails, a few miners in flat caps and boots, pine slopes and snow, no vehicles, no cars, no trucks",
+   "move": "left",
+   "seed": 11
   },
   {
    "s": 46,
@@ -2201,15 +2203,16 @@
   },
   {
    "s": 76,
-   "type": "photo",
-   "file": "lisbon-3.jpg",
+   "type": "illus",
+   "prompt": "A Portuguese statesman in a dark 1930s suit and round glasses, seen in three-quarter side view, signing a decree at a heavy wooden desk in a government office, a stack of papers, window light",
    "move": "in"
   },
   {
    "s": 77,
    "type": "illus",
-   "prompt": "A freight train of ore wagons pulling out of a small Portuguese station eastward toward the border, a few rail workers watching from the platform, 1942",
-   "move": "right"
+   "prompt": "A freight train of plain open ore wagons pulling out of a small Portuguese station eastward toward the border, a few rail workers watching from the platform, 1942, no lettering on the wagons, no numerals, no lettering, plain unmarked wagons",
+   "move": "right",
+   "seed": 12
   },
   {
    "s": 78,
@@ -2441,8 +2444,8 @@
   },
   {
    "s": 90,
-   "type": "photo",
-   "file": "tungsten-2.jpg",
+   "type": "illus",
+   "prompt": "A factory manager's hand holding a steel twist drill bit up to the window light in a 1940s workshop, tool racks blurred behind, thoughtful mood",
    "move": "right"
   },
   {
@@ -2804,16 +2807,16 @@
       {
        "text": "9.5 PERCENT MOLYBDENUM",
        "at": [
-        34,
-        80
+        27,
+        82
        ],
        "accent": true
       },
       {
        "text": "18 PERCENT TUNGSTEN",
        "at": [
-        62,
-        80
+        73,
+        82
        ]
       }
      ],
@@ -2831,8 +2834,8 @@
   },
   {
    "s": 96,
-   "type": "photo",
-   "file": "shop-7.jpg",
+   "type": "illus",
+   "prompt": "A dusty shelf in a 1920s steel mill storeroom holding a few forgotten grey metal ingots and a heap of dark ore, an overseer in a coat walking past without looking, dim window light",
    "move": "in"
   },
   {
@@ -2850,9 +2853,9 @@
   },
   {
    "s": 99,
-   "type": "film",
-   "file": "ia-fc-fc-4518.mp4",
-   "start": 57
+   "type": "illus",
+   "prompt": "A 1930s steel company office, a manager in a suit signing a large purchase order at a desk while a young engineer in shirtsleeves stands beside him holding a steel bar sample, window light",
+   "move": "in"
   },
   {
    "s": 100,
@@ -2893,8 +2896,8 @@
   },
   {
    "s": 105,
-   "type": "photo",
-   "file": "moly-3.jpg",
+   "type": "illus",
+   "prompt": "A 1940s steelworks, a furnaceman pouring bright molten steel from a ladle into a mould, a metallurgist in a long coat watching, sparks and glow",
    "move": "in"
   },
   {
@@ -3565,8 +3568,8 @@
   },
   {
    "s": 123,
-   "type": "photo",
-   "file": "inserts-6.jpg",
+   "type": "illus",
+   "prompt": "A 1940s German machine shop, a lathe turning a steel bar with a carbide-tipped tool cutting a thin chip, a machinist in a work cap beside it, factory windows, side view",
    "move": "right"
   },
   {
@@ -3577,8 +3580,8 @@
   },
   {
    "s": 125,
-   "type": "photo",
-   "file": "workers-15.jpg",
+   "type": "illus",
+   "prompt": "A 1941 German arsenal workbench, two women in headscarves and aprons assembling heavy dark shell cores into steel shell bodies, rows of finished shells on shelves behind",
    "move": "in"
   },
   {
@@ -3598,8 +3601,8 @@
   },
   {
    "s": 128,
-   "type": "photo",
-   "file": "workers-4.jpg",
+   "type": "illus",
+   "prompt": "A 1942 American war factory, a foreman in a cap and two machinists in overalls bent over a lathe, racks of tool bits on the wall, wartime atmosphere, side view",
    "move": "in"
   },
   {
@@ -3616,10 +3619,11 @@
   },
   {
    "s": 131,
-   "type": "photo",
-   "file": "gears-11.jpg",
-   "label": "5 JUNE 1944",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "5 JUNE 1944",
+    "TOTAL EMBARGO"
+   ]
   },
   {
    "s": 132,
@@ -3638,8 +3642,9 @@
   {
    "s": 134,
    "type": "illus",
-   "prompt": "A crowd of miners in caps and rough clothes standing idle outside a closed mine gate in Portugal in 1944, tools on their shoulders, looking at the gate, grey light",
-   "move": "in"
+   "prompt": "Behind a crowd of Portuguese village miners in worn flat cloth caps, collarless shirts and patched jackets, seen from behind, standing idle in front of a closed iron mine gate in 1944, some with a pick over the shoulder, sepia tone, no helmets, no uniforms, no military caps, no rifles, no straps, no soldiers",
+   "move": "in",
+   "seed": 21
   },
   {
    "s": 135,
@@ -3697,9 +3702,11 @@
   },
   {
    "s": 144,
-   "type": "illus",
-   "prompt": "Extreme close-up of the polished spiral flute of a steel twist drill bit with a fine even surface, shallow depth of field",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "SMALL, EVENLY",
+    "SPREAD CARBIDES"
+   ]
   },
   {
    "s": 145,
@@ -3734,8 +3741,8 @@
   },
   {
    "s": 149,
-   "type": "photo",
-   "file": "tungsten-2.jpg",
+   "type": "illus",
+   "prompt": "A machinist's open palm holding a small dense dark grey metal cylinder, his wrist sagging under its surprising weight, a lathe workshop blurred behind, no lettering, no numerals",
    "move": "in"
   },
   {
@@ -3749,15 +3756,17 @@
   },
   {
    "s": 151,
-   "type": "photo",
-   "file": "tungsten-1.jpg",
+   "type": "illus",
+   "prompt": "A brass balance scale on a workbench, on one pan a small dark grey metal cylinder, on the other pan a much larger soft grey lead block, the small cylinder pan hanging lower, no lettering, no numerals",
    "move": "left"
   },
   {
    "s": 152,
-   "type": "photo",
-   "file": "inserts-3.jpg",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "HALF OR MORE",
+    "OF ALL TUNGSTEN USED"
+   ]
   },
   {
    "s": 153,
@@ -3850,8 +3859,9 @@
   {
    "s": 156,
    "type": "illus",
-   "prompt": "A Portuguese harbour quay in 1944 with sacks of ore on the dock, a cargo ship at each end of the quay loading, customs officers watching, grey light",
-   "move": "left"
+   "prompt": "A Portuguese harbour quay in 1944 with stacks of plain blank burlap sacks on the dock, a cargo ship at each end of the quay loading, customs officers in dark coats watching, grey light, no lettering, no text, no numerals on sacks or ships",
+   "move": "left",
+   "seed": 8
   },
   {
    "s": 157,
@@ -3869,15 +3879,16 @@
   },
   {
    "s": 159,
-   "type": "photo",
-   "file": "inserts-7.jpg",
+   "type": "illus",
+   "prompt": "Close view of a small carbide cutting insert with a bright edge resting beside a single gold bar on a dark workbench, warm window light, no lettering, no numerals, no stamps",
    "move": "in"
   },
   {
    "s": 160,
    "type": "illus",
-   "prompt": "Extreme close-up of a steel twist drill tip glowing dull red as it cuts a steel plate, a fine spiral chip curling away, dark background",
-   "move": "in"
+   "prompt": "A steel twist drill bit standing upright on a dark workbench, its flutes catching a warm orange glow from the left, soft sparks, clean realistic spiral flutes, dark background",
+   "move": "in",
+   "seed": 4
   },
   {
    "s": 161,
@@ -3888,8 +3899,9 @@
   {
    "s": 162,
    "type": "illus",
-   "prompt": "A silhouette of a steel drill bit standing on a workbench against a window at dusk, a small glowing orange tip catching the last light, quiet",
-   "move": "in"
+   "prompt": "A single steel twist drill bit lying beside a dark lump of molybdenite ore on a 1940s workbench, a window with dusk light behind, sharp focus on the drill, plain unmarked ore, no logo, no symbol, no lettering",
+   "move": "in",
+   "seed": 6
   }
  ]
 }

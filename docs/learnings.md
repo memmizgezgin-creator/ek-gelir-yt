@@ -242,3 +242,13 @@
 - Explosion prompts need "no mushroom cloud" for conventional bombs.
 - Historic desk prompts need "no electronics, no laptop, no calendar".
 - Add "no animals" to skipping/splash prompts; a fish can appear.
+- A lone product photo floating on white (rods, carbide tips) fails; show the object in use as an illustration.
+- Add "no lettering, no text" to prompts with crates, sacks, wagons or ships; the model garbles them.
+- Say "civilian miners in flat caps, no helmets, no uniforms" or crowds turn into soldiers.
+- Near-identical mineral photos under different files read as repeats; use one per episode section.
+- Match the country in photos: a British or US factory photo must not stand in for a German line.
+- Add "no vehicles, no cars" to remote 1940s mine prompts; a modern van slipped in.
+- Judge diagrams by their later frames in shots/, not the first-frame QA tile; they animate in.
+- A stock combat photo (landing craft, tanks) must not stand in for an embargo or politics line; use a date card.
+- Add "no logo, no symbol" to ore and tool prompts; lumps can carry a garbled badge.
+- Do not run several lone metal-rod photos in a row; show weight or density with a hand or a scale illustration.

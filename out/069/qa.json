@@ -1,0 +1,21 @@
+{
+ "score": 7,
+ "fixed": [
+  51,
+  64,
+  88,
+  91,
+  105,
+  107,
+  111,
+  113,
+  116
+ ],
+ "notes": "The list already had one fix pass; most pictures hold up (consistent sepia look, period scenes, real numbers on cards). Remaining failures: #88 showed a Slapton Sands tank landing photo for the Portugal embargo line (now a date card); #91 miners looked like soldiers in caps with straps (re-prompted); #105, #107 and #113 were lone tungsten rods and boring bars floating on white or grey (now illustrations: weight in a hand, a balance against lead, a carbide tip beside gold); #111 sacks had garbled stamps, #51 a wagon showed a number, #116 an ore lump carried a logo (all re-prompted with no lettering); diagram 64 had overlapping bar labels (moved). The first-frame tiles of diagrams 13, 15, 18, 75 look empty but they build up over several sentences, so they stay. Weak but kept: #40 lantern under 'The reason was simple', #7 blurred grit. 9 shots changed and none of the 8 new pictures have been seen, so the score is capped at 7. Cards are 20 of 116 (0.17); illustrations 69.",
+ "lessons": [
+  "Judge diagrams by their later frames in shots/, not the first-frame tile; they animate in.",
+  "A stock combat photo (landing craft, tanks) must not stand in for a political or embargo line; use a date card.",
+  "Say 'village miners in worn flat cloth caps, no straps, no military caps' or crowds still read as soldiers.",
+  "Do not use two or three lone metal-rod photos in a row; show weight or density with a hand or a scale."
+ ]
+}
