@@ -25,6 +25,7 @@ from images import license_ok, strip_html, UA
 MAX_FILMS = 6
 MAX_BYTES = 220_000_000
 MIN_SECONDS = 60
+NEWEST_YEAR = 1977   # later uploads are modern material whose "public domain" tag is only the uploader's claim
 GOV = ("office of education", "u.s. army", "us army", "war department", "u.s. navy", "navy department",
        "bureau of mines", "u.s. office", "army air", "signal corps", "national archives", "niosh")
 ARCHIVE_QUERIES = [
@@ -97,8 +98,14 @@ def topic_queries(vid: str) -> list[str]:
     return [f"(title:({q}) OR subject:({q})) AND mediatype:movies" for q in dict.fromkeys(queries)]
 
 
+def period_ok(year, dated_only: bool) -> bool:
+    """069 got a 2024 TV series and an undated weather clip (matched on the surname Wolfram)."""
+    y = str(year or "")[:4]
+    return int(y) <= NEWEST_YEAR if y.isdigit() else not dated_only
+
+
 def from_archive(dest: Path, credits: list[dict], want: int, queries: list[str] | None = None,
-                 per_query: int = MAX_FILMS, seen: set | None = None) -> int:
+                 per_query: int = MAX_FILMS, seen: set | None = None, dated_only: bool = False) -> int:
     got, seen = 0, set() if seen is None else seen
     for q in queries if queries is not None else ARCHIVE_QUERIES:
         if got >= want:
@@ -118,7 +125,7 @@ def from_archive(dest: Path, credits: list[dict], want: int, queries: list[str] 
                 break
             ident = d["identifier"]
             ok, lic = pd_ok(d)
-            if ident in seen or not ok:
+            if ident in seen or not ok or not period_ok(d.get("year"), dated_only):
                 continue
             seen.add(ident)
             try:
@@ -239,7 +246,7 @@ def main() -> None:
     try:
         # films about the episode's subject first (at most 2 per search), then general workshop footage
         seen: set = set()
-        n = from_archive(dest, film_credits, MAX_FILMS, topic_queries(vid), 2, seen)
+        n = from_archive(dest, film_credits, MAX_FILMS, topic_queries(vid), 2, seen, dated_only=True)
         if n < MAX_FILMS:
             n += from_archive(dest, film_credits, MAX_FILMS - n, seen=seen)
         if n < MAX_FILMS:
