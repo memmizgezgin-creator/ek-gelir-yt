@@ -3,7 +3,7 @@
 The rule alone was not followed (115: 1 diagram shot out of 119, 86 AI illustrations), so produce.yml checks the
 shot list and sends it back once when diagrams are too few.
 
-    python pipeline/diagram_check.py <id> [--out report.txt]   exit 1: coverage too low or a broken diagram
+    python pipeline/diagram_check.py <id> [--out report.txt]   exit 1: coverage too low, a broken or a dead diagram
     python pipeline/diagram_check.py <id> --valid-only         exit 1: a broken diagram (the build would fail)
 
 Non-explainer scripts always pass. Needs out/<id>/timeline.json (tts.py).
@@ -20,6 +20,30 @@ from shots import DIAGRAM_MAX_STEP, timing
 
 MIN_SCENES = 3       # diagram shots, one per mechanism section
 MIN_SHARE = 0.30     # share of the narration spent on diagrams
+MIN_MOVING = 0.5     # share of the diagram shots in which something moves (069: 4 of 12)
+
+
+def weak(spec: dict) -> list[str]:
+    """Diagrams that render but look dead: a step with a caption on empty paper, or too few that move.
+
+    Only asks for the repair pass; unlike a broken diagram it never throws the repaired list away.
+    """
+    out, moving, count = [], 0, 0
+    for i, s in enumerate(spec["shots"], 1):
+        if s.get("type") != "diagram":
+            continue
+        try:
+            states = diagram.states(s)
+        except Exception:   # reported as broken by check()
+            continue
+        count += 1
+        moving += any(diagram.moving(p) for st in states for p in st["parts"])
+        blank = [str(st["step"] + 1) for st in states if not st["parts"] and not st["quote"]]
+        if blank:
+            out.append(f"shot {i}: step {', '.join(blank)} shows no drawing, only text on empty paper: keep parts on screen")
+    if count and moving / count < MIN_MOVING:
+        out.append(f"only {moving} of {count} diagrams move: give moving parts to at least half of them")
+    return out
 
 
 def check(spec: dict, sents: list[dict], duration: float) -> tuple[list[str], float, int]:
@@ -62,12 +86,13 @@ def main() -> None:
         sys.exit(f"diagram check {a.vid}: timeline.json or shot list missing")
     broken, share, count = check(spec, tl["sentences"], tl["duration"])
     low = not a.valid_only and (count < MIN_SCENES or share < MIN_SHARE)
+    dull = [] if a.valid_only else weak(spec)
     lines = [f"diagram check {a.vid}: {count} diagram scenes, {share:.0%} of the narration "
-             f"(minimum {MIN_SCENES} scenes and {MIN_SHARE:.0%})"] + broken
+             f"(minimum {MIN_SCENES} scenes and {MIN_SHARE:.0%})"] + broken + dull
     print("\n".join(lines))
     if a.out:
         Path(a.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
-    if broken or low:
+    if broken or low or dull:
         sys.exit(1)
 
 
