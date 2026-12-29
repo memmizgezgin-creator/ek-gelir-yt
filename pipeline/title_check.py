@@ -26,8 +26,8 @@ PERSON = ["he", "she", "they", "his", "her", "him", "their", "man", "men", "woma
 STOP = {"the", "a", "an", "of", "to", "in", "on", "and", "or", "that", "this", "it", "its", "with", "without",
         "how", "why", "did", "does", "do", "was", "were", "is", "are", "you", "your", "could", "can", "for",
         "from", "into", "at", "by", "so", "but", "not", "no", "when", "what", "be", "been", "has", "had"}
-HOOK_WORDS = 70        # about 30 s at 145 words per minute
-QUESTION_WORDS = 40    # the title's question is heard by about second 15
+HOOK_WORDS = 85        # about 30 s at 175 words per minute
+QUESTION_WORDS = 45    # the title's question is heard by about second 15
 
 
 def words(text: str) -> list[str]:
