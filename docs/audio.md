@@ -17,6 +17,6 @@ References: YouTube loudness target and voice/music balance guidance from Descri
 ## Voice
 Kokoro, free. Set in pipeline/tts.py, the same for every episode (the script's `voice:` key is ignored).
 
-Murat picked it by ear on 2026-12-21 from four Kokoro samples: a blend of am_michael (0.6) and am_fenrir (0.4), base speed 0.95 (short lines slower, long ones quicker), longer pauses before punch lines and after questions, then high-pass, light EQ, de-esser and compression before the loudness pass. About 150 words per minute at `speed: 1.0`.
+One voice for every video and Short: am_michael, unblended (Murat, 2026-12-29). No second engine and no fallback, so the voice cannot change without a code change. Base speed 0.95 (short lines slower, long ones quicker), longer pauses before punch lines and after questions, then high-pass, light EQ, de-esser and compression before the loudness pass. About 150 words per minute at `speed: 1.0`.
 
-Until then: bm_george (won a blind test against Chatterbox Turbo on 2026-11-27).
+2026-12-21 to 2026-12-29: a blend of am_michael (0.6) and am_fenrir (0.4). Before that: bm_george (won a blind test against Chatterbox Turbo on 2026-11-27).
