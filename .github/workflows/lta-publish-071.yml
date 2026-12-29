@@ -57,14 +57,11 @@ jobs:
           sudo apt-get install -y -qq fonts-dejavu-core
           cat .cache/cf-neurons.json || true
           python pipeline/thumb_photo.py 071
-      - name: Film from the draft release
+      - name: Film (kept on the branch in two parts, checked against its hash)
         if: steps.s.outputs.step == 'upload'
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          read -r _ asset sum < <(sed -n 2p lta-pilot/publish071.txt)
-          gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$asset" > out/071-atmospheric-railway.mp4
-          echo "$sum  out/071-atmospheric-railway.mp4" | sha256sum -c
+          cat lta-pilot/film071/part.* > out/071-atmospheric-railway.mp4
+          echo "$(sed -n 2p lta-pilot/publish071.txt)  out/071-atmospheric-railway.mp4" | sha256sum -c
       - name: Upload, scheduled
         if: steps.s.outputs.step == 'upload'
         env:

@@ -9,10 +9,11 @@ speed: 0.95
 sources: Isambard Brunel, The Life of Isambard Kingdom Brunel, chapter VI, 1870 (with Brunel's reports of 19 August 1844 and 19 August 1848), gutenberg.org/ebooks/41210 | William Pole, Life of Robert Stephenson, chapter XIV, 1864, gracesguide.co.uk | Joseph Brennan, Atmospheric Railways, columbia.edu/~brennan/atmo | en.wikipedia.org/wiki/Atmospheric_railway | en.wikipedia.org/wiki/Dalkey_Atmospheric_Railway | en.wikipedia.org/wiki/South_Devon_Railway_Company | Trains, Planes and Cats, Air & Space Magazine, smithsonianmag.com | navalmarinearchive.com, The Steam Catapult | aerom.com
 summary: The history of the atmospheric railway, the 1840s trains that ran with no engine on board. Air pressure pushed a piston through a slotted iron pipe between the rails, first near Dublin, then near London, Paris and on Brunel's South Devon Railway. This film shows how the pipe, the slot and the leather flap worked, why the rats story does not hold up, and what the iron plates did to the leather.
 thumb_key: pipe
-thumb_text: NO ENGINE|JUST AIR
+thumb_text: PUSHED BY|AIR
 thumb_prompt: A wide-gauge 1840s railway track seen low from the side, a thick black cast iron pipe with an open slot along its top lying between the two rails, a single wooden passenger carriage standing over the pipe with a flat iron bar reaching from its floor down into the slot, bright overcast daylight, no locomotive anywhere.
-thumb_text_2: BLACK|LEATHER
-thumb_prompt_2: Extreme close-up of a long strip of cracked black leather with rusty iron plates riveted to it, lying over a slot in the top of a thick cast iron pipe, one torn edge lifted, daylight, sharp detail.
+thumb_text_2: JUST THIS|PIPE
+thumb_scene_text: JUST|AIR
+thumb_prompt_2: A short section of a thick black cast iron pipe seen from its open end, a wide open slot running along the whole top, resting on wooden blocks, daylight, sharp detail.
 thumb_scene: South Devon, England, 1847, a wooden broad gauge passenger train with no locomotive rushing along a sea wall over a thick iron pipe between the rails, the slot with the lifting leather flap under the first carriage the brightest spot, three railway workers in period clothes beside the track, a tall stone engine house with a tower chimney behind
 comment_question: Brunel had a cure on paper, but it meant paying for a new valve. Would you have paid for one more try with air, or gone back to locomotives?
 comment_options: One more try | Back to locomotives
