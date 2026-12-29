@@ -102,6 +102,18 @@
    "start": 0,
    "dur": 25,
    "name": "express1896"
+  },
+  {
+   "id": "vacuum_control",
+   "start": 86,
+   "dur": 22,
+   "name": "straw1938"
+  },
+  {
+   "id": "vacuum_control",
+   "start": 490,
+   "dur": 38,
+   "name": "piston1938"
   }
  ]
 }
