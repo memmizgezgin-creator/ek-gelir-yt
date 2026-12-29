@@ -19,6 +19,8 @@ python3 r114.py --stills 2          # one frame every 2 s, for checking
 - narration text: `scripts/071-atmospheric-railway.md`, claims table: `scripts/071-atmospheric-railway-check.md`
 
 ```
+python3 voice_full.py 071 <models>              # narration at normal rate
+python3 voice_full.py 071 <models> --rate 1.25  # same take, 1.25 times faster; the scenes follow it
 python3 full071.py                  # out/071-full.mp4 and work/071full/shots.json, about 14 minutes on 4 cores
 python3 full071.py --peek 6 12 30   # single frames, seconds from the start of section 6
 ```

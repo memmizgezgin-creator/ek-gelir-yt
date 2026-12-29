@@ -310,7 +310,7 @@ def render(video, section, heads, draw, out):
     """draw(i, scene, pen, canvas) paints scene i. Renders frames in parallel and muxes the narration."""
     work = HERE / 'work' / video
     timing = json.loads((work / 'timing.json').read_text())
-    D = [math.ceil((x['dur'] + .35) * F) / F for x in timing]
+    D = [math.ceil((x['dur'] + x.get('tail', .35)) * F) / F for x in timing]
     total = sum(D)
     index = [(i, n) for i, d in enumerate(D) for n in range(round(d * F))]
 

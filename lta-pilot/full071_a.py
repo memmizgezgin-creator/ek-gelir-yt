@@ -9,6 +9,7 @@ from r071 import (ARCH, GROUND, SKY, BRICK, WOOD, HILL, HILL2, SEA, EARTH, scene
 PICKS = json.loads((ARCH / 'picks071full.json').read_text())
 SHOTS = {}
 AIR = TEAL
+FILM = [1.0]   # how much faster the drawing clock runs than real time (full071.py); film clips are slowed back by it
 
 
 def H(k):
@@ -73,7 +74,7 @@ def still(b, im, key, box=(400, 262, 1520, 890), t0=0.0, over=None):
     age = max(0.0, b.t - t0)
     if a.get('film'):
         fr = film_frames(ARCH / a['file'])
-        src = load(str(fr[min(len(fr) - 1, int((a.get('start', 0) + age) * F))]))
+        src = load(str(fr[min(len(fr) - 1, int((a.get('start', 0) + age / FILM[0]) * F))]))
         img = kenburns(src, size, 0, a.get('zoom', 1.0), a.get('zoom', 1.0), a.get('focus', (.5, .5)))
         if a.get('grey', 1):
             img = ImageOps.grayscale(img).convert('RGB')
