@@ -1,0 +1,252 @@
+{
+ "pipe1": {
+  "file": "c071/pipe1.jpg",
+  "caption": "South Devon Railway pipe and track, Didcot Railway Centre",
+  "credit": "Photo: Rosser1954, 2019 | CC BY-SA 4.0 | Wikimedia Commons"
+ },
+ "pipe2": {
+  "file": "c071/pipe2.jpg",
+  "caption": "Section of Brunel's pipe, slot at the top",
+  "credit": "Photo: Deben Dave | Public domain | Wikimedia Commons"
+ },
+ "house": {
+  "file": "c071/house.jpg",
+  "caption": "Starcross engine house, South Devon, as it stands today",
+  "credit": "Photo: Steve Knight | CC BY 4.0 | Wikimedia Commons"
+ },
+ "valve": {
+  "file": "c071/valve.jpg",
+  "fit": 1,
+  "caption": "Clegg and Samuda's pipe and valve, drawn 1841",
+  "credit": "J. W. Lowry | Public domain | Wikimedia Commons"
+ },
+ "carriage": {
+  "file": "c071/carriage.jpg",
+  "fit": 1,
+  "caption": "Carriage over its pipe, Saint-Germain line, France",
+  "credit": "Engraving from Louis Figuier, 19th century | Public domain | Wikimedia Commons"
+ },
+ "carriage2": {
+  "file": "c071/carriage2.jpg",
+  "fit": 1,
+  "caption": "Atmospheric carriage at Saint-Germain, from a German book of inventions",
+  "credit": "19th century engraving | Public domain | Wikimedia Commons"
+ },
+ "express": {
+  "file": "c071/express1896.mp4",
+  "caption": "An American express train, filmed in 1896",
+  "credit": "\"Black Diamond Express\", 1896 | Public domain | Internet Archive",
+  "film": 1,
+  "start": 17.6
+ },
+ "brunel": {
+  "file": "c071/brunel2.jpg",
+  "caption": "Isambard Kingdom Brunel",
+  "credit": "J. C. Horsley, engraved by T. O. Barlow, 1870 | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "stephenson": {
+  "file": "c071/stephenson.jpg",
+  "caption": "Robert Stephenson, 1856",
+  "credit": "Photo: Maull and Polyblank | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "croydon": {
+  "file": "c071/croydon.jpg",
+  "caption": "Croydon pipe of 1845 to 1847, Museum of Croydon",
+  "credit": "Photo: AndyScott, 2018 | CC BY-SA 4.0 | Wikimedia Commons"
+ },
+ "map_fr": {
+  "file": "c071/map_fr.jpg",
+  "caption": "The Saint-Germain line \"with its atmospheric part\"",
+  "credit": "French map, 1840s | Public domain | BnF, Wikimedia Commons",
+  "fit": 1
+ },
+ "house2": {
+  "file": "c071/house2.jpg",
+  "caption": "Starcross engine house, South Devon",
+  "credit": "Photo: Rosser1954, 2017 | CC BY-SA 4.0 | Wikimedia Commons"
+ },
+ "dawson": {
+  "file": "c071/dawson.jpg",
+  "caption": "The new line at Dawlish, watercolour of 1848",
+  "credit": "William Dawson, 1848 | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "pub": {
+  "file": "c071/pub.jpg",
+  "caption": "The Atmospheric Railway pub, Starcross",
+  "credit": "Photo: Simon Cobb, 2020 | CC0 | Wikimedia Commons"
+ },
+ "brunel2": {
+  "file": "c071/brunel.jpg",
+  "caption": "Brunel (third from left), January 1858",
+  "credit": "Photo: Robert Howlett | Public domain | Wikimedia Commons"
+ },
+ "carrier": {
+  "file": "c071/hornet.jpg",
+  "caption": "F-14 leaves an aircraft carrier",
+  "credit": "U.S. Navy photo | Public domain | Flickr"
+ },
+ "catapult": {
+  "file": "c071/catapult.jpg",
+  "caption": "Catapult trial, Patuxent River, Maryland, early 1960s",
+  "credit": "U.S. Navy photo | Public domain | Wikimedia Commons"
+ },
+ "perseus": {
+  "file": "c071/perseus.jpg",
+  "caption": "HMS Perseus, 1945",
+  "credit": "Royal Navy photo | Public domain | Wikimedia Commons"
+ },
+ "aeromovel": {
+  "file": "c071/aeromovel.jpg",
+  "caption": "The air train at Porto Alegre, 2014",
+  "credit": "Photo: Eugenio Hansen, OFS | CC BY-SA 3.0 | Wikimedia Commons"
+ },
+ "dawlish": {
+  "file": "c071/totnes.jpg",
+  "caption": "The line at Totnes, 2013, without a pipe",
+  "credit": "Photo: Rosser1954, 2013 | CC BY-SA 4.0 | Wikimedia Commons"
+ },
+ "straw": {
+  "file": "c071/straw1938.mp4",
+  "caption": "Drinking through a straw, 1938",
+  "credit": "\"Vacuum Control\", Jam Handy, 1938 | Public domain | Internet Archive",
+  "film": 1,
+  "start": 9
+ },
+ "piston1938": {
+  "file": "c071/piston1938.mp4",
+  "caption": "Air pushes a piston in a cut-open cylinder, 1938",
+  "credit": "\"Vacuum Control\", Jam Handy, 1938 | Public domain | Internet Archive",
+  "film": 1,
+  "start": 19
+ },
+ "horses": {
+  "file": "c071/horses.jpg",
+  "caption": "Magdeburg, 1650s: horses fail to pull apart an emptied ball",
+  "credit": "Ivan Pranishnikoff, published 1888 | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "dalkey": {
+  "file": "c071/dalkey.jpg",
+  "caption": "Piston frame under the carriage, from a handbook of County Wicklow",
+  "credit": "19th century book scan | British Library / CC BY 2.0 | Flickr",
+  "fit": 1,
+  "bg": [
+   248,
+   243,
+   213
+  ],
+  "crop": [
+   0.09,
+   0.05,
+   0.92,
+   0.93
+  ]
+ },
+ "sketch1834": {
+  "file": "c071/sketch1834.jpg",
+  "caption": "The railway to Kingstown, 1834",
+  "credit": "The Dublin Penny Journal, 1834 | Public domain | Wikimedia Commons",
+  "fit": 1,
+  "crop": [
+   0,
+   0,
+   1,
+   0.92
+  ]
+ },
+ "coach1835": {
+  "file": "c071/coach1835.jpg",
+  "caption": "Second class carriage, Dublin and Kingstown Railway, 1835",
+  "credit": "The Dublin Penny Journal, 1835 | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "hecuba": {
+  "file": "c071/hecuba.jpg",
+  "caption": "Broad gauge engine \"Hecuba\", built 1853",
+  "credit": "Broad Gauge Society, c. 1860 | CC BY-SA 4.0 | Wikimedia Commons",
+  "fit": 1
+ },
+ "newcross": {
+  "file": "c071/newcross.jpg",
+  "caption": "London and Croydon Railway at New Cross, 1839",
+  "credit": "Engraving, 1839 | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "parisgare": {
+  "file": "c071/parisgare.jpg",
+  "caption": "The Paris end of the Saint-Germain line",
+  "credit": "Lithograph by J.-B. Arnout, 19th century | Public domain | BnF, Wikimedia Commons",
+  "fit": 1
+ },
+ "starcross28": {
+  "file": "c071/starcross28.jpg",
+  "caption": "Starcross station and its old engine house",
+  "credit": "Photo: Rosser1954, 2017 | CC BY-SA 4.0 | Wikimedia Commons"
+ },
+ "dawlish1890": {
+  "file": "c071/dawlish1890b.jpg",
+  "caption": "Dawlish and its railway, about 1890",
+  "credit": "Photochrom, Library of Congress | No known restrictions",
+  "fit": 1
+ },
+ "tanpits": {
+  "file": "c071/tanpits.jpg",
+  "caption": "Hides and bark in a tannery",
+  "credit": "19th century engraving | No known restrictions | Internet Archive Book Images",
+  "fit": 1
+ },
+ "galls": {
+  "file": "c071/galls.jpg",
+  "caption": "Oak galls and iron salt, the two halves of old ink",
+  "credit": "Photo: vlasta2, 2006 | CC BY 2.0 | Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.62
+  ]
+ },
+ "aeroduct": {
+  "file": "c071/aeroduct.jpg",
+  "caption": "Model of the duct, the slot and the plate",
+  "credit": "Photo: Eugenio Hansen, OFS, 2014 | CC BY-SA 3.0 | Wikimedia Commons",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "tomcat": {
+  "file": "c071/tomcat.jpg",
+  "caption": "F-14s on the deck of USS Harry S. Truman",
+  "credit": "U.S. Navy photo | Public domain | Flickr"
+ },
+ "flatline": {
+  "file": "c071/dawlish1890.jpg",
+  "caption": "The line on the flat coast at Dawlish, about 1890",
+  "credit": "Photochrom, Library of Congress | No known restrictions",
+  "fit": 1
+ },
+ "jakarta": {
+  "file": "c071/jakarta.jpg",
+  "caption": "A second air train of the same make, Jakarta, 2010",
+  "credit": "Photo: Gunawan Kartapranata, 2010 | CC BY-SA 3.0 | Wikimedia Commons"
+ },
+ "pellerin": {
+  "file": "c071/pellerin.jpg",
+  "caption": "\"Le chemin de fer\", French popular print, about 1840",
+  "credit": "Pellerin, Epinal | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "seapoint": {
+  "file": "c071/seapoint.jpg",
+  "caption": "The coast line towards Kingstown, old print",
+  "credit": "19th century print | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "pipe3": {
+  "file": "c071/pipe3.jpg",
+  "caption": "The same pipe, set in its track at Didcot",
+  "credit": "Photo: Rosser1954, 2019 | CC BY-SA 4.0 | Wikimedia Commons"
+ }
+}

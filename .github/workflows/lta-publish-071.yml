@@ -1,0 +1,122 @@
+name: lta-publish-071
+
+# One-off for the hand-made 071. lta-pilot/publish071.txt says what to do: "thumbs" makes the three thumbnail variants
+# and reads planned dates from YouTube; "upload" sends the finished film as a scheduled (private until then) video.
+on:
+  push:
+    branches: [claude/project-thread-x7ypv9]
+    paths: ["lta-pilot/publish071.txt"]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: lta-publish-071
+  cancel-in-progress: false
+
+env:
+  YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+  YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+  YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow requests numpy
+      - name: Current pipeline, records and settings from main (071 files stay from this branch)
+        id: s
+        run: |
+          cp -r out/071 /tmp/o071
+          git fetch -q --depth 1 origin main
+          git checkout -q FETCH_HEAD -- pipeline config topics.json out
+          rm -rf out/071 && cp -r /tmp/o071 out/071
+          git reset -q
+          echo "step=$(head -1 lta-pilot/publish071.txt | tr -cd 'a-z')" >> "$GITHUB_OUTPUT"
+      - name: Planned dates according to YouTube
+        run: python lta-pilot/yt_dates.py 069 087 071
+      - name: Cloudflare ledger (free share guard)
+        if: steps.s.outputs.step == 'thumbs'
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/cf-neurons.json
+          key: cf-ledger-${{ github.run_id }}
+          restore-keys: cf-ledger-
+      - name: Thumbnails
+        if: steps.s.outputs.step == 'thumbs'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          sudo apt-get install -y -qq fonts-dejavu-core
+          cat .cache/cf-neurons.json || true
+          python pipeline/thumb_photo.py 071
+      - name: Film (kept on the branch in two parts, checked against its hash)
+        if: steps.s.outputs.step == 'upload'
+        run: |
+          cat lta-pilot/film071/part.* > out/071-atmospheric-railway.mp4
+          echo "$(sed -n 2p lta-pilot/publish071.txt)  out/071-atmospheric-railway.mp4" | sha256sum -c
+      - name: Upload, scheduled
+        if: steps.s.outputs.step == 'upload'
+        env:
+          YT_PRIVACY: public   # upload.py turns this into private + publishAt
+        run: |
+          test ! -e out/071/upload.json
+          test -s out/071/thumbnail.jpg
+          cd pipeline
+          python - <<'P'
+          import requests, upload
+          slot = upload.next_publish_slot('071')
+          assert slot == '2027-01-05T14:30:00.000Z', slot
+          h = {'Authorization': f'Bearer {upload.access_token()}'}
+          a = 'https://www.googleapis.com/youtube/v3/'
+          c = requests.get(a + 'channels', params={'part': 'contentDetails', 'mine': 'true'}, headers=h, timeout=30).json()
+          pl = c['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+          r = requests.get(a + 'playlistItems', params={'part': 'snippet', 'playlistId': pl, 'maxResults': 50}, headers=h, timeout=30).json()
+          t = [i['snippet']['title'] for i in r['items']]
+          print(t[:8])
+          assert not any('This Train Had No Engine' in x for x in t), 'already uploaded'
+          P
+          python upload.py 071
+      - name: Titles in 13 languages
+        if: steps.s.outputs.step == 'upload'
+        continue-on-error: true
+        run: cd pipeline && python localize.py 071
+      - name: What YouTube says now
+        if: always() && steps.s.outputs.step == 'upload'
+        run: python lta-pilot/yt_dates.py 071
+      - name: Film as artifact (Shorts are cut from it)
+        if: steps.s.outputs.step == 'upload'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-071
+          retention-days: 14
+          path: |
+            out/071-atmospheric-railway.mp4
+            out/071/thumbnail.jpg
+            out/071/credits.txt
+            out/071/gate.json
+            out/071/071.srt
+      - name: Save the ledger
+        if: always() && steps.s.outputs.step == 'thumbs'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/cf-neurons.json
+          key: cf-ledger-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Commit 071 files to this branch
+        if: always()
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -f out/071
+          [ -e docs/credits/071.html ] && git add -f docs/credits/071.html
+          git commit -q -m "071: ${{ steps.s.outputs.step }} files" || exit 0
+          git stash -q -u || true
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

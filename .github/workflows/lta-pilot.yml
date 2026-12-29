@@ -1,0 +1,39 @@
+name: lta-pilot
+
+# Private style pilot. Fetches openly licensed archive candidates (Commons is only reachable from Actions).
+# Clips and stills of the two short pilots are already committed (archive/clips.py, archive/fetch.py). Nothing is uploaded to YouTube and no pipeline file is touched.
+on:
+  push:
+    branches: [claude/project-thread-x7ypv9]
+    paths: ["lta-pilot/archive/fetch071.py", "lta-pilot/archive/want071.json", ".github/workflows/lta-pilot.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow requests
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Archive material for the full 071 (first the candidates, then the picks in want071.json)
+        timeout-minutes: 35
+        run: |
+          if [ -f lta-pilot/archive/want071.json ]; then m=get; else m=titles; fi
+          python3 -u lta-pilot/archive/fetch071.py $m
+      - name: Commit candidates to the pilot branch
+        if: always()
+        run: |
+          mkdir -p lta-pilot/archive/films lta-pilot/archive/candidates
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -f lta-pilot/archive
+          git commit -m "lta-pilot: archive candidates" || exit 0
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
