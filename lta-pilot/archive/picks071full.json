@@ -137,13 +137,25 @@
    248,
    243,
    213
+  ],
+  "crop": [
+   0.09,
+   0.05,
+   0.92,
+   0.93
   ]
  },
  "sketch1834": {
   "file": "c071/sketch1834.jpg",
   "caption": "The railway to Kingstown, 1834",
   "credit": "The Dublin Penny Journal, 1834 | Public domain | Wikimedia Commons",
-  "fit": 1
+  "fit": 1,
+  "crop": [
+   0,
+   0,
+   1,
+   0.92
+  ]
  },
  "coach1835": {
   "file": "c071/coach1835.jpg",

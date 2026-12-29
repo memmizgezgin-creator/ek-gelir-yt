@@ -127,7 +127,7 @@ class Pen:
         l, t, r, b = self.d.textbbox((x, y), word, font=f, anchor=anchor)
         if box:
             self.d.rounded_rectangle((l - 16 * SS, t - 11 * SS, r + 16 * SS, b + 11 * SS), radius=6 * SS,
-                                     fill=WHITE + (a,), outline=fill + (a,), width=2 * SS)
+                                     fill=WHITE + (int(255 * min(1, ease(u * 1.6) * 5)),), outline=fill + (a,), width=2 * SS)
         self.d.text((x, y), word, font=f, fill=fill + (a,), anchor=anchor)
 
     def leader(self, label_xy, target, word, u=1.0, fill=INK, size=28):

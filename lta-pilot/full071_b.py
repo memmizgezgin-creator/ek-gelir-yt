@@ -523,8 +523,8 @@ full(6, 2, 'dawson')
 def f(b, im):
     pen = Pen(im)
     devon(pen, b, ease(b.p(0, 3.2)), 0)
-    pen.tag((700, 290), 'SEPT 1847: PUBLIC AIR TRAINS', b.p(.1), TEAL, 38)
-    pen.tag((700, 380), 'WINTER: ALL THE WAY TO NEWTON', b.p(2.0), TEAL, 34)
+    pen.tag((760, 270), 'SEPT 1847: PUBLIC AIR TRAINS', b.p(.1), TEAL, 36)
+    pen.tag((760, 344), 'WINTER: ALL THE WAY TO NEWTON', b.p(2.0), TEAL, 34)
 
 
 @shot(6, 3)
@@ -567,10 +567,10 @@ def f(b, im):
     track(pen, 784, shift=d)
     for n in range(2):
         carriage(pen, 900 - n * 460, 784, d, 1.0)
-    dial(pen, (1530, 500), 210, 64 * ease(b.t / 2), 80, 'MPH', 1)
     for j in range(10):
         yy, xx = 480 + (j * 53) % 290, (j * 331 - b.t * 2100) % 2300 - 200
         pen.line([(xx, yy), (xx + 200, yy)], WHITE, 4, round_=False)
+    dial(pen, (1530, 500), 210, 64 * ease(b.t / 2), 80, 'MPH', 1)
     pen.tag((640, 330), '64 MPH AVERAGE OVER 3 MILES', b.p(.8), RED, 42)
 
 
@@ -821,8 +821,8 @@ def f(b, im):
     pen = Pen(im)
     pen.rect((-20, 200, 1940, 1100), fill=mix(WOOD, INK, .25), outline=None)
     report(pen, b)
-    for k in range(9):
-        pen.line([(560, 330 + k * 80), (1360 - (k * 97) % 240, 330 + k * 80)], (206, 196, 168), 18, round_=False)
+    for k in range(8):
+        pen.line([(560, 400 + k * 80), (1360 - (k * 97) % 240, 400 + k * 80)], (206, 196, 168), 18, round_=False)
     x = lerp(620, 1290, .5 + .5 * math.sin(b.t * 2.2))
     y = 420 + 90 * b.t
     pen.circle((x, y), 110, fill=(255, 255, 255, 120), width=16)

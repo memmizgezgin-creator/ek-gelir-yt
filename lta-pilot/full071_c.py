@@ -312,7 +312,7 @@ def f(b, im):
         y = 330 + k * 90
         pen.line([(140, y), (1780, y)], mix(BG, MUT, .3), 4, round_=False)
     go = ease((b.sc.t - b.sc.at(22, .1)) / 1.4)
-    rat(pen, 620 - 900 * go, 858, 1.2, b.T, 1 if go < .05 else -1)
+    rat(pen, 620 - 1300 * go, 858, 1.2, b.T, 1 if go < .05 else -1)
     v = b.at(22, .15)
     if v:
         x = lerp(2200, 1240, ease(v))
@@ -437,8 +437,8 @@ def f(b, im):
     v = b.at(5, .55)
     if v:
         for k in range(5):
-            coins(pen, 330 + k * 110, 800, 10 * ease(v), 90, 18)
-        pen.tag((560, 480), '£25,000', v, INK, 72)
+            coins(pen, 200 + k * 100, 850, 10 * ease(v), 84, 16)
+        pen.tag((290, 540), '£25,000', v, INK, 64)
 
 
 @shot(9, 6)
@@ -627,7 +627,6 @@ def f(b, im):
     dial(pen, (560, 440), 190, 120 * run ** .8 if b.t < 2.9 else 0, 140, 'KNOTS', 1, 20)
     v = b.at(7, .6)
     if v:
-        pen.line([(1600, 980), (1690, 980)], RED, 10)
         pen.tag((1500, 520), 'STOPS IN 5 FEET', v, RED, 48)
 
 
@@ -646,7 +645,7 @@ def f(b, im):
         for k in range(110):
             px, py = 190 + (k * .754878 + .06 * H(k)) % 1 * 1540, y - 54 + (k * .56984 + .12 * H(k + 9)) % 1 * 108
             behind = px < xp
-            if y < 600 and not behind and k % 8:
+            if y < 600 and not behind and k % 6:
                 continue
             if y > 600 and not behind and k % 3:
                 continue
@@ -753,19 +752,19 @@ def f(b, im):
             pen.tag((1340, 340), 'NO MONEY', v, RED, 46)
         return
     v, w = b.at(1), b.at(1, .55)
-    pen.rect((140, 330, 920, 900), fill=SKY, width=6)
-    pen.rect((1000, 330, 1780, 900), fill=SKY, width=6)
+    pen.rect((140, 300, 920, 900), fill=SKY, width=6)
+    pen.rect((1000, 300, 1780, 900), fill=SKY, width=6)
     pipe_side(pen, 750, 143, 917)
     track(pen, 712, 143, 917)
-    pen.rect((-20, 326, 137, 904), fill=mix(BG, TOOL, .15), outline=None)
-    pen.rect((923, 326, 997, 904), fill=mix(BG, TOOL, .15), outline=None)
+    pen.rect((-20, 296, 137, 904), fill=mix(BG, TOOL, .15), outline=None)
+    pen.rect((923, 296, 997, 904), fill=mix(BG, TOOL, .15), outline=None)
     carriage(pen, 530, 712, b.t * 200, .95)
     track(pen, 712, 1003, 1777)
-    pen.rect((1783, 326, 1940, 904), fill=mix(BG, TOOL, .15), outline=None)
-    pen.rect((923, 326, 997, 904), fill=mix(BG, TOOL, .15), outline=None)
-    locomotive(pen, 1390, 712, 1.35, DARK)
-    pen.tag((530, 400), 'ONE MORE TRY WITH AIR', v, TEAL, 36)
-    pen.tag((1390, 400), 'BACK TO LOCOMOTIVES', w, RED, 36)
+    pen.rect((1783, 296, 1940, 904), fill=mix(BG, TOOL, .15), outline=None)
+    pen.rect((923, 296, 997, 904), fill=mix(BG, TOOL, .15), outline=None)
+    locomotive(pen, 1390, 712, 1.1, DARK)
+    pen.tag((530, 350), 'ONE MORE TRY WITH AIR', v, TEAL, 36)
+    pen.tag((1390, 350), 'BACK TO LOCOMOTIVES', w, RED, 36)
     pen.tag((960, 960), 'TELL ME IN THE COMMENTS', b.at(2), INK, 40)
 
 
@@ -788,7 +787,7 @@ def f(b, im):
     pen.rect((x + 210, 660 + bob, x + 310, 742 + bob), fill=WHITE, width=5)
     for j in range(9):
         wx = (j * 260 + b.T * 40) % 2300 - 200
-        pen.arc((wx, 860 + (j % 3) * 60), 46, 200, 340, WHITE, 6)
+        pen.arc((wx, 930 + (j % 3) * 60), 46, 200, 340, WHITE, 6)
     for k in range(4):
         o = (b.T * 120 + k * 60) % 240
         pen.arrow((60 + o * .4, 330 + k * 26), (150 + o * .4, 330 + k * 26), WHITE, 7, 1, 20)

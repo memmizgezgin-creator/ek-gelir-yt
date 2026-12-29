@@ -80,6 +80,9 @@ def still(b, im, key, box=(400, 262, 1520, 890), t0=0.0, over=None):
     elif a.get('fit'):
         src = load(str(ARCH / a['file']))
         k = 1 + .06 * min(1, age / 7)
+        if a.get('crop'):
+            c = a['crop']
+            src = src.crop((int(c[0] * src.width), int(c[1] * src.height), int(c[2] * src.width), int(c[3] * src.height)))
         full = ImageOps.contain(src, (size[0] * SS, size[1] * SS), Image.LANCZOS)
         img = Image.new('RGB', (size[0] * SS, size[1] * SS), tuple(a.get('bg', WHITE)))
         img.paste(full, ((img.width - full.width) // 2, (img.height - full.height) // 2))
@@ -358,7 +361,7 @@ def f(b, im):
         r0, r1 = 300 + o, 172
         pen.arrow((x + r0 * math.cos(a), 620 + r0 * math.sin(a)), (x + r1 * math.cos(a), 620 + r1 * math.sin(a)), AIR if not (right and gone) else MUT, 10, b.p(.1 + k * .04), 28)
     pen.tag((960, 290), 'EVERY SIDE AT ONCE', b.p(.6) if b.at(2) == 0 else 0, TEAL, 40)
-    pen.tag((1560, 330), 'AIR TAKEN AWAY', gone, RED, 38)
+    pen.tag((1680, 400), 'AIR TAKEN AWAY', gone, RED, 38)
     pen.tag((420, 330), 'THIS SIDE WINS', b.at(2, .6), TEAL, 38)
 
 
