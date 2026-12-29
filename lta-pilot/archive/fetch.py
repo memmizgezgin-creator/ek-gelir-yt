@@ -7,13 +7,10 @@ from PIL import Image
 API = 'https://commons.wikimedia.org/w/api.php'
 HDR = {'User-Agent': 'lta-pilot/0.2 (GitHub Actions research pilot)'}
 QUERIES = {
-    '071': ['South Devon atmospheric railway', 'atmospheric railway Illustrated London News', 'Clegg Samuda atmospheric',
-            'atmospheric railway engraving', 'Dalkey atmospheric railway', 'Starcross engine house',
-            'atmospheric railway engine house Devon', 'atmospheric railway piston', 'atmospheric railway section drawing',
-            'Saint-Germain chemin de fer atmosphérique', 'Brunel atmospheric'],
-    '114': ['machinist lathe 1942 Library of Congress', 'lathe operator 1940s', 'machine shop 1900 lathes',
-            'turning lathe engraving 19th century', 'Maudslay lathe', 'engine lathe shavings', 'lathe chips machinist 1941',
-            'workshop lathe photograph 1910'],
+    '071': ['incategory:"Atmospheric railways"', 'deepcat:"Atmospheric railways"', 'atmospheric railway', 'atmospheric railway Devon',
+            'Atmospheric Railway Dawlish', 'Starcross pumping house', 'atmosphärische Eisenbahn', 'chemin de fer atmosphérique', 'Samuda atmospheric'],
+    '114': ['lathe 1942', 'lathe operator', 'turning lathe engraving', 'machine shop lathe 1917', 'lathe Palmer', 'incategory:"Historic lathes"',
+            'deepcat:"Lathes in the United States"', 'metal shavings lathe', 'Drehbank historisch'],
 }
 OK = re.compile(r'CC|public domain|\bPD\b|No restrictions', re.I)
 
@@ -39,7 +36,7 @@ for video, queries in QUERIES.items():
     seen, meta = set(), []
     for q in queries:
         time.sleep(2)
-        r = get(API, params={'action': 'query', 'generator': 'search', 'gsrsearch': q, 'gsrnamespace': 6, 'gsrlimit': 10,
+        r = get(API, params={'action': 'query', 'generator': 'search', 'gsrsearch': q, 'gsrnamespace': 6, 'gsrlimit': 30,
                              'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 1920, 'format': 'json'})
         pages = (r.json().get('query') or {}).get('pages', {}).values()
         taken = 0
@@ -68,6 +65,6 @@ for video, queries in QUERIES.items():
                          'source': ii['descriptionurl']})
             print(video, name, p['title'], '|', lic, flush=True)
             taken += 1
-            if taken == 4:
+            if taken == (8 if video == '071' else 4):
                 break
     (d / 'meta.json').write_text(json.dumps(meta, indent=1, ensure_ascii=False))
