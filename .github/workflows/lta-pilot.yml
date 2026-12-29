@@ -25,7 +25,7 @@ jobs:
       - name: Archive material for the full 071 (first the candidates, then the picks in want071.json)
         timeout-minutes: 35
         run: |
-          if [ -f lta-pilot/archive/want071.json ]; then m=get; else m=find; fi
+          if [ -f lta-pilot/archive/want071.json ]; then m=get; else m=titles; fi
           python3 -u lta-pilot/archive/fetch071.py $m
       - name: Commit candidates to the pilot branch
         if: always()

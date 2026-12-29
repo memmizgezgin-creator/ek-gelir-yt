@@ -50,8 +50,32 @@ def info(p):
 
 
 def query(**kw):
-    return get(API, params={'action': 'query', 'format': 'json', 'formatversion': 2, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', **kw}
-               ).json().get('query', {}).get('pages', [])
+    for a in range(5):
+        j = get(API, params={'action': 'query', 'format': 'json', 'formatversion': 2, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', **kw}).json()
+        if 'error' not in j:
+            return j.get('query', {}).get('pages', [])
+        print('api', j['error'].get('code'), str(j['error'].get('info'))[:120], flush=True)
+        time.sleep(20)
+    return []
+
+
+def titles():
+    """Search only: titles and descriptions, no downloads."""
+    rows, seen = [], set()
+    for q in Q + ['William Dawson South Devon Railway', 'William Dawson Devon watercolour railway', 'intitle:"William Dawson" 1929']:
+        time.sleep(4)
+        n = 0
+        for p in sorted(query(generator='search', gsrsearch=q + ' filetype:bitmap', gsrnamespace=6, gsrlimit=20), key=lambda p: p.get('index', 99)):
+            m = info(p)
+            if p['title'] in seen or m['w'] < 700 or not OK.search(m['license']):
+                continue
+            seen.add(p['title'])
+            m.update(q=q)
+            m.pop('thumb')
+            rows.append(m)
+            n += 1
+        print(q, n, flush=True)
+    (OUT / 'titles.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False))
 
 
 def find():
@@ -78,7 +102,7 @@ def find():
         if time.time() - t0 > 1500:
             break
         try:
-            pages = query(generator='search', gsrsearch=q, gsrnamespace=6, gsrlimit=20, iiurlwidth=640)
+            pages = query(generator='search', gsrsearch=q, gsrnamespace=6, gsrlimit=20, iiurlwidth=500)
         except Exception as e:
             print('query', q, e)
             continue
@@ -118,7 +142,7 @@ def grab():
         if key in got and got[key]['title'] == title:
             continue
         time.sleep(2)
-        m = info(query(titles=title, iiurlwidth=2400)[0])
+        m = info(query(titles=title, iiurlwidth=1920)[0])
         im = Image.open(io.BytesIO(get(m['thumb'] or m['url']).content)).convert('RGB')
         im.thumbnail((2400, 2000))
         im.save(OUT / f'{key}.jpg', quality=88)
@@ -135,4 +159,4 @@ def grab():
                             '-vf', 'fps=24,scale=960:-2', '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', str(OUT / f"{c['name']}.mp4")], check=False)
 
 
-{'find': find, 'get': grab}[mode]()
+{'find': find, 'titles': titles, 'get': grab}[mode]()
