@@ -47,4 +47,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git add -f lta-pilot/071/out/sample.mp4 lta-pilot/071/out/probe.txt lta-pilot/071/assets/credits.json
           git commit -m "lta-pilot 071 sample render" || exit 0
+          git pull -q --rebase origin claude/project-thread-ilzm1p
           git push origin HEAD:claude/project-thread-ilzm1p

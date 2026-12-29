@@ -41,10 +41,15 @@ jobs:
           python3 render.py
           echo "render_seconds=$(( $(date +%s) - start ))" >> "$GITHUB_STEP_SUMMARY"
           ffprobe -v error -show_entries format=duration -of default=nw=1 why-steel-curls-full-approved-style.mp4 | tee probe.txt
-      - uses: actions/upload-artifact@v4
-        with:
-          name: lta-pilot-114
-          path: |
-            lta-pilot/114/why-steel-curls-full-approved-style.mp4
-            lta-pilot/114/probe.txt
-          retention-days: 14
+      - name: Commit sample to pilot branch
+        if: always()
+        run: |
+          cd lta-pilot/114 && ffprobe -v error -show_entries format=duration -of default=nw=1 why-steel-curls-full-approved-style.mp4 > probe.txt || true
+          cd "$GITHUB_WORKSPACE"
+          mkdir -p lta-pilot/114/out && cp lta-pilot/114/why-steel-curls-full-approved-style.mp4 lta-pilot/114/out/sample.mp4 2>/dev/null || true
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -f lta-pilot/114/out lta-pilot/114/probe.txt
+          git commit -m "lta-pilot 114 sample render" || exit 0
+          git pull -q --rebase origin claude/project-thread-ilzm1p
+          git push origin HEAD:claude/project-thread-ilzm1p
