@@ -30,9 +30,9 @@ HEAD = serif(50, True); SUB = serif(28); LABEL = sans(24, True); SMALL = sans(19
 
 SCENES = [
     ('The railway that ran on air', 'A piston, a pipe and a slot along the top.', 'mech'),
-    ('Archive: the system as built', 'Period image, licence and author in the caption.', 'photo'),
+    ('Archive: a surviving pipe', 'Museum object photographed on display, credit below.', 'photo'),
     ('Pressure pushes the car', 'The piston moves; the car rides on top of it.', 'mech_inset'),
-    ('Archive: the line in use', 'The same kind of system, seen from the track.', 'photo'),
+    ('Archive: a second pipe', 'Another preserved section, credit below.', 'photo'),
     ('Everything depends on one seal', 'A flap of greased leather over the slot.', 'seal_inset'),
     ('A leak ends the journey', 'When pressure falls, the car stops.', 'leak'),
 ]

@@ -22,7 +22,7 @@ for q in QUERIES:
             continue
         em = ii.get('extmetadata', {})
         lic = em.get('LicenseShortName', {}).get('value', '')
-        if not OK.search(lic) or ii.get('width', 0) < 900 or not ii.get('thumburl'):
+        if not OK.search(lic) or ii.get('width', 0) < 900 or not ii.get('thumburl') or 'geograph' in p['title'].lower() or not re.search(r'pipe|valve|piston|railway', p['title'], re.I):
             continue
         artist = re.sub(r'<[^>]+>', '', em.get('Artist', {}).get('value', '')).strip()[:80]
         seen.add(p['title'])

@@ -34,6 +34,8 @@ jobs:
           echo "voice_seconds=$(( $(date +%s) - start ))" >> "$GITHUB_STEP_SUMMARY"
       - name: Render
         working-directory: lta-pilot/114
+        env:
+          LTA_CUTAWAYS: "1"
         run: |
           start=$(date +%s)
           python3 render.py

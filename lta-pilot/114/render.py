@@ -148,6 +148,10 @@ def frame(i,t):
   arrow(d,(570,330),(1020,330),TEAL,5);txt(d,(755,287),'CHIP EVACUATION',LABEL,TEAL,'mt');leader(d,(105,584),(285,469),'CUTTING EDGE',RED)
   txt(d,(765,568),'BORING BAR',LABEL,INK)
  if i>=8:extra_scene(im,d,i,t)
+ cut={1:'02.jpg',3:'12.jpg',5:'17.jpg'}
+ if __import__('os').environ.get('LTA_CUTAWAYS') and i in cut and 0.35*D[i]<=t<0.35*D[i]+4.0:
+  from PIL import ImageOps as _IO
+  im.paste(_IO.fit(Image.open('photos/'+cut[i]).convert('RGB'),(RW,RH)),(0,0))
  d.line((60,662,W-60,662),fill=MUT,width=1)
  photo_on=i>=8 and ((extra[i-8]['mode'] in CUTAWAYS and 4.8<t<8.5) or (extra[i-8]['mode'].startswith('photo') and t<5.4));txt(d,(60,675),'SOURCE PHOTO' if photo_on else 'SCHEMATIC • NOT TO SCALE',SMALL,MUT);txt(d,(W-60,675),f'{i+1:02d} / {N:02d}',SMALL,MUT,'rt')
  if i==N-1 and t>D[i]-3:txt(d,(W//2,639),'REFERENCE: SECO TOOLS • CHIP FORMATION AND CHIP BREAKING',SMALL,TEAL,'mt')
