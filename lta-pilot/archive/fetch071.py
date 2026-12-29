@@ -167,15 +167,20 @@ def grab():
     want = json.loads((HERE / 'want071.json').read_text())
     got = json.loads((OUT / 'got.json').read_text()) if (OUT / 'got.json').exists() else {}
     for key, title in want['images'].items():
-        if key in got and got[key]['title'] == title:
+        name = title if isinstance(title, str) else title['title']
+        if key in got and got[key]['title'] == name:
             continue
         time.sleep(2)
-        m = info(query(titles=title, iiurlwidth=1920)[0])
-        im = Image.open(io.BytesIO(get(m['thumb'] or m['url']).content)).convert('RGB')
+        try:
+            m = {'date': '', **title} if isinstance(title, dict) else info(query(titles=title, iiurlwidth=1920)[0])
+            im = Image.open(io.BytesIO(get(m.get('thumb') or m['url']).content)).convert('RGB')
+        except Exception as e:
+            print('skip', key, name, e, flush=True)
+            continue
         im.thumbnail((2400, 2000))
         im.save(OUT / f'{key}.jpg', quality=88)
         got[key] = {k: m[k] for k in ('title', 'license', 'artist', 'date', 'description', 'source')}
-        print(key, title, im.size, flush=True)
+        print(key, name, im.size, flush=True)
         (OUT / 'got.json').write_text(json.dumps(got, indent=1, ensure_ascii=False))
     if want.get('film_ids'):
         films.fetch(want['film_ids'])
