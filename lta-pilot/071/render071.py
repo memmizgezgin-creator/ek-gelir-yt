@@ -30,9 +30,9 @@ HEAD = serif(50, True); SUB = serif(28); LABEL = sans(24, True); SMALL = sans(19
 
 SCENES = [
     ('The railway that ran on air', 'A piston, a pipe and a slot along the top.', 'mech'),
-    ('Archive: a surviving pipe', 'Museum object photographed on display, credit below.', 'photo'),
+    ('Archive: the pipe on the line', 'Period photograph of the atmospheric pipe, credit below.', 'photo'),
     ('Pressure pushes the car', 'The piston moves; the car rides on top of it.', 'mech_inset'),
-    ('Archive: a second pipe', 'Another preserved section, credit below.', 'photo'),
+    ('Archive: the pumping engine', 'Period image of the pumping works, credit below.', 'photo'),
     ('Everything depends on one seal', 'A flap of greased leather over the slot.', 'seal_inset'),
     ('A leak ends the journey', 'When pressure falls, the car stops.', 'leak'),
 ]
@@ -71,7 +71,7 @@ def leader(d, xy, target, word, c=INK):
     d.ellipse((target[0] - 4, target[1] - 4, target[0] + 4, target[1] + 4), fill=c)
 
 def header(d, heading, sub):
-    txt(d, (60, 40), 'LOST TOOL ARCHIVE  /  THE CUTTING EDGE', SMALL, TEAL)
+    txt(d, (60, 40), 'LOST TOOL ARCHIVE  /  ATMOSPHERIC RAILWAY', SMALL, TEAL)
     d.line((60, 72, W - 60, 72), fill=MUT, width=2)
     txt(d, (60, 92), heading, HEAD, INK)
     txt(d, (60, 166), sub, SUB, INK)
