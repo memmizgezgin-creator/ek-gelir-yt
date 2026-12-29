@@ -1,0 +1,2026 @@
+{
+ "style": "Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text.",
+ "beats": [
+  2,
+  45,
+  66,
+  98,
+  110,
+  134,
+  144,
+  162,
+  172,
+  185
+ ],
+ "shots": [
+  {
+   "s": 0,
+   "type": "photo",
+   "file": "thread-13.jpg",
+   "move": "in"
+  },
+  {
+   "s": 1,
+   "type": "illus",
+   "prompt": "Close-up of a thick soft rope of white cotton fluff being drawn out between two pairs of iron and wooden rollers on an eighteenth century spinning frame, loose fibres visible, mill window light",
+   "move": "right"
+  },
+  {
+   "s": 2,
+   "type": "title",
+   "text": "WHY DOES PULLING MAKE STRONG THREAD?",
+   "prompt": "Close view of iron spinning rollers on an eighteenth century cotton spinning frame with a thick rope of white cotton fluff entering and a thin even strand leaving, soft window light, dark mill interior",
+   "punch": true
+  },
+  {
+   "s": 3,
+   "type": "illus",
+   "prompt": "Extreme close-up of a thin cotton strand snapping apart between two iron rollers, torn lumpy ends of white fibre hanging, dim mill light",
+   "move": "out"
+  },
+  {
+   "s": 4,
+   "type": "illus",
+   "prompt": "A silent stone cotton mill by a river at dawn, a large wooden water wheel turning in the stream with no lights and no workers inside, mist on the water",
+   "move": "left"
+  },
+  {
+   "s": 5,
+   "type": "photo",
+   "file": "frame-7.jpg",
+   "move": "in"
+  },
+  {
+   "s": 6,
+   "type": "illus",
+   "prompt": "Close-up of a pair of hands pulling a wisp of cotton from a cotton ball on a wooden table, the wisp stretching and sliding apart, window light",
+   "move": "right"
+  },
+  {
+   "s": 7,
+   "type": "illus",
+   "prompt": "Close-up of two fingers twisting a wisp of cotton into a small tight thread, the twisted part holding firm, window light",
+   "move": "out"
+  },
+  {
+   "s": 8,
+   "type": "words",
+   "lines": [
+    "NO PART",
+    "NO DRAWING",
+    "ALLOWED OUT"
+   ],
+   "punch": true
+  },
+  {
+   "s": 9,
+   "type": "photo",
+   "file": "frame-5.jpg",
+   "move": "left"
+  },
+  {
+   "s": 10,
+   "type": "photo",
+   "file": "thread-1.jpg",
+   "move": "in"
+  },
+  {
+   "s": 12,
+   "type": "illus",
+   "prompt": "Macro view of a tangle of tiny short cotton hairs beside a human fingertip for scale, hairs far shorter than the finger, soft light",
+   "move": "right"
+  },
+  {
+   "s": 13,
+   "type": "illus",
+   "prompt": "Macro view of a loose rope of cotton with short fibres lying crossed and curled in every direction, soft window light",
+   "move": "out"
+  },
+  {
+   "s": 14,
+   "type": "illus",
+   "prompt": "Macro view of cotton fibres sliding past one another and lining up parallel along the direction of a gentle pull, a hand just visible at the edge",
+   "move": "left"
+  },
+  {
+   "s": 15,
+   "type": "illus",
+   "prompt": "A pair of hands straightening a messy heap of wooden pencils into a neat parallel bundle on a workbench, overhead view",
+   "move": "in"
+  },
+  {
+   "s": 16,
+   "type": "illus",
+   "prompt": "A person's fingers gently pulling a wisp of cotton from a cotton ball, the fibres lining up in the direction of the pull, side light on a wooden table",
+   "move": "right"
+  },
+  {
+   "s": 17,
+   "type": "photo",
+   "file": "ringframe-8.jpg",
+   "move": "out"
+  },
+  {
+   "s": 18,
+   "type": "diagram",
+   "title": "PAIRS OF ROLLERS IN A ROW",
+   "sub": "SIDE VIEW, SCHEMATIC",
+   "parts": [
+    {
+     "id": "bt_c",
+     "shape": "circle",
+     "c": [
+      30,
+      44
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "bt_s",
+     "shape": "line",
+     "from": [
+      30,
+      44
+     ],
+     "to": [
+      32.6,
+      44
+     ],
+     "w": 5,
+     "motion": {
+      "spin": 30,
+      "about": [
+       30,
+       44
+      ]
+     }
+    },
+    {
+     "id": "bb_c",
+     "shape": "circle",
+     "c": [
+      30,
+      54.8
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "bb_s",
+     "shape": "line",
+     "from": [
+      30,
+      54.8
+     ],
+     "to": [
+      32.6,
+      54.8
+     ],
+     "w": 5,
+     "motion": {
+      "spin": -30,
+      "about": [
+       30,
+       54.8
+      ]
+     }
+    },
+    {
+     "id": "ft_c",
+     "shape": "circle",
+     "c": [
+      62,
+      44
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "ft_s",
+     "shape": "line",
+     "from": [
+      62,
+      44
+     ],
+     "to": [
+      64.6,
+      44
+     ],
+     "w": 5,
+     "motion": {
+      "spin": 90,
+      "about": [
+       62,
+       44
+      ]
+     }
+    },
+    {
+     "id": "fb_c",
+     "shape": "circle",
+     "c": [
+      62,
+      54.8
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "fb_s",
+     "shape": "line",
+     "from": [
+      62,
+      54.8
+     ],
+     "to": [
+      64.6,
+      54.8
+     ],
+     "w": 5,
+     "motion": {
+      "spin": -90,
+      "about": [
+       62,
+       54.8
+      ]
+     }
+    },
+    {
+     "id": "rope_in",
+     "shape": "line",
+     "from": [
+      6,
+      49.4
+     ],
+     "to": [
+      27,
+      49.4
+     ],
+     "w": 22,
+     "motion": {
+      "flow": 1
+     }
+    },
+    {
+     "id": "strand",
+     "shape": "poly",
+     "pts": [
+      [
+       33,
+       47
+      ],
+      [
+       59,
+       48.6
+      ],
+      [
+       59,
+       50.2
+      ],
+      [
+       33,
+       51.8
+      ]
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "rope_out",
+     "shape": "line",
+     "from": [
+      65,
+      49.4
+     ],
+     "to": [
+      94,
+      49.4
+     ],
+     "w": 4,
+     "motion": {
+      "flow": 3
+     }
+    }
+   ],
+   "steps": [
+    {
+     "s": 18,
+     "show": [
+      "bt_c",
+      "bt_s",
+      "bb_c",
+      "bb_s",
+      "ft_c",
+      "ft_s",
+      "fb_c",
+      "fb_s"
+     ],
+     "labels": [
+      {
+       "text": "BACK PAIR",
+       "at": [
+        30,
+        70
+       ],
+       "to": [
+        30,
+        58
+       ]
+      },
+      {
+       "text": "FRONT PAIR",
+       "at": [
+        62,
+        70
+       ],
+       "to": [
+        62,
+        58
+       ]
+      }
+     ]
+    },
+    {
+     "s": 19,
+     "show": [
+      "rope_in"
+     ],
+     "accent": [
+      "rope_in"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "COTTON ROPE",
+       "at": [
+        14,
+        36
+       ],
+       "to": [
+        14,
+        44
+       ]
+      },
+      {
+       "text": "GRIPPED LIKE A WRINGER",
+       "at": [
+        46,
+        72
+       ]
+      }
+     ]
+    },
+    {
+     "s": 21,
+     "clear": true,
+     "accent": [
+      "bt_s",
+      "bb_s",
+      "ft_s",
+      "fb_s"
+     ],
+     "labels": [
+      {
+       "text": "EACH PAIR TURNS FASTER",
+       "at": [
+        46,
+        34
+       ],
+       "accent": true
+      }
+     ]
+    },
+    {
+     "s": 22,
+     "show": [
+      "strand",
+      "rope_out"
+     ],
+     "accent": [
+      "ft_s",
+      "fb_s"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "FRONT PULLS FASTER",
+       "at": [
+        62,
+        72
+       ],
+       "accent": true
+      },
+      {
+       "text": "BACK FEEDS SLOWER",
+       "at": [
+        30,
+        72
+       ]
+      }
+     ]
+    },
+    {
+     "s": 23,
+     "accent": [
+      "rope_out"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "LONGER",
+       "at": [
+        80,
+        40
+       ],
+       "accent": true
+      },
+      {
+       "text": "AND THINNER",
+       "at": [
+        80,
+        60
+       ],
+       "accent": true
+      }
+     ]
+    },
+    {
+     "s": 25,
+     "clear": true,
+     "labels": [
+      {
+       "text": "BACK PAIR: 1 TURN",
+       "at": [
+        30,
+        72
+       ],
+       "to": [
+        30,
+        58
+       ]
+      },
+      {
+       "text": "FRONT PAIR: 3 TURNS",
+       "at": [
+        62,
+        72
+       ],
+       "to": [
+        62,
+        58
+       ]
+      }
+     ]
+    },
+    {
+     "s": 26,
+     "accent": [
+      "rope_out"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "THREE TIMES AS LONG",
+       "at": [
+        80,
+        38
+       ],
+       "accent": true
+      },
+      {
+       "text": "A THIRD AS THICK",
+       "at": [
+        80,
+        62
+       ],
+       "accent": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 27,
+   "type": "words",
+   "lines": [
+    "ENGINEERS CALL",
+    "THIS DRAFTING"
+   ]
+  },
+  {
+   "s": 28,
+   "type": "illus",
+   "prompt": "Close view of two pairs of iron rollers on a wooden spinning frame with a narrow gap between them, a single cotton hair held across the gap, shallow focus",
+   "move": "left"
+  },
+  {
+   "s": 29,
+   "type": "illus",
+   "prompt": "A craftsman's hand adjusting the spacing bracket of a roller on a wooden spinning frame with a small brass gauge, workshop light",
+   "move": "in"
+  },
+  {
+   "s": 30,
+   "type": "words",
+   "lines": [
+    "SLIGHTLY GREATER",
+    "THAN THE FIBER",
+    "LENGTH"
+   ],
+   "punch": true
+  },
+  {
+   "s": 31,
+   "type": "illus",
+   "prompt": "Macro view of short white cotton hairs lying on dark wood next to a single fingertip, backlit",
+   "move": "right"
+  },
+  {
+   "s": 33,
+   "type": "diagram",
+   "title": "THE GAP AND THE HAIR",
+   "sub": "SCHEMATIC, ONE HAIR SHOWN",
+   "parts": [
+    {
+     "id": "a_t",
+     "shape": "circle",
+     "c": [
+      34,
+      44
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "a_b",
+     "shape": "circle",
+     "c": [
+      34,
+      54.8
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "b_t",
+     "shape": "circle",
+     "c": [
+      66,
+      44
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "b_b",
+     "shape": "circle",
+     "c": [
+      66,
+      54.8
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "gap",
+     "shape": "arrow",
+     "from": [
+      34,
+      32
+     ],
+     "to": [
+      66,
+      32
+     ]
+    },
+    {
+     "id": "hs",
+     "shape": "line",
+     "from": [
+      42,
+      49.4
+     ],
+     "to": [
+      52,
+      49.4
+     ],
+     "w": 8,
+     "motion": {
+      "move": [
+       10,
+       0
+      ],
+      "over": 3
+     }
+    },
+    {
+     "id": "hl",
+     "shape": "line",
+     "from": [
+      32,
+      49.4
+     ],
+     "to": [
+      70,
+      49.4
+     ],
+     "w": 8,
+     "motion": {
+      "vibrate": 0.4
+     }
+    },
+    {
+     "id": "fw",
+     "shape": "arrow",
+     "from": [
+      68,
+      40
+     ],
+     "to": [
+      84,
+      40
+     ],
+     "motion": {
+      "flow": 2
+     }
+    },
+    {
+     "id": "bk",
+     "shape": "arrow",
+     "from": [
+      32,
+      40
+     ],
+     "to": [
+      18,
+      40
+     ],
+     "motion": {
+      "flow": 2
+     }
+    },
+    {
+     "id": "p1",
+     "shape": "line",
+     "from": [
+      26,
+      49.4
+     ],
+     "to": [
+      40,
+      49.4
+     ],
+     "w": 8
+    },
+    {
+     "id": "p2",
+     "shape": "line",
+     "from": [
+      48,
+      49.4
+     ],
+     "to": [
+      76,
+      49.4
+     ],
+     "w": 8,
+     "motion": {
+      "move": [
+       6,
+       0
+      ],
+      "over": 2
+     }
+    }
+   ],
+   "steps": [
+    {
+     "s": 33,
+     "show": [
+      "a_t",
+      "a_b",
+      "b_t",
+      "b_b",
+      "gap",
+      "hs"
+     ],
+     "accent": [
+      "gap"
+     ],
+     "labels": [
+      {
+       "text": "GAP LONGER THAN A HAIR",
+       "at": [
+        50,
+        24
+       ]
+      },
+      {
+       "text": "NO HAIR HELD BY TWO PAIRS",
+       "at": [
+        50,
+        72
+       ]
+      }
+     ]
+    },
+    {
+     "s": 34,
+     "accent": [
+      "hs"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "FAST FRONT PAIR PULLS IT FREE",
+       "at": [
+        50,
+        72
+       ],
+       "accent": true
+      }
+     ]
+    },
+    {
+     "s": 35,
+     "hide": [
+      "hs"
+     ],
+     "show": [
+      "hl"
+     ],
+     "accent": [
+      "hl"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "GAP SHORTER THAN A HAIR",
+       "at": [
+        50,
+        24
+       ]
+      },
+      {
+       "text": "BOTH PAIRS GRIP IT",
+       "at": [
+        50,
+        72
+       ],
+       "accent": true
+      }
+     ]
+    },
+    {
+     "s": 36,
+     "show": [
+      "fw",
+      "bk"
+     ],
+     "accent": [
+      "fw",
+      "bk"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "ONE PULLS FORWARD",
+       "at": [
+        76,
+        34
+       ],
+       "accent": true
+      },
+      {
+       "text": "ONE HOLDS BACK",
+       "at": [
+        24,
+        34
+       ],
+       "accent": true
+      }
+     ]
+    },
+    {
+     "s": 37,
+     "hide": [
+      "hl",
+      "fw",
+      "bk"
+     ],
+     "show": [
+      "p1",
+      "p2"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "THE HAIR SNAPS",
+       "at": [
+        50,
+        72
+       ],
+       "accent": true
+      },
+      {
+       "text": "THE STRAND TEARS INTO LUMPS",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    },
+    {
+     "s": 38,
+     "hide": [
+      "p1",
+      "p2"
+     ],
+     "show": [
+      "gap"
+     ],
+     "accent": [
+      "gap"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "ONE NUMBER DECIDES",
+       "at": [
+        50,
+        72
+       ],
+       "accent": true
+      },
+      {
+       "text": "SMOOTH STRAND OR RUIN",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 39,
+   "type": "illus",
+   "prompt": "A thin straight pale cotton strand lying loose on a dark wooden table, drawn out evenly, fibres lined up but with no twist, side light",
+   "move": "out"
+  },
+  {
+   "s": 41,
+   "type": "illus",
+   "prompt": "Close-up of a pale untwisted cotton strand on a dark table, so thin and soft it looks about to fall apart, side light",
+   "move": "left"
+  },
+  {
+   "s": 42,
+   "type": "illus",
+   "prompt": "A fingertip touching a thin untwisted cotton strand which crumbles apart into loose fluff, macro, dark background",
+   "move": "in"
+  },
+  {
+   "s": 43,
+   "type": "illus",
+   "prompt": "A young spinner in an eighteenth century mill seen from behind, studying a thin cotton strand held up to the window light, puzzled posture",
+   "move": "right"
+  },
+  {
+   "s": 45,
+   "type": "words",
+   "lines": [
+    "PULLING DOES NOT",
+    "MAKE IT STRONG"
+   ],
+   "punch": true
+  },
+  {
+   "s": 47,
+   "type": "illus",
+   "prompt": "Close-up of a soft thin cotton strand emerging from the front rollers of a spinning frame, slack and fuzzy, almost no twist, a few loose fibres drifting",
+   "move": "out"
+  },
+  {
+   "s": 48,
+   "type": "illus",
+   "prompt": "Close-up of a cotton strand beginning to twist into a tight spiral between a spinner's finger and thumb, strand turning and tightening",
+   "move": "left"
+  },
+  {
+   "s": 49,
+   "type": "diagram",
+   "title": "WHERE THE STRENGTH IS ADDED",
+   "sub": "ROLLERS, FLYER AND BOBBIN, SCHEMATIC",
+   "parts": [
+    {
+     "id": "r_t",
+     "shape": "circle",
+     "c": [
+      22,
+      44
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "r_b",
+     "shape": "circle",
+     "c": [
+      22,
+      54.8
+     ],
+     "r": 3,
+     "fill": "metal"
+    },
+    {
+     "id": "r_s1",
+     "shape": "line",
+     "from": [
+      22,
+      44
+     ],
+     "to": [
+      24.6,
+      44
+     ],
+     "w": 5,
+     "motion": {
+      "spin": 60,
+      "about": [
+       22,
+       44
+      ]
+     }
+    },
+    {
+     "id": "r_s2",
+     "shape": "line",
+     "from": [
+      22,
+      54.8
+     ],
+     "to": [
+      24.6,
+      54.8
+     ],
+     "w": 5,
+     "motion": {
+      "spin": -60,
+      "about": [
+       22,
+       54.8
+      ]
+     }
+    },
+    {
+     "id": "bob",
+     "shape": "rect",
+     "box": [
+      63,
+      43,
+      73,
+      57
+     ],
+     "fill": "paper"
+    },
+    {
+     "id": "fly",
+     "shape": "line",
+     "from": [
+      68,
+      32
+     ],
+     "to": [
+      68,
+      67
+     ],
+     "w": 6,
+     "motion": {
+      "spin": 120,
+      "about": [
+       68,
+       50
+      ]
+     }
+    },
+    {
+     "id": "str",
+     "shape": "line",
+     "from": [
+      26,
+      49.4
+     ],
+     "to": [
+      64,
+      49.4
+     ],
+     "w": 3,
+     "motion": {
+      "flow": 2
+     }
+    },
+    {
+     "id": "tw",
+     "shape": "arc",
+     "c": [
+      44,
+      49.4
+     ],
+     "r": 4,
+     "a0": 20,
+     "a1": -250,
+     "arrow": true,
+     "motion": {
+      "flow": 1
+     }
+    }
+   ],
+   "steps": [
+    {
+     "s": 49,
+     "show": [
+      "r_t",
+      "r_b",
+      "r_s1",
+      "r_s2",
+      "bob",
+      "fly"
+     ],
+     "accent": [
+      "fly"
+     ],
+     "labels": [
+      {
+       "text": "ROLLERS",
+       "at": [
+        22,
+        72
+       ],
+       "to": [
+        22,
+        58
+       ]
+      },
+      {
+       "text": "WIRE ARM CALLED A FLYER",
+       "at": [
+        50,
+        26
+       ],
+       "to": [
+        66,
+        34
+       ],
+       "accent": true
+      },
+      {
+       "text": "BOBBIN",
+       "at": [
+        68,
+        76
+       ],
+       "to": [
+        68,
+        58
+       ]
+      }
+     ]
+    },
+    {
+     "s": 50,
+     "show": [
+      "str",
+      "tw"
+     ],
+     "accent": [
+      "tw"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "IT TWISTS THE STRAND",
+       "at": [
+        44,
+        34
+       ],
+       "accent": true
+      },
+      {
+       "text": "AND WINDS IT UP",
+       "at": [
+        44,
+        72
+       ]
+      }
+     ]
+    },
+    {
+     "s": 51,
+     "accent": [
+      "r_s1",
+      "r_s2"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "ROLLERS GRIP TIGHT",
+       "at": [
+        22,
+        34
+       ],
+       "accent": true
+      },
+      {
+       "text": "TWIST CANNOT RUN BACK",
+       "at": [
+        44,
+        72
+       ]
+      }
+     ]
+    },
+    {
+     "s": 52,
+     "accent": [
+      "tw"
+     ],
+     "clear": true,
+     "labels": [
+      {
+       "text": "DRAWING ABOVE THE ROLLERS",
+       "at": [
+        22,
+        28
+       ]
+      },
+      {
+       "text": "TWISTING BELOW THEM",
+       "at": [
+        46,
+        72
+       ],
+       "accent": true
+      },
+      {
+       "text": "THE TWO JOBS NEVER FIGHT",
+       "at": [
+        50,
+        80
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": 53,
+   "type": "illus",
+   "prompt": "Macro view of a twisted cotton yarn with individual short fibres pressed tightly together by the twist, side light, shallow focus",
+   "move": "in"
+  },
+  {
+   "s": 54,
+   "type": "illus",
+   "prompt": "An old textile engineer's bench with a length of cotton yarn stretched under a brass magnifying glass, books and bobbins around, window light",
+   "move": "right"
+  },
+  {
+   "s": 55,
+   "type": "illus",
+   "prompt": "Macro view of cotton fibres inside a twisted yarn, each fibre pressed and gripped along its whole length by its neighbours, shallow focus",
+   "move": "out"
+  },
+  {
+   "s": 56,
+   "type": "illus",
+   "prompt": "Two hands pulling a cotton thread taut until it snaps, macro, individual hairs breaking and sliding free at the break, dark background",
+   "move": "left"
+  },
+  {
+   "s": 57,
+   "type": "compare",
+   "title": "HOW MUCH TWIST?",
+   "left": [
+    "UP TO A POINT",
+    "MORE GRIP"
+   ],
+   "right": [
+    "PAST THAT POINT",
+    "HAIRS SNAP"
+   ]
+  },
+  {
+   "s": 59,
+   "type": "illus",
+   "prompt": "Close-up of a thick ship's rope made of twisted strands, fibres visible, wet dock light",
+   "move": "in"
+  },
+  {
+   "s": 60,
+   "type": "photo",
+   "file": "ship-5.jpg",
+   "move": "right"
+  },
+  {
+   "s": 61,
+   "type": "illus",
+   "prompt": "Macro view of a single cotton thread showing tiny hairs twisted together like the strands of a rope, side light",
+   "move": "out"
+  },
+  {
+   "s": 62,
+   "type": "illus",
+   "prompt": "A pair of hands pulling a single loose thread out of the hem of a plain cotton shirt on a wooden table, window light",
+   "move": "left"
+  },
+  {
+   "s": 64,
+   "type": "illus",
+   "prompt": "A thread untwisted between two fingers falling apart into a soft puff of cotton fluff, macro, dark background",
+   "move": "in"
+  },
+  {
+   "s": 65,
+   "type": "illus",
+   "prompt": "A thin white thread wound on a bobbin glowing in a shaft of window light in a quiet mill room, no people, calm mood",
+   "move": "right"
+  },
+  {
+   "s": 66,
+   "type": "words",
+   "lines": [
+    "PULLING LINES",
+    "THE HAIRS UP",
+    "TWIST LOCKS THEM"
+   ],
+   "punch": true
+  },
+  {
+   "s": 68,
+   "type": "photo",
+   "file": "frame-8.jpg",
+   "move": "out"
+  },
+  {
+   "s": 69,
+   "type": "illus",
+   "prompt": "A young man in a waistcoat seen from behind, standing in a dim mill room at night studying a wooden spinning frame by a single oil lamp, thinking",
+   "move": "left"
+  },
+  {
+   "s": 71,
+   "type": "words",
+   "lines": [
+    "WAS IT,",
+    "THOUGH?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 73,
+   "type": "illus",
+   "prompt": "A workbench in a dim workshop covered with hand-made iron rollers and wooden parts, some slightly misshapen, oil lamp, no people",
+   "move": "in"
+  },
+  {
+   "s": 75,
+   "type": "photo",
+   "file": "frame-1.jpg",
+   "label": "PATENTED 1769",
+   "move": "right"
+  },
+  {
+   "s": 76,
+   "type": "photo",
+   "file": "arkwright-2.jpg",
+   "label": "RICHARD ARKWRIGHT",
+   "move": "out"
+  },
+  {
+   "s": 77,
+   "type": "photo",
+   "file": "strutt-4.jpg",
+   "label": "JEDEDIAH STRUTT",
+   "move": "left"
+  },
+  {
+   "s": 78,
+   "type": "photo",
+   "file": "arkwright-10.jpg",
+   "label": "CROMFORD, 1771",
+   "move": "in"
+  },
+  {
+   "s": 79,
+   "type": "photo",
+   "file": "arkwright-14.jpg",
+   "move": "right"
+  },
+  {
+   "s": 80,
+   "type": "photo",
+   "file": "jenny-2.jpg",
+   "label": "SPINNING JENNY",
+   "move": "out"
+  },
+  {
+   "s": 81,
+   "type": "illus",
+   "prompt": "A busy eighteenth century market hall with a trader selling bundles of cotton yarn at a low price, buyers crowding round, window light",
+   "move": "left"
+  },
+  {
+   "s": 82,
+   "type": "illus",
+   "prompt": "Stern customs officers on a stone quay inspecting a wooden crate beside a sailing ship, ledgers in hand, 1780s",
+   "move": "in"
+  },
+  {
+   "s": 83,
+   "type": "words",
+   "lines": [
+    "EXPORT BANNED:",
+    "MACHINES",
+    "AND DESIGNS"
+   ],
+   "punch": true
+  },
+  {
+   "s": 84,
+   "type": "illus",
+   "prompt": "A group of skilled textile workers in plain coats stopped by guards at a harbour gate with their bundles, tense atmosphere, 1780s England",
+   "move": "right"
+  },
+  {
+   "s": 85,
+   "type": "photo",
+   "file": "ship-8.jpg",
+   "label": "ROYAL NAVY",
+   "move": "out"
+  },
+  {
+   "s": 86,
+   "type": "illus",
+   "prompt": "A row of large stone Derbyshire cotton mills lit in every window at dusk beside a river, smoke from chimneys, 1780s",
+   "move": "left"
+  },
+  {
+   "s": 88,
+   "type": "illus",
+   "prompt": "A young boy seen from behind walking along a lane in the English town of Belper toward a large stone mill by a river, 1780s, early morning",
+   "label": "BELPER",
+   "move": "in"
+  },
+  {
+   "s": 89,
+   "type": "illus",
+   "prompt": "A fourteen year old apprentice boy in a rough coat tending rows of bobbins on a cotton spinning frame in a mill, seen from behind and the side",
+   "label": "AROUND 1782",
+   "move": "right"
+  },
+  {
+   "s": 90,
+   "type": "illus",
+   "prompt": "A teenage boy seen from behind signing a document at a wooden table, a mother in black standing beside him, candlelight, 1780s cottage",
+   "move": "out"
+  },
+  {
+   "s": 91,
+   "type": "illus",
+   "prompt": "A young man in a waistcoat directing workers on the floor of a new cotton mill, seen from behind, rows of machines stretching away",
+   "move": "left"
+  },
+  {
+   "s": 92,
+   "type": "illus",
+   "prompt": "Close-up of a young man's hands resting on the iron rollers of a spinning frame, as if he knows every part, workshop light",
+   "move": "in"
+  },
+  {
+   "s": 93,
+   "type": "illus",
+   "prompt": "A ship's deck being searched, officers lifting the lid of a sea chest while sailors stand by, lantern light, no drawings in sight",
+   "move": "right"
+  },
+  {
+   "s": 94,
+   "type": "illus",
+   "prompt": "Customs officers searching a merchant sailing ship in port, opening barrels and trunks on deck, a young man in farmer's clothes standing quietly to one side, 1789",
+   "move": "out"
+  },
+  {
+   "s": 95,
+   "type": "illus",
+   "prompt": "A young man seen from behind reading a newspaper by candlelight at a small table in a boarding room, 1789",
+   "move": "left"
+  },
+  {
+   "s": 96,
+   "type": "illus",
+   "prompt": "A clerk counting a stack of coins on a table in a wood-panelled legislative chamber in Pennsylvania, 1780s, window light",
+   "label": "100 POUNDS",
+   "move": "in"
+  },
+  {
+   "s": 97,
+   "type": "illus",
+   "prompt": "A young man packing a small canvas bag at dawn in a bare room, a farmer's coat laid out on the bed, seen from behind",
+   "move": "right"
+  },
+  {
+   "s": 98,
+   "type": "illus",
+   "prompt": "A young man in a plain farmer's coat walking along a dock toward a sailing ship, seen from behind, early morning, 1789",
+   "label": "SEPTEMBER 1789",
+   "punch": true,
+   "move": "out"
+  },
+  {
+   "s": 99,
+   "type": "words",
+   "lines": [
+    "HE WAS TWENTY ONE",
+    "HE CARRIED",
+    "NO DRAWINGS"
+   ]
+  },
+  {
+   "s": 101,
+   "type": "illus",
+   "prompt": "A single folded legal paper lying on a worn canvas travelling bag on a wooden bench, shallow focus, window light",
+   "move": "left"
+  },
+  {
+   "s": 102,
+   "type": "illus",
+   "prompt": "A customs officer going through a young traveller's bag, holding up a farmer's coat, only one paper inside, 1789",
+   "move": "in"
+  },
+  {
+   "s": 103,
+   "type": "illus",
+   "prompt": "A young man alone at the rail of a sailing ship at dusk, seen from behind, hand to his forehead, deep in thought",
+   "move": "right"
+  },
+  {
+   "s": 104,
+   "type": "photo",
+   "file": "ship-3.jpg",
+   "label": "66 DAYS",
+   "move": "out"
+  },
+  {
+   "s": 105,
+   "type": "illus",
+   "prompt": "A cramped ship's cabin with a young man seated on a bunk by a swinging lantern, empty table, no papers, sea motion, 1789",
+   "move": "left"
+  },
+  {
+   "s": 107,
+   "type": "illus",
+   "prompt": "A young man at the rail of a sailing ship at night, silhouette in the moonlight, lips moving as he repeats something to himself",
+   "move": "in"
+  },
+  {
+   "s": 108,
+   "type": "words",
+   "lines": [
+    "SLATER THE",
+    "TRAITOR"
+   ]
+  },
+  {
+   "s": 109,
+   "type": "illus",
+   "prompt": "A young man seen from behind at a workbench in a dim room, tools and a small wooden model before him, thinking",
+   "move": "right"
+  },
+  {
+   "s": 110,
+   "type": "words",
+   "lines": [
+    "HOW MUCH COULD",
+    "YOU REBUILD",
+    "FROM MEMORY?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 111,
+   "type": "illus",
+   "prompt": "The wharves of New York harbour in 1789 with sailing ships, barrels and carts, a young nation's busy port, sunrise",
+   "move": "out"
+  },
+  {
+   "s": 112,
+   "type": "illus",
+   "prompt": "A young man writing a letter with a quill at a table in an inn by candlelight, seen from over the shoulder, 1789",
+   "label": "DECEMBER 1789",
+   "move": "left"
+  },
+  {
+   "s": 113,
+   "type": "illus",
+   "prompt": "A bare New England workshop with a crude hand carding machine and two small hand-turned spinning jennies, dusty and worn, 1780s",
+   "move": "in"
+  },
+  {
+   "s": 114,
+   "type": "illus",
+   "prompt": "Two merchants in coats and a workman standing puzzled in a plain Rhode Island workshop around a wooden spinning frame that does not run, 1789",
+   "move": "right"
+  },
+  {
+   "s": 115,
+   "type": "photo",
+   "file": "frame-9.jpg",
+   "label": "32 SPINDLES",
+   "move": "out"
+  },
+  {
+   "s": 116,
+   "type": "illus",
+   "prompt": "A dusty shed holding rough wooden hand frames, a crude carding machine and a few obsolete spinning jennies, none running, 1790",
+   "move": "left"
+  },
+  {
+   "s": 117,
+   "type": "illus",
+   "prompt": "A pile of coarse lumpy uneven cotton yarn on a bench, poor and unusable, beside a crude wooden machine",
+   "move": "in"
+  },
+  {
+   "s": 118,
+   "type": "illus",
+   "prompt": "A merchant in a long coat offering a handshake across a table to a young man, papers between them, candlelight, seen from the side, 1789",
+   "move": "right"
+  },
+  {
+   "s": 119,
+   "type": "photo",
+   "file": "oldmill-14.jpg",
+   "label": "PAWTUCKET",
+   "move": "out"
+  },
+  {
+   "s": 120,
+   "type": "illus",
+   "prompt": "A young man in a waistcoat standing alone in a shed full of broken, crude old machines, seen from behind, hands on hips, 1789",
+   "move": "left"
+  },
+  {
+   "s": 121,
+   "type": "photo",
+   "file": "wheelwright-9.jpg",
+   "move": "in"
+  },
+  {
+   "s": 122,
+   "type": "illus",
+   "prompt": "Two men at a wooden table signing a contract with quill pens, seen from the side, 1790, candlelight",
+   "move": "right"
+  },
+  {
+   "s": 123,
+   "type": "words",
+   "lines": [
+    "HALF ITS VALUE",
+    "HALF THE PROFITS"
+   ],
+   "punch": true
+  },
+  {
+   "s": 124,
+   "type": "illus",
+   "prompt": "A young man drawing a plan of a spinning machine in chalk on large wooden boards on the floor of a clothier's workshop, seen from behind",
+   "move": "out"
+  },
+  {
+   "s": 125,
+   "type": "photo",
+   "file": "wheelwright-4.jpg",
+   "move": "left"
+  },
+  {
+   "s": 126,
+   "type": "photo",
+   "file": "wheelwright-7.jpg",
+   "label": "SYLVANUS BROWN",
+   "move": "in"
+  },
+  {
+   "s": 127,
+   "type": "illus",
+   "prompt": "A blacksmith forging an iron shaft on an anvil beside a glowing forge, sparks, shirtsleeves, seen from the side, 1790",
+   "label": "DAVID WILKINSON",
+   "move": "right"
+  },
+  {
+   "s": 128,
+   "type": "illus",
+   "prompt": "A man holding a hand chisel against a spinning iron bar on a crude wooden lathe, iron shavings curling away, 1790",
+   "move": "out"
+  },
+  {
+   "s": 129,
+   "type": "illus",
+   "prompt": "A metal lathe with a long bed, a chuck holding a spinning steel bar, the tool post and cutting tool shaving a curl of metal, workshop 1790",
+   "move": "left"
+  },
+  {
+   "s": 130,
+   "type": "illus",
+   "prompt": "Close-up of a shaky hand holding a hand chisel against a turning iron roller, uneven shavings, crude wooden lathe",
+   "move": "in"
+  },
+  {
+   "s": 131,
+   "type": "illus",
+   "prompt": "Two iron rollers side by side under a lamp, one perfectly round and one slightly oval, a hand measuring them with a wooden gauge",
+   "punch": true,
+   "move": "right"
+  },
+  {
+   "s": 132,
+   "type": "illus",
+   "prompt": "A hand setting a wooden gauge between two iron rollers on a half-built frame to fix the gap, workshop light",
+   "move": "out"
+  },
+  {
+   "s": 133,
+   "type": "illus",
+   "prompt": "A group of men fitting rollers into a half-built wooden spinning frame in a Pawtucket shop, measuring each spacing by hand, nobody who had built one before",
+   "move": "left"
+  },
+  {
+   "s": 134,
+   "type": "illus",
+   "prompt": "A young man standing alone in a half-built wooden machine in a workshop at night, an oil lamp casting long shadows, sleeves rolled",
+   "punch": true,
+   "move": "in"
+  },
+  {
+   "s": 136,
+   "type": "illus",
+   "prompt": "A carding machine with wire-toothed cylinders in a workshop, tangled cotton wool clogging it, not working, 1790",
+   "move": "right"
+  },
+  {
+   "s": 137,
+   "type": "illus",
+   "prompt": "Close-up of the wire teeth of a card cylinder spaced too far apart, tufts of cotton passing through uncombed",
+   "move": "out"
+  },
+  {
+   "s": 138,
+   "type": "illus",
+   "prompt": "Two men bending over a carding cylinder reshaping the wire teeth with pliers and a small hammer, lantern light",
+   "label": "PLINY EARLE",
+   "move": "left"
+  },
+  {
+   "s": 139,
+   "type": "illus",
+   "prompt": "A young man worried, hands on his head, alone at a workbench in a lamplit shop at night, seen from the side",
+   "move": "in"
+  },
+  {
+   "s": 140,
+   "type": "illus",
+   "prompt": "A kitchen table in a New England household in 1790, a woman in a cap leaning toward a worried young lodger who stares at his plate, candlelight",
+   "move": "right"
+  },
+  {
+   "s": 141,
+   "type": "illus",
+   "prompt": "A young man at a dark window looking out toward a river, seen from behind, tense posture, dim light before dawn",
+   "move": "out"
+  },
+  {
+   "s": 142,
+   "type": "words",
+   "lines": [
+    "THROW THE WHOLE",
+    "OVER THE BRIDGE!"
+   ]
+  },
+  {
+   "s": 143,
+   "type": "illus",
+   "prompt": "A frozen river at dawn with a stone mill beside it and a wooden water wheel locked in ice, thick frost, quiet cold light",
+   "move": "left"
+  },
+  {
+   "s": 144,
+   "type": "words",
+   "lines": [
+    "WHAT HAPPENED",
+    "WHEN THE WHEEL",
+    "TURNED?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 145,
+   "type": "illus",
+   "prompt": "The inside of a small wooden mill room with a spinning frame running, bobbins turning, workers watching, morning light through frosted windows",
+   "label": "20 DECEMBER 1790",
+   "move": "in"
+  },
+  {
+   "s": 146,
+   "type": "illus",
+   "prompt": "A young man swinging an axe to break ice around a wooden water wheel on a frozen river at dawn, seen from behind",
+   "move": "right"
+  },
+  {
+   "s": 147,
+   "type": "illus",
+   "prompt": "A bobbin filling with the first machine-spun cotton yarn while a boy and a young man watch, the water wheel turning outside the window",
+   "label": "AMERICA'S FIRST",
+   "move": "out"
+  },
+  {
+   "s": 148,
+   "type": "illus",
+   "prompt": "Four workers gathered around a new wooden spinning frame in a small mill room, two of them boys, working by window light",
+   "move": "left"
+  },
+  {
+   "s": 149,
+   "type": "illus",
+   "prompt": "A mill room with nine workers at a spinning frame, most of them small children in rough clothes, a young man supervising",
+   "move": "in"
+  },
+  {
+   "s": 150,
+   "type": "illus",
+   "prompt": "A small child at a spinning frame piecing a broken thread with tiny hands, tall machinery around, tired face lit by a window",
+   "move": "right"
+  },
+  {
+   "s": 151,
+   "type": "illus",
+   "prompt": "Rows of children working between tall spinning machines in a crowded mill, long hours, an overseer standing at the end of the room",
+   "move": "out"
+  },
+  {
+   "s": 152,
+   "type": "illus",
+   "prompt": "A young man looking out over a mill yard and a river from a window, thinking, seen from behind, morning light",
+   "move": "left"
+  },
+  {
+   "s": 153,
+   "type": "illus",
+   "prompt": "A young man in a waistcoat studying a big ledger at a mill office desk by a window, a wooden spinning frame visible through the doorway",
+   "move": "in"
+  },
+  {
+   "s": 154,
+   "type": "photo",
+   "file": "oldmill-4.jpg",
+   "label": "PAWTUCKET, 1793",
+   "move": "right"
+  },
+  {
+   "s": 155,
+   "type": "compare",
+   "title": "SPINDLES AT THE OLD MILL",
+   "left": [
+    "AT THE START",
+    "72"
+   ],
+   "right": [
+    "BY 1817",
+    "5,170"
+   ],
+   "punch": true
+  },
+  {
+   "s": 157,
+   "type": "illus",
+   "prompt": "A woman at a spinning wheel twisting two threads together into one, seen from behind in a farmhouse room, 1790s",
+   "label": "HANNAH WILKINSON",
+   "move": "out"
+  },
+  {
+   "s": 158,
+   "type": "photo",
+   "file": "oldmill-15.jpg",
+   "label": "1798",
+   "move": "left"
+  },
+  {
+   "s": 159,
+   "type": "words",
+   "lines": [
+    "13 MILLS",
+    "ABOUT $1.3 MILLION"
+   ]
+  },
+  {
+   "s": 160,
+   "type": "illus",
+   "prompt": "A statesman's study in the 1830s, an older man in a dark coat seen from behind reading a letter by a tall window, desk and globe",
+   "label": "ANDREW JACKSON",
+   "move": "in"
+  },
+  {
+   "s": 161,
+   "type": "illus",
+   "prompt": "A row of cotton mills along a New England river at dusk, chimneys smoking, lit windows, mill workers walking home",
+   "move": "right"
+  },
+  {
+   "s": 162,
+   "type": "words",
+   "lines": [
+    "DOES ANY OF THIS",
+    "STILL MATTER?"
+   ],
+   "punch": true
+  },
+  {
+   "s": 163,
+   "type": "illus",
+   "prompt": "An engineer in shirtsleeves sitting across a table from a friend, a spool of cotton thread and a cotton ball between them, friendly conversation, window light",
+   "move": "out"
+  },
+  {
+   "s": 164,
+   "type": "illus",
+   "prompt": "A folded white cotton shirt on a wooden table in morning light, the weave of the cloth in sharp focus",
+   "move": "left"
+  },
+  {
+   "s": 165,
+   "type": "photo",
+   "file": "ringframe-1.jpg",
+   "label": "RING SPINNING",
+   "move": "in"
+  },
+  {
+   "s": 166,
+   "type": "photo",
+   "file": "ringframe-9.jpg",
+   "move": "right"
+  },
+  {
+   "s": 167,
+   "type": "illus",
+   "prompt": "Close-up of a small steel traveller clip riding on a ring while yarn twists onto a spinning bobbin, shallow focus",
+   "move": "out"
+  },
+  {
+   "s": 168,
+   "type": "photo",
+   "file": "fabric-9.jpg",
+   "label": "UP TO 1,800 SPINDLES",
+   "move": "left"
+  },
+  {
+   "s": 169,
+   "type": "illus",
+   "prompt": "Close-up of roller gap on a modern drafting roller pair with a short cotton fibre bridging it, workshop light",
+   "move": "in"
+  },
+  {
+   "s": 170,
+   "type": "illus",
+   "prompt": "Macro view of short cotton hairs passing between two drafting rollers set a little wider than one hair, steel and leather rollers",
+   "move": "right"
+  },
+  {
+   "s": 171,
+   "type": "photo",
+   "file": "ringframe-10.jpg",
+   "move": "out"
+  },
+  {
+   "s": 172,
+   "type": "words",
+   "lines": [
+    "WHAT CHANGED?",
+    "THE SCALE."
+   ],
+   "punch": true
+  },
+  {
+   "s": 174,
+   "type": "photo",
+   "file": "oldmill-2.jpg",
+   "label": "72 SPINDLES",
+   "move": "left"
+  },
+  {
+   "s": 175,
+   "type": "photo",
+   "file": "ringframe-3.jpg",
+   "label": "UP TO 1,824",
+   "move": "in"
+  },
+  {
+   "s": 176,
+   "type": "photo",
+   "file": "fabric-1.jpg",
+   "move": "right"
+  },
+  {
+   "s": 177,
+   "type": "illus",
+   "prompt": "Macro view of woven cotton cloth with each tiny fibre held in the thread by friction alone, threads of the weave crossing, shallow focus",
+   "move": "out"
+  },
+  {
+   "s": 178,
+   "type": "illus",
+   "prompt": "A cotton shirt hem with a loose thread, no glue anywhere, close-up, soft window light",
+   "move": "left"
+  },
+  {
+   "s": 179,
+   "type": "illus",
+   "prompt": "A hand pulling a loose thread from the hem of a cotton shirt and watching the twist unwind, close-up, window light",
+   "move": "in"
+  },
+  {
+   "s": 180,
+   "type": "illus",
+   "prompt": "Macro view of an untwisted cotton thread opening into a soft cloud of loose fibres between two fingertips",
+   "move": "right"
+  },
+  {
+   "s": 181,
+   "type": "words",
+   "lines": [
+    "TWIST IS",
+    "THE LOCK"
+   ]
+  },
+  {
+   "s": 182,
+   "type": "photo",
+   "file": "ship-3.jpg",
+   "move": "out"
+  },
+  {
+   "s": 183,
+   "type": "illus",
+   "prompt": "An English mill owner in a frock coat seen from behind at a window, turning away from a view of cotton mills, stern posture",
+   "move": "left"
+  },
+  {
+   "s": 184,
+   "type": "photo",
+   "file": "oldmill-10.jpg",
+   "label": "FATHER OF ITS FACTORIES",
+   "move": "in"
+  },
+  {
+   "s": 185,
+   "type": "compare",
+   "title": "THEFT OR PROGRESS?",
+   "left": [
+    "THEFT",
+    "BRITAIN: TRAITOR"
+   ],
+   "right": [
+    "PROGRESS",
+    "AMERICA: FATHER"
+   ],
+   "punch": true
+  },
+  {
+   "s": 187,
+   "type": "illus",
+   "prompt": "A mysterious large wooden machine covered with a cloth in a dim workshop, a single beam of window light falling on it, no people",
+   "move": "right"
+  },
+  {
+   "s": 188,
+   "type": "photo",
+   "file": "frame-6.jpg",
+   "move": "out"
+  },
+  {
+   "s": 189,
+   "type": "illus",
+   "prompt": "A thin white thread pulling tight onto a spinning bobbin, close-up, window light",
+   "move": "left"
+  },
+  {
+   "s": 190,
+   "type": "words",
+   "lines": [
+    "PULLING LINES",
+    "THE HAIRS UP,",
+    "TWIST LOCKS",
+    "THEM"
+   ]
+  }
+ ]
+}
