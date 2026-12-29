@@ -87,1104 +87,1325 @@
   ],
   "sentences": [
     {
-      "text": "A train climbs a hill with no engine on it.",
+      "section": 1,
       "start": 0.35,
-      "end": 2.76
+      "end": 2.76,
+      "text": "A train climbs a hill with no engine on it."
     },
     {
-      "text": "No smoke, no rope, no horses.",
+      "section": 1,
       "start": 3.04,
-      "end": 5.083
+      "end": 5.083,
+      "text": "No smoke, no rope, no horses."
     },
     {
-      "text": "Just an iron bar, reaching down into a pipe.",
+      "section": 1,
       "start": 5.363,
-      "end": 7.943
+      "end": 7.943,
+      "text": "Just an iron bar, reaching down into a pipe."
     },
     {
-      "text": "Some of these trains hit sixty miles an hour.",
+      "section": 1,
       "start": 8.223,
-      "end": 10.468
+      "end": 10.468,
+      "text": "Some of these trains hit sixty miles an hour."
     },
     {
-      "text": "So how?",
+      "section": 1,
       "start": 10.748,
-      "end": 11.646
+      "end": 11.646,
+      "text": "So how?"
     },
     {
-      "text": "The bar runs in a slot along the top of that pipe.",
+      "section": 1,
       "start": 12.346,
-      "end": 14.943
+      "end": 14.943,
+      "text": "The bar runs in a slot along the top of that pipe."
     },
     {
-      "text": "If the slot leaked, the train stopped.",
+      "section": 1,
       "start": 15.223,
-      "end": 17.124
+      "end": 17.124,
+      "text": "If the slot leaked, the train stopped."
     },
     {
-      "text": "What pushed it was ordinary air.",
+      "section": 1,
       "start": 17.674,
-      "end": 19.571
+      "end": 19.571,
+      "text": "What pushed it was ordinary air."
     },
     {
-      "text": "The same air is pressing on your kitchen table right now.",
+      "section": 1,
       "start": 19.851,
-      "end": 22.7
+      "end": 22.7,
+      "text": "The same air is pressing on your kitchen table right now."
     },
     {
-      "text": "Air presses on everything around you with nearly fifteen pounds on every square inch.",
+      "section": 2,
       "start": 24.43,
-      "end": 28.742
+      "end": 28.742,
+      "text": "Air presses on everything around you with nearly fifteen pounds on every square inch."
     },
     {
-      "text": "You do not feel it, because it pushes from every side at once.",
+      "section": 2,
       "start": 29.022,
-      "end": 32.184
+      "end": 32.184,
+      "text": "You do not feel it, because it pushes from every side at once."
     },
     {
-      "text": "But take the air away on one side, and the other side wins.",
+      "section": 2,
       "start": 32.464,
-      "end": 35.605
+      "end": 35.605,
+      "text": "But take the air away on one side, and the other side wins."
     },
     {
-      "text": "You do this whenever you drink through a straw.",
+      "section": 2,
       "start": 36.155,
-      "end": 38.322
+      "end": 38.322,
+      "text": "You do this whenever you drink through a straw."
     },
     {
-      "text": "You do not pull the drink up.",
+      "section": 2,
       "start": 38.602,
-      "end": 40.076
+      "end": 40.076,
+      "text": "You do not pull the drink up."
     },
     {
-      "text": "You thin the air in your mouth, and the air outside pushes the drink up the straw.",
+      "section": 2,
       "start": 40.356,
-      "end": 44.391
+      "end": 44.391,
+      "text": "You thin the air in your mouth, and the air outside pushes the drink up the straw."
     },
     {
-      "text": "Now make the straw out of cast iron, fifteen inches wide, and lay it between the rails.",
+      "section": 2,
       "start": 44.941,
-      "end": 49.774
+      "end": 49.774,
+      "text": "Now make the straw out of cast iron, fifteen inches wide, and lay it between the rails."
     },
     {
-      "text": "Inside it goes a piston, a round plug that fits the pipe closely.",
+      "section": 2,
       "start": 50.054,
-      "end": 53.606
+      "end": 53.606,
+      "text": "Inside it goes a piston, a round plug that fits the pipe closely."
     },
     {
-      "text": "Far ahead, in a building beside the track, a steam engine works a big pump.",
+      "section": 2,
       "start": 53.886,
-      "end": 57.913
+      "end": 57.913,
+      "text": "Far ahead, in a building beside the track, a steam engine works a big pump."
     },
     {
-      "text": "It draws the air out of the pipe in front of the plug.",
+      "section": 2,
       "start": 58.193,
-      "end": 60.61
+      "end": 60.61,
+      "text": "It draws the air out of the pipe in front of the plug."
     },
     {
-      "text": "Behind the plug, the pipe is open to the sky.",
+      "section": 2,
       "start": 60.89,
-      "end": 63.399
+      "end": 63.399,
+      "text": "Behind the plug, the pipe is open to the sky."
     },
     {
-      "text": "So there is thin air ahead and full air behind.",
+      "section": 2,
       "start": 63.949,
-      "end": 66.452
+      "end": 66.452,
+      "text": "So there is thin air ahead and full air behind."
     },
     {
-      "text": "The plug has to move.",
+      "section": 2,
       "start": 66.732,
-      "end": 67.983
+      "end": 67.983,
+      "text": "The plug has to move."
     },
     {
-      "text": "How hard does it push?",
+      "section": 2,
       "start": 68.533,
-      "end": 69.971
+      "end": 69.971,
+      "text": "How hard does it push?"
     },
     {
-      "text": "Pump out about half the air, and every square inch of that plug feels a push of about seven pounds.",
+      "section": 2,
       "start": 70.671,
-      "end": 75.7
+      "end": 75.7,
+      "text": "Pump out about half the air, and every square inch of that plug feels a push of about seven pounds."
     },
     {
-      "text": "The plug has more than one hundred and seventy square inches.",
+      "section": 2,
       "start": 75.98,
-      "end": 78.728
+      "end": 78.728,
+      "text": "The plug has more than one hundred and seventy square inches."
     },
     {
-      "text": "That adds up to over twelve hundred pounds, and it never lets go, for as long as the pump keeps up.",
+      "section": 2,
       "start": 79.008,
-      "end": 84.103
+      "end": 84.103,
+      "text": "That adds up to over twelve hundred pounds, and it never lets go, for as long as the pump keeps up."
     },
     {
-      "text": "The engine still exists.",
+      "section": 2,
       "start": 84.653,
-      "end": 86.096
+      "end": 86.096,
+      "text": "The engine still exists."
     },
     {
-      "text": "It just stays at home, in a building, and only its push travels.",
+      "section": 2,
       "start": 86.375,
-      "end": 89.731
+      "end": 89.731,
+      "text": "It just stays at home, in a building, and only its push travels."
     },
     {
-      "text": "But the plug is inside the pipe, and the train is outside.",
+      "section": 2,
       "start": 90.281,
-      "end": 93.339
+      "end": 93.339,
+      "text": "But the plug is inside the pipe, and the train is outside."
     },
     {
-      "text": "How do you join them without letting the air back in?",
+      "section": 2,
       "start": 93.619,
-      "end": 96.125
+      "end": 96.125,
+      "text": "How do you join them without letting the air back in?"
     },
     {
-      "text": "A bar has to reach from the carriage down to the plug.",
+      "section": 3,
       "start": 98.02,
-      "end": 100.71
+      "end": 100.71,
+      "text": "A bar has to reach from the carriage down to the plug."
     },
     {
-      "text": "So the pipe needs a slot along its top, about two and a half inches wide, for the whole length of the line.",
+      "section": 3,
       "start": 100.99,
-      "end": 106.391
+      "end": 106.391,
+      "text": "So the pipe needs a slot along its top, about two and a half inches wide, for the whole length of the line."
     },
     {
-      "text": "Try drinking through a straw with a slit cut down its side.",
+      "section": 3,
       "start": 106.671,
-      "end": 109.589
+      "end": 109.589,
+      "text": "Try drinking through a straw with a slit cut down its side."
     },
     {
-      "text": "You get nothing but air.",
+      "section": 3,
       "start": 109.869,
-      "end": 111.181
+      "end": 111.181,
+      "text": "You get nothing but air."
     },
     {
-      "text": "The answer came from Samuel Clegg, a gas engineer, and the brothers Jacob and Joseph Samuda.",
+      "section": 3,
       "start": 111.731,
-      "end": 116.946
+      "end": 116.946,
+      "text": "The answer came from Samuel Clegg, a gas engineer, and the brothers Jacob and Joseph Samuda."
     },
     {
-      "text": "They covered the slot with leather.",
+      "section": 3,
       "start": 117.226,
-      "end": 118.891
+      "end": 118.891,
+      "text": "They covered the slot with leather."
     },
     {
-      "text": "One long flap, hinged along one side, lay over the opening like a lid.",
+      "section": 3,
       "start": 119.171,
-      "end": 123.207
+      "end": 123.207,
+      "text": "One long flap, hinged along one side, lay over the opening like a lid."
     },
     {
-      "text": "Iron plates made it stiff.",
+      "section": 3,
       "start": 123.487,
-      "end": 125.041
+      "end": 125.041,
+      "text": "Iron plates made it stiff."
     },
     {
-      "text": "A line of grease sealed the loose edge.",
+      "section": 3,
       "start": 125.321,
-      "end": 127.135
+      "end": 127.135,
+      "text": "A line of grease sealed the loose edge."
     },
     {
-      "text": "But a lid that stays shut stops the bar.",
+      "section": 3,
       "start": 127.685,
-      "end": 129.69
+      "end": 129.69,
+      "text": "But a lid that stays shut stops the bar."
     },
     {
-      "text": "So where do you open it?",
+      "section": 3,
       "start": 129.97,
-      "end": 131.317
+      "end": 131.317,
+      "text": "So where do you open it?"
     },
     {
-      "text": "Here is the clever part.",
+      "section": 3,
       "start": 132.017,
-      "end": 133.507
+      "end": 133.507,
+      "text": "Here is the clever part."
     },
     {
-      "text": "The plug rides at the front of a frame about ten feet long.",
+      "section": 3,
       "start": 133.787,
-      "end": 136.695
+      "end": 136.695,
+      "text": "The plug rides at the front of a frame about ten feet long."
     },
     {
-      "text": "The bar goes up at the back of that frame.",
+      "section": 3,
       "start": 136.975,
-      "end": 138.941
+      "end": 138.941,
+      "text": "The bar goes up at the back of that frame."
     },
     {
-      "text": "So the lid only has to open behind the plug, where the pipe is already full of air.",
+      "section": 3,
       "start": 139.221,
-      "end": 143.399
+      "end": 143.399,
+      "text": "So the lid only has to open behind the plug, where the pipe is already full of air."
     },
     {
-      "text": "Opening it there costs nothing.",
+      "section": 3,
       "start": 143.679,
-      "end": 145.336
+      "end": 145.336,
+      "text": "Opening it there costs nothing."
     },
     {
-      "text": "Watch it pass.",
+      "section": 3,
       "start": 145.886,
-      "end": 146.911
+      "end": 146.911,
+      "text": "Watch it pass."
     },
     {
-      "text": "Small wheels on the frame push the flap up from inside.",
+      "section": 3,
       "start": 147.191,
-      "end": 149.865
+      "end": 149.865,
+      "text": "Small wheels on the frame push the flap up from inside."
     },
     {
-      "text": "The bar slides through the gap.",
+      "section": 3,
       "start": 150.145,
-      "end": 151.693
+      "end": 151.693,
+      "text": "The bar slides through the gap."
     },
     {
-      "text": "The flap falls, and another wheel presses it shut.",
+      "section": 3,
       "start": 151.973,
-      "end": 154.535
+      "end": 154.535,
+      "text": "The flap falls, and another wheel presses it shut."
     },
     {
-      "text": "Then a heater runs along the edge and softens the grease, so the seal is ready for the next train.",
+      "section": 3,
       "start": 154.815,
-      "end": 159.613
+      "end": 159.613,
+      "text": "Then a heater runs along the edge and softens the grease, so the seal is ready for the next train."
     },
     {
-      "text": "Ahead of the plug, the lid has not moved at all, and the pipe there stays empty.",
+      "section": 3,
       "start": 160.163,
-      "end": 164.097
+      "end": 164.097,
+      "text": "Ahead of the plug, the lid has not moved at all, and the pipe there stays empty."
     },
     {
-      "text": "Remember the iron plates on that leather.",
+      "section": 3,
       "start": 164.647,
-      "end": 166.725
+      "end": 166.725,
+      "text": "Remember the iron plates on that leather."
     },
     {
-      "text": "They looked like the strongest part of the whole machine.",
+      "section": 3,
       "start": 167.005,
-      "end": 169.341
+      "end": 169.341,
+      "text": "They looked like the strongest part of the whole machine."
     },
     {
-      "text": "Would it pull more than a drawing?",
+      "section": 4,
       "start": 171.06,
-      "end": 172.582
+      "end": 172.582,
+      "text": "Would it pull more than a drawing?"
     },
     {
-      "text": "The first test came in 1840, on a short piece of track in west London.",
+      "section": 4,
       "start": 173.282,
-      "end": 177.3
+      "end": 177.3,
+      "text": "The first test came in 1840, on a short piece of track in west London."
     },
     {
-      "text": "The pipe was only nine inches wide, and it still moved five tons at thirty miles an hour.",
+      "section": 4,
       "start": 177.58,
-      "end": 182.416
+      "end": 182.416,
+      "text": "The pipe was only nine inches wide, and it still moved five tons at thirty miles an hour."
     },
     {
-      "text": "Then Ireland tried it for real.",
+      "section": 4,
       "start": 182.966,
-      "end": 184.656
+      "end": 184.656,
+      "text": "Then Ireland tried it for real."
     },
     {
-      "text": "In 1843, trains began to run from Kingstown, near Dublin, up the hill to Dalkey.",
+      "section": 4,
       "start": 184.936,
-      "end": 190.289
+      "end": 190.289,
+      "text": "In 1843, trains began to run from Kingstown, near Dublin, up the hill to Dalkey."
     },
     {
-      "text": "One steam engine stood at the top, with a hundred horsepower.",
+      "section": 4,
       "start": 190.569,
-      "end": 193.725
+      "end": 193.725,
+      "text": "One steam engine stood at the top, with a hundred horsepower."
     },
     {
-      "text": "It emptied almost two miles of pipe, and the train came up.",
+      "section": 4,
       "start": 194.005,
-      "end": 197.194
+      "end": 197.194,
+      "text": "It emptied almost two miles of pipe, and the train came up."
     },
     {
-      "text": "Going back down needed no engine at all.",
+      "section": 4,
       "start": 197.474,
-      "end": 199.69
+      "end": 199.69,
+      "text": "Going back down needed no engine at all."
     },
     {
-      "text": "The train simply rolled.",
+      "section": 4,
       "start": 199.97,
-      "end": 201.339
+      "end": 201.339,
+      "text": "The train simply rolled."
     },
     {
-      "text": "There was a run every half hour, from eight in the morning until six in the evening.",
+      "section": 4,
       "start": 201.889,
-      "end": 205.839
+      "end": 205.839,
+      "text": "There was a run every half hour, from eight in the morning until six in the evening."
     },
     {
-      "text": "A trip to the top took a little over three minutes.",
+      "section": 4,
       "start": 206.119,
-      "end": 208.312
+      "end": 208.312,
+      "text": "A trip to the top took a little over three minutes."
     },
     {
-      "text": "But what could that push do with almost nothing to pull?",
+      "section": 4,
       "start": 208.592,
-      "end": 211.005
+      "end": 211.005,
+      "text": "But what could that push do with almost nothing to pull?"
     },
     {
-      "text": "One ride became famous.",
+      "section": 4,
       "start": 211.705,
-      "end": 213.198
+      "end": 213.198,
+      "text": "One ride became famous."
     },
     {
-      "text": "A student named Frank Elrington sat in the front carriage, and nobody had coupled it to the rest of the train.",
+      "section": 4,
       "start": 213.478,
-      "end": 218.863
+      "end": 218.863,
+      "text": "A student named Frank Elrington sat in the front carriage, and nobody had coupled it to the rest of the train."
     },
     {
-      "text": "The pump started.",
+      "section": 4,
       "start": 219.143,
-      "end": 220.261
+      "end": 220.261,
+      "text": "The pump started."
     },
     {
-      "text": "The carriage left without the others.",
+      "section": 4,
       "start": 220.541,
-      "end": 222.307
+      "end": 222.307,
+      "text": "The carriage left without the others."
     },
     {
-      "text": "He is said to have reached Dalkey in seventy-five seconds, an average of eighty-four miles an hour.",
+      "section": 4,
       "start": 222.587,
-      "end": 227.698
+      "end": 227.698,
+      "text": "He is said to have reached Dalkey in seventy-five seconds, an average of eighty-four miles an hour."
     },
     {
-      "text": "That number is a claim, not a record, but it shows what this push could do to a light load.",
+      "section": 4,
       "start": 227.978,
-      "end": 232.359
+      "end": 232.359,
+      "text": "That number is a claim, not a record, but it shows what this push could do to a light load."
     },
     {
-      "text": "So here was a railway with no smoke and no engine on the train.",
+      "section": 4,
       "start": 232.909,
-      "end": 236.489
+      "end": 236.489,
+      "text": "So here was a railway with no smoke and no engine on the train."
     },
     {
-      "text": "Why did anybody still want a locomotive?",
+      "section": 4,
       "start": 236.769,
-      "end": 238.973
+      "end": 238.973,
+      "text": "Why did anybody still want a locomotive?"
     },
     {
-      "text": "A locomotive has a problem you can see from across a field.",
+      "section": 5,
       "start": 240.85,
-      "end": 244.046
+      "end": 244.046,
+      "text": "A locomotive has a problem you can see from across a field."
     },
     {
-      "text": "It is heavy, and it has to haul itself.",
+      "section": 5,
       "start": 244.326,
-      "end": 246.461
+      "end": 246.461,
+      "text": "It is heavy, and it has to haul itself."
     },
     {
-      "text": "Isambard Kingdom Brunel put it plainly in 1844.",
+      "section": 5,
       "start": 246.741,
-      "end": 250.119
+      "end": 250.119,
+      "text": "Isambard Kingdom Brunel put it plainly in 1844."
     },
     {
-      "text": "At sixty miles an hour, he wrote, the engine and its tender could not weigh much less than half of the whole train.",
+      "section": 5,
       "start": 250.399,
-      "end": 256.224
+      "end": 256.224,
+      "text": "At sixty miles an hour, he wrote, the engine and its tender could not weigh much less than half of the whole train."
     },
     {
-      "text": "Brunel was planning a line from Exeter to Plymouth, through some of the steepest country in England.",
+      "section": 5,
       "start": 256.774,
-      "end": 261.55
+      "end": 261.55,
+      "text": "Brunel was planning a line from Exeter to Plymouth, through some of the steepest country in England."
     },
     {
-      "text": "One of its hills rises one foot in every forty-two.",
+      "section": 5,
       "start": 261.83,
-      "end": 264.719
+      "end": 264.719,
+      "text": "One of its hills rises one foot in every forty-two."
     },
     {
-      "text": "On a hill like that, a locomotive burns much of its strength just lifting its own iron.",
+      "section": 5,
       "start": 264.999,
-      "end": 269.8
+      "end": 269.8,
+      "text": "On a hill like that, a locomotive burns much of its strength just lifting its own iron."
     },
     {
-      "text": "So why not leave the iron behind?",
+      "section": 5,
       "start": 270.08,
-      "end": 271.956
+      "end": 271.956,
+      "text": "So why not leave the iron behind?"
     },
     {
-      "text": "He told the company that air would save it sixty-seven thousand pounds at the start, and eight thousand pounds a year after that.",
+      "section": 5,
       "start": 272.656,
-      "end": 278.925
+      "end": 278.925,
+      "text": "He told the company that air would save it sixty-seven thousand pounds at the start, and eight thousand pounds a year after that."
     },
     {
-      "text": "But another famous engineer had already tested the Irish line, and he said no.",
+      "section": 5,
       "start": 279.475,
-      "end": 283.571
+      "end": 283.571,
+      "text": "But another famous engineer had already tested the Irish line, and he said no."
     },
     {
-      "text": "Robert Stephenson agreed that it ran.",
+      "section": 5,
       "start": 283.851,
-      "end": 285.889
+      "end": 285.889,
+      "text": "Robert Stephenson agreed that it ran."
     },
     {
-      "text": "He did not agree that it paid.",
+      "section": 5,
       "start": 286.169,
-      "end": 287.629
+      "end": 287.629,
+      "text": "He did not agree that it paid."
     },
     {
-      "text": "Every mile of that slot leaked a little, about one hundred and eighty-six cubic feet of air a minute.",
+      "section": 5,
       "start": 287.909,
-      "end": 292.918
+      "end": 292.918,
+      "text": "Every mile of that slot leaked a little, about one hundred and eighty-six cubic feet of air a minute."
     },
     {
-      "text": "The pump had to remove all of that too.",
+      "section": 5,
       "start": 293.198,
-      "end": 294.922
+      "end": 294.922,
+      "text": "The pump had to remove all of that too."
     },
     {
-      "text": "And if one engine broke, every train behind it stood still.",
+      "section": 5,
       "start": 295.202,
-      "end": 298.352
+      "end": 298.352,
+      "text": "And if one engine broke, every train behind it stood still."
     },
     {
-      "text": "Brunel took, in his own words, \"the full and entire responsibility.\"",
+      "section": 5,
       "start": 298.902,
-      "end": 302.509
+      "end": 302.509,
+      "text": "Brunel took, in his own words, \"the full and entire responsibility.\""
     },
     {
-      "text": "Two of the best engineers alive had looked at the same pipe and given opposite answers.",
+      "section": 5,
       "start": 303.059,
-      "end": 307.525
+      "end": 307.525,
+      "text": "Two of the best engineers alive had looked at the same pipe and given opposite answers."
     },
     {
-      "text": "Which one would you have trusted?",
+      "section": 5,
       "start": 307.805,
-      "end": 309.335
+      "end": 309.335,
+      "text": "Which one would you have trusted?"
     },
     {
-      "text": "London found a new problem first.",
+      "section": 6,
       "start": 311.23,
-      "end": 313.1
+      "end": 313.1,
+      "text": "London found a new problem first."
     },
     {
-      "text": "The pipe stood up between the rails, so no other track could cross it on the level.",
+      "section": 6,
       "start": 313.38,
-      "end": 317.164
+      "end": 317.164,
+      "text": "The pipe stood up between the rails, so no other track could cross it on the level."
     },
     {
-      "text": "At Norwood, the air line had to climb over the Brighton line on a wooden bridge.",
+      "section": 6,
       "start": 317.444,
-      "end": 321.431
+      "end": 321.431,
+      "text": "At Norwood, the air line had to climb over the Brighton line on a wooden bridge."
     },
     {
-      "text": "But a bridge is a hill, and the pumps were weak.",
+      "section": 6,
       "start": 321.981,
-      "end": 324.276
+      "end": 324.276,
+      "text": "But a bridge is a hill, and the pumps were weak."
     },
     {
-      "text": "Some trains stalled on the way up.",
+      "section": 6,
       "start": 324.556,
-      "end": 326.304
+      "end": 326.304,
+      "text": "Some trains stalled on the way up."
     },
     {
-      "text": "People pushed them by hand, or a steam locomotive came to help.",
+      "section": 6,
       "start": 326.584,
-      "end": 330.057
+      "end": 330.057,
+      "text": "People pushed them by hand, or a steam locomotive came to help."
     },
     {
-      "text": "Engines broke.",
+      "section": 6,
       "start": 330.337,
-      "end": 331.433
+      "end": 331.433,
+      "text": "Engines broke."
     },
     {
-      "text": "In winter, frost made the leather hard, and it would not close.",
+      "section": 6,
       "start": 331.713,
-      "end": 334.797
+      "end": 334.797,
+      "text": "In winter, frost made the leather hard, and it would not close."
     },
     {
-      "text": "In May 1847, after little more than a year of public trains, the directors gave up, and the pipes were pulled out.",
+      "section": 6,
       "start": 335.077,
-      "end": 341.754
+      "end": 341.754,
+      "text": "In May 1847, after little more than a year of public trains, the directors gave up, and the pipes were pulled out."
     },
     {
-      "text": "So the idea was dead?",
+      "section": 6,
       "start": 342.304,
-      "end": 343.707
+      "end": 343.707,
+      "text": "So the idea was dead?"
     },
     {
-      "text": "It was not.",
+      "section": 6,
       "start": 344.407,
-      "end": 345.432
+      "end": 345.432,
+      "text": "It was not."
     },
     {
-      "text": "The month before, a line near Paris had opened with a pipe twenty-five inches wide.",
+      "section": 6,
       "start": 345.712,
-      "end": 350.072
+      "end": 350.072,
+      "text": "The month before, a line near Paris had opened with a pipe twenty-five inches wide."
     },
     {
-      "text": "It had one job, to lift trains up a short, steep hill to Saint-Germain.",
+      "section": 6,
       "start": 350.352,
-      "end": 354.167
+      "end": 354.167,
+      "text": "It had one job, to lift trains up a short, steep hill to Saint-Germain."
     },
     {
-      "text": "It did that job for thirteen years.",
+      "section": 6,
       "start": 354.447,
-      "end": 356.3
+      "end": 356.3,
+      "text": "It did that job for thirteen years."
     },
     {
-      "text": "Look at the pattern.",
+      "section": 6,
       "start": 356.85,
-      "end": 357.925
+      "end": 357.925,
+      "text": "Look at the pattern."
     },
     {
-      "text": "One short hill with one good engine worked.",
+      "section": 6,
       "start": 358.205,
-      "end": 360.447
+      "end": 360.447,
+      "text": "One short hill with one good engine worked."
     },
     {
-      "text": "A long line, with stops and crossings, was a different animal.",
+      "section": 6,
       "start": 360.727,
-      "end": 363.796
+      "end": 363.796,
+      "text": "A long line, with stops and crossings, was a different animal."
     },
     {
-      "text": "What would twenty miles of it do?",
+      "section": 6,
       "start": 364.076,
-      "end": 365.567
+      "end": 365.567,
+      "text": "What would twenty miles of it do?"
     },
     {
-      "text": "Brunel put an engine house beside the track about every three miles.",
+      "section": 7,
       "start": 367.43,
-      "end": 370.77
+      "end": 370.77,
+      "text": "Brunel put an engine house beside the track about every three miles."
     },
     {
-      "text": "They were handsome stone buildings, with chimneys dressed up as Italian towers.",
+      "section": 7,
       "start": 371.05,
-      "end": 375.099
+      "end": 375.099,
+      "text": "They were handsome stone buildings, with chimneys dressed up as Italian towers."
     },
     {
-      "text": "Public air trains began in September 1847, and by the next winter they ran from Exeter to Newton, a little over twenty miles.",
+      "section": 7,
       "start": 375.379,
-      "end": 383.011
+      "end": 383.011,
+      "text": "Public air trains began in September 1847, and by the next winter they ran from Exeter to Newton, a little over twenty miles."
     },
     {
-      "text": "Passengers liked them.",
+      "section": 7,
       "start": 383.561,
-      "end": 384.916
+      "end": 384.916,
+      "text": "Passengers liked them."
     },
     {
-      "text": "There was no coke dust and no smell of sulphur, and the ride was unusually smooth.",
+      "section": 7,
       "start": 385.196,
-      "end": 389.61
+      "end": 389.61,
+      "text": "There was no coke dust and no smell of sulphur, and the ride was unusually smooth."
     },
     {
-      "text": "One light train averaged sixty-four miles an hour over three miles.",
+      "section": 7,
       "start": 389.89,
-      "end": 393.65
+      "end": 393.65,
+      "text": "One light train averaged sixty-four miles an hour over three miles."
     },
     {
-      "text": "The company counted eight hundred and eighty-four air trains up to the middle of January.",
+      "section": 7,
       "start": 393.93,
-      "end": 398.391
+      "end": 398.391,
+      "text": "The company counted eight hundred and eighty-four air trains up to the middle of January."
     },
     {
-      "text": "Seven hundred and ninety of them were on time or early.",
+      "section": 7,
       "start": 398.671,
-      "end": 401.48
+      "end": 401.48,
+      "text": "Seven hundred and ninety of them were on time or early."
     },
     {
-      "text": "Those are good numbers.",
+      "section": 7,
       "start": 402.03,
-      "end": 403.329
+      "end": 403.329,
+      "text": "Those are good numbers."
     },
     {
-      "text": "So what went wrong?",
+      "section": 7,
       "start": 403.609,
-      "end": 404.817
+      "end": 404.817,
+      "text": "So what went wrong?"
     },
     {
-      "text": "The first clue was the coal.",
+      "section": 7,
       "start": 405.517,
-      "end": 406.994
+      "end": 406.994,
+      "text": "The first clue was the coal."
     },
     {
-      "text": "The pumps had to start several minutes before each train arrived.",
+      "section": 7,
       "start": 407.274,
-      "end": 410.27
+      "end": 410.27,
+      "text": "The pumps had to start several minutes before each train arrived."
     },
     {
-      "text": "But the telegraph was new, and the engine houses were not properly connected until the very end.",
+      "section": 7,
       "start": 410.55,
-      "end": 415.561
+      "end": 415.561,
+      "text": "But the telegraph was new, and the engine houses were not properly connected until the very end."
     },
     {
-      "text": "If a train ran late, nobody could warn the engine man.",
+      "section": 7,
       "start": 415.841,
-      "end": 418.876
+      "end": 418.876,
+      "text": "If a train ran late, nobody could warn the engine man."
     },
     {
-      "text": "He kept pumping, and all that time, air kept creeping back in.",
+      "section": 7,
       "start": 419.156,
-      "end": 422.259
+      "end": 422.259,
+      "text": "He kept pumping, and all that time, air kept creeping back in."
     },
     {
-      "text": "The second clue was worse.",
+      "section": 7,
       "start": 422.809,
-      "end": 424.184
+      "end": 424.184,
+      "text": "The second clue was worse."
     },
     {
-      "text": "By the calculations, each engine house should have needed about three hundred horsepower for a passing train.",
+      "section": 7,
       "start": 424.464,
-      "end": 429.744
+      "end": 429.744,
+      "text": "By the calculations, each engine house should have needed about three hundred horsepower for a passing train."
     },
     {
-      "text": "It was using the equal of eight hundred and sixty-five.",
+      "section": 7,
       "start": 430.024,
-      "end": 432.928
+      "end": 432.928,
+      "text": "It was using the equal of eight hundred and sixty-five."
     },
     {
-      "text": "Nearly three times too much.",
+      "section": 7,
       "start": 433.478,
-      "end": 435.093
+      "end": 435.093,
+      "text": "Nearly three times too much."
     },
     {
-      "text": "The air had to be getting in somewhere.",
+      "section": 7,
       "start": 435.373,
-      "end": 437.056
+      "end": 437.056,
+      "text": "The air had to be getting in somewhere."
     },
     {
-      "text": "Look this railway up today, and you will soon meet one answer.",
+      "section": 8,
       "start": 438.77,
-      "end": 441.938
+      "end": 441.938,
+      "text": "Look this railway up today, and you will soon meet one answer."
     },
     {
-      "text": "Rats.",
+      "section": 8,
       "start": 442.218,
-      "end": 442.89
+      "end": 442.89,
+      "text": "Rats."
     },
     {
-      "text": "The flap was leather, and it was greased.",
+      "section": 8,
       "start": 443.17,
-      "end": 444.913
+      "end": 444.913,
+      "text": "The flap was leather, and it was greased."
     },
     {
-      "text": "So the rats came at night and ate it, and the railway died.",
+      "section": 8,
       "start": 445.193,
-      "end": 448.152
+      "end": 448.152,
+      "text": "So the rats came at night and ate it, and the railway died."
     },
     {
-      "text": "It is a wonderful picture.",
+      "section": 8,
       "start": 448.702,
-      "end": 450.255
+      "end": 450.255,
+      "text": "It is a wonderful picture."
     },
     {
-      "text": "A local council in Devon has printed it as fact.",
+      "section": 8,
       "start": 450.535,
-      "end": 453.239
+      "end": 453.239,
+      "text": "A local council in Devon has printed it as fact."
     },
     {
-      "text": "But is it true?",
+      "section": 8,
       "start": 453.519,
-      "end": 454.576
+      "end": 454.576,
+      "text": "But is it true?"
     },
     {
-      "text": "In August 1848, Brunel had to explain the failure to his own directors.",
+      "section": 8,
       "start": 455.276,
-      "end": 459.757
+      "end": 459.757,
+      "text": "In August 1848, Brunel had to explain the failure to his own directors."
     },
     {
-      "text": "His report was published later, and you can still read it.",
+      "section": 8,
       "start": 460.037,
-      "end": 462.809
+      "end": 462.809,
+      "text": "His report was published later, and you can still read it."
     },
     {
-      "text": "He goes through the trouble piece by piece.",
+      "section": 8,
       "start": 463.089,
-      "end": 464.972
+      "end": 464.972,
+      "text": "He goes through the trouble piece by piece."
     },
     {
-      "text": "He blames the engines.",
+      "section": 8,
       "start": 465.252,
-      "end": 466.595
+      "end": 466.595,
+      "text": "He blames the engines."
     },
     {
-      "text": "He blames extreme cold, extreme heat and heavy rain.",
+      "section": 8,
       "start": 466.875,
-      "end": 469.926
+      "end": 469.926,
+      "text": "He blames extreme cold, extreme heat and heavy rain."
     },
     {
-      "text": "He argues over who should pay.",
+      "section": 8,
       "start": 470.206,
-      "end": 471.961
+      "end": 471.961,
+      "text": "He argues over who should pay."
     },
     {
-      "text": "He does not mention rats.",
+      "section": 8,
       "start": 472.511,
-      "end": 474.003
+      "end": 474.003,
+      "text": "He does not mention rats."
     },
     {
-      "text": "Not once.",
+      "section": 8,
       "start": 474.283,
-      "end": 475.186
+      "end": 475.186,
+      "text": "Not once."
     },
     {
-      "text": "He does describe something else, though.",
+      "section": 8,
       "start": 475.736,
-      "end": 477.617
+      "end": 477.617,
+      "text": "He does describe something else, though."
     },
     {
-      "text": "When he examined the leather that had been taken off the line, it had gone black.",
+      "section": 8,
       "start": 477.897,
-      "end": 481.732
+      "end": 481.732,
+      "text": "When he examined the leather that had been taken off the line, it had gone black."
     },
     {
-      "text": "What turns brown leather black?",
+      "section": 8,
       "start": 482.282,
-      "end": 483.921
+      "end": 483.921,
+      "text": "What turns brown leather black?"
     },
     {
-      "text": "The weather had done its part.",
+      "section": 9,
       "start": 485.81,
-      "end": 487.214
+      "end": 487.214,
+      "text": "The weather had done its part."
     },
     {
-      "text": "When wet leather froze, it went stiff and could not close.",
+      "section": 9,
       "start": 487.494,
-      "end": 490.375
+      "end": 490.375,
+      "text": "When wet leather froze, it went stiff and could not close."
     },
     {
-      "text": "One morning in January 1848, a hard frost stopped the air trains until the afternoon.",
+      "section": 9,
       "start": 490.655,
-      "end": 496.03
+      "end": 496.03,
+      "text": "One morning in January 1848, a hard frost stopped the air trains until the afternoon."
     },
     {
-      "text": "In dry weather, the leather shrivelled and hardened.",
+      "section": 9,
       "start": 496.31,
-      "end": 498.761
+      "end": 498.761,
+      "text": "In dry weather, the leather shrivelled and hardened."
     },
     {
-      "text": "Men rubbed in seal oil to keep it soft, but there were miles of it, and oil was expensive.",
+      "section": 9,
       "start": 499.041,
-      "end": 503.741
+      "end": 503.741,
+      "text": "Men rubbed in seal oil to keep it soft, but there were miles of it, and oil was expensive."
     },
     {
-      "text": "But the black had another cause, and it was built into the valve.",
+      "section": 9,
       "start": 504.291,
-      "end": 507.387
+      "end": 507.387,
+      "text": "But the black had another cause, and it was built into the valve."
     },
     {
-      "text": "So what was eating the leather from the inside?",
+      "section": 9,
       "start": 507.667,
-      "end": 509.711
+      "end": 509.711,
+      "text": "So what was eating the leather from the inside?"
     },
     {
-      "text": "Raw skin rots.",
+      "section": 9,
       "start": 510.411,
-      "end": 511.568
+      "end": 511.568,
+      "text": "Raw skin rots."
     },
     {
-      "text": "To make leather, you soak the skin with tannin, a substance found in oak bark.",
+      "section": 9,
       "start": 511.848,
-      "end": 515.786
+      "end": 515.786,
+      "text": "To make leather, you soak the skin with tannin, a substance found in oak bark."
     },
     {
-      "text": "It is also what makes strong tea feel dry in your mouth.",
+      "section": 9,
       "start": 516.066,
-      "end": 518.767
+      "end": 518.767,
+      "text": "It is also what makes strong tea feel dry in your mouth."
     },
     {
-      "text": "Tannin is what keeps leather tough.",
+      "section": 9,
       "start": 519.047,
-      "end": 520.782
+      "end": 520.782,
+      "text": "Tannin is what keeps leather tough."
     },
     {
-      "text": "Take it out, and the leather falls apart.",
+      "section": 9,
       "start": 521.062,
-      "end": 523.134
+      "end": 523.134,
+      "text": "Take it out, and the leather falls apart."
     },
     {
-      "text": "But tannin has one more habit, and here is the twist.",
+      "section": 9,
       "start": 523.684,
-      "end": 526.274
+      "end": 526.274,
+      "text": "But tannin has one more habit, and here is the twist."
     },
     {
-      "text": "It reacts with iron.",
+      "section": 9,
       "start": 526.554,
-      "end": 527.964
+      "end": 527.964,
+      "text": "It reacts with iron."
     },
     {
-      "text": "People had used that reaction on purpose for centuries, because it makes a deep black liquid.",
+      "section": 9,
       "start": 528.244,
-      "end": 532.937
+      "end": 532.937,
+      "text": "People had used that reaction on purpose for centuries, because it makes a deep black liquid."
     },
     {
-      "text": "They called it ink.",
+      "section": 9,
       "start": 533.217,
-      "end": 534.314
+      "end": 534.314,
+      "text": "They called it ink."
     },
     {
-      "text": "Now look at the flap again.",
+      "section": 9,
       "start": 534.864,
-      "end": 536.415
+      "end": 536.415,
+      "text": "Now look at the flap again."
     },
     {
-      "text": "Damp leather was pressed against iron plates, day and night, beside the sea.",
+      "section": 9,
       "start": 536.695,
-      "end": 540.723
+      "end": 540.723,
+      "text": "Damp leather was pressed against iron plates, day and night, beside the sea."
     },
     {
-      "text": "The iron rusted, and the rust pulled the tannin out of the leather.",
+      "section": 9,
       "start": 541.003,
-      "end": 544.075
+      "end": 544.075,
+      "text": "The iron rusted, and the rust pulled the tannin out of the leather."
     },
     {
-      "text": "Brunel's own biography says it plainly.",
+      "section": 9,
       "start": 544.355,
-      "end": 546.563
+      "end": 546.563,
+      "text": "Brunel's own biography says it plainly."
     },
     {
-      "text": "The leather became \"ink-stained.\"",
+      "section": 9,
       "start": 546.843,
-      "end": 548.395
+      "end": 548.395,
+      "text": "The leather became \"ink-stained.\""
     },
     {
-      "text": "So the rats were the wrong suspect.",
+      "section": 9,
       "start": 548.945,
-      "end": 550.755
+      "end": 550.755,
+      "text": "So the rats were the wrong suspect."
     },
     {
-      "text": "The iron plates were there to make the flap strong, and they did the opposite.",
+      "section": 9,
       "start": 551.035,
-      "end": 554.54
+      "end": 554.54,
+      "text": "The iron plates were there to make the flap strong, and they did the opposite."
     },
     {
-      "text": "The leather cracked where one plate met the next.",
+      "section": 9,
       "start": 554.82,
-      "end": 556.824
+      "end": 556.824,
+      "text": "The leather cracked where one plate met the next."
     },
     {
-      "text": "Then it tore right through.",
+      "section": 9,
       "start": 557.104,
-      "end": 558.492
+      "end": 558.492,
+      "text": "Then it tore right through."
     },
     {
-      "text": "That was where the air was getting in.",
+      "section": 9,
       "start": 558.772,
-      "end": 560.361
+      "end": 560.361,
+      "text": "That was where the air was getting in."
     },
     {
-      "text": "So why not just fix it?",
+      "section": 10,
       "start": 562.1,
-      "end": 563.641
+      "end": 563.641,
+      "text": "So why not just fix it?"
     },
     {
-      "text": "Brunel thought the valve could be cured.",
+      "section": 10,
       "start": 564.341,
-      "end": 566.129
+      "end": 566.129,
+      "text": "Brunel thought the valve could be cured."
     },
     {
-      "text": "Coat the plates with zinc, he wrote, and the iron cannot touch the leather.",
+      "section": 10,
       "start": 566.409,
-      "end": 570.039
+      "end": 570.039,
+      "text": "Coat the plates with zinc, he wrote, and the iron cannot touch the leather."
     },
     {
-      "text": "We still protect steel that way today, on buckets, fences and road signs.",
+      "section": 10,
       "start": 570.319,
-      "end": 574.389
+      "end": 574.389,
+      "text": "We still protect steel that way today, on buckets, fences and road signs."
     },
     {
-      "text": "But a cure on paper was not enough.",
+      "section": 10,
       "start": 574.939,
-      "end": 576.838
+      "end": 576.838,
+      "text": "But a cure on paper was not enough."
     },
     {
-      "text": "The whole valve from Exeter to Newton had to be replaced, about twenty-five thousand pounds straight away.",
+      "section": 10,
       "start": 577.118,
-      "end": 582.53
+      "end": 582.53,
+      "text": "The whole valve from Exeter to Newton had to be replaced, about twenty-five thousand pounds straight away."
     },
     {
-      "text": "And running the trains on air was already costing two and a half to three times as much as steam.",
+      "section": 10,
       "start": 582.81,
-      "end": 587.703
+      "end": 587.703,
+      "text": "And running the trains on air was already costing two and a half to three times as much as steam."
     },
     {
-      "text": "That was on the flat part of the line.",
+      "section": 10,
       "start": 587.983,
-      "end": 589.705
+      "end": 589.705,
+      "text": "That was on the flat part of the line."
     },
     {
-      "text": "The pipe never got to try the steep hills it was chosen for.",
+      "section": 10,
       "start": 589.985,
-      "end": 593.166
+      "end": 593.166,
+      "text": "The pipe never got to try the steep hills it was chosen for."
     },
     {
-      "text": "So Brunel did a hard thing.",
+      "section": 10,
       "start": 593.716,
-      "end": 595.255
+      "end": 595.255,
+      "text": "So Brunel did a hard thing."
     },
     {
-      "text": "He advised the company to stop his own system, unless the people who sold the valve would pay to make it work.",
+      "section": 10,
       "start": 595.535,
-      "end": 600.936
+      "end": 600.936,
+      "text": "He advised the company to stop his own system, unless the people who sold the valve would pay to make it work."
     },
     {
-      "text": "They would not.",
+      "section": 10,
       "start": 601.216,
-      "end": 602.179
+      "end": 602.179,
+      "text": "They would not."
     },
     {
-      "text": "The last air trains ran in September 1848, about a year after the first.",
+      "section": 10,
       "start": 602.459,
-      "end": 607.081
+      "end": 607.081,
+      "text": "The last air trains ran in September 1848, about a year after the first."
     },
     {
-      "text": "Was the idea wrong, then?",
+      "section": 10,
       "start": 607.631,
-      "end": 609.206
+      "end": 609.206,
+      "text": "Was the idea wrong, then?"
     },
     {
-      "text": "The Irish line kept going until 1854.",
+      "section": 10,
       "start": 609.906,
-      "end": 612.907
+      "end": 612.907,
+      "text": "The Irish line kept going until 1854."
     },
     {
-      "text": "The French line ran until 1860.",
+      "section": 10,
       "start": 613.187,
-      "end": 615.646
+      "end": 615.646,
+      "text": "The French line ran until 1860."
     },
     {
-      "text": "On both, the air did its job.",
+      "section": 10,
       "start": 615.926,
-      "end": 617.631
+      "end": 617.631,
+      "text": "On both, the air did its job."
     },
     {
-      "text": "In Devon, it was the seal that failed.",
+      "section": 10,
       "start": 617.911,
-      "end": 619.799
+      "end": 619.799,
+      "text": "In Devon, it was the seal that failed."
     },
     {
-      "text": "And that raises one last question.",
+      "section": 10,
       "start": 620.349,
-      "end": 622.194
+      "end": 622.194,
+      "text": "And that raises one last question."
     },
     {
-      "text": "What if somebody built the same slot again, with a better lid?",
+      "section": 10,
       "start": 622.474,
-      "end": 625.46
+      "end": 625.46,
+      "text": "What if somebody built the same slot again, with a better lid?"
     },
     {
-      "text": "They did, and you have probably seen it on the news.",
+      "section": 11,
       "start": 627.35,
-      "end": 629.635
+      "end": 629.635,
+      "text": "They did, and you have probably seen it on the news."
     },
     {
-      "text": "Under the deck of many aircraft carriers there is a long cylinder with a slot along it.",
+      "section": 11,
       "start": 629.915,
-      "end": 634.197
+      "end": 634.197,
+      "text": "Under the deck of many aircraft carriers there is a long cylinder with a slot along it."
     },
     {
-      "text": "A piston runs inside, and an arm comes out through the slot and pulls the aircraft.",
+      "section": 11,
       "start": 634.477,
-      "end": 638.835
+      "end": 638.835,
+      "text": "A piston runs inside, and an arm comes out through the slot and pulls the aircraft."
     },
     {
-      "text": "That is a steam catapult.",
+      "section": 11,
       "start": 639.115,
-      "end": 640.585
+      "end": 640.585,
+      "text": "That is a steam catapult."
     },
     {
-      "text": "The lid is a strip of flexible steel.",
+      "section": 11,
       "start": 640.865,
-      "end": 642.831
+      "end": 642.831,
+      "text": "The lid is a strip of flexible steel."
     },
     {
-      "text": "The piston lifts it, the arm goes by, and the strip drops back into the slot.",
+      "section": 11,
       "start": 643.111,
-      "end": 647.185
+      "end": 647.185,
+      "text": "The piston lifts it, the arm goes by, and the strip drops back into the slot."
     },
     {
-      "text": "The first sea trials came in 1950, on a British ship called Perseus.",
+      "section": 11,
       "start": 647.735,
-      "end": 651.604
+      "end": 651.604,
+      "text": "The first sea trials came in 1950, on a British ship called Perseus."
     },
     {
-      "text": "The piston can reach about one hundred and twenty knots, then stop in five feet.",
+      "section": 11,
       "start": 651.884,
-      "end": 656.124
+      "end": 656.124,
+      "text": "The piston can reach about one hundred and twenty knots, then stop in five feet."
     },
     {
-      "text": "Air and Space magazine describes it as \"the atmospheric railway with the pressure gradient reversed.\"",
+      "section": 11,
       "start": 656.404,
-      "end": 661.754
+      "end": 661.754,
+      "text": "Air and Space magazine describes it as \"the atmospheric railway with the pressure gradient reversed.\""
     },
     {
-      "text": "Its inventors named the Victorian railway as an ancestor.",
+      "section": 11,
       "start": 662.034,
-      "end": 665.093
+      "end": 665.093,
+      "text": "Its inventors named the Victorian railway as an ancestor."
     },
     {
-      "text": "But is there still a train that runs on air?",
+      "section": 11,
       "start": 665.643,
-      "end": 667.856
+      "end": 667.856,
+      "text": "But is there still a train that runs on air?"
     },
     {
-      "text": "There is.",
+      "section": 11,
       "start": 668.556,
-      "end": 669.347
+      "end": 669.347,
+      "text": "There is."
     },
     {
-      "text": "At the airport in Porto Alegre, in Brazil, a small line opened in 2013.",
+      "section": 11,
       "start": 669.627,
-      "end": 674.614
+      "end": 674.614,
+      "text": "At the airport in Porto Alegre, in Brazil, a small line opened in 2013."
     },
     {
-      "text": "The cars carry no motor.",
+      "section": 11,
       "start": 674.894,
-      "end": 676.382
+      "end": 676.382,
+      "text": "The cars carry no motor."
     },
     {
-      "text": "Electric fans blow air through a duct under the track, and the air pushes a plate that hangs from the car.",
+      "section": 11,
       "start": 676.662,
-      "end": 681.806
+      "end": 681.806,
+      "text": "Electric fans blow air through a duct under the track, and the air pushes a plate that hangs from the car."
     },
     {
-      "text": "The slot is sealed with rubber.",
+      "section": 11,
       "start": 682.086,
-      "end": 683.767
+      "end": 683.767,
+      "text": "The slot is sealed with rubber."
     },
     {
-      "text": "And in Devon, trains still climb Brunel's steep hills.",
+      "section": 11,
       "start": 684.317,
-      "end": 686.993
+      "end": 686.993,
+      "text": "And in Devon, trains still climb Brunel's steep hills."
     },
     {
-      "text": "They bring their engines with them.",
+      "section": 11,
       "start": 687.273,
-      "end": 688.919
+      "end": 688.919,
+      "text": "They bring their engines with them."
     },
     {
-      "text": "Brunel had a cure on paper, and the company had an empty purse.",
+      "section": 12,
       "start": 690.64,
-      "end": 693.975
+      "end": 693.975,
+      "text": "Brunel had a cure on paper, and the company had an empty purse."
     },
     {
-      "text": "Would you have paid for one more try with air, or gone back to locomotives?",
+      "section": 12,
       "start": 694.255,
-      "end": 698.175
+      "end": 698.175,
+      "text": "Would you have paid for one more try with air, or gone back to locomotives?"
     },
     {
-      "text": "Tell me in the comments.",
+      "section": 12,
       "start": 698.875,
-      "end": 700.125
+      "end": 700.125,
+      "text": "Tell me in the comments."
     },
     {
-      "text": "If this one surprised you, the video on screen now follows a ship that crossed the ocean with two spinning towers.",
+      "section": 12,
       "start": 700.675,
-      "end": 706.421
+      "end": 706.421,
+      "text": "If this one surprised you, the video on screen now follows a ship that crossed the ocean with two spinning towers."
     },
     {
-      "text": "Watch it next, and subscribe for more machines that should not have worked.",
+      "section": 12,
       "start": 706.701,
-      "end": 710.145
+      "end": 710.145,
+      "text": "Watch it next, and subscribe for more machines that should not have worked."
     },
     {
-      "text": "So how does a train with no engine climb a hill?",
+      "section": 12,
       "start": 710.695,
-      "end": 713.242
+      "end": 713.242,
+      "text": "So how does a train with no engine climb a hill?"
     },
     {
-      "text": "The air behind it pushes.",
+      "section": 12,
       "start": 713.942,
-      "end": 715.436
+      "end": 715.436,
+      "text": "The air behind it pushes."
     },
     {
-      "text": "And in Devon it stopped, because iron and wet leather, pressed together, slowly made ink.",
+      "section": 12,
       "start": 715.716,
-      "end": 720.082
+      "end": 720.082,
+      "text": "And in Devon it stopped, because iron and wet leather, pressed together, slowly made ink."
     }
-  ]
+  ],
+  "duration": 721.458
 }
