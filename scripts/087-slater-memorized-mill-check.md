@@ -15,8 +15,9 @@ Sources
 | # | Claim in script | Status | Source / note |
 |---|---|---|---|
 | 1 | Title: pulling cotton fluff apart makes strong thread | SOFTENED | S6, S8. Pulling (drafting) thins the strand and slides the fibres straight; the strength comes from twist (S8). The script says so openly in section 3 ("Pulling does not make cotton strong... lines the hairs up so twist can lock them"), so the title is the riddle, and the film resolves it |
-| 2 | title_2: a mill cannot be packed in a suitcase; one crossed the sea | SOFTENED | S3, S4 (no drawings, no documents; machine rebuilt in Rhode Island). Means the machinery itself, not a literal suitcase |
-| 3 | title_3: to build a spinning machine you need one to copy | VERIFIED | S1, S3: Britain barred export of the machinery and its designs; the American frames did not work |
+| 2 | title_2: you cannot pull fluff without it coming apart; thread holds anyway | VERIFIED | S6, S8. A drafted strand with no twist has almost no inter-fibre force and falls apart when touched (S8, row 11); twist presses the fibres together so friction holds them (S8, row 10). The film resolves exactly this in sections 2 and 3 |
+| 3 | title_3: to copy a thread machine you need a working one | VERIFIED | S1, S3: Britain barred export of the machinery and its designs (row 17); the frames Almy and Brown had in America did not work (rows 31, 32); Slater rebuilt one largely from memory with no drawings (rows 27, 43) |
+| 3a | thumb_text IT SHOULD TEAR; thumb_text_2 NO GLUE (cover words) | VERIFIED | S6 (too short a gap breaks the strand); S8 (yarn holds by friction between fibres, no binder); "IT SHOULD TEAR" is the viewer's expectation the film overturns, not a claim |
 | 4 | Rollers: each pair turns slightly faster than the one before; strand thins and lengthens | VERIFIED | S6 |
 | 5 | Roller gap "has to be slightly greater than the fiber length to prevent breakage" (quoted) | VERIFIED | S6 |
 | 6 | If the gap is shorter than a fibre both pairs grip it and it snaps | SOFTENED | S6 (breakage if too short); the "one pulls forward, one holds back" description is the plain reading of that rule |
