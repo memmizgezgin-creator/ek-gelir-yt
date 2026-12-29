@@ -1,0 +1,6 @@
+Steel is hard enough to build bridges. Yet a cutting tool can turn it into a ribbon that curls like paper. Why does it curl instead of just snapping off?
+Look at the cutting edge. The metal does not simply crumble. In ductile steel it deforms in a narrow shear zone, and flows over the rake face as a continuous chip.
+The chip can curve as it forms. Stress, heat, the material and the tool geometry all affect that curve. But a long ribbon can tangle around the workpiece and damage the fresh surface.
+So look at the tiny groove behind the cutting edge. A chip breaker makes the ribbon bend more tightly. Under the right cutting conditions, it breaks into shorter pieces. The tool is not just cutting steel. It is controlling the shape of the waste.
+Watch this small layer of metal. It moves toward the edge and changes shape in the shear zone. The outgoing chip can be thicker than the layer entering the cut. The material has deformed, not expanded.
+Now compare two strips. A wide bend can keep a chip continuous, while a tighter bend creates more strain. If the material cannot accommodate the bending, it may fracture. The geometry guides that path.

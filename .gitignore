@@ -13,3 +13,5 @@ server/.env
 logs/
 products/*/out/
 .cache/
+lta-pilot/**/*.onnx
+lta-pilot/**/*.bin
