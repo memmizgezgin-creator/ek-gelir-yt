@@ -27,7 +27,7 @@ jobs:
       - name: Commons stills
         timeout-minutes: 8
         continue-on-error: true
-        run: python3 -u lta-pilot/archive/fetch.py
+        run: test -d lta-pilot/archive/candidates || python3 -u lta-pilot/archive/fetch.py
       - name: Commit candidates to the pilot branch
         if: always()
         run: |

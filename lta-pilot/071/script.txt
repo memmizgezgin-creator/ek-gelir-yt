@@ -1,6 +1,6 @@
-In the 1840s, English and Irish engineers built railways that did not use steam at all. Instead, a long pipe between the rails pushed the trains along with air pressure, and the first line of this kind opened near Dublin.
-Here is how it worked. A piston sat inside the pipe. Air pressure pushed it forward, and a rod passed through a long slot along the top of the pipe to carry the car above. The whole line only had to stay airtight from end to end.
-That slot was the weak point. It ran along the entire length of the pipe, and it had to stay sealed while the piston passed beneath it, every time, for every train.
-The solution was a flap of leather, greased with tallow. The rod lifted the flap as the piston went by, and the flap closed again behind it, held shut by the air. It was simple, and everything depended on it.
-Leather dries and cracks, and grease attracts animals. According to a widely repeated account, rats chewed through the seals, the air leaked out, and the pressure fell. Without pressure the piston stopped, and so did the train.
-The engine was never the real problem. A thin strip of leather decided whether the whole railway moved, and that is true of many machines. Find the seal that holds the pressure, and you find the failure.
+In the 1840s, engineers in Ireland and England built railways whose trains carried no engine. A pipe lay between the rails, and air did the work. One of the first ran near Dublin, up the hill to Dalkey.
+Here is how it worked. Steam engines in houses beside the track pumped air out of the pipe, ahead of the train. Behind the piston, ordinary air pressure was still there. It pushed the piston into the emptied pipe.
+The piston ran inside the pipe, but the carriage rode above it. A flat iron arm joined the two. It passed through a slot that ran along the whole top of the pipe.
+That slot was the weak point. A long flap of leather covered it. Rollers lifted the flap just ahead of the arm, and behind it another roller pressed it shut again, sealed with grease.
+On Brunel's line in South Devon, the leather soon dried, cracked and tore. Air leaked in, and the engines had to pump harder. Rats are often blamed, but the trouble was weather, salt air and poor sealing.
+In September 1848, after less than a year, South Devon gave up on the system. The idea worked. A strip of leather decided whether the railway moved.

@@ -1,0 +1,57 @@
+{
+ "071": {
+  "open": {
+   "file": "candidates/071/24.jpg",
+   "fit": 1,
+   "caption": "Carriage over its pipe, Saint-Germain line, France",
+   "credit": "Engraving from Louis Figuier, 19th century | Public domain | Wikimedia Commons"
+  },
+  "house": {
+   "file": "candidates/071/17.jpg",
+   "caption": "Starcross pumping house, South Devon, as it stands today",
+   "credit": "Photo: Steve Knight, 2025 | CC BY 4.0 | Wikimedia Commons"
+  },
+  "valve": {
+   "file": "candidates/071/26.jpg",
+   "fit": 1,
+   "caption": "Clegg and Samuda's own drawing, 1841",
+   "credit": "J. W. Lowry | Public domain | Wikimedia Commons"
+  },
+  "relic": {
+   "file": "candidates/071/12.jpg",
+   "caption": "South Devon Railway pipe and track, Didcot Railway Centre",
+   "credit": "Photo: Rosser1954, 2019 | CC BY-SA 4.0 | Wikimedia Commons"
+  },
+  "closing": {
+   "file": "candidates/071/11.jpg",
+   "caption": "Section of Brunel's pipe, slot at the top",
+   "credit": "Photo: Deben Dave | Public domain | Wikimedia Commons"
+  }
+ },
+ "114": {
+  "lathe_a": {
+   "file": "films/m1942-longbar.mp4",
+   "start": 0,
+   "caption": "Turning a long bar, 1942",
+   "credit": "\"The Machinist and Toolmaker\", 1942 | Public domain | Internet Archive"
+  },
+  "chips": {
+   "file": "films/m1942-swarf.mp4",
+   "start": 0,
+   "caption": "Chips at the lathe, 1942",
+   "credit": "\"The Machinist and Toolmaker\", 1942 | Public domain | Internet Archive"
+  },
+  "lathe_b": {
+   "file": "films/m1942-turning.mp4",
+   "start": 0,
+   "caption": "Turning steel, 1942",
+   "credit": "\"The Machinist and Toolmaker\", 1942 | Public domain | Internet Archive"
+  },
+  "chips_b": {
+   "file": "films/m1942-swarf.mp4",
+   "start": 0,
+   "caption": "Long chips, 1942",
+   "credit": "\"The Machinist and Toolmaker\", 1942 | Public domain | Internet Archive"
+  }
+ }
+}
