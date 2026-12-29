@@ -489,5 +489,35 @@
     "hook": "SHELL OR LATHE TOOL?",
     "seconds": 47.7,
     "status": "pending"
+  },
+  {
+    "key": "087-1",
+    "id": "087",
+    "n": 1,
+    "file": "087-short-1.mp4",
+    "title": "Why Does Pulling Cotton Fluff Apart Make Strong Thread?",
+    "hook": "PULLED APART, YET STRONG",
+    "seconds": 47.6,
+    "status": "pending"
+  },
+  {
+    "key": "087-2",
+    "id": "087",
+    "n": 2,
+    "file": "087-short-2.mp4",
+    "title": "How Do You Move a Machine Past a Navy Search?",
+    "hook": "NO PART COULD LEAVE",
+    "seconds": 55.1,
+    "status": "pending"
+  },
+  {
+    "key": "087-3",
+    "id": "087",
+    "n": 3,
+    "file": "087-short-3.mp4",
+    "title": "Can Hand-Cut Rollers Ever Spin Usable Yarn?",
+    "hook": "ROLLERS MADE BY HAND",
+    "seconds": 49.4,
+    "status": "pending"
   }
 ]
