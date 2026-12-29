@@ -401,6 +401,36 @@
     "comment_id": "UgxyhEQVgz9OD-1tp0x4AaABAg"
   },
   {
+    "key": "071-1",
+    "id": "071",
+    "n": 1,
+    "file": "071-short-1.mp4",
+    "title": "How Does a Train Climb a Hill With No Engine?",
+    "hook": "NO ENGINE. STILL CLIMBING.",
+    "seconds": 49.8,
+    "status": "pending"
+  },
+  {
+    "key": "071-2",
+    "id": "071",
+    "n": 2,
+    "file": "071-short-2.mp4",
+    "title": "Did Rats Really Eat Through a Railway?",
+    "hook": "RATS ATE THE RAILWAY?",
+    "seconds": 42.3,
+    "status": "pending"
+  },
+  {
+    "key": "071-3",
+    "id": "071",
+    "n": 3,
+    "file": "071-short-3.mp4",
+    "title": "Why Did a Train Pipe Need Triple the Power?",
+    "hook": "THREE TIMES TOO MUCH",
+    "seconds": 47.8,
+    "status": "pending"
+  },
+  {
     "key": "115-1",
     "id": "115",
     "n": 1,
