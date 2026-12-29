@@ -5,7 +5,7 @@ name: lta-pilot
 on:
   push:
     branches: [claude/project-thread-x7ypv9]
-    paths: ["lta-pilot/archive/fetch.py", ".github/workflows/lta-pilot.yml"]
+    paths: ["lta-pilot/archive/*.py", "lta-pilot/archive/clips.json", ".github/workflows/lta-pilot.yml"]
   workflow_dispatch:
 
 permissions:
@@ -21,12 +21,16 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q pillow requests
-      - run: python3 lta-pilot/archive/fetch.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Commons stills
+        run: test -d lta-pilot/archive/candidates || python3 lta-pilot/archive/fetch.py
+      - name: Public domain machine shop films (contact sheets, later the picked clips)
+        run: python3 lta-pilot/archive/clips.py
       - name: Commit candidates to the pilot branch
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add -f lta-pilot/archive/candidates
+          git add -f lta-pilot/archive/candidates lta-pilot/archive/films
           git commit -m "lta-pilot: archive candidates" || exit 0
           git pull -q --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
