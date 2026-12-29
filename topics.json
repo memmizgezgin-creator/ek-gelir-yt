@@ -580,9 +580,9 @@
       "cat": "forgotten",
       "title": "The Railway That Ran on Air Pressure, Until Rats Ate the Seals",
       "brief": "Brunel's South Devon atmospheric railway (1847): pipe, leather flap, rats, tallow; why it failed. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo",
-      "hold": true,
-      "hold_reason": "Being made by hand at full length in the drawn-animation style (lta-pilot/, thread 2026-12-29); Murat sees it before anything is published. The automatic production must not build it in the old format."
+      "status": "done",
+      "date": "2026-12-29",
+      "url": "https://youtu.be/9BMP6cu-_kw"
     },
     {
       "id": "072",
