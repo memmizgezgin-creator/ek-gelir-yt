@@ -568,7 +568,7 @@ def f(b, im):
     pen.tag((1330, 310), f'{int(good)} ON TIME OR EARLY', b.at(7), TEAL, 46)
 
 
-@shot(6, 8, .6)
+@shot(6, 10)
 def f(b, im):
     pen = Pen(im)
     scenery(pen, b.sc, 760)
