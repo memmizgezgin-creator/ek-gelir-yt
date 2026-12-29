@@ -153,7 +153,7 @@ def frame(i,t):
   from PIL import ImageOps as _IO
   im.paste(_IO.fit(Image.open('photos/'+CUTAWAY_PHOTOS[i]).convert('RGB'),(RW,RH)),(0,0))
  d.line((60,662,W-60,662),fill=MUT,width=1)
- photo_on=i>=8 and ((extra[i-8]['mode'] in CUTAWAYS and 4.8<t<8.5) or (extra[i-8]['mode'].startswith('photo') and t<5.4));txt(d,(60,675),'SOURCE PHOTO' if photo_on else 'SCHEMATIC • NOT TO SCALE',SMALL,MUT);txt(d,(W-60,675),f'{i+1:02d} / {N:02d}',SMALL,MUT,'rt')
+ photo_on=(i in CUTAWAY_PHOTOS and 0.35*D[i]<=t<0.35*D[i]+4.0) or i>=8 and ((extra[i-8]['mode'] in CUTAWAYS and 4.8<t<8.5) or (extra[i-8]['mode'].startswith('photo') and t<5.4));txt(d,(60,675),'SOURCE PHOTO' if photo_on else 'SCHEMATIC • NOT TO SCALE',SMALL,MUT);txt(d,(W-60,675),f'{i+1:02d} / {N:02d}',SMALL,MUT,'rt')
  if i==N-1 and t>D[i]-3:txt(d,(W//2,639),'REFERENCE: SECO TOOLS • CHIP FORMATION AND CHIP BREAKING',SMALL,TEAL,'mt')
  d.rectangle((0,714,int(W*(sum(D[:i])+t)/TOTAL),H),fill=TEAL)
  return im
