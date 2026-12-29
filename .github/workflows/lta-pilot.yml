@@ -22,15 +22,19 @@ jobs:
           python-version: "3.12"
       - run: pip install -q pillow requests
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-      - name: Commons stills
-        run: python3 lta-pilot/archive/fetch.py
       - name: Public domain machine shop films (contact sheets, later the picked clips)
         run: python3 lta-pilot/archive/clips.py
+      - name: Commons stills
+        timeout-minutes: 8
+        continue-on-error: true
+        run: python3 -u lta-pilot/archive/fetch.py
       - name: Commit candidates to the pilot branch
+        if: always()
         run: |
+          mkdir -p lta-pilot/archive/films lta-pilot/archive/candidates
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add -f lta-pilot/archive/candidates lta-pilot/archive/films
+          git add -f lta-pilot/archive
           git commit -m "lta-pilot: archive candidates" || exit 0
           git pull -q --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"

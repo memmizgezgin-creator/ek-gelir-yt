@@ -5,7 +5,7 @@ import requests
 from PIL import Image
 
 API = 'https://commons.wikimedia.org/w/api.php'
-HDR = {'User-Agent': 'lta-pilot/0.2 (GitHub Actions research pilot)'}
+HDR = {'User-Agent': 'ek-gelir-yt (github.com/memmizgezgin-creator/ek-gelir-yt)'}
 QUERIES = {
     '071': ['incategory:"Atmospheric railways"', 'deepcat:"Atmospheric railways"', 'atmospheric railway', 'atmospheric railway Devon',
             'Atmospheric Railway Dawlish', 'Starcross pumping house', 'atmosphärische Eisenbahn', 'chemin de fer atmosphérique', 'Samuda atmospheric'],
@@ -16,12 +16,14 @@ OK = re.compile(r'CC|public domain|\bPD\b|No restrictions', re.I)
 
 
 def get(url, **kw):
-    for attempt in range(6):
+    for attempt in range(3):
         r = requests.get(url, headers=HDR, timeout=90, **kw)
         if r.status_code != 429:
             r.raise_for_status()
             return r
-        time.sleep(15 * (attempt + 1))
+        wait = min(int(r.headers.get('retry-after') or 0) or 10 * (attempt + 1), 30)
+        print('429, waiting', wait, flush=True)
+        time.sleep(wait)
     r.raise_for_status()
 
 
@@ -37,7 +39,7 @@ for video, queries in QUERIES.items():
     for q in queries:
         time.sleep(2)
         r = get(API, params={'action': 'query', 'generator': 'search', 'gsrsearch': q, 'gsrnamespace': 6, 'gsrlimit': 30,
-                             'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 1920, 'format': 'json'})
+                             'prop': 'imageinfo', 'iiprop': 'url|extmetadata|mime|size', 'iiurlwidth': 1280, 'format': 'json'})
         pages = (r.json().get('query') or {}).get('pages', {}).values()
         taken = 0
         for p in sorted(pages, key=lambda p: p.get('index', 999)):
@@ -51,7 +53,7 @@ for video, queries in QUERIES.items():
             seen.add(p['title'])
             name = f'{len(meta) + 1:02d}.jpg'
             try:
-                time.sleep(1.5)
+                time.sleep(3)
                 im = Image.open(io.BytesIO(get(ii['thumburl']).content)).convert('RGB')
             except Exception as e:
                 print('skip', p['title'], e, flush=True)
@@ -64,7 +66,7 @@ for video, queries in QUERIES.items():
                          'description': plain(em.get('ImageDescription', {}).get('value'), 500),
                          'source': ii['descriptionurl']})
             print(video, name, p['title'], '|', lic, flush=True)
+            (d / 'meta.json').write_text(json.dumps(meta, indent=1, ensure_ascii=False))
             taken += 1
             if taken == (8 if video == '071' else 4):
                 break
-    (d / 'meta.json').write_text(json.dumps(meta, indent=1, ensure_ascii=False))
