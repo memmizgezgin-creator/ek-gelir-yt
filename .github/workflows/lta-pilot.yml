@@ -1,59 +1,32 @@
 name: lta-pilot
 
-# Private style pilot: renders a 60-90 s sample of the LTA approved style on GitHub Actions. Artifact only. Nothing is uploaded to YouTube and no pipeline file is touched.
+# Private style pilot. Fetches openly licensed archive candidates (Commons is only reachable from Actions).
+# Rendering is done with lta-pilot/render_pilot.py. Nothing is uploaded to YouTube and no pipeline file is touched.
 on:
   push:
-    branches: [claude/project-thread-ilzm1p]
-    paths: ["lta-pilot/**", ".github/workflows/lta-pilot.yml"]
+    branches: [claude/project-thread-x7ypv9]
+    paths: ["lta-pilot/archive/fetch.py", ".github/workflows/lta-pilot.yml"]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  render:
+  archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install
+      - run: pip install -q pillow requests
+      - run: python3 lta-pilot/archive/fetch.py
+      - name: Commit candidates to the pilot branch
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation ffmpeg
-          pip install -q pillow numpy soundfile kokoro-onnx requests
-          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
-          curl -fsSL -o "$GITHUB_WORKSPACE/lta-pilot/114/kokoro-v1.0.onnx" "$base/kokoro-v1.0.onnx"
-          curl -fsSL -o "$GITHUB_WORKSPACE/lta-pilot/114/voices-v1.0.bin" "$base/voices-v1.0.bin"
-      - name: Period archive images
-        working-directory: lta-pilot/114
-        run: python3 fetch114.py || true
-      - name: Narration (am_michael only)
-        working-directory: lta-pilot/114
-        run: |
-          start=$(date +%s)
-          python3 voice.py
-          echo "voice_seconds=$(( $(date +%s) - start ))" >> "$GITHUB_STEP_SUMMARY"
-      - name: Render
-        working-directory: lta-pilot/114
-        env:
-          LTA_CUTAWAYS: "1"
-        run: |
-          start=$(date +%s)
-          python3 render.py
-          echo "render_seconds=$(( $(date +%s) - start ))" >> "$GITHUB_STEP_SUMMARY"
-          ffprobe -v error -show_entries format=duration -of default=nw=1 why-steel-curls-full-approved-style.mp4 | tee probe.txt
-      - name: Commit sample to pilot branch
-        if: always()
-        run: |
-          cd lta-pilot/114 && ffprobe -v error -show_entries format=duration -of default=nw=1 why-steel-curls-full-approved-style.mp4 > probe.txt || true
-          cd "$GITHUB_WORKSPACE"
-          mkdir -p lta-pilot/114/out && cp lta-pilot/114/why-steel-curls-full-approved-style.mp4 lta-pilot/114/out/sample.mp4 2>/dev/null || true
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add -f lta-pilot/114/out lta-pilot/114/probe.txt
-          git commit -m "lta-pilot 114 sample render" || exit 0
-          git stash push --include-untracked -q || true
-          git pull -q --rebase origin claude/project-thread-ilzm1p
-          git push origin HEAD:claude/project-thread-ilzm1p
+          git add -f lta-pilot/archive/candidates
+          git commit -m "lta-pilot: archive candidates" || exit 0
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
