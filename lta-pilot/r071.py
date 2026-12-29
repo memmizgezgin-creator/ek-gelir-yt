@@ -354,7 +354,7 @@ def valve_side(pen, sc, x, y=690, detail=True):
         return 84 * math.exp(-(dx / (150 if dx >= 0 else 135)) ** 2)
     xp = x + 420
     for k in range(120):  # air fills the pipe behind the piston only
-        ax, ay = -60 + (k * 137.7) % 2080, y + 54 + (k * 43.1) % 126
+        ax, ay = -60 + k * .754878 % 1 * 2080, y + 54 + k * .569840 % 1 * 126
         if ax < xp - 40 or k % 9 == 0:
             pen.circle((ax + 3 * math.sin(sc.t * 5 + k), ay + 3 * math.cos(sc.t * 4 + k)), 7, fill=TEAL, outline=None)
     # internal frame: piston, connecting rod, lifting rollers, arm

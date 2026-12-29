@@ -377,5 +377,9 @@ def render(video, section, heads, draw, out):
 _FRAME = None
 
 
+def _FRAME_CALL(q):
+    return _FRAME(q)
+
+
 def _raw(k):
     return _FRAME(k).tobytes()
