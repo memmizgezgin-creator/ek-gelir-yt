@@ -53,8 +53,8 @@
  },
  "croydon": {
   "file": "c071/croydon.jpg",
-  "caption": "Croydon pipe, 1845 to 1847, dug up and kept in the museum",
-  "credit": "CROY"
+  "caption": "Croydon pipe of 1845 to 1847, Museum of Croydon",
+  "credit": "Photo: AndyScott, 2018 | CC BY-SA 4.0 | Wikimedia Commons"
  },
  "map_fr": {
   "file": "c071/map_fr.jpg",
@@ -65,7 +65,7 @@
  "house2": {
   "file": "c071/house2.jpg",
   "caption": "Starcross engine house, South Devon",
-  "credit": "H2"
+  "credit": "Photo: Rosser1954, 2017 | CC BY-SA 4.0 | Wikimedia Commons"
  },
  "dawson": {
   "file": "c071/dawson.jpg",
@@ -76,7 +76,7 @@
  "pub": {
   "file": "c071/pub.jpg",
   "caption": "The Atmospheric Railway pub, Starcross",
-  "credit": "PUB"
+  "credit": "Photo: Simon Cobb, 2020 | CC0 | Wikimedia Commons"
  },
  "brunel2": {
   "file": "c071/brunel.jpg",
@@ -106,7 +106,7 @@
  "dawlish": {
   "file": "c071/totnes.jpg",
   "caption": "The line at Totnes, 2013, without a pipe",
-  "credit": "TOT"
+  "credit": "Photo: Rosser1954, 2013 | CC BY-SA 4.0 | Wikimedia Commons"
  },
  "straw": {
   "file": "c071/straw1938.mp4",
