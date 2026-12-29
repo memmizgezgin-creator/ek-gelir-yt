@@ -1,0 +1,138 @@
+# Archive material for the full-length 071. Runs on GitHub Actions only (Commons, archive.org and Gutenberg are closed elsewhere).
+#   python3 fetch071.py find    -> c071/meta.json, small candidates, contact sheets, film list, Brunel chapter VI
+#   python3 fetch071.py get     -> full size files named in want071.json, film sheets and clips named there
+import io, json, re, subprocess, sys, time
+from pathlib import Path
+import requests
+from PIL import Image, ImageDraw
+sys.argv, mode = sys.argv[:1], sys.argv[1]
+sys.path.insert(0, str(Path(__file__).parent))
+import films
+
+HERE = Path(__file__).parent
+OUT = HERE / 'c071'
+OUT.mkdir(exist_ok=True)
+API = 'https://commons.wikimedia.org/w/api.php'
+HDR = {'User-Agent': 'ek-gelir-yt (github.com/memmizgezgin-creator/ek-gelir-yt)'}
+OK = re.compile(r'CC|public domain|\bPD\b|No restrictions', re.I)
+Q = ['incategory:"Atmospheric railways"', 'incategory:"Dalkey Atmospheric Railway"', 'incategory:"Chemin de fer atmosphérique de Saint-Germain"',
+     'incategory:"South Devon Railway"', 'chemin de fer atmosphérique Saint-Germain', 'chemin de fer atmosphérique tube piston', 'Figuier chemin de fer atmosphérique',
+     'atmospheric railway 1845 engraving', 'atmospheric railway Illustrated London News', 'Kingstown Dalkey atmospheric railway', 'London Croydon atmospheric railway',
+     'Dublin Kingstown Railway 1834', 'atmospheric railway Dawlish painting', 'Dawlish railway 1840s', 'Teignmouth railway engraving', 'Starcross atmospheric engine house',
+     'Totnes atmospheric engine house', 'Torquay atmospheric engine house', 'Clegg Samuda patent', 'Samuel Clegg engineer portrait', 'Jacob Samuda', 'George Medhurst',
+     'Robert Stephenson portrait engraving', 'Isambard Kingdom Brunel 1857 Howlett', 'Isambard Kingdom Brunel portrait 1843', 'Robert Mallet engineer', 'Eugène Flachat',
+     'atmosphärische Eisenbahn', 'ferrocarril atmosférico', 'atmospheric railway cartoon Punch', 'atmospheric railway Pim', 'Magdeburg hemispheres engraving',
+     'Great Western Railway broad gauge locomotive 1840s', 'Firefly class locomotive', 'Dainton bank railway', 'Boulton Watt engine engraving 1840s',
+     'Aeromovel Porto Alegre', 'Aeromovel', 'C-13 steam catapult', 'steam catapult trough flight deck maintenance', 'catapult piston aircraft carrier', 'HMS Perseus catapult',
+     'viaduc du Pecq Saint-Germain chemin de fer', 'rampe Saint-Germain chemin de fer gravure 1847', 'tannery engraving 19th century', 'currier leather engraving']
+
+
+def get(url, **kw):
+    for a in range(4):
+        r = requests.get(url, headers=HDR, timeout=90, **kw)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r
+        time.sleep(min(int(r.headers.get('retry-after') or 0) or 12 * (a + 1), 40))
+    r.raise_for_status()
+
+
+plain = lambda s, n: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s or '')).strip()[:n]
+
+
+def info(p):
+    ii = (p.get('imageinfo') or [{}])[0]
+    em = ii.get('extmetadata', {})
+    v = lambda k, n: plain(em.get(k, {}).get('value'), n)
+    return {'title': p['title'], 'license': v('LicenseShortName', 60), 'artist': v('Artist', 120), 'date': v('DateTimeOriginal', 60),
+            'description': v('ImageDescription', 400), 'source': ii.get('descriptionurl'), 'w': ii.get('width', 0), 'h': ii.get('height', 0),
+            'thumb': ii.get('thumburl'), 'url': ii.get('url'), 'mime': ii.get('mime')}
+
+
+def query(**kw):
+    return get(API, params={'action': 'query', 'format': 'json', 'formatversion': 2, 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', **kw}
+               ).json().get('query', {}).get('pages', [])
+
+
+def find():
+    t0, meta, seen = time.time(), [], set()
+    try:
+        t = get('https://www.gutenberg.org/cache/epub/41210/pg41210.txt').text
+        hits = [m.start() for m in re.finditer(r'CHAPTER VI\.', t)]
+        (OUT / 'brunel-ch6.txt').write_text(t[hits[-1]:hits[-1] + 110000] if hits else t[:2000])
+    except Exception as e:
+        print('gutenberg', e)
+    rows = []
+    for q in ['title:("steam catapult")', 'title:(catapult) AND subject:(navy)', '"steam catapult" aircraft carrier', 'title:(tannery OR tanning OR leather) AND collection:prelinger',
+              '"making leather" film', 'title:("steam locomotive") AND collection:prelinger', '"steam pumping engine"', 'title:("empire state express")',
+              'collection:prelinger AND subject:(railroads)', 'title:("black diamond express")', '"atmospheric pressure" film', 'title:(vacuum) AND collection:prelinger', '"beam engine" film']:
+        try:
+            r = requests.get('https://archive.org/advancedsearch.php', headers=HDR, timeout=60, params={'q': f'({q}) AND mediatype:movies', 'rows': 15, 'output': 'json',
+                             'fl[]': ['identifier', 'title', 'year', 'licenseurl', 'creator', 'sponsor', 'publisher', 'collection', 'description'], 'sort[]': 'downloads desc'})
+            for d in r.json()['response']['docs']:
+                rows.append({'q': q, 'id': d['identifier'], 'title': d.get('title'), 'year': d.get('year'), 'pd': films.pd_ok(d), 'desc': str(d.get('description', ''))[:200]})
+        except Exception as e:
+            print('ia', q, e)
+    (OUT / 'films.json').write_text(json.dumps(rows, indent=1))
+    for q in Q:
+        if time.time() - t0 > 1500:
+            break
+        try:
+            pages = query(generator='search', gsrsearch=q, gsrnamespace=6, gsrlimit=20, iiurlwidth=640)
+        except Exception as e:
+            print('query', q, e)
+            continue
+        n = 0
+        for p in sorted(pages, key=lambda p: p.get('index', 99)):
+            m = info(p)
+            if m['title'] in seen or m['mime'] not in ('image/jpeg', 'image/png', 'image/tiff') or not OK.search(m['license']) or m['w'] < 700 or not m['thumb'] or 'geograph' in m['title'].lower():
+                continue
+            seen.add(m['title'])
+            try:
+                time.sleep(1.2)
+                im = Image.open(io.BytesIO(get(m['thumb']).content)).convert('RGB')
+            except Exception as e:
+                print('skip', m['title'], e)
+                continue
+            im.thumbnail((380, 300))
+            m.update(q=q, n=len(meta))
+            meta.append((m, im))
+            n += 1
+            if n == (12 if 'incategory' in q else 5):
+                break
+        print(q, n, flush=True)
+    for k in range(0, len(meta), 25):
+        s = Image.new('RGB', (1950, 1650), (30, 30, 30))
+        for j, (m, im) in enumerate(meta[k:k + 25]):
+            x, y = (j % 5) * 390, (j // 5) * 330
+            s.paste(im, (x, y + 22))
+            ImageDraw.Draw(s).text((x + 4, y + 4), f"{m['n']} {m['title'][5:60]}", fill=(255, 230, 120))
+        s.save(OUT / f'sheet{k // 25}.jpg', quality=80)
+    (OUT / 'meta.json').write_text(json.dumps([m for m, _ in meta], indent=1, ensure_ascii=False))
+
+
+def grab():
+    want = json.loads((HERE / 'want071.json').read_text())
+    got = json.loads((OUT / 'got.json').read_text()) if (OUT / 'got.json').exists() else {}
+    for key, title in want['images'].items():
+        if key in got and got[key]['title'] == title:
+            continue
+        time.sleep(2)
+        m = info(query(titles=title, iiurlwidth=2400)[0])
+        im = Image.open(io.BytesIO(get(m['thumb'] or m['url']).content)).convert('RGB')
+        im.thumbnail((2400, 2000))
+        im.save(OUT / f'{key}.jpg', quality=88)
+        got[key] = {k: m[k] for k in ('title', 'license', 'artist', 'date', 'description', 'source')}
+        print(key, title, im.size, flush=True)
+        (OUT / 'got.json').write_text(json.dumps(got, indent=1, ensure_ascii=False))
+    if want.get('film_ids'):
+        films.fetch(want['film_ids'])
+        for f in Path('out/films').glob('*-sheet-*.jpg'):
+            (OUT / f.name).write_bytes(f.read_bytes())
+        (OUT / 'film-credits.json').write_bytes(Path('out/films/credits.json').read_bytes())
+        for c in want.get('clips', []):
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(c['start']), '-t', str(c['dur']), '-i', f"out/films/{c['id']}.mp4", '-an',
+                            '-vf', 'fps=24,scale=960:-2', '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', str(OUT / f"{c['name']}.mp4")], check=False)
+
+
+{'find': find, 'get': grab}[mode]()

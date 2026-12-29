@@ -1,11 +1,11 @@
 name: lta-pilot
 
 # Private style pilot. Fetches openly licensed archive candidates (Commons is only reachable from Actions).
-# Rendering is done with lta-pilot/render_pilot.py. Nothing is uploaded to YouTube and no pipeline file is touched.
+# Clips and stills of the two short pilots are already committed (archive/clips.py, archive/fetch.py). Nothing is uploaded to YouTube and no pipeline file is touched.
 on:
   push:
     branches: [claude/project-thread-x7ypv9]
-    paths: ["lta-pilot/archive/*.py", "lta-pilot/archive/clips.json", ".github/workflows/lta-pilot.yml"]
+    paths: ["lta-pilot/archive/fetch071.py", "lta-pilot/archive/want071.json", ".github/workflows/lta-pilot.yml"]
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ permissions:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,12 +22,11 @@ jobs:
           python-version: "3.12"
       - run: pip install -q pillow requests
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-      - name: Public domain machine shop films (contact sheets, later the picked clips)
-        run: python3 lta-pilot/archive/clips.py
-      - name: Commons stills
-        timeout-minutes: 8
-        continue-on-error: true
-        run: test -d lta-pilot/archive/candidates || python3 -u lta-pilot/archive/fetch.py
+      - name: Archive material for the full 071 (first the candidates, then the picks in want071.json)
+        timeout-minutes: 35
+        run: |
+          if [ -f lta-pilot/archive/want071.json ]; then m=get; else m=find; fi
+          python3 -u lta-pilot/archive/fetch071.py $m
       - name: Commit candidates to the pilot branch
         if: always()
         run: |
