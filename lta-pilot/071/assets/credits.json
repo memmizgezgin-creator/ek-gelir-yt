@@ -1,16 +1,30 @@
 [
  {
   "file": "archive-1.jpg",
-  "title": "File:Illustration of the underground tunneling machine - driving the machine ahead from Illustrated description of the Broadway underground railway (1872) by New York Parcel Dispatch Company.jpg",
-  "artist": "Rawpixel Ltd",
-  "license": "CC BY 2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Illustration_of_the_underground_tunneling_machine_-_driving_the_machine_ahead_from_Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.jpg"
+  "title": "File:Broad Gauge atmospheric railway pipe, Didcot Railway Centre, Oxfordshire.jpg",
+  "artist": "Rosser1954",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Broad_Gauge_atmospheric_railway_pipe,_Didcot_Railway_Centre,_Oxfordshire.jpg"
  },
  {
   "file": "archive-2.jpg",
-  "title": "File:Illustrated description of the Broadway underground railway (1872) by New York Parcel Dispatch Company., digitally enhanced by rawpixel-com 6.jpg",
-  "artist": "Rawpixel",
+  "title": "File:Brunel's Atmospheric Railway section of pipe.jpg",
+  "artist": "Deben Dave at English Wikipedia",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Brunel%27s_Atmospheric_Railway_section_of_pipe.jpg"
+ },
+ {
+  "file": "archive-3.jpg",
+  "title": "File:Broad Gauge track and atmospheric railway pipe, Didcot Railway Centre, Oxfordshire.jpg",
+  "artist": "Rosser1954",
   "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Illustrated_description_of_the_Broadway_underground_railway_(1872)_by_New_York_Parcel_Dispatch_Company.,_digitally_enhanced_by_rawpixel-com_6.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Broad_Gauge_track_and_atmospheric_railway_pipe,_Didcot_Railway_Centre,_Oxfordshire.jpg"
+ },
+ {
+  "file": "archive-4.jpg",
+  "title": "File:Samuda Armospheric pipe.png",
+  "artist": "J. W. Lowry",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Samuda_Armospheric_pipe.png"
  }
 ]
