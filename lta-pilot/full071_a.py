@@ -276,9 +276,6 @@ def f(b, im):
 def f(b, im):
     still(b, im, 'pipe1')
     pen = Pen(im)
-    for k in range(9):
-        v = (b.T * .9 + k / 9) % 1
-        pen.arrow((830 + k * 26 + 60 * (1 - v), 420), (820 + k * 14, 470 + 40 * v), AIR, 5, 1, 16) if 0 else None
     pen.tag((960, 300), 'A LEAK HERE STOPS THE TRAIN', b.p(.4), RED, 36)
 
 

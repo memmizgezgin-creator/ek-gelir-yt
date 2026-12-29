@@ -70,8 +70,8 @@ def devon(pen, b, u1=1.0, u2=1.0, names=True):
     for k in range(9):
         x, y = 560 + (k % 5) * 90, 430 + (k // 5) * 90 + (k % 2) * 30
         pen.line([(x - 40, y + 20), (x, y - 26), (x + 40, y + 20)], MUT, 5)
-    pen.text((760, 360), 'Dartmoor', 'serif', 42, MUT)
-    a = [(1420, 360), (1440, 440), (1470, 545), (1420, 620), (1330, 660), (1230, 670)]
+    pen.text((820, 590), 'Dartmoor', 'serif', 42, MUT)
+    a = [(1440, 350), (1428, 430), (1444, 490), (1478, 545), (1425, 625), (1330, 660), (1230, 670)]
     c = [(1230, 670), (1110, 700), (980, 690), (820, 740), (640, 760), (450, 800)]
     pen.line(part(a, u1), INK, 12)
     if u2 > 0:
@@ -250,7 +250,7 @@ def f(b, im):
     v = b.at(1, .35)
     pen.cross((960, 626), 120, v, width=26)
     pen.tag((960, 300), 'ANOTHER TRACK CANNOT CROSS', b.at(1, .3), RED, 44)
-    pen.leader((400, 930), (500, 560), 'THE PIPE IS IN THE WAY', b.p(.4), INK, 36)
+    pen.leader((400, 950), (420, 700), 'THE PIPE IS IN THE WAY', b.p(.4), INK, 36)
 
 
 def flyover(pen, b, x_train=None, men=False, loco=False, drop=0.0):
@@ -502,8 +502,8 @@ full(6, 2, 'dawson')
 def f(b, im):
     pen = Pen(im)
     devon(pen, b, ease(b.p(0, 3.2)), 0)
-    pen.tag((700, 330), 'SEPT 1847: PUBLIC AIR TRAINS', b.p(.1), TEAL, 38)
-    pen.tag((700, 480), 'WINTER: ALL THE WAY TO NEWTON', b.p(2.0), TEAL, 34)
+    pen.tag((700, 290), 'SEPT 1847: PUBLIC AIR TRAINS', b.p(.1), TEAL, 38)
+    pen.tag((700, 380), 'WINTER: ALL THE WAY TO NEWTON', b.p(2.0), TEAL, 34)
 
 
 @shot(6, 3)
@@ -740,7 +740,7 @@ def f(b, im):
         if k in (3, 4):
             continue
         pen.line([(580, 400 + k * 62), (1340 - (k * 83) % 220, 400 + k * 62)], (200, 196, 184), 14, round_=False)
-    pen.text((960, 612), '"...rats chewed through leather valves"', 'serif', 40, RED)
+    pen.text((960, 612), 'Rats ate the leather valve', 'serif', 46, RED)
     pen.line(part([(560, 652), (1360, 648)], b.p(1.0, .8)), RED, 6)
     pen.tag((1500, 420), 'TRUE?', b.at(6), RED, 70)
 
@@ -764,7 +764,7 @@ def f(b, im):
         if k < n:
             pen.text((560, 530 + k * 64), l, 'serif', 40, INK, 'lm')
     pen.tag((1600, 340), 'BRUNEL', b.p(.6), RED, 42)
-    pen.tag((1600, 900), 'IN PRINT SINCE 1870', b.at(8), TEAL, 32)
+    pen.tag((1660, 900), 'IN PRINT SINCE 1870', b.at(8), TEAL, 32)
 
 
 @shot(7, 9)
@@ -780,7 +780,6 @@ def f(b, im):
         if v:
             pen.line(part([(600, y), (616, y + 18), (644, y - 26)], ease(v)), TEAL if k < 4 else GOLD, 12)
             pen.text((700, y), w, 'serif', 52, INK, 'lm')
-    k = int(b.t * 1.6) % 5
 
 
 @shot(7, 13)

@@ -453,8 +453,8 @@ def s3(sc, im):
     for j in range(12):
         v = ease((sc.t - sc.at(4, .3) - j * .09) / .45)
         if v > 0:
-            x, y = 1170 + (j % 4) * 180, 460 + (j // 4) * 155
-            ribbon(pen, spiral((x, lerp(y - 110, y, v)), 40, 48, .78, start=.6 + j * .5, n=50), 36)
+            x, y = 1170 + (j % 4) * 180, 500 + (j // 4) * 145
+            ribbon(pen, spiral((x, lerp(y - 60, y, v)), 40, 48, .78, start=.6 + j * .5, n=50), 36)
     pen.tag((960, 940), 'THE TOOL SHAPES ITS OWN WASTE', sc.u(4, .55), INK, 34)
 
 

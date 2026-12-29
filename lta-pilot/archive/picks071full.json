@@ -79,5 +79,41 @@
   "fit": 0,
   "caption": "stub",
   "credit": "stub"
+ },
+ "brunel2": {
+  "file": "c071/carriage2.jpg",
+  "fit": 1,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "carrier": {
+  "file": "c071/totnes.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "catapult": {
+  "file": "c071/totnes.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "perseus": {
+  "file": "c071/totnes.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "aeromovel": {
+  "file": "c071/jakarta.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "dawlish": {
+  "file": "c071/totnes.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
  }
 }
