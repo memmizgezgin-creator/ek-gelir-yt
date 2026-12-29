@@ -15,10 +15,13 @@ from common import MODELS, OUT, find_script, log, parse_script, save_json, speak
 
 SR = 24000
 # One narrator for every video (Murat, 2026-12-29): Kokoro am_michael alone, no blend and no second engine,
-# so the voice cannot differ between videos. The script's "voice:" key is ignored; "speed:" scales the tempo.
+# so the voice cannot differ between videos. The script's "voice:" and "speed:" keys are ignored.
 NARRATOR = "am_michael"
 LANG = "en-us"
 BASE_SPEED = 0.95
+# Delivery pace for every video (Murat, 2026-12-29): each sentence is time-stretched by this factor (ffmpeg atempo),
+# same pitch, pauses keep their length. Not Kokoro's own speed setting, which is not linear (1.25 gave 1.18).
+TEMPO = 1.25
 PAUSE_SENT = 0.25           # normal sentence break
 PAUSE_BEFORE_PUNCH = 0.55   # before a short line (8 words or fewer), so it lands
 PAUSE_QUESTION = 0.7
@@ -51,10 +54,18 @@ def wrap_caption(text: str, width: int = 42) -> list[str]:
     return ["\n".join(lines[i:i + 2]) for i in range(0, len(lines), 2)]
 
 
-def sentence_speed(sent: str, speed: float) -> float:
+def stretch(audio: np.ndarray) -> np.ndarray:
+    """TEMPO times faster at the same pitch."""
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                        "-af", f"atempo={TEMPO}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                       input=audio.astype(np.float32).tobytes(), capture_output=True, check=True)
+    return np.frombuffer(p.stdout, dtype=np.float32)
+
+
+def sentence_speed(sent: str) -> float:
     """Short punch lines a bit slower, long ones a bit quicker."""
     n = len(sent.split())
-    return BASE_SPEED * speed * (0.94 if n <= 8 else 1.02 if n >= 18 else 1.0)
+    return BASE_SPEED * (0.94 if n <= 8 else 1.02 if n >= 18 else 1.0)
 
 
 def pause_after(sent: str, nxt: str) -> float:
@@ -81,7 +92,6 @@ def build(vid: str) -> None:
     from kokoro_onnx import Kokoro
 
     script = parse_script(find_script(vid))
-    speed = float(script.meta.get("speed", 1.0))
     model = MODELS / "kokoro-v1.0.onnx"
     voices = MODELS / "voices-v1.0.bin"
     if not model.exists() or not voices.exists():
@@ -100,10 +110,10 @@ def build(vid: str) -> None:
         for pi, par in enumerate(sec.paragraphs):
             sents = split_sentences(par)
             for si, sent in enumerate(sents):
-                audio, sr = kokoro.create(speakable(sent), voice=NARRATOR, speed=sentence_speed(sent, speed), lang=LANG)
+                audio, sr = kokoro.create(speakable(sent), voice=NARRATOR, speed=sentence_speed(sent), lang=LANG)
                 if sr != SR:
                     fail(f"unexpected sample rate {sr}")
-                audio = audio.astype(np.float32)
+                audio = stretch(audio)
                 dur = len(audio) / SR
                 parts = wrap_caption(sent)
                 total_chars = sum(len(p) for p in parts)
