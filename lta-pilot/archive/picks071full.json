@@ -1,9 +1,83 @@
 {
- "pipe1": {"file": "c071/pipe1.jpg", "caption": "South Devon Railway pipe and track, Didcot Railway Centre", "credit": "Photo: Rosser1954, 2019 | CC BY-SA 4.0 | Wikimedia Commons"},
- "pipe2": {"file": "c071/pipe2.jpg", "caption": "Section of Brunel's pipe, slot at the top", "credit": "Photo: Deben Dave | Public domain | Wikimedia Commons"},
- "house": {"file": "c071/house.jpg", "caption": "Starcross engine house, South Devon, as it stands today", "credit": "Photo: Steve Knight, 2025 | CC BY 4.0 | Wikimedia Commons"},
- "valve": {"file": "c071/valve.jpg", "fit": 1, "caption": "Clegg and Samuda's pipe and valve, drawn 1841", "credit": "J. W. Lowry | Public domain | Wikimedia Commons"},
- "carriage": {"file": "c071/carriage.jpg", "fit": 1, "caption": "Carriage over its pipe, Saint-Germain line, France", "credit": "Engraving from Louis Figuier, 19th century | Public domain | Wikimedia Commons"},
- "carriage2": {"file": "c071/carriage2.jpg", "fit": 1, "caption": "Atmospheric carriage at Saint-Germain, from a German book of inventions", "credit": "19th century engraving | Public domain | Wikimedia Commons"},
- "express": {"file": "c071/carriage.jpg", "fit": 1, "caption": "stub", "credit": "stub"}
+ "pipe1": {
+  "file": "c071/pipe1.jpg",
+  "caption": "South Devon Railway pipe and track, Didcot Railway Centre",
+  "credit": "Photo: Rosser1954, 2019 | CC BY-SA 4.0 | Wikimedia Commons"
+ },
+ "pipe2": {
+  "file": "c071/pipe2.jpg",
+  "caption": "Section of Brunel's pipe, slot at the top",
+  "credit": "Photo: Deben Dave | Public domain | Wikimedia Commons"
+ },
+ "house": {
+  "file": "c071/house.jpg",
+  "caption": "Starcross engine house, South Devon, as it stands today",
+  "credit": "Photo: Steve Knight, 2025 | CC BY 4.0 | Wikimedia Commons"
+ },
+ "valve": {
+  "file": "c071/valve.jpg",
+  "fit": 1,
+  "caption": "Clegg and Samuda's pipe and valve, drawn 1841",
+  "credit": "J. W. Lowry | Public domain | Wikimedia Commons"
+ },
+ "carriage": {
+  "file": "c071/carriage.jpg",
+  "fit": 1,
+  "caption": "Carriage over its pipe, Saint-Germain line, France",
+  "credit": "Engraving from Louis Figuier, 19th century | Public domain | Wikimedia Commons"
+ },
+ "carriage2": {
+  "file": "c071/carriage2.jpg",
+  "fit": 1,
+  "caption": "Atmospheric carriage at Saint-Germain, from a German book of inventions",
+  "credit": "19th century engraving | Public domain | Wikimedia Commons"
+ },
+ "express": {
+  "file": "c071/carriage.jpg",
+  "fit": 1,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "brunel": {
+  "file": "c071/carriage2.jpg",
+  "fit": 1,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "stephenson": {
+  "file": "c071/carriage.jpg",
+  "fit": 1,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "croydon": {
+  "file": "c071/croydon.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "map_fr": {
+  "file": "c071/map_fr.jpg",
+  "fit": 1,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "house2": {
+  "file": "c071/house2.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "dawson": {
+  "file": "c071/totnes.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ },
+ "pub": {
+  "file": "c071/pub.jpg",
+  "fit": 0,
+  "caption": "stub",
+  "credit": "stub"
+ }
 }

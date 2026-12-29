@@ -749,7 +749,7 @@ def f(b, im):
     x = lerp(980, 1560, b.u)
     pen = Pen(im, 1.75, (x - 330, 690), (960, 640))
     lift, xp, ry = valve_side(pen, b.sc, x)
-    pen.leader((430, 330), (x - 300, ry), 'PRESSED SHUT', b.at(19, .4), RED, 42)
+    pen.leader((1240, 330), (x - 300, ry), 'PRESSED SHUT', b.at(19, .4), RED, 42)
     # heater: a long hot iron pulled behind
     hx = x - 560
     pen.line([(hx, 470), (hx, 640)], DARK, 12)
@@ -794,7 +794,8 @@ def f(b, im):
     pen.line(th, SEA, 58)
     pen.line(th, mix(SEA, WHITE, .4), 16)
     for k in range(60):
-        pen.rect((980 + (k * 71) % 560, 430 + (k * 47) % 180, 1010 + (k * 71) % 560, 452 + (k * 47) % 180), fill=mix(BRICK, BG, .5), width=2)
+        hx, hy = 1000 + k * .754878 % 1 * 540, 440 + k * .56984 % 1 * 160
+        pen.rect((hx, hy, hx + 26, hy + 20), fill=mix(BRICK, BG, .5), width=2)
     pen.text((1280, 400), 'LONDON', 'serifb', 54, INK)
     pen.text((1600, 780), 'Thames', 'serif', 34, TEAL)
     pen.line(part([(560, 360), (610, 440), (640, 560)], b.p(1.6, 1.0)), RED, 14)
