@@ -11,6 +11,10 @@ A Short waits in the queue until its long video is public (upload.json publish_a
 private video. The API cannot set a Short's Related video or pin a comment; the daily Studio task does both from
 the docs/studio-queue.md table.
 
+A film whose picture is not 16:9 footage with captions at the bottom (the drawn films) gives per pick "crop_y"
+(top of the 770 row picture band) and "crops": [[film second, x, width], ...], one window per shot, chosen by
+looking at the frames so no label is cut.
+
 Input: out/<id>/shorts.json (picked by Claude, prompts/shorts-pick.md), out/<id>/timeline.json, out/<id>/upload.json.
 The vertical frame: blurred fill, the 16:9 picture in the middle (its old small captions cropped away), a hook title
 on top, large word-by-word captions below, and a "full story on the channel" line.
@@ -36,11 +40,13 @@ SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 QUEUE = ROOT / "shorts" / "queue.json"
 MIN_S, MAX_S = 30.0, 56.0   # plus the CTA_S end card, total stays under 60 s; Studio 2026-12-03: 50-55 s Shorts retain best on this channel
 FG_CROP_W, FG_CROP_H = 1920, 790   # top 790 rows (the long video's own captions sit below), a little trimmed at the sides
+BOX_Y, BOX_H = 540, 850  # per-shot crops: the box the picture is centred in
+BOX_CAP_MARGIN_V = 400
 FG_Y = 610               # where the picture sits in the vertical frame
 CAP_MARGIN_V = 500       # captions: bottom margin in the 1920 high frame
 
 
-def overlay_png(hook: str, dst: Path) -> None:
+def overlay_png(hook: str, dst: Path, tag_y: int = 0) -> None:
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     words = hook.upper().split()
@@ -68,7 +74,7 @@ def overlay_png(hook: str, dst: Path) -> None:
     f2 = ImageFont.truetype(SERIF_BOLD, 40)
     tag = "Full story on Lost Tool Archive"
     tw = d.textlength(tag, font=f2)
-    d.text(((W - tw) / 2, FG_Y + round(FG_CROP_H * W / FG_CROP_W) + 28), tag, font=f2, fill=(235, 230, 220), stroke_width=3, stroke_fill=(0, 0, 0))
+    d.text(((W - tw) / 2, tag_y or FG_Y + round(FG_CROP_H * W / FG_CROP_W) + 28), tag, font=f2, fill=(235, 230, 220), stroke_width=3, stroke_fill=(0, 0, 0))
     img.save(dst)
 
 
@@ -119,13 +125,13 @@ def ass_time(t: float) -> str:
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def captions_ass(sents: list[dict], t0: float, dst: Path) -> None:
+def captions_ass(sents: list[dict], t0: float, dst: Path, margin_v: int = CAP_MARGIN_V) -> None:
     """Word groups of up to 3 words, timed by character share inside each sentence."""
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n"
             "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
             "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
             "Alignment, MarginL, MarginR, MarginV, Encoding\n"
-            f"Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,70,70,{CAP_MARGIN_V},1\n\n"
+            f"Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,70,70,{margin_v},1\n\n"
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ev = []
     for s in sents:
@@ -152,6 +158,28 @@ def clamp(pick: dict, sents: list[dict]) -> tuple[int, int]:
     return a, b
 
 
+def picture_filter(pick: dict, t0: float, dur: float) -> str:
+    """[0:v] -> [v1]: blurred fill with the picture on top, either the fixed 16:9 window or one window per shot."""
+    crops = pick.get("crops")
+    if not crops:
+        # both layers come from the top 790 rows, so the long video's own captions never show, not even blurred
+        return (f"[0:v]crop={FG_CROP_W}:{FG_CROP_H}:{(1920 - FG_CROP_W) // 2}:0,split[a][b];"
+                f"[a]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
+                f"[b]scale={W}:-2[fg];"
+                f"[bg][fg]overlay=0:{FG_Y}[v1];")
+    y = int(pick["crop_y"])
+    starts = [min(max(0.0, c[0] - t0), dur) for c in crops]
+    starts[0] = 0.0
+    out = f"[0:v]crop=1920:770:0:{y},split={len(crops) + 1}[a]" + "".join(f"[s{i}]" for i in range(len(crops))) + ";"
+    out += f"[a]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
+    for i, (_, x, w) in enumerate(crops):
+        end = f":end={starts[i + 1]:.3f}" if i + 1 < len(crops) else ""
+        out += (f"[s{i}]trim=start={starts[i]:.3f}{end},setpts=PTS-STARTPTS,crop={w}:770:{x}:0,scale={W}:-2,setsar=1,"
+                f"format=rgba,pad={W}:{BOX_H}:0:(oh-ih)/2:color=black@0[f{i}];")
+    out += "".join(f"[f{i}]" for i in range(len(crops))) + f"concat=n={len(crops)}:v=1:a=0[fg];"
+    return out + f"[bg][fg]overlay=0:{BOX_Y}[v1];"
+
+
 def render(vid: str, src: Path) -> None:
     tl = load_json(OUT / vid / "timeline.json")
     picks = load_json(OUT / vid / "shorts.json")
@@ -171,31 +199,36 @@ def render(vid: str, src: Path) -> None:
             log(f"{vid} short {n}: skipped, it says a year and this episode's voice reads years badly")
             continue
         t0, t1 = sents[a]["start"] - 0.15, sents[b]["end"] + 0.45
+        boxed = bool(p.get("crops"))
+        if boxed and b + 1 < len(sents):
+            t1 = min(t1, sents[b + 1]["start"] - 0.08)   # never end (and freeze) on the next shot
         dur = t1 - t0
+        fade = 0.18 if boxed else 0.5   # the clipped tail is short: keep the last word
         png, ass, cta = dst_dir / f"overlay-{n}.png", dst_dir / f"cap-{n}.ass", dst_dir / f"cta-{n}.png"
-        overlay_png(p["hook"], png)
+        overlay_png(p["hook"], png, BOX_Y - 62 if boxed else 0)
         cta_png(vid, cta, p.get("question", ""))
-        captions_ass(sents[a:b + 1], t0, ass)
+        captions_ass(sents[a:b + 1], t0, ass, BOX_CAP_MARGIN_V if boxed else CAP_MARGIN_V)
         out = dst_dir / f"{vid}-short-{n}.mp4"
-        # both layers come from the top 790 rows, so the long video's own captions never show, not even blurred
-        filt = (f"[0:v]crop={FG_CROP_W}:{FG_CROP_H}:{(1920 - FG_CROP_W) // 2}:0,split[a][b];"
-                f"[a]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[bg];"
-                f"[b]scale={W}:-2[fg];"
-                f"[bg][fg]overlay=0:{FG_Y}[v1];[v1][1:v]overlay=0:0[v2];"
+        filt = (picture_filter(p, t0, dur) +
+                f"[v1][1:v]overlay=0:0[v2];"
                 f"[v2]subtitles={ass}[v3];"
                 f"[v3]tpad=stop_mode=clone:stop_duration={CTA_S}[v4];"
                 f"[v4][2:v]overlay=0:0:enable='gte(t,{dur:.2f})'[v];"
-                f"[0:a]afade=t=in:d=0.25,afade=t=out:st={dur - 0.5:.2f}:d=0.5,apad=pad_dur={CTA_S}[aud]")
+                f"[0:a]afade=t=in:d=0.25,afade=t=out:st={dur - fade:.2f}:d={fade},apad=pad_dur={CTA_S}[aud]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", str(src),
                         "-i", str(png), "-i", str(cta), "-filter_complex", filt, "-map", "[v]", "-map", "[aud]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-r", "30",
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)], check=True)
         log(f"{vid} short {n}: {dur:.1f}s sentences {a}-{b} -> {out.name}")
         key = f"{vid}-{n}"
-        queue = [q for q in queue if q["key"] != key or q.get("status") == "posted"]
-        if not any(q["key"] == key for q in queue):
-            queue.append({"key": key, "id": vid, "n": n, "file": out.name, "title": p["title"].strip(),
-                          "hook": p["hook"], "seconds": round(dur, 1), "status": "pending"})
+        old = next((i for i, q in enumerate(queue) if q["key"] == key), None)
+        if old is None or queue[old].get("status") != "posted":
+            entry = {"key": key, "id": vid, "n": n, "file": out.name, "title": p["title"].strip(),
+                     "hook": p["hook"], "seconds": round(dur, 1), "status": "pending"}
+            if old is None:
+                queue.append(entry)
+            else:
+                queue[old] = entry   # a re-render keeps its place in the queue
     save_json(QUEUE, queue)
 
 

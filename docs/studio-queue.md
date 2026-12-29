@@ -88,5 +88,8 @@ Do these only once the video is public. Status: todo.
 
 - End screen (last 20 s): video element -> 077 long (cXYQfGvkmws, "A Drum Spun at 50 MPH"), plus subscribe.
 - Test & Compare (thumbnail): out/071/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg. Then add 071 to the compared list in section 2.
+- Shorts 071-1..3 (queued 29 Dec, shorts-post uploads them one a day only after the long video is public; rows appear in
+  the section 3 table by themselves): for each, set Related video -> 071 (9BMP6cu-_kw) and pin our own comment
+  "The answer is in the full story: https://youtu.be/9BMP6cu-_kw".
 - Pin the comment question (comment_question in scripts/071-atmospheric-railway.md). The API could not post it while the video was
   private: run the engage workflow (ids=071) first, or post it by hand, then pin it (three dots > Pin).

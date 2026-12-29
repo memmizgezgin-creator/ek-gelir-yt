@@ -49,6 +49,13 @@ jobs:
             ls -la long/$id
           done
 
+      - name: Anything to pick?
+        id: need
+        run: |
+          need=false
+          for id in ${{ github.event.inputs.ids }}; do [ -f out/$id/shorts.json ] || need=true; done
+          echo "pick=$need" >> "$GITHUB_OUTPUT"
+
       - name: Pick prompt
         id: p
         run: |
@@ -76,7 +83,7 @@ jobs:
           done
 
       - name: Pick moments (Claude, Max subscription) [fallback]
-        if: env.HAS_GEMINI != 'true' || steps.gem_pick.outcome != 'success'
+        if: steps.need.outputs.pick == 'true' && (env.HAS_GEMINI != 'true' || steps.gem_pick.outcome != 'success')
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
