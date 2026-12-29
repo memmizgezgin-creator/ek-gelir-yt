@@ -1,0 +1,1264 @@
+{
+  "sections": [
+    {
+      "index": 1,
+      "title": "Why does pulling cotton make thread?",
+      "images": [
+        "rollers",
+        "drafting",
+        "mill"
+      ],
+      "start": 1.0,
+      "end": 50.348
+    },
+    {
+      "index": 2,
+      "title": "What do the rollers really do?",
+      "images": [
+        "drafting",
+        "rollers",
+        "frame"
+      ],
+      "start": 50.348,
+      "end": 182.315
+    },
+    {
+      "index": 3,
+      "title": "Where does the strength come from?",
+      "images": [
+        "flyer",
+        "twist",
+        "bobbin"
+      ],
+      "start": 182.315,
+      "end": 300.847
+    },
+    {
+      "index": 4,
+      "title": "Who owned the only working copy?",
+      "images": [
+        "arkwright",
+        "strutt",
+        "millfloor"
+      ],
+      "start": 300.847,
+      "end": 402.957
+    },
+    {
+      "index": 5,
+      "title": "Why leave with empty hands?",
+      "images": [
+        "ship",
+        "farmer",
+        "voyage"
+      ],
+      "start": 402.957,
+      "end": 471.845
+    },
+    {
+      "index": 6,
+      "title": "Why did the first machines fail?",
+      "images": [
+        "letter",
+        "jenny",
+        "pawtucket"
+      ],
+      "start": 471.845,
+      "end": 545.693
+    },
+    {
+      "index": 7,
+      "title": "How do you rebuild it from memory?",
+      "images": [
+        "workshop",
+        "wheelwright",
+        "forge"
+      ],
+      "start": 545.693,
+      "end": 654.726
+    },
+    {
+      "index": 8,
+      "title": "Did the mill actually run?",
+      "images": [
+        "oldmill",
+        "waterwheel",
+        "children"
+      ],
+      "start": 654.726,
+      "end": 750.906
+    },
+    {
+      "index": 9,
+      "title": "Where does it still work today?",
+      "images": [
+        "ringframe",
+        "thread",
+        "fabric"
+      ],
+      "start": 750.906,
+      "end": 842.825
+    },
+    {
+      "index": 10,
+      "title": "Theft or progress?",
+      "images": [
+        "ship",
+        "oldmill",
+        "thread"
+      ],
+      "start": 842.825,
+      "end": 884.178
+    }
+  ],
+  "sentences": [
+    {
+      "section": 1,
+      "start": 1.0,
+      "end": 5.096,
+      "text": "A thin white thread pulls tight onto a spinning bobbin, and holds."
+    },
+    {
+      "section": 1,
+      "start": 5.896,
+      "end": 10.419,
+      "text": "A moment ago it was a fat rope of fluff, pulled apart by rollers."
+    },
+    {
+      "section": 1,
+      "start": 11.219,
+      "end": 14.845,
+      "text": "So why does pulling cotton fluff apart make strong thread?"
+    },
+    {
+      "section": 1,
+      "start": 16.095,
+      "end": 18.655,
+      "text": "Set one gap wrong, and the strand snaps."
+    },
+    {
+      "section": 1,
+      "start": 18.905,
+      "end": 22.532,
+      "text": "The mill stands still, its water wheel turning for nothing."
+    },
+    {
+      "section": 1,
+      "start": 23.332,
+      "end": 29.625,
+      "text": "Slow rollers, fast rollers, a gap set by the length of one hair, a spinning wire arm."
+    },
+    {
+      "section": 1,
+      "start": 30.425,
+      "end": 35.439,
+      "text": "Pull a wisp from a cotton ball and tug it, and it slides apart in your fingers."
+    },
+    {
+      "section": 1,
+      "start": 35.989,
+      "end": 38.058,
+      "text": "Twist the wisp, and it holds."
+    },
+    {
+      "section": 1,
+      "start": 38.858,
+      "end": 44.661,
+      "text": "The country that had this machine barred anyone from carrying out one part or one drawing."
+    },
+    {
+      "section": 1,
+      "start": 45.211,
+      "end": 48.048,
+      "text": "So what exactly was so hard to copy?"
+    },
+    {
+      "section": 2,
+      "start": 50.348,
+      "end": 52.289,
+      "text": "Pulling does not break cotton."
+    },
+    {
+      "section": 2,
+      "start": 52.839,
+      "end": 54.141,
+      "text": "It slides it."
+    },
+    {
+      "section": 2,
+      "start": 54.391,
+      "end": 59.212,
+      "text": "Cotton fluff is a tangle of tiny hairs, each far shorter than a finger."
+    },
+    {
+      "section": 2,
+      "start": 59.462,
+      "end": 63.281,
+      "text": "In a loose rope they lie crossed and curled in every direction."
+    },
+    {
+      "section": 2,
+      "start": 64.081,
+      "end": 68.881,
+      "text": "Pull gently, and the hairs slide past one another and line up along the pull."
+    },
+    {
+      "section": 2,
+      "start": 69.131,
+      "end": 72.544,
+      "text": "It is like straightening a heap of pencils into a bundle."
+    },
+    {
+      "section": 2,
+      "start": 72.794,
+      "end": 76.165,
+      "text": "Your fingers did exactly that in the cotton ball test."
+    },
+    {
+      "section": 2,
+      "start": 76.965,
+      "end": 81.679,
+      "text": "A machine has to do it again and again, evenly, mile after mile."
+    },
+    {
+      "section": 2,
+      "start": 82.229,
+      "end": 84.853,
+      "text": "So picture pairs of rollers in a row."
+    },
+    {
+      "section": 2,
+      "start": 85.103,
+      "end": 89.519,
+      "text": "Each pair grips the cotton rope the way a clothes wringer grips a sheet."
+    },
+    {
+      "section": 2,
+      "start": 90.319,
+      "end": 92.005,
+      "text": "Here is the key rule."
+    },
+    {
+      "section": 2,
+      "start": 92.255,
+      "end": 95.817,
+      "text": "Each pair turns a little faster than the pair behind it."
+    },
+    {
+      "section": 2,
+      "start": 96.067,
+      "end": 100.398,
+      "text": "The front pair pulls the cotton forward faster than the back pair feeds it."
+    },
+    {
+      "section": 2,
+      "start": 100.648,
+      "end": 103.379,
+      "text": "So the rope gets longer, and it gets thinner."
+    },
+    {
+      "section": 2,
+      "start": 103.629,
+      "end": 106.871,
+      "text": "How much thinner, and why does it not simply tear?"
+    },
+    {
+      "section": 2,
+      "start": 108.121,
+      "end": 111.919,
+      "text": "Say the front pair turns three times as fast as the back pair."
+    },
+    {
+      "section": 2,
+      "start": 112.169,
+      "end": 116.371,
+      "text": "Then the strand comes out three times as long and a third as thick."
+    },
+    {
+      "section": 2,
+      "start": 116.921,
+      "end": 119.204,
+      "text": "Engineers call this drafting."
+    },
+    {
+      "section": 2,
+      "start": 120.004,
+      "end": 122.329,
+      "text": "Now the part that is easy to miss."
+    },
+    {
+      "section": 2,
+      "start": 122.579,
+      "end": 125.801,
+      "text": "The gap between the pairs has to be set just right."
+    },
+    {
+      "section": 2,
+      "start": 126.051,
+      "end": 133.709,
+      "text": "One spinning history puts it plainly: the spacing \"has to be slightly greater than the fiber length to prevent breakage.\""
+    },
+    {
+      "section": 2,
+      "start": 134.509,
+      "end": 135.277,
+      "text": "Why?"
+    },
+    {
+      "section": 2,
+      "start": 135.977,
+      "end": 137.812,
+      "text": "Because of those short hairs."
+    },
+    {
+      "section": 2,
+      "start": 138.062,
+      "end": 142.798,
+      "text": "If the gap is longer than a hair, no hair is held by two pairs at once."
+    },
+    {
+      "section": 2,
+      "start": 143.048,
+      "end": 147.571,
+      "text": "The fast front pair pulls a hair free, and it slides along its neighbours."
+    },
+    {
+      "section": 2,
+      "start": 148.371,
+      "end": 151.656,
+      "text": "If the gap is shorter than a hair, both pairs grip it."
+    },
+    {
+      "section": 2,
+      "start": 151.906,
+      "end": 155.511,
+      "text": "One pulls forward, one holds back, and the hair snaps."
+    },
+    {
+      "section": 2,
+      "start": 156.061,
+      "end": 158.024,
+      "text": "The strand tears into lumps."
+    },
+    {
+      "section": 2,
+      "start": 158.824,
+      "end": 164.712,
+      "text": "So one number, the gap, decides whether the machine draws a smooth strand or a ruin."
+    },
+    {
+      "section": 2,
+      "start": 165.262,
+      "end": 167.033,
+      "text": "Keep that number in mind."
+    },
+    {
+      "section": 2,
+      "start": 167.583,
+      "end": 169.055,
+      "text": "It matters later."
+    },
+    {
+      "section": 2,
+      "start": 169.855,
+      "end": 172.564,
+      "text": "But straight and thin is still not thread."
+    },
+    {
+      "section": 2,
+      "start": 173.114,
+      "end": 175.525,
+      "text": "Touch the strand and it falls apart."
+    },
+    {
+      "section": 2,
+      "start": 176.075,
+      "end": 177.824,
+      "text": "So what makes it hold?"
+    },
+    {
+      "section": 2,
+      "start": 178.524,
+      "end": 180.465,
+      "text": "The obvious guess is wrong."
+    },
+    {
+      "section": 3,
+      "start": 182.315,
+      "end": 184.043,
+      "text": "Here is the surprise."
+    },
+    {
+      "section": 3,
+      "start": 184.593,
+      "end": 186.961,
+      "text": "Pulling does not make the strand strong."
+    },
+    {
+      "section": 3,
+      "start": 187.211,
+      "end": 195.851,
+      "text": "Pulling makes it thin and straight, and a strand fresh from the rollers has almost no twist in it, so almost nothing holds it together."
+    },
+    {
+      "section": 3,
+      "start": 196.651,
+      "end": 198.635,
+      "text": "The strength comes from twist."
+    },
+    {
+      "section": 3,
+      "start": 199.435,
+      "end": 204.705,
+      "text": "Right after the rollers, a wire arm called a flyer circles a spinning bobbin."
+    },
+    {
+      "section": 3,
+      "start": 204.955,
+      "end": 208.283,
+      "text": "It twists the strand and winds it up at the same time."
+    },
+    {
+      "section": 3,
+      "start": 208.533,
+      "end": 214.207,
+      "text": "One more detail: the rollers grip tightly enough that the twist cannot run back into them."
+    },
+    {
+      "section": 3,
+      "start": 214.457,
+      "end": 220.623,
+      "text": "That keeps the twisting below the rollers, and the drawing above them, so the two jobs never fight."
+    },
+    {
+      "section": 3,
+      "start": 221.423,
+      "end": 223.151,
+      "text": "Why does twist work?"
+    },
+    {
+      "section": 3,
+      "start": 223.851,
+      "end": 229.632,
+      "text": "Textile engineers explain that a yarn holds together by friction between its fibres."
+    },
+    {
+      "section": 3,
+      "start": 229.882,
+      "end": 235.578,
+      "text": "Twist squeezes the hairs together, so each one is gripped along its whole length by its neighbours."
+    },
+    {
+      "section": 3,
+      "start": 236.378,
+      "end": 240.666,
+      "text": "To break the thread, you must either slide every hair free or snap it."
+    },
+    {
+      "section": 3,
+      "start": 240.916,
+      "end": 243.839,
+      "text": "More twist means more grip, up to a point."
+    },
+    {
+      "section": 3,
+      "start": 244.089,
+      "end": 247.139,
+      "text": "Past that point the hairs snap instead of slipping."
+    },
+    {
+      "section": 3,
+      "start": 247.939,
+      "end": 249.326,
+      "text": "Think of a rope."
+    },
+    {
+      "section": 3,
+      "start": 249.576,
+      "end": 254.461,
+      "text": "Each strand alone is weak, yet twisted together they hold a ship at anchor."
+    },
+    {
+      "section": 3,
+      "start": 254.711,
+      "end": 259.49,
+      "text": "A cotton thread is the same trick at a tiny scale, with hairs for strands."
+    },
+    {
+      "section": 3,
+      "start": 260.29,
+      "end": 262.167,
+      "text": "You can test it at home."
+    },
+    {
+      "section": 3,
+      "start": 262.417,
+      "end": 265.959,
+      "text": "Pull one thread from the hem of a cotton shirt and untwist it."
+    },
+    {
+      "section": 3,
+      "start": 266.509,
+      "end": 268.813,
+      "text": "It falls into fluff in your fingers."
+    },
+    {
+      "section": 3,
+      "start": 269.613,
+      "end": 271.959,
+      "text": "So that is the answer to the riddle."
+    },
+    {
+      "section": 3,
+      "start": 272.509,
+      "end": 274.685,
+      "text": "Pulling does not make cotton strong."
+    },
+    {
+      "section": 3,
+      "start": 274.935,
+      "end": 277.922,
+      "text": "Pulling lines the hairs up so twist can lock them."
+    },
+    {
+      "section": 3,
+      "start": 278.722,
+      "end": 283.394,
+      "text": "A machine like that is a few rules: a speed step, a gap, a twist."
+    },
+    {
+      "section": 3,
+      "start": 283.644,
+      "end": 286.375,
+      "text": "It sounds small enough to fit in one head."
+    },
+    {
+      "section": 3,
+      "start": 286.925,
+      "end": 289.229,
+      "text": "And that is exactly the danger."
+    },
+    {
+      "section": 3,
+      "start": 290.029,
+      "end": 291.223,
+      "text": "Was it, though?"
+    },
+    {
+      "section": 3,
+      "start": 291.923,
+      "end": 293.651,
+      "text": "Rules are one thing."
+    },
+    {
+      "section": 3,
+      "start": 294.201,
+      "end": 297.039,
+      "text": "Building the parts to those rules is another."
+    },
+    {
+      "section": 3,
+      "start": 297.589,
+      "end": 298.997,
+      "text": "Hold that thought."
+    },
+    {
+      "section": 4,
+      "start": 300.847,
+      "end": 306.991,
+      "text": "The machine was patented in 1769 as a water frame, and a water wheel drove it."
+    },
+    {
+      "section": 4,
+      "start": 307.541,
+      "end": 310.485,
+      "text": "Its best known owner was Richard Arkwright."
+    },
+    {
+      "section": 4,
+      "start": 310.735,
+      "end": 314.873,
+      "text": "His partner, Jedediah Strutt, ran cotton mills in Derbyshire."
+    },
+    {
+      "section": 4,
+      "start": 315.673,
+      "end": 323.14,
+      "text": "Arkwright's mill at Cromford, on the River Derwent, ran one of the first water frames in 1771."
+    },
+    {
+      "section": 4,
+      "start": 323.39,
+      "end": 331.561,
+      "text": "It is counted among the first factories built to house machinery, with a continuous process from raw cotton to finished yarn."
+    },
+    {
+      "section": 4,
+      "start": 332.361,
+      "end": 338.441,
+      "text": "The frame produced stronger, harder yarn than the spinning jenny, an earlier hand-turned machine."
+    },
+    {
+      "section": 4,
+      "start": 338.691,
+      "end": 342.915,
+      "text": "A mill owner with a water frame could undersell almost everyone."
+    },
+    {
+      "section": 4,
+      "start": 343.715,
+      "end": 345.955,
+      "text": "Britain wanted to keep it that way."
+    },
+    {
+      "section": 4,
+      "start": 346.205,
+      "end": 350.813,
+      "text": "The country barred the export of textile machinery and its designs."
+    },
+    {
+      "section": 4,
+      "start": 351.363,
+      "end": 354.968,
+      "text": "Skilled textile workers were forbidden to emigrate."
+    },
+    {
+      "section": 4,
+      "start": 355.218,
+      "end": 360.167,
+      "text": "And the Royal Navy and British agents intercepted most smuggling attempts."
+    },
+    {
+      "section": 4,
+      "start": 360.717,
+      "end": 362.915,
+      "text": "Why would a country go so far?"
+    },
+    {
+      "section": 4,
+      "start": 363.615,
+      "end": 366.239,
+      "text": "Because the machine was the whole advantage."
+    },
+    {
+      "section": 4,
+      "start": 367.039,
+      "end": 371.092,
+      "text": "Now meet a boy named Samuel Slater, from the town of Belper."
+    },
+    {
+      "section": 4,
+      "start": 371.342,
+      "end": 376.142,
+      "text": "Around 1782, at about fourteen, he was working for Strutt."
+    },
+    {
+      "section": 4,
+      "start": 376.392,
+      "end": 382.323,
+      "text": "After his father died, he signed an indenture to learn cotton spinning until he was twenty one."
+    },
+    {
+      "section": 4,
+      "start": 383.123,
+      "end": 387.368,
+      "text": "Before the term ended, he was superintendent of a new Strutt mill."
+    },
+    {
+      "section": 4,
+      "start": 387.618,
+      "end": 390.242,
+      "text": "By the end, he knew the machine inside out."
+    },
+    {
+      "section": 4,
+      "start": 391.042,
+      "end": 392.45,
+      "text": "Here is the puzzle."
+    },
+    {
+      "section": 4,
+      "start": 392.7,
+      "end": 400.657,
+      "text": "How do you move a machine out of a country that searches its ships, when you cannot take one part, one plan, one drawing?"
+    },
+    {
+      "section": 5,
+      "start": 402.957,
+      "end": 406.093,
+      "text": "Slater read a Philadelphia newspaper report."
+    },
+    {
+      "section": 5,
+      "start": 406.343,
+      "end": 413.405,
+      "text": "The Pennsylvania legislature had granted a hundred pounds to a man who designed a textile machine."
+    },
+    {
+      "section": 5,
+      "start": 413.955,
+      "end": 415.661,
+      "text": "He decided to go."
+    },
+    {
+      "section": 5,
+      "start": 416.461,
+      "end": 422.84,
+      "text": "So he left Derbyshire on the first of September, 1789, disguised as a farmer."
+    },
+    {
+      "section": 5,
+      "start": 423.39,
+      "end": 424.99,
+      "text": "He was twenty one."
+    },
+    {
+      "section": 5,
+      "start": 425.54,
+      "end": 427.375,
+      "text": "He carried no drawings."
+    },
+    {
+      "section": 5,
+      "start": 427.625,
+      "end": 431.038,
+      "text": "The only papers he took were his indenture papers."
+    },
+    {
+      "section": 5,
+      "start": 431.838,
+      "end": 436.489,
+      "text": "A search of his bag would find a farmer's clothes and one legal paper."
+    },
+    {
+      "section": 5,
+      "start": 436.739,
+      "end": 441.197,
+      "text": "Everything that mattered was in his head, and nobody can search a head."
+    },
+    {
+      "section": 5,
+      "start": 441.997,
+      "end": 444.813,
+      "text": "The voyage to New York took sixty six days."
+    },
+    {
+      "section": 5,
+      "start": 445.363,
+      "end": 446.899,
+      "text": "Think what that meant."
+    },
+    {
+      "section": 5,
+      "start": 447.449,
+      "end": 450.329,
+      "text": "Two months of sea, no drawings, no notes."
+    },
+    {
+      "section": 5,
+      "start": 450.579,
+      "end": 457.385,
+      "text": "Sixty six days is a long time to repeat rules to yourself: the speed step, the gap, the twist."
+    },
+    {
+      "section": 5,
+      "start": 457.935,
+      "end": 460.772,
+      "text": "Back home, some called him \"Slater the Traitor.\""
+    },
+    {
+      "section": 5,
+      "start": 461.572,
+      "end": 463.641,
+      "text": "Quick guess before the next part."
+    },
+    {
+      "section": 5,
+      "start": 463.891,
+      "end": 469.545,
+      "text": "After about seven years beside this machine, how much of it could you rebuild from memory?"
+    },
+    {
+      "section": 6,
+      "start": 471.845,
+      "end": 476.645,
+      "text": "A new country was waiting for the machine, and it did not have one that worked."
+    },
+    {
+      "section": 6,
+      "start": 477.445,
+      "end": 485.381,
+      "text": "In New York, Slater wrote to Moses Brown, a Rhode Island merchant, on the second of December, 1789."
+    },
+    {
+      "section": 6,
+      "start": 485.631,
+      "end": 493.289,
+      "text": "He had seen the local machinery, \"one card, two machines, two spinning jennies,\" and judged it not worth using."
+    },
+    {
+      "section": 6,
+      "start": 494.089,
+      "end": 497.844,
+      "text": "Brown's family firm, Almy and Brown, had already tried."
+    },
+    {
+      "section": 6,
+      "start": 498.094,
+      "end": 504.409,
+      "text": "In August 1789 they bought a thirty two spindle frame that they could not operate."
+    },
+    {
+      "section": 6,
+      "start": 504.659,
+      "end": 509.907,
+      "text": "They had rough hand frames, a crude carding machine, and a few obsolete jennies."
+    },
+    {
+      "section": 6,
+      "start": 510.457,
+      "end": 512.27,
+      "text": "None made usable yarn."
+    },
+    {
+      "section": 6,
+      "start": 513.07,
+      "end": 515.907,
+      "text": "Brown offered Slater a share of the profits."
+    },
+    {
+      "section": 6,
+      "start": 516.157,
+      "end": 526.44,
+      "text": "Slater went to Pawtucket, looked at the machines, and said: \"These will not do; they are good for nothing in their present condition, nor can they be made to answer.\""
+    },
+    {
+      "section": 6,
+      "start": 527.24,
+      "end": 529.949,
+      "text": "So he had to start again, from nothing."
+    },
+    {
+      "section": 6,
+      "start": 530.199,
+      "end": 534.551,
+      "text": "Could one young man rebuild a whole machine with a borrowed wheelwright?"
+    },
+    {
+      "section": 6,
+      "start": 535.251,
+      "end": 538.281,
+      "text": "In 1790 he signed a contract."
+    },
+    {
+      "section": 6,
+      "start": 538.531,
+      "end": 543.843,
+      "text": "Brown would pay for the machinery in return for half its value and half the profits."
+    },
+    {
+      "section": 7,
+      "start": 545.693,
+      "end": 550.578,
+      "text": "Slater drew the mill in chalk on wood, in the shop of a Pawtucket clothier."
+    },
+    {
+      "section": 7,
+      "start": 550.828,
+      "end": 553.559,
+      "text": "Then he needed people who could make the parts."
+    },
+    {
+      "section": 7,
+      "start": 554.359,
+      "end": 560.14,
+      "text": "Sylvanus Brown, a wheelwright, cut the oak frame and joined it with wooden dowels."
+    },
+    {
+      "section": 7,
+      "start": 560.39,
+      "end": 564.678,
+      "text": "David Wilkinson forged the shafts, the rollers and the card teeth."
+    },
+    {
+      "section": 7,
+      "start": 564.928,
+      "end": 569.771,
+      "text": "He later said the iron was turned \"with hand chisels or tools in lathes.\""
+    },
+    {
+      "section": 7,
+      "start": 570.571,
+      "end": 575.627,
+      "text": "A lathe is a machine that spins a metal bar while a chisel shaves it round."
+    },
+    {
+      "section": 7,
+      "start": 575.877,
+      "end": 579.674,
+      "text": "Those lathes were crude, and the shaving was done by hand."
+    },
+    {
+      "section": 7,
+      "start": 579.924,
+      "end": 584.383,
+      "text": "Yet the rollers had to be round, or the strand would be pulled unevenly."
+    },
+    {
+      "section": 7,
+      "start": 585.183,
+      "end": 588.084,
+      "text": "Remember the gap that decided everything?"
+    },
+    {
+      "section": 7,
+      "start": 588.784,
+      "end": 597.253,
+      "text": "Every roller had to be the right size and set the right distance apart, by hand, with no one in America who had ever built one."
+    },
+    {
+      "section": 7,
+      "start": 598.053,
+      "end": 600.4,
+      "text": "The memory story is half the truth."
+    },
+    {
+      "section": 7,
+      "start": 600.95,
+      "end": 603.211,
+      "text": "Slater was no walking blueprint."
+    },
+    {
+      "section": 7,
+      "start": 603.461,
+      "end": 609.883,
+      "text": "A carding machine, which combs raw cotton into the loose rope that feeds the rollers, would not work."
+    },
+    {
+      "section": 7,
+      "start": 610.683,
+      "end": 614.032,
+      "text": "Slater found the card teeth were spaced too far apart."
+    },
+    {
+      "section": 7,
+      "start": 614.282,
+      "end": 618.997,
+      "text": "He and the cardmaker Pliny Earle reshaped them until the carding worked."
+    },
+    {
+      "section": 7,
+      "start": 619.247,
+      "end": 626.031,
+      "text": "In those weeks, Slater said: \"If I am frustrated in my carding machine, they will think me an impostor.\""
+    },
+    {
+      "section": 7,
+      "start": 626.831,
+      "end": 634.383,
+      "text": "The Wilkinson household, where he lodged, noticed his worry, and Oziel Wilkinson's wife asked whether he was ill."
+    },
+    {
+      "section": 7,
+      "start": 634.933,
+      "end": 637.621,
+      "text": "Slater knew exactly what was at stake."
+    },
+    {
+      "section": 7,
+      "start": 637.871,
+      "end": 645.188,
+      "text": "If his yarn was not as good as English yarn, he said, he would \"throw the whole of what I have attempted over the bridge!\""
+    },
+    {
+      "section": 7,
+      "start": 645.988,
+      "end": 649.935,
+      "text": "So one frozen morning in December decided everything."
+    },
+    {
+      "section": 7,
+      "start": 650.485,
+      "end": 652.426,
+      "text": "What happened when the wheel turned?"
+    },
+    {
+      "section": 8,
+      "start": 654.726,
+      "end": 658.502,
+      "text": "It ran on the twentieth of December, 1790."
+    },
+    {
+      "section": 8,
+      "start": 658.752,
+      "end": 663.744,
+      "text": "The river had frozen, and Slater broke the ice by hand to free the water wheel."
+    },
+    {
+      "section": 8,
+      "start": 663.994,
+      "end": 669.413,
+      "text": "When it turned, the mill produced the first automatically spun cotton yarn in America."
+    },
+    {
+      "section": 8,
+      "start": 670.213,
+      "end": 672.303,
+      "text": "It began with four workers."
+    },
+    {
+      "section": 8,
+      "start": 672.853,
+      "end": 675.883,
+      "text": "Within a month it had nine, mostly children."
+    },
+    {
+      "section": 8,
+      "start": 676.133,
+      "end": 679.653,
+      "text": "Child labor was not yet the abuse it later became."
+    },
+    {
+      "section": 8,
+      "start": 679.903,
+      "end": 685.556,
+      "text": "But it was already built into the mill from the first month, and it grew harsher as the mills grew."
+    },
+    {
+      "section": 8,
+      "start": 686.356,
+      "end": 687.785,
+      "text": "So did it pay off?"
+    },
+    {
+      "section": 8,
+      "start": 688.485,
+      "end": 693.115,
+      "text": "Slater had a new question to answer: how far could this one machine go?"
+    },
+    {
+      "section": 8,
+      "start": 694.365,
+      "end": 703.73,
+      "text": "Three years later Slater and Brown opened the first Pawtucket factory, the first successful water powered roller spinning mill in the United States."
+    },
+    {
+      "section": 8,
+      "start": 704.28,
+      "end": 707.501,
+      "text": "Its Old Mill began with seventy two spindles."
+    },
+    {
+      "section": 8,
+      "start": 707.751,
+      "end": 712.039,
+      "text": "By 1817 it had five thousand one hundred seventy."
+    },
+    {
+      "section": 8,
+      "start": 712.839,
+      "end": 719.623,
+      "text": "In 1791 he married Hannah Wilkinson, who later received a patent for two ply thread."
+    },
+    {
+      "section": 8,
+      "start": 719.873,
+      "end": 729.367,
+      "text": "In 1798 he formed a new company with her father, Oziel Wilkinson, and recruited whole families to live in company housing."
+    },
+    {
+      "section": 8,
+      "start": 729.617,
+      "end": 737.041,
+      "text": "When he died in 1835, he owned thirteen mills and was worth about one point three million dollars."
+    },
+    {
+      "section": 8,
+      "start": 737.841,
+      "end": 742.257,
+      "text": "Andrew Jackson called him the father of American manufactures."
+    },
+    {
+      "section": 8,
+      "start": 742.507,
+      "end": 749.056,
+      "text": "Slater answered: \"I suppose that I gave out the psalm, and they have been singing to the tune ever since.\""
+    },
+    {
+      "section": 9,
+      "start": 750.906,
+      "end": 752.762,
+      "text": "Does any of this still matter?"
+    },
+    {
+      "section": 9,
+      "start": 753.462,
+      "end": 758.134,
+      "text": "Here is where I come in, as an engineer talking to a curious friend."
+    },
+    {
+      "section": 9,
+      "start": 758.384,
+      "end": 763.739,
+      "text": "The shirt you are wearing is probably made of thread that went through this exact idea."
+    },
+    {
+      "section": 9,
+      "start": 764.539,
+      "end": 768.08,
+      "text": "A modern ring spinning machine still has drafting rollers."
+    },
+    {
+      "section": 9,
+      "start": 768.33,
+      "end": 774.453,
+      "text": "The back roller steadies the loose rope, and the faster front rollers draw it out and line up the fibres."
+    },
+    {
+      "section": 9,
+      "start": 774.703,
+      "end": 777.455,
+      "text": "Then a small ring and traveller put in the twist."
+    },
+    {
+      "section": 9,
+      "start": 778.255,
+      "end": 787.855,
+      "text": "Think about the sheer number: up to eighteen hundred spindles on one machine, each drawing and twisting its own strand at the same moment, all day."
+    },
+    {
+      "section": 9,
+      "start": 788.405,
+      "end": 790.666,
+      "text": "The rule about the gap still holds."
+    },
+    {
+      "section": 9,
+      "start": 790.916,
+      "end": 795.673,
+      "text": "The hairs are short, so the gaps are still set a little wider than one hair."
+    },
+    {
+      "section": 9,
+      "start": 796.223,
+      "end": 798.271,
+      "text": "Same rule, centuries on."
+    },
+    {
+      "section": 9,
+      "start": 799.071,
+      "end": 801.887,
+      "text": "So what actually changed in two centuries?"
+    },
+    {
+      "section": 9,
+      "start": 802.587,
+      "end": 803.675,
+      "text": "The scale."
+    },
+    {
+      "section": 9,
+      "start": 803.925,
+      "end": 807.851,
+      "text": "Slater's first Old Mill started with seventy two spindles."
+    },
+    {
+      "section": 9,
+      "start": 808.101,
+      "end": 814.565,
+      "text": "A single modern ring frame from the big makers runs up to eighteen hundred twenty four spindles."
+    },
+    {
+      "section": 9,
+      "start": 815.365,
+      "end": 817.221,
+      "text": "Take the finished fabric."
+    },
+    {
+      "section": 9,
+      "start": 817.471,
+      "end": 825.407,
+      "text": "A cotton shirt is a great length of this thread, each hair held in place by friction and nothing else, apart from the weave."
+    },
+    {
+      "section": 9,
+      "start": 825.957,
+      "end": 827.301,
+      "text": "Nothing is glued."
+    },
+    {
+      "section": 9,
+      "start": 828.101,
+      "end": 832.794,
+      "text": "So next time you pull a loose thread from a hem, watch the twist unwind."
+    },
+    {
+      "section": 9,
+      "start": 833.044,
+      "end": 838.868,
+      "text": "The hairs spread, the strand goes soft, and you are looking at what the rollers left behind."
+    },
+    {
+      "section": 9,
+      "start": 839.418,
+      "end": 840.975,
+      "text": "Twist is the lock."
+    },
+    {
+      "section": 10,
+      "start": 842.825,
+      "end": 850.164,
+      "text": "Slater took a banned machine across an ocean in his head, helped by a wheelwright, a blacksmith and a frozen river."
+    },
+    {
+      "section": 10,
+      "start": 850.714,
+      "end": 852.463,
+      "text": "Britain called him a traitor."
+    },
+    {
+      "section": 10,
+      "start": 853.013,
+      "end": 856.213,
+      "text": "America called him the father of its factories."
+    },
+    {
+      "section": 10,
+      "start": 856.763,
+      "end": 859.195,
+      "text": "Was that theft, or was it progress?"
+    },
+    {
+      "section": 10,
+      "start": 859.895,
+      "end": 861.495,
+      "text": "Tell me in the comments."
+    },
+    {
+      "section": 10,
+      "start": 862.295,
+      "end": 869.997,
+      "text": "If this story surprised you, the video on screen now goes deeper into another machine whose secret did not stay put."
+    },
+    {
+      "section": 10,
+      "start": 870.247,
+      "end": 874.151,
+      "text": "Watch it next, and subscribe so you do not miss the next one."
+    },
+    {
+      "section": 10,
+      "start": 874.951,
+      "end": 878.577,
+      "text": "So why does pulling cotton fluff apart make strong thread?"
+    },
+    {
+      "section": 10,
+      "start": 879.277,
+      "end": 882.328,
+      "text": "Pulling lines the hairs up, and twist locks them."
+    }
+  ],
+  "sample_rate": 24000,
+  "duration": 884.178
+}

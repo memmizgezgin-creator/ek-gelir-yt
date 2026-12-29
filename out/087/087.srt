@@ -1,0 +1,1071 @@
+1
+00:00:01,000 --> 00:00:05,096
+A thin white thread pulls tight onto a
+spinning bobbin, and holds.
+
+2
+00:00:05,896 --> 00:00:10,419
+A moment ago it was a fat rope of fluff,
+pulled apart by rollers.
+
+3
+00:00:11,219 --> 00:00:14,845
+So why does pulling cotton fluff apart
+make strong thread?
+
+4
+00:00:16,095 --> 00:00:18,655
+Set one gap wrong, and the strand snaps.
+
+5
+00:00:18,905 --> 00:00:22,532
+The mill stands still, its water wheel
+turning for nothing.
+
+6
+00:00:23,332 --> 00:00:29,326
+Slow rollers, fast rollers, a gap set by
+the length of one hair, a spinning wire
+
+7
+00:00:29,326 --> 00:00:29,625
+arm.
+
+8
+00:00:30,425 --> 00:00:35,439
+Pull a wisp from a cotton ball and tug it,
+and it slides apart in your fingers.
+
+9
+00:00:35,989 --> 00:00:38,058
+Twist the wisp, and it holds.
+
+10
+00:00:38,858 --> 00:00:44,139
+The country that had this machine barred
+anyone from carrying out one part or one
+
+11
+00:00:44,139 --> 00:00:44,661
+drawing.
+
+12
+00:00:45,211 --> 00:00:48,048
+So what exactly was so hard to copy?
+
+13
+00:00:50,348 --> 00:00:52,289
+Pulling does not break cotton.
+
+14
+00:00:52,839 --> 00:00:54,141
+It slides it.
+
+15
+00:00:54,391 --> 00:00:59,212
+Cotton fluff is a tangle of tiny hairs,
+each far shorter than a finger.
+
+16
+00:00:59,462 --> 00:01:03,281
+In a loose rope they lie crossed and
+curled in every direction.
+
+17
+00:01:04,081 --> 00:01:08,881
+Pull gently, and the hairs slide past one
+another and line up along the pull.
+
+18
+00:01:09,131 --> 00:01:12,544
+It is like straightening a heap of pencils
+into a bundle.
+
+19
+00:01:12,794 --> 00:01:16,165
+Your fingers did exactly that in the
+cotton ball test.
+
+20
+00:01:16,965 --> 00:01:21,679
+A machine has to do it again and again,
+evenly, mile after mile.
+
+21
+00:01:22,229 --> 00:01:24,853
+So picture pairs of rollers in a row.
+
+22
+00:01:25,103 --> 00:01:29,519
+Each pair grips the cotton rope the way a
+clothes wringer grips a sheet.
+
+23
+00:01:30,319 --> 00:01:32,005
+Here is the key rule.
+
+24
+00:01:32,255 --> 00:01:35,817
+Each pair turns a little faster than the
+pair behind it.
+
+25
+00:01:36,067 --> 00:01:40,398
+The front pair pulls the cotton forward
+faster than the back pair feeds it.
+
+26
+00:01:40,648 --> 00:01:43,379
+So the rope gets longer, and it gets
+thinner.
+
+27
+00:01:43,629 --> 00:01:46,871
+How much thinner, and why does it not
+simply tear?
+
+28
+00:01:48,121 --> 00:01:51,919
+Say the front pair turns three times as
+fast as the back pair.
+
+29
+00:01:52,169 --> 00:01:56,371
+Then the strand comes out three times as
+long and a third as thick.
+
+30
+00:01:56,921 --> 00:01:59,204
+Engineers call this drafting.
+
+31
+00:02:00,004 --> 00:02:02,329
+Now the part that is easy to miss.
+
+32
+00:02:02,579 --> 00:02:05,801
+The gap between the pairs has to be set
+just right.
+
+33
+00:02:06,051 --> 00:02:11,284
+One spinning history puts it plainly: the
+spacing "has to be slightly greater than
+
+34
+00:02:11,284 --> 00:02:13,709
+the fiber length to prevent breakage."
+
+35
+00:02:14,509 --> 00:02:15,277
+Why?
+
+36
+00:02:15,977 --> 00:02:17,812
+Because of those short hairs.
+
+37
+00:02:18,062 --> 00:02:22,798
+If the gap is longer than a hair, no hair
+is held by two pairs at once.
+
+38
+00:02:23,048 --> 00:02:27,571
+The fast front pair pulls a hair free, and
+it slides along its neighbours.
+
+39
+00:02:28,371 --> 00:02:31,656
+If the gap is shorter than a hair, both
+pairs grip it.
+
+40
+00:02:31,906 --> 00:02:35,511
+One pulls forward, one holds back, and the
+hair snaps.
+
+41
+00:02:36,061 --> 00:02:38,024
+The strand tears into lumps.
+
+42
+00:02:38,824 --> 00:02:44,357
+So one number, the gap, decides whether
+the machine draws a smooth strand or a
+
+43
+00:02:44,357 --> 00:02:44,712
+ruin.
+
+44
+00:02:45,262 --> 00:02:47,033
+Keep that number in mind.
+
+45
+00:02:47,583 --> 00:02:49,055
+It matters later.
+
+46
+00:02:49,855 --> 00:02:52,564
+But straight and thin is still not thread.
+
+47
+00:02:53,114 --> 00:02:55,525
+Touch the strand and it falls apart.
+
+48
+00:02:56,075 --> 00:02:57,824
+So what makes it hold?
+
+49
+00:02:58,524 --> 00:03:00,465
+The obvious guess is wrong.
+
+50
+00:03:02,315 --> 00:03:04,043
+Here is the surprise.
+
+51
+00:03:04,593 --> 00:03:06,961
+Pulling does not make the strand strong.
+
+52
+00:03:07,211 --> 00:03:12,498
+Pulling makes it thin and straight, and a
+strand fresh from the rollers has almost
+
+53
+00:03:12,498 --> 00:03:15,851
+no twist in it, so almost nothing holds it
+together.
+
+54
+00:03:16,651 --> 00:03:18,635
+The strength comes from twist.
+
+55
+00:03:19,435 --> 00:03:24,705
+Right after the rollers, a wire arm called
+a flyer circles a spinning bobbin.
+
+56
+00:03:24,955 --> 00:03:28,283
+It twists the strand and winds it up at
+the same time.
+
+57
+00:03:28,533 --> 00:03:33,889
+One more detail: the rollers grip tightly
+enough that the twist cannot run back into
+
+58
+00:03:33,889 --> 00:03:34,207
+them.
+
+59
+00:03:34,457 --> 00:03:39,553
+That keeps the twisting below the rollers,
+and the drawing above them, so the two
+
+60
+00:03:39,553 --> 00:03:40,623
+jobs never fight.
+
+61
+00:03:41,423 --> 00:03:43,151
+Why does twist work?
+
+62
+00:03:43,851 --> 00:03:49,144
+Textile engineers explain that a yarn
+holds together by friction between its
+
+63
+00:03:49,144 --> 00:03:49,632
+fibres.
+
+64
+00:03:49,882 --> 00:03:54,706
+Twist squeezes the hairs together, so each
+one is gripped along its whole length by
+
+65
+00:03:54,706 --> 00:03:55,578
+its neighbours.
+
+66
+00:03:56,378 --> 00:04:00,666
+To break the thread, you must either slide
+every hair free or snap it.
+
+67
+00:04:00,916 --> 00:04:03,839
+More twist means more grip, up to a point.
+
+68
+00:04:04,089 --> 00:04:07,139
+Past that point the hairs snap instead of
+slipping.
+
+69
+00:04:07,939 --> 00:04:09,326
+Think of a rope.
+
+70
+00:04:09,576 --> 00:04:14,461
+Each strand alone is weak, yet twisted
+together they hold a ship at anchor.
+
+71
+00:04:14,711 --> 00:04:19,490
+A cotton thread is the same trick at a
+tiny scale, with hairs for strands.
+
+72
+00:04:20,290 --> 00:04:22,167
+You can test it at home.
+
+73
+00:04:22,417 --> 00:04:25,959
+Pull one thread from the hem of a cotton
+shirt and untwist it.
+
+74
+00:04:26,509 --> 00:04:28,813
+It falls into fluff in your fingers.
+
+75
+00:04:29,613 --> 00:04:31,959
+So that is the answer to the riddle.
+
+76
+00:04:32,509 --> 00:04:34,685
+Pulling does not make cotton strong.
+
+77
+00:04:34,935 --> 00:04:37,922
+Pulling lines the hairs up so twist can
+lock them.
+
+78
+00:04:38,722 --> 00:04:43,394
+A machine like that is a few rules: a
+speed step, a gap, a twist.
+
+79
+00:04:43,644 --> 00:04:46,375
+It sounds small enough to fit in one head.
+
+80
+00:04:46,925 --> 00:04:49,229
+And that is exactly the danger.
+
+81
+00:04:50,029 --> 00:04:51,223
+Was it, though?
+
+82
+00:04:51,923 --> 00:04:53,651
+Rules are one thing.
+
+83
+00:04:54,201 --> 00:04:57,039
+Building the parts to those rules is
+another.
+
+84
+00:04:57,589 --> 00:04:58,997
+Hold that thought.
+
+85
+00:05:00,847 --> 00:05:06,991
+The machine was patented in 1769 as a
+water frame, and a water wheel drove it.
+
+86
+00:05:07,541 --> 00:05:10,485
+Its best known owner was Richard
+Arkwright.
+
+87
+00:05:10,735 --> 00:05:14,873
+His partner, Jedediah Strutt, ran cotton
+mills in Derbyshire.
+
+88
+00:05:15,673 --> 00:05:22,498
+Arkwright's mill at Cromford, on the River
+Derwent, ran one of the first water frames
+
+89
+00:05:22,498 --> 00:05:23,140
+in 1771.
+
+90
+00:05:23,390 --> 00:05:28,134
+It is counted among the first factories
+built to house machinery, with a
+
+91
+00:05:28,134 --> 00:05:31,561
+continuous process from raw cotton to
+finished yarn.
+
+92
+00:05:32,361 --> 00:05:37,174
+The frame produced stronger, harder yarn
+than the spinning jenny, an earlier
+
+93
+00:05:37,174 --> 00:05:38,441
+hand-turned machine.
+
+94
+00:05:38,691 --> 00:05:42,915
+A mill owner with a water frame could
+undersell almost everyone.
+
+95
+00:05:43,715 --> 00:05:45,955
+Britain wanted to keep it that way.
+
+96
+00:05:46,205 --> 00:05:50,813
+The country barred the export of textile
+machinery and its designs.
+
+97
+00:05:51,363 --> 00:05:54,968
+Skilled textile workers were forbidden to
+emigrate.
+
+98
+00:05:55,218 --> 00:06:00,167
+And the Royal Navy and British agents
+intercepted most smuggling attempts.
+
+99
+00:06:00,717 --> 00:06:02,915
+Why would a country go so far?
+
+100
+00:06:03,615 --> 00:06:06,239
+Because the machine was the whole
+advantage.
+
+101
+00:06:07,039 --> 00:06:11,092
+Now meet a boy named Samuel Slater, from
+the town of Belper.
+
+102
+00:06:11,342 --> 00:06:16,142
+Around 1782, at about fourteen, he was
+working for Strutt.
+
+103
+00:06:16,392 --> 00:06:21,187
+After his father died, he signed an
+indenture to learn cotton spinning until
+
+104
+00:06:21,187 --> 00:06:22,323
+he was twenty one.
+
+105
+00:06:23,123 --> 00:06:27,368
+Before the term ended, he was
+superintendent of a new Strutt mill.
+
+106
+00:06:27,618 --> 00:06:30,242
+By the end, he knew the machine inside
+out.
+
+107
+00:06:31,042 --> 00:06:32,450
+Here is the puzzle.
+
+108
+00:06:32,700 --> 00:06:38,204
+How do you move a machine out of a country
+that searches its ships, when you cannot
+
+109
+00:06:38,204 --> 00:06:40,657
+take one part, one plan, one drawing?
+
+110
+00:06:42,957 --> 00:06:46,093
+Slater read a Philadelphia newspaper
+report.
+
+111
+00:06:46,343 --> 00:06:52,240
+The Pennsylvania legislature had granted a
+hundred pounds to a man who designed a
+
+112
+00:06:52,240 --> 00:06:53,405
+textile machine.
+
+113
+00:06:53,955 --> 00:06:55,661
+He decided to go.
+
+114
+00:06:56,461 --> 00:07:02,840
+So he left Derbyshire on the first of
+September, 1789, disguised as a farmer.
+
+115
+00:07:03,390 --> 00:07:04,990
+He was twenty one.
+
+116
+00:07:05,540 --> 00:07:07,375
+He carried no drawings.
+
+117
+00:07:07,625 --> 00:07:11,038
+The only papers he took were his indenture
+papers.
+
+118
+00:07:11,838 --> 00:07:16,489
+A search of his bag would find a farmer's
+clothes and one legal paper.
+
+119
+00:07:16,739 --> 00:07:21,197
+Everything that mattered was in his head,
+and nobody can search a head.
+
+120
+00:07:21,997 --> 00:07:24,813
+The voyage to New York took sixty six
+days.
+
+121
+00:07:25,363 --> 00:07:26,899
+Think what that meant.
+
+122
+00:07:27,449 --> 00:07:30,329
+Two months of sea, no drawings, no notes.
+
+123
+00:07:30,579 --> 00:07:36,287
+Sixty six days is a long time to repeat
+rules to yourself: the speed step, the
+
+124
+00:07:36,287 --> 00:07:37,385
+gap, the twist.
+
+125
+00:07:37,935 --> 00:07:40,772
+Back home, some called him "Slater the
+Traitor."
+
+126
+00:07:41,572 --> 00:07:43,641
+Quick guess before the next part.
+
+127
+00:07:43,891 --> 00:07:48,782
+After about seven years beside this
+machine, how much of it could you rebuild
+
+128
+00:07:48,782 --> 00:07:49,545
+from memory?
+
+129
+00:07:51,845 --> 00:07:56,645
+A new country was waiting for the machine,
+and it did not have one that worked.
+
+130
+00:07:57,445 --> 00:08:04,166
+In New York, Slater wrote to Moses Brown,
+a Rhode Island merchant, on the second of
+
+131
+00:08:04,166 --> 00:08:05,381
+December, 1789.
+
+132
+00:08:05,631 --> 00:08:11,201
+He had seen the local machinery, "one
+card, two machines, two spinning jennies,"
+
+133
+00:08:11,201 --> 00:08:13,289
+and judged it not worth using.
+
+134
+00:08:14,089 --> 00:08:17,844
+Brown's family firm, Almy and Brown, had
+already tried.
+
+135
+00:08:18,094 --> 00:08:24,409
+In August 1789 they bought a thirty two
+spindle frame that they could not operate.
+
+136
+00:08:24,659 --> 00:08:29,375
+They had rough hand frames, a crude
+carding machine, and a few obsolete
+
+137
+00:08:29,375 --> 00:08:29,907
+jennies.
+
+138
+00:08:30,457 --> 00:08:32,270
+None made usable yarn.
+
+139
+00:08:33,070 --> 00:08:35,907
+Brown offered Slater a share of the
+profits.
+
+140
+00:08:36,157 --> 00:08:41,111
+Slater went to Pawtucket, looked at the
+machines, and said: "These will not do;
+
+141
+00:08:41,111 --> 00:08:45,938
+they are good for nothing in their present
+condition, nor can they be made to
+
+142
+00:08:45,938 --> 00:08:46,440
+answer."
+
+143
+00:08:47,240 --> 00:08:49,949
+So he had to start again, from nothing.
+
+144
+00:08:50,199 --> 00:08:54,551
+Could one young man rebuild a whole
+machine with a borrowed wheelwright?
+
+145
+00:08:55,251 --> 00:08:58,281
+In 1790 he signed a contract.
+
+146
+00:08:58,531 --> 00:09:03,331
+Brown would pay for the machinery in
+return for half its value and half the
+
+147
+00:09:03,331 --> 00:09:03,843
+profits.
+
+148
+00:09:05,693 --> 00:09:10,578
+Slater drew the mill in chalk on wood, in
+the shop of a Pawtucket clothier.
+
+149
+00:09:10,828 --> 00:09:13,559
+Then he needed people who could make the
+parts.
+
+150
+00:09:14,359 --> 00:09:20,140
+Sylvanus Brown, a wheelwright, cut the oak
+frame and joined it with wooden dowels.
+
+151
+00:09:20,390 --> 00:09:24,678
+David Wilkinson forged the shafts, the
+rollers and the card teeth.
+
+152
+00:09:24,928 --> 00:09:29,771
+He later said the iron was turned "with
+hand chisels or tools in lathes."
+
+153
+00:09:30,571 --> 00:09:35,627
+A lathe is a machine that spins a metal
+bar while a chisel shaves it round.
+
+154
+00:09:35,877 --> 00:09:39,674
+Those lathes were crude, and the shaving
+was done by hand.
+
+155
+00:09:39,924 --> 00:09:44,383
+Yet the rollers had to be round, or the
+strand would be pulled unevenly.
+
+156
+00:09:45,183 --> 00:09:48,084
+Remember the gap that decided everything?
+
+157
+00:09:48,784 --> 00:09:54,161
+Every roller had to be the right size and
+set the right distance apart, by hand,
+
+158
+00:09:54,161 --> 00:09:57,253
+with no one in America who had ever built
+one.
+
+159
+00:09:58,053 --> 00:10:00,400
+The memory story is half the truth.
+
+160
+00:10:00,950 --> 00:10:03,211
+Slater was no walking blueprint.
+
+161
+00:10:03,461 --> 00:10:08,342
+A carding machine, which combs raw cotton
+into the loose rope that feeds the
+
+162
+00:10:08,342 --> 00:10:09,883
+rollers, would not work.
+
+163
+00:10:10,683 --> 00:10:14,032
+Slater found the card teeth were spaced
+too far apart.
+
+164
+00:10:14,282 --> 00:10:18,997
+He and the cardmaker Pliny Earle reshaped
+them until the carding worked.
+
+165
+00:10:19,247 --> 00:10:24,252
+In those weeks, Slater said: "If I am
+frustrated in my carding machine, they
+
+166
+00:10:24,252 --> 00:10:26,031
+will think me an impostor."
+
+167
+00:10:26,831 --> 00:10:32,360
+The Wilkinson household, where he lodged,
+noticed his worry, and Oziel Wilkinson's
+
+168
+00:10:32,360 --> 00:10:34,383
+wife asked whether he was ill.
+
+169
+00:10:34,933 --> 00:10:37,621
+Slater knew exactly what was at stake.
+
+170
+00:10:37,871 --> 00:10:42,648
+If his yarn was not as good as English
+yarn, he said, he would "throw the whole
+
+171
+00:10:42,648 --> 00:10:45,188
+of what I have attempted over the bridge!"
+
+172
+00:10:45,988 --> 00:10:49,935
+So one frozen morning in December decided
+everything.
+
+173
+00:10:50,485 --> 00:10:52,426
+What happened when the wheel turned?
+
+174
+00:10:54,726 --> 00:10:58,502
+It ran on the twentieth of December, 1790.
+
+175
+00:10:58,752 --> 00:11:03,744
+The river had frozen, and Slater broke the
+ice by hand to free the water wheel.
+
+176
+00:11:03,994 --> 00:11:08,903
+When it turned, the mill produced the
+first automatically spun cotton yarn in
+
+177
+00:11:08,903 --> 00:11:09,413
+America.
+
+178
+00:11:10,213 --> 00:11:12,303
+It began with four workers.
+
+179
+00:11:12,853 --> 00:11:15,883
+Within a month it had nine, mostly
+children.
+
+180
+00:11:16,133 --> 00:11:19,653
+Child labor was not yet the abuse it later
+became.
+
+181
+00:11:19,903 --> 00:11:24,518
+But it was already built into the mill
+from the first month, and it grew harsher
+
+182
+00:11:24,518 --> 00:11:25,556
+as the mills grew.
+
+183
+00:11:26,356 --> 00:11:27,785
+So did it pay off?
+
+184
+00:11:28,485 --> 00:11:33,115
+Slater had a new question to answer: how
+far could this one machine go?
+
+185
+00:11:34,365 --> 00:11:39,461
+Three years later Slater and Brown opened
+the first Pawtucket factory, the first
+
+186
+00:11:39,461 --> 00:11:43,730
+successful water powered roller spinning
+mill in the United States.
+
+187
+00:11:44,280 --> 00:11:47,501
+Its Old Mill began with seventy two
+spindles.
+
+188
+00:11:47,751 --> 00:11:52,039
+By 1817 it had five thousand one hundred
+seventy.
+
+189
+00:11:52,839 --> 00:11:59,051
+In 1791 he married Hannah Wilkinson, who
+later received a patent for two ply
+
+190
+00:11:59,051 --> 00:11:59,623
+thread.
+
+191
+00:11:59,873 --> 00:12:06,071
+In 1798 he formed a new company with her
+father, Oziel Wilkinson, and recruited
+
+192
+00:12:06,071 --> 00:12:09,367
+whole families to live in company housing.
+
+193
+00:12:09,617 --> 00:12:15,816
+When he died in 1835, he owned thirteen
+mills and was worth about one point three
+
+194
+00:12:15,816 --> 00:12:17,041
+million dollars.
+
+195
+00:12:17,841 --> 00:12:22,257
+Andrew Jackson called him the father of
+American manufactures.
+
+196
+00:12:22,507 --> 00:12:27,559
+Slater answered: "I suppose that I gave
+out the psalm, and they have been singing
+
+197
+00:12:27,559 --> 00:12:29,056
+to the tune ever since."
+
+198
+00:12:30,906 --> 00:12:32,762
+Does any of this still matter?
+
+199
+00:12:33,462 --> 00:12:38,134
+Here is where I come in, as an engineer
+talking to a curious friend.
+
+200
+00:12:38,384 --> 00:12:43,427
+The shirt you are wearing is probably made
+of thread that went through this exact
+
+201
+00:12:43,427 --> 00:12:43,739
+idea.
+
+202
+00:12:44,539 --> 00:12:48,080
+A modern ring spinning machine still has
+drafting rollers.
+
+203
+00:12:48,330 --> 00:12:53,099
+The back roller steadies the loose rope,
+and the faster front rollers draw it out
+
+204
+00:12:53,099 --> 00:12:54,453
+and line up the fibres.
+
+205
+00:12:54,703 --> 00:12:57,455
+Then a small ring and traveller put in the
+twist.
+
+206
+00:12:58,255 --> 00:13:03,318
+Think about the sheer number: up to
+eighteen hundred spindles on one machine,
+
+207
+00:13:03,318 --> 00:13:07,855
+each drawing and twisting its own strand
+at the same moment, all day.
+
+208
+00:13:08,405 --> 00:13:10,666
+The rule about the gap still holds.
+
+209
+00:13:10,916 --> 00:13:15,673
+The hairs are short, so the gaps are still
+set a little wider than one hair.
+
+210
+00:13:16,223 --> 00:13:18,271
+Same rule, centuries on.
+
+211
+00:13:19,071 --> 00:13:21,887
+So what actually changed in two centuries?
+
+212
+00:13:22,587 --> 00:13:23,675
+The scale.
+
+213
+00:13:23,925 --> 00:13:27,851
+Slater's first Old Mill started with
+seventy two spindles.
+
+214
+00:13:28,101 --> 00:13:33,612
+A single modern ring frame from the big
+makers runs up to eighteen hundred twenty
+
+215
+00:13:33,612 --> 00:13:34,565
+four spindles.
+
+216
+00:13:35,365 --> 00:13:37,221
+Take the finished fabric.
+
+217
+00:13:37,471 --> 00:13:42,310
+A cotton shirt is a great length of this
+thread, each hair held in place by
+
+218
+00:13:42,310 --> 00:13:45,407
+friction and nothing else, apart from the
+weave.
+
+219
+00:13:45,957 --> 00:13:47,301
+Nothing is glued.
+
+220
+00:13:48,101 --> 00:13:52,794
+So next time you pull a loose thread from
+a hem, watch the twist unwind.
+
+221
+00:13:53,044 --> 00:13:58,100
+The hairs spread, the strand goes soft,
+and you are looking at what the rollers
+
+222
+00:13:58,100 --> 00:13:58,868
+left behind.
+
+223
+00:13:59,418 --> 00:14:00,975
+Twist is the lock.
+
+224
+00:14:02,825 --> 00:14:07,267
+Slater took a banned machine across an
+ocean in his head, helped by a
+
+225
+00:14:07,267 --> 00:14:10,164
+wheelwright, a blacksmith and a frozen
+river.
+
+226
+00:14:10,714 --> 00:14:12,463
+Britain called him a traitor.
+
+227
+00:14:13,013 --> 00:14:16,213
+America called him the father of its
+factories.
+
+228
+00:14:16,763 --> 00:14:19,195
+Was that theft, or was it progress?
+
+229
+00:14:19,895 --> 00:14:21,495
+Tell me in the comments.
+
+230
+00:14:22,295 --> 00:14:27,452
+If this story surprised you, the video on
+screen now goes deeper into another
+
+231
+00:14:27,452 --> 00:14:29,997
+machine whose secret did not stay put.
+
+232
+00:14:30,247 --> 00:14:34,151
+Watch it next, and subscribe so you do not
+miss the next one.
+
+233
+00:14:34,951 --> 00:14:38,577
+So why does pulling cotton fluff apart
+make strong thread?
+
+234
+00:14:39,277 --> 00:14:42,328
+Pulling lines the hairs up, and twist
+locks them.
+
