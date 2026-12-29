@@ -1,0 +1,224 @@
+[
+  {
+    "mode": "zoom",
+    "title": "Zoom in on the edge.",
+    "subtitle": "One tiny region controls the whole process.",
+    "text": "To see why all this matters, let's slow the operation down again. One revolution brings new material into contact with the cutting edge. The tool stays in position relative to the machine while the workpiece moves past it. At a microscopic scale, the action is concentrated in a surprisingly small region."
+  },
+  {
+    "mode": "lathe",
+    "title": "The rotating steel bar.",
+    "subtitle": "A stationary tool meets moving material.",
+    "text": "Imagine the lathe from the outside. The chuck rotates the steel, and the tool advances along its length. A new surface appears behind the cutting edge. The material removed from that surface becomes the chip. Its path is quite different from the path taken by the workpiece."
+  },
+  {
+    "mode": "strain",
+    "title": "From solid to deformed.",
+    "subtitle": "The grid reveals permanent change.",
+    "text": "Suppose we could mark the steel with a fine grid before it enters the cut. In the untouched material the lines remain straight. Close to the cutting edge the grid distorts as the material deforms. This change is permanent. The steel can flow locally without becoming a liquid."
+  },
+  {
+    "mode": "plane",
+    "title": "The shear plane is a model.",
+    "subtitle": "The real deformation zone has thickness.",
+    "text": "The inclined line that engineers draw is an idealization. It represents the primary shear zone, the region where the material undergoes intense deformation. It helps us visualize the separation between the material that becomes the chip and that which stays in the workpiece. Real cutting is more complicated than that line."
+  },
+  {
+    "mode": "thickness",
+    "title": "Follow the same strip.",
+    "subtitle": "Shorter and thicker, not more material.",
+    "text": "Take a small conceptual strip of metal. As it changes shape it may shorten in its direction of flow and become thicker. The volume is approximately conserved; our little animation exaggerates the change. This explains why the finished chip and the original uncut layer can have different thicknesses."
+  },
+  {
+    "mode": "rake",
+    "title": "Two faces, two jobs.",
+    "subtitle": "Rake guides the chip; clearance avoids rubbing.",
+    "text": "Look at the tool itself. The upper surface is called the rake face, and the chip slides over it. The clearance face below the cutting edge sits away from the newly machined surface. That lower face should not be confused with the face that controls the chip's path."
+  },
+  {
+    "mode": "friction",
+    "title": "The hidden contact.",
+    "subtitle": "The chip rubs against the rake face.",
+    "text": "The chip does not leave the instant it forms. Part of it remains in contact with the rake face. High pressure and sliding produce more deformation and heat. Engineers describe this as a second deformation region. The material at the contact side has experienced a very different path from the outer surface."
+  },
+  {
+    "mode": "heat",
+    "title": "Three paths for heat.",
+    "subtitle": "Chip, tool and workpiece.",
+    "text": "Cutting generates heat through deformation and friction. The chip carries some heat away as it leaves. Heat also flows into the tool and the workpiece. The distribution depends on the operation, material and cutting conditions. Our sketch shows the possible paths, not a measured temperature or a universal percentage."
+  },
+  {
+    "mode": "flow",
+    "title": "The chip leaves the edge.",
+    "subtitle": "Its bending begins during formation.",
+    "text": "Because the metal flows through the deformation zones and along the tool, the stresses across its thickness are not uniform. As the strip leaves, it can bend. The exact curvature depends on the material response, the contact and the geometry. There is no single spiral radius for every cut."
+  },
+  {
+    "mode": "curves",
+    "title": "Open or tight?",
+    "subtitle": "Small changes can redirect a chip.",
+    "text": "Compare a broad curve with a tighter one. If the chip is forced to bend more sharply, different parts of its section experience greater bending strain. Under appropriate conditions that strain can cause a crack to develop. The chipbreaker is a way of influencing this behavior, not a guarantee of fracture."
+  },
+  {
+    "mode": "long",
+    "title": "A ribbon keeps growing.",
+    "subtitle": "A smooth chip can still be troublesome.",
+    "text": "Continuous chip formation can accompany a stable cutting process. But imagine that the strip keeps getting longer. Soon the free end may reach another part of the tool or the workpiece. The longer it grows, the harder it can become to keep its movement controlled. Evacuation is part of machining, too."
+  },
+  {
+    "mode": "nest",
+    "title": "A ribbon becomes a tangle.",
+    "subtitle": "Uncontrolled chips occupy valuable space.",
+    "text": "One long chip can wrap around another. The result is a tangled mass sometimes called a bird's nest. Even in an enclosed machine, it may obstruct the process or interfere with the machined surface. Never reach into a running machine to remove sharp swarf. Solve chip problems through appropriate process control."
+  },
+  {
+    "mode": "insert",
+    "title": "A replaceable cutting insert.",
+    "subtitle": "Its top surface is not simply flat.",
+    "text": "Many turning tools use small replaceable inserts. The cutting edge is formed at the edge of the insert. On many geometries the upper face contains designed contours, with a region near the edge followed by a groove or raised feature. These features help influence how the chip leaves the cut."
+  },
+  {
+    "mode": "groove",
+    "title": "Follow the contour.",
+    "subtitle": "The chip moves over a shaped face.",
+    "text": "Here is a simplified cross-section of a chipbreaker. The ribbon forms at the cutting edge and follows, or leaves, the surface depending on contact. When it meets the raised region, its path may change. The groove is not a miniature blade that chops the ribbon like a pair of scissors."
+  },
+  {
+    "mode": "fracture",
+    "title": "Bend, strain, fracture.",
+    "subtitle": "The material must be able to break.",
+    "text": "A strip can fracture when the bending strain exceeds what the material can accommodate in that situation. It may also break after striking the workpiece or another surface as it curls. The actual result depends on the material, engagement, and geometry. A chipbreaker changes the likelihood of controlled separation."
+  },
+  {
+    "mode": "short",
+    "title": "Controlled pieces leave.",
+    "subtitle": "Short curls are often easier to evacuate.",
+    "text": "Instead of one growing ribbon, picture a series of smaller pieces that can move away from the edge. For many turning operations this is easier to manage. The point is not to produce the shortest conceivable chips. The point is a stable process that clears the removed material without damaging the surface."
+  },
+  {
+    "mode": "feed",
+    "title": "What does feed mean?",
+    "subtitle": "The advance of the tool each revolution.",
+    "text": "Feed in turning describes the advance of the tool per revolution. The uncut chip thickness depends on feed and cutting edge geometry. Changing the feed changes how the chip loads the insert. A very thin chip may behave differently in a groove designed for a heavier layer of material."
+  },
+  {
+    "mode": "depth",
+    "title": "Depth is another variable.",
+    "subtitle": "Engagement is not the same as thickness.",
+    "text": "The depth of cut tells us how far the tool penetrates radially during external turning. It affects how much of the cutting edge is engaged, together with the edge geometry. Feed and depth of cut are distinct variables. Both can influence the resulting chip shape and the appropriate choice of insert."
+  },
+  {
+    "mode": "window",
+    "title": "A working region, not a setting.",
+    "subtitle": "Each insert geometry has its own application.",
+    "text": "Cutting tool makers often provide charts of suitable feed and depth combinations for a geometry. These maps help machinists choose the insert and cutting conditions. The colored shape in this illustration is only conceptual. It is not cutting data. The real chart must match the specific material, insert and operation."
+  },
+  {
+    "mode": "materials",
+    "title": "Different metals, different chips.",
+    "subtitle": "Ductility and material condition matter.",
+    "text": "Some workpiece materials deform substantially before breaking. Others may form shorter, discontinuous chips. Even steels can differ in their composition, hardness and condition. The chip shape produced by one material is not a guarantee of the shape produced by another. That is why the workpiece material matters when selecting tooling."
+  },
+  {
+    "mode": "segmented",
+    "title": "A chip can look like teeth.",
+    "subtitle": "Segments may remain connected.",
+    "text": "Some chips have a periodically segmented cross-section. Intense deformation becomes concentrated in successive bands, producing a shape that can resemble teeth. The pieces may remain connected to each other. A segmented chip and a collection of completely separate chips are therefore not necessarily the same thing."
+  },
+  {
+    "mode": "bue",
+    "title": "Sometimes metal sticks.",
+    "subtitle": "Built-up edge changes the cutting geometry.",
+    "text": "Material may adhere to the cutting edge and form a built-up edge. The deposit can grow, alter the effective edge geometry and then break away. Some of it may travel with the chip. Some can remain on the newly machined surface. This means conditions at the contact are especially important."
+  },
+  {
+    "mode": "angles",
+    "title": "Why the rake angle matters.",
+    "subtitle": "A different face redirects the flow.",
+    "text": "An open rake geometry provides one route for the chip. A more restrictive geometry can redirect its flow more sharply. Edge preparation and the shape of the insert also affect cutting forces and strength. No single geometry is suitable for every material and operation. This is why catalogs contain different families of inserts."
+  },
+  {
+    "mode": "finish",
+    "title": "Finishing and roughing differ.",
+    "subtitle": "Thin and heavy layers load the tool differently.",
+    "text": "A finishing cut and a roughing cut put different demands on the cutting edge. A chipbreaker selected for one type of engagement may perform quite differently in another. Machinists must choose a geometry that suits the operation and workpiece rather than assume that any insert of the same external shape will perform identically."
+  },
+  {
+    "mode": "coolant",
+    "title": "Fluid has more than one job.",
+    "subtitle": "Cooling, lubrication and chip evacuation.",
+    "text": "Cutting fluid can influence contact, heat and the evacuation of chips. A tool with directed coolant may help with chip control in some applications. But the supply, the tool and the process must be compatible. The illustrated jet shows direction only. It is not a recommendation for any pressure or flow setting."
+  },
+  {
+    "mode": "bore",
+    "title": "Inside the workpiece.",
+    "subtitle": "A narrow exit makes chip control critical.",
+    "text": "The scale of the problem changes inside a hole. A chip that would fall away freely from an external turning operation can become trapped in a confined space. An internal tool and the wall of the hole leave limited room. The process must form a chip that can be removed reliably."
+  },
+  {
+    "mode": "parting",
+    "title": "A slot is a narrow path.",
+    "subtitle": "A chip must clear the groove.",
+    "text": "The same concern applies during parting or grooving. The cut is surrounded by the walls of the groove. Long chips can jam or scratch the surface if they are not evacuated. Suitable geometry and cutting conditions are especially important in confined applications. The best chip shape depends on the actual process."
+  },
+  {
+    "mode": "mill",
+    "title": "A different kind of cut.",
+    "subtitle": "Milling teeth enter and leave the material.",
+    "text": "Turning can involve a continuously engaged edge. A rotating milling cutter is different: each tooth enters and leaves the workpiece. The uncut chip thickness varies during the engagement. Shear deformation, contact and heat still occur, but the timing and geometry are different. Each chip is limited by the engagement of that tooth."
+  },
+  {
+    "mode": "millchip",
+    "title": "Each tooth carries its own chip.",
+    "subtitle": "Engagement changes the layer being removed.",
+    "text": "Follow one tooth as it rotates through the cut. Material is removed while the tooth is engaged. When the edge leaves the workpiece, that individual cutting event ends. This diagram is conceptual. The actual progression of chip thickness depends on the operation, feed, cutter geometry and the way the cutter engages the material."
+  },
+  {
+    "mode": "drill",
+    "title": "The chip must travel up a flute.",
+    "subtitle": "Formation and evacuation happen together.",
+    "text": "In drilling, material is removed at the point, deep inside the hole. The flutes provide space for the chips to leave. A chip that obstructs the exit can compromise the process. This demonstrates that a cutting tool has to manage the removed material as well as separate it from the workpiece."
+  },
+  {
+    "mode": "flutes",
+    "title": "A path through the tool.",
+    "subtitle": "The flute carries removed material out.",
+    "text": "Look down the length of a twist drill. The helical flutes create routes for the chips to travel away from the cutting area. Fluid delivery and suitable tool geometry can support evacuation. The exact behavior depends on the tool and operation. A drawing of the flute is not a universal drilling prescription."
+  },
+  {
+    "mode": "photo1",
+    "title": "A real turning cut.",
+    "subtitle": "The chip is visible as it leaves the edge.",
+    "text": "Now look at a real cutting operation. This example shows aluminum rough turning, rather than a prediction for every steel. The narrow curled piece is the visible output of the deformation and contact processes we have been following. In a workshop, that visible result provides useful evidence about the cut."
+  },
+  {
+    "mode": "photo2",
+    "title": "What an uncontrolled ribbon looks like.",
+    "subtitle": "Long chips are not just a theoretical problem.",
+    "text": "This is a real long chip produced during turning. Unlike the clean schematic drawings, the ribbon can be irregular. Its length is a reminder that chip formation and chip breaking are separate matters. A stable cut must account for the waste it produces. Looking at the chip is one part of that judgment."
+  },
+  {
+    "mode": "photo3",
+    "title": "Not all swarf looks alike.",
+    "subtitle": "A chip is an observation, not a diagnosis.",
+    "text": "Here are different kinds of collected metal swarf. Some pieces are curled, some are fragments, and others form longer strands. Their appearance depends on many factors. We cannot identify all causes from the appearance alone. The safest interpretation is to combine the observation with the exact material, tool and cutting conditions."
+  },
+  {
+    "mode": "diagnose",
+    "title": "What to check first.",
+    "subtitle": "Material, insert, engagement and evacuation.",
+    "text": "When a process produces unwanted long chips, an experienced machinist checks the application rather than automatically changing a random number. Is the workpiece material known? Is the insert geometry suited to the operation? What are the feed and depth, and how are chips being evacuated? The answers guide the next decision."
+  },
+  {
+    "mode": "recap",
+    "title": "Three stages explain the curl.",
+    "subtitle": "Formation, contact and controlled bending.",
+    "text": "We started with a hard bar of steel. Now we can follow the path of a tiny part of it. First it deforms in the primary shear zone. Next the chip slides over the rake face. Finally the geometry and cutting conditions influence its curvature and whether the chip breaks. Every stage matters."
+  },
+  {
+    "mode": "loop",
+    "title": "The evidence comes out as a chip.",
+    "subtitle": "A small ribbon tells a much bigger story.",
+    "text": "The curled strip is not merely waste. It provides clues about what has happened inside a cutting process. Its shape, length and contact marks can support an investigation. The cutting edge transforms solid metal through plastic deformation. The shape of the tool helps control the result. That is why the smallest ribbon can tell us so much about a machine."
+  }
+]

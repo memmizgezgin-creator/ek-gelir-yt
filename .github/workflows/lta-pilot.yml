@@ -1,0 +1,48 @@
+name: lta-pilot
+
+# Private style pilot: renders a 60-90 s sample of the LTA approved style on GitHub Actions. Artifact only. Nothing is uploaded to YouTube and no pipeline file is touched.
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        default: lta-pilot/114
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation ffmpeg
+          pip install -q pillow numpy soundfile kokoro-onnx
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fsSL -o "$GITHUB_WORKSPACE/${{ inputs.dir }}/kokoro-v1.0.onnx" "$base/kokoro-v1.0.onnx"
+          curl -fsSL -o "$GITHUB_WORKSPACE/${{ inputs.dir }}/voices-v1.0.bin" "$base/voices-v1.0.bin"
+      - name: Narration (am_michael only)
+        working-directory: ${{ inputs.dir }}
+        run: |
+          start=$(date +%s)
+          python3 voice.py
+          echo "voice_seconds=$(( $(date +%s) - start ))" >> "$GITHUB_STEP_SUMMARY"
+      - name: Render
+        working-directory: ${{ inputs.dir }}
+        run: |
+          start=$(date +%s)
+          python3 render.py
+          echo "render_seconds=$(( $(date +%s) - start ))" >> "$GITHUB_STEP_SUMMARY"
+          ffprobe -v error -show_entries format=duration -of default=nw=1 why-steel-curls-full-approved-style.mp4 | tee probe.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lta-pilot-114
+          path: |
+            ${{ inputs.dir }}/why-steel-curls-full-approved-style.mp4
+            ${{ inputs.dir }}/probe.txt
+          retention-days: 14
