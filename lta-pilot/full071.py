@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 import kit
 from kit import *
 from full071_a import SHOTS, B
-for m in ('full071_b', 'full071_c'):
+for m in ('full071_b', 'full071_c', 'full071_d'):
     if (kit.HERE / (m + '.py')).exists():
         __import__(m)
 
