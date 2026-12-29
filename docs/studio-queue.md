@@ -81,3 +81,12 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 
 - 2026-12-29 run: 081-3 related video -> 081 saved. 077-2 related verified (already set). 115 thumbnail test shows "Test ediliyor" (running). 093 has no A/B test running in Studio (Denemeler panel shows no active test): not started here, check with the 30 Dec plan in project memory. 069 (publish_at 29 Dec 14:30 UTC) still planned: no end screen yet (Studio disables "Belirli bir video" on planned videos), and Test & Compare for 069 (photo-1..3) waits until it is public. Pinned comments still pending on 081-1, 081-2, 081-3, 077-3.
 - 2026-12-29 run (coordinator): 069 is public (Studio: Herkese açık, 29 Ara 2026; the 1 Oca 2027 row above it is 087). End screen saved on 069: 1 video + subscribe, last 20 s (12:33:10-12:53:10), video element = 051 long "The German Diamond Metal That Cost More Than Gold". Test & Compare started on 069 (A/B, Yalnızca küçük resim, slots: current cover, photo-2, photo-3 as in the 115 pattern; photo-1 is the current cover). Compared list: add 069.
+
+## 071 atmospheric railway: after it goes public (9BMP6cu-_kw, publish_at 2027-01-05 14:30 UTC, 15:30 Amsterdam)
+
+Do these only once the video is public. Status: todo.
+
+- End screen (last 20 s): video element -> 077 long (cXYQfGvkmws, "A Drum Spun at 50 MPH"), plus subscribe.
+- Test & Compare (thumbnail): out/071/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg. Then add 071 to the compared list in section 2.
+- Pin the comment question (comment_question in scripts/071-atmospheric-railway.md). The API could not post it while the video was
+  private: run the engage workflow (ids=071) first, or post it by hand, then pin it (three dots > Pin).
