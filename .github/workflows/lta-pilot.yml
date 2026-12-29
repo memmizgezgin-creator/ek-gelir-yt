@@ -54,5 +54,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git add -f lta-pilot/114/out lta-pilot/114/probe.txt
           git commit -m "lta-pilot 114 sample render" || exit 0
+          git stash push --include-untracked -q || true
           git pull -q --rebase origin claude/project-thread-ilzm1p
           git push origin HEAD:claude/project-thread-ilzm1p
