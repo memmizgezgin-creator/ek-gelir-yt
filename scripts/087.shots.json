@@ -15,8 +15,8 @@
  "shots": [
   {
    "s": 0,
-   "type": "photo",
-   "file": "thread-13.jpg",
+   "type": "illus",
+   "prompt": "A single thin white cotton thread stretched tight from a wooden bobbin to a flyer arm on an eighteenth century spinning frame, close-up, window light, no text",
    "move": "in"
   },
   {
@@ -1329,13 +1329,13 @@
   {
    "s": 81,
    "type": "illus",
-   "prompt": "A busy eighteenth century market hall with a trader selling bundles of cotton yarn at a low price, buyers crowding round, window light",
+   "prompt": "A busy eighteenth century market hall, traders in tricorn hats and long coats selling bundles of cotton yarn at low prices to a crowd, no flat caps, no modern clothing, no text",
    "move": "left"
   },
   {
    "s": 82,
    "type": "illus",
-   "prompt": "Stern customs officers on a stone quay inspecting a wooden crate beside a sailing ship, ledgers in hand, 1780s",
+   "prompt": "Stern customs officers in tricorn hats and long coats on a stone quay inspecting a plain wooden crate beside a sailing ship, ledgers in hand, 1780s, no lettering, no text, no numerals",
    "move": "in"
   },
   {
@@ -1351,7 +1351,7 @@
   {
    "s": 84,
    "type": "illus",
-   "prompt": "A group of skilled textile workers in plain coats stopped by guards at a harbour gate with their bundles, tense atmosphere, 1780s England",
+   "prompt": "A group of skilled textile workers in plain linen shirts and waistcoats and tricorn hats stopped at a stone harbour gate by a port official, bundles on their backs, no weapons, no clocks, no modern clothing, no text",
    "move": "right"
   },
   {
@@ -1370,7 +1370,7 @@
   {
    "s": 88,
    "type": "illus",
-   "prompt": "A young boy seen from behind walking along a lane in the English town of Belper toward a large stone mill by a river, 1780s, early morning",
+   "prompt": "A young boy in rough eighteenth century clothes seen from behind walking along a dirt lane toward a large stone mill by a river, 1780s English town, early morning, no vehicles, no cars, no trucks",
    "label": "BELPER",
    "move": "in"
   },
@@ -1402,13 +1402,13 @@
   {
    "s": 93,
    "type": "illus",
-   "prompt": "A ship's deck being searched, officers lifting the lid of a sea chest while sailors stand by, lantern light, no drawings in sight",
+   "prompt": "A merchant sailing ship at a wooden quay at dawn with a Royal Navy brig alongside and officers boarding to search, 1789, no flags with symbols, no text",
    "move": "right"
   },
   {
    "s": 94,
    "type": "illus",
-   "prompt": "Customs officers searching a merchant sailing ship in port, opening barrels and trunks on deck, a young man in farmer's clothes standing quietly to one side, 1789",
+   "prompt": "Customs officers in tricorn hats prising open wooden crates and barrels on a stone wharf, searching cargo beside a sailing ship, 1789, no text",
    "move": "out"
   },
   {
@@ -1450,13 +1450,13 @@
   {
    "s": 101,
    "type": "illus",
-   "prompt": "A single folded legal paper lying on a worn canvas travelling bag on a wooden bench, shallow focus, window light",
+   "prompt": "A single folded sheet of blank paper with a red wax seal on a plain wooden table, candlelight, eighteenth century, no writing, no text",
    "move": "left"
   },
   {
    "s": 102,
    "type": "illus",
-   "prompt": "A customs officer going through a young traveller's bag, holding up a farmer's coat, only one paper inside, 1789",
+   "prompt": "A plain farmer's rough coat and a small canvas bag lying on a bare bed in a dim room, nothing else inside, morning light, no papers, no text",
    "move": "in"
   },
   {
@@ -1467,15 +1467,14 @@
   },
   {
    "s": 104,
-   "type": "photo",
-   "file": "ship-3.jpg",
-   "label": "66 DAYS",
+   "type": "illus",
+   "prompt": "A three masted merchant sailing ship at full sail crossing a grey open Atlantic under heavy clouds, 1789, wide shot, no flags with symbols, no text",
    "move": "out"
   },
   {
    "s": 105,
    "type": "illus",
-   "prompt": "A cramped ship's cabin with a young man seated on a bunk by a swinging lantern, empty table, no papers, sea motion, 1789",
+   "prompt": "Cramped timber ship's hold with bare wooden planks and a swinging iron lantern, a young man in a linen shirt and waistcoat seated on a wooden bunk, no portholes, no modern objects, no text",
    "move": "left"
   },
   {
@@ -1530,7 +1529,7 @@
   {
    "s": 114,
    "type": "illus",
-   "prompt": "Two merchants in coats and a workman standing puzzled in a plain Rhode Island workshop around a wooden spinning frame that does not run, 1789",
+   "prompt": "Two merchants in eighteenth century tailcoats and tricorn hats and a workman in a linen shirt standing puzzled in a plain Rhode Island workshop around a crude spinning machine, no fedora, no modern clothing, no text",
    "move": "right"
   },
   {
@@ -1561,7 +1560,7 @@
   {
    "s": 119,
    "type": "photo",
-   "file": "oldmill-14.jpg",
+   "file": "oldmill-3.jpg",
    "label": "PAWTUCKET",
    "move": "out"
   },
@@ -1652,15 +1651,18 @@
   {
    "s": 133,
    "type": "illus",
-   "prompt": "A group of men fitting rollers into a half-built wooden spinning frame in a Pawtucket shop, measuring each spacing by hand, nobody who had built one before",
+   "prompt": "A hand holding brass calipers against a wooden roller on a workbench in a dim eighteenth century workshop, measuring the width, shavings on the floor, no text",
    "move": "left"
   },
   {
    "s": 134,
-   "type": "illus",
-   "prompt": "A young man standing alone in a half-built wooden machine in a workshop at night, an oil lamp casting long shadows, sleeves rolled",
-   "punch": true,
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "THE MEMORY STORY",
+    "IS HALF",
+    "THE TRUTH"
+   ],
+   "punch": true
   },
   {
    "s": 136,
@@ -1677,20 +1679,19 @@
   {
    "s": 138,
    "type": "illus",
-   "prompt": "Two men bending over a carding cylinder reshaping the wire teeth with pliers and a small hammer, lantern light",
-   "label": "PLINY EARLE",
+   "prompt": "Two men in eighteenth century linen shirts and waistcoats setting rows of bent wire teeth into a leather card board on a wooden workbench in a small workshop, no hats, no modern clothing, no text",
    "move": "left"
   },
   {
    "s": 139,
    "type": "illus",
-   "prompt": "A young man worried, hands on his head, alone at a workbench in a lamplit shop at night, seen from the side",
+   "prompt": "A young man in a linen shirt and waistcoat beside a stubborn wooden carding machine, hand to his forehead, frustrated, tense, dim workshop, candle light, no hats, no text",
    "move": "in"
   },
   {
    "s": 140,
    "type": "illus",
-   "prompt": "A kitchen table in a New England household in 1790, a woman in a cap leaning toward a worried young lodger who stares at his plate, candlelight",
+   "prompt": "A candlelit supper table in a 1790 Rhode Island family home, a woman in a white cap looking concerned at a pale silent young man in a waistcoat, no text",
    "move": "right"
   },
   {
@@ -1725,10 +1726,12 @@
   },
   {
    "s": 145,
-   "type": "illus",
-   "prompt": "The inside of a small wooden mill room with a spinning frame running, bobbins turning, workers watching, morning light through frosted windows",
-   "label": "20 DECEMBER 1790",
-   "move": "in"
+   "type": "words",
+   "lines": [
+    "20 DECEMBER",
+    "1790"
+   ],
+   "punch": true
   },
   {
    "s": 146,
@@ -1739,32 +1742,31 @@
   {
    "s": 147,
    "type": "illus",
-   "prompt": "A bobbin filling with the first machine-spun cotton yarn while a boy and a young man watch, the water wheel turning outside the window",
-   "label": "AMERICA'S FIRST",
+   "prompt": "A small wooden mill room with a few wooden spinning frames turning, four young workers tending them, a leather belt from a wooden shaft, 1790, no modern clothing, no text",
    "move": "out"
   },
   {
    "s": 148,
-   "type": "illus",
-   "prompt": "Four workers gathered around a new wooden spinning frame in a small mill room, two of them boys, working by window light",
-   "move": "left"
+   "move": "left",
+   "type": "photo",
+   "file": "frame-4.jpg"
   },
   {
    "s": 149,
-   "type": "illus",
-   "prompt": "A mill room with nine workers at a spinning frame, most of them small children in rough clothes, a young man supervising",
-   "move": "in"
+   "move": "in",
+   "type": "photo",
+   "file": "frame-1.jpg"
   },
   {
    "s": 150,
    "type": "illus",
-   "prompt": "A small child at a spinning frame piecing a broken thread with tiny hands, tall machinery around, tired face lit by a window",
+   "prompt": "Young boys in rough linen shirts tending the bobbins of a wooden water frame, seen from behind in a dim mill room, no caps, no modern clothing, no text",
    "move": "right"
   },
   {
    "s": 151,
    "type": "illus",
-   "prompt": "Rows of children working between tall spinning machines in a crowded mill, long hours, an overseer standing at the end of the room",
+   "prompt": "A tired young boy in a linen shirt asleep on his feet leaning against a wooden spinning frame at dusk by a lantern in a mill, no caps, no text",
    "move": "out"
   },
   {
@@ -1776,7 +1778,7 @@
   {
    "s": 153,
    "type": "illus",
-   "prompt": "A young man in a waistcoat studying a big ledger at a mill office desk by a window, a wooden spinning frame visible through the doorway",
+   "prompt": "A young man in a waistcoat studying a blank hand drawn map of a river valley on a wooden table beside a small wooden frame model, window light, no text",
    "move": "in"
   },
   {
@@ -1847,7 +1849,7 @@
   {
    "s": 163,
    "type": "illus",
-   "prompt": "An engineer in shirtsleeves sitting across a table from a friend, a spool of cotton thread and a cotton ball between them, friendly conversation, window light",
+   "prompt": "A man in a plain open collar shirt sitting across a table from a friend, a spool of cotton thread and a cotton ball between them, friendly talk, window light, no tie, no sewing machine, no text",
    "move": "out"
   },
   {
@@ -1963,8 +1965,8 @@
   },
   {
    "s": 182,
-   "type": "photo",
-   "file": "ship-3.jpg",
+   "type": "illus",
+   "prompt": "A merchant sailing ship at sunrise crossing a calm sea, a young man's silhouette at the rail, 1789, wide shot, no flags with symbols, no text",
    "move": "out"
   },
   {

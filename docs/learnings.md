@@ -252,3 +252,13 @@
 - A stock combat photo (landing craft, tanks) must not stand in for an embargo or politics line; use a date card.
 - Add "no logo, no symbol" to ore and tool prompts; lumps can carry a garbled badge.
 - Do not run several lone metal-rod photos in a row; show weight or density with a hand or a scale illustration.
+- Say "eighteenth century linen shirt, waistcoat, no hats, no modern clothing" in every people prompt; men otherwise come out in 1920s caps, ties and aprons.
+- Add "no vehicles, no cars, no trucks" to rural street scenes; a modern truck appeared in a 1780s lane.
+- Ship interiors: say "timber hold, no portholes, tricorn hats, tailcoats"; plain "cabin" gives a modern ferry with uniforms.
+- Papers in prompts must be "blank folded paper, no text"; printed legal text comes out garbled.
+- Avoid mounted archive scans (HAER sheets, document cards) as shots; use a colour photo or an illustration.
+- Token, coin and find-record photos with cm scales are never usable as story pictures; illustrate the object instead.
+- Never use the same stock engraving (ship, machine) three times; make a fresh illustration per voyage or machine line.
+- A building photo must be in the place the sentence names; do not reuse a wrong-town house for dates or general lines.
+- Painting covers (cows, landscapes) are off-topic for process or smuggling lines; use a period illustration.
+- Add "no weapons, no flat caps, no fedora, no tie" to worker and merchant crowd prompts.
