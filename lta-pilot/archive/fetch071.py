@@ -59,23 +59,51 @@ def query(**kw):
     return []
 
 
+CATS = ['Atmospheric railways', 'Atmospheric railway', 'Dalkey Atmospheric Railway', 'South Devon Railway Company', 'South Devon Railway engine houses', 'Starcross pumping engine house',
+        'Starcross railway station', 'Dublin and Kingstown Railway', 'London and Croydon Railway', 'Isambard Kingdom Brunel', 'Portraits of Isambard Kingdom Brunel',
+        'Photographs of Isambard Kingdom Brunel', 'Robert Stephenson', 'Portraits of Robert Stephenson', 'Samuel Clegg', 'Joseph d\'Aguilar Samuda', 'George Medhurst',
+        'Aeromovel', 'Aeromóvel', 'Aeromovel Porto Alegre', 'Steam catapults', 'Aircraft catapults', 'Aircraft catapults on ships', 'Catapults of the United States Navy',
+        'HMS Perseus (R51)', 'William Dawson (surveyor)', 'Dawlish sea wall', 'Railway accidents in Devon', 'History of rail transport in Devon', 'GWR Firefly Class',
+        'Ligne de Paris-Saint-Lazare à Saint-Germain-en-Laye', 'Chemin de fer de Paris à Saint-Germain', 'Tanneries in art', 'Leather tanning', 'Tanning in art', 'Iron gall ink',
+        'Paddington Station in art', 'Magdeburg hemispheres', 'Pneumatic railways', 'Totnes railway station', 'Torre railway station', 'Torquay railway station', 'Dainton Tunnel']
+OPEN = ['atmospheric railway', 'atmospheric railway Brunel', 'Dalkey atmospheric railway', 'Brunel chains Great Eastern Howlett', 'Robert Stephenson engineer', 'steam catapult',
+        'catapult flight deck aircraft carrier launch', 'catapult shuttle maintenance aircraft carrier', 'Dawlish railway sea wall', 'steam locomotive 1840s engraving', 'broad gauge locomotive',
+        'tannery engraving', 'tan yard leather engraving', 'aeromovel', 'chemin de fer atmosphérique', 'South Devon Railway', 'Teignmouth railway']
+
+
 def titles():
-    """Search only: titles and descriptions, no downloads."""
-    rows, seen = [], set()
-    for q in Q + ['William Dawson South Devon Railway', 'William Dawson Devon watercolour railway', 'intitle:"William Dawson" 1929']:
+    """Category listings and Openverse only: Commons' own search is often too busy. Written after every step."""
+    rows, seen, t0 = [], set(), time.time()
+
+    def add(m, q):
+        if m['title'] in seen or m['w'] < 600 or not OK.search(m['license'] or ''):
+            return 0
+        seen.add(m['title'])
+        m.pop('thumb', None)
+        rows.append({**m, 'q': q})
+        return 1
+    for c in CATS:
+        if time.time() - t0 > 700:
+            break
+        time.sleep(1.5)
+        try:
+            n = sum(add(info(p), c) for p in query(generator='categorymembers', gcmtitle='Category:' + c, gcmtype='file', gcmlimit=60))
+            print(c, n, flush=True)
+        except Exception as e:
+            print(c, e, flush=True)
+        (OUT / 'titles.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+    for q in OPEN:
         time.sleep(4)
-        n = 0
-        for p in sorted(query(generator='search', gsrsearch=q + ' filetype:bitmap', gsrnamespace=6, gsrlimit=20), key=lambda p: p.get('index', 99)):
-            m = info(p)
-            if p['title'] in seen or m['w'] < 700 or not OK.search(m['license']):
-                continue
-            seen.add(p['title'])
-            m.update(q=q)
-            m.pop('thumb')
-            rows.append(m)
-            n += 1
-        print(q, n, flush=True)
-    (OUT / 'titles.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False))
+        try:
+            r = requests.get('https://api.openverse.org/v1/images/', headers=HDR, timeout=60, params={'q': q, 'page_size': 20, 'license_type': 'commercial,modification'})
+            n = 0
+            for d in r.json().get('results', []):
+                n += add({'title': d.get('title') or '', 'license': 'CC ' + d['license'] + ' ' + str(d.get('license_version')), 'artist': d.get('creator') or '', 'date': '',
+                          'description': d.get('source'), 'source': d.get('foreign_landing_url'), 'w': d.get('width') or 0, 'h': d.get('height') or 0, 'url': d['url'], 'mime': ''}, 'ov ' + q)
+            print('openverse', q, r.status_code, n, flush=True)
+        except Exception as e:
+            print('openverse', q, e, flush=True)
+        (OUT / 'titles.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False))
 
 
 def find():
