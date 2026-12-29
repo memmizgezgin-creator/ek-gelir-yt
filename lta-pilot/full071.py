@@ -45,11 +45,22 @@ def draw(i, sc, im):
     rows[n][5](B(sc, t[n], t[n + 1]), im)
 
 
+# drawing functions that hold two different pictures, and the sentence where the second one starts
+SPLIT = {(9, 4): 5, (9, 9): 10, (11, 0): 1}
+
+
 def shot_list():
     out, base = [], 0.0
     for i, (rows, t) in enumerate(PLANS):
+        sc = Scene(TIMING[i], DUR[i], 0)
         for n, r in enumerate(rows):
-            out.append({'section': i, 'sentence': r[1], 'type': r[3], 'key': r[4], 'start': round(base + t[n], 2), 'seconds': round(t[n + 1] - t[n], 2)})
+            ends = [t[n + 1]] if (i, r[0]) not in SPLIT else [sc.at(SPLIT[i, r[0]]), t[n + 1]]
+            a = t[n]
+            for m, z in enumerate(ends):
+                portrait = (i, r[0]) == (9, 9) and m == 0
+                out.append({'section': i, 'sentence': r[1] if m == 0 else SPLIT[i, r[0]], 'type': 'archive' if portrait else r[3], 'key': 'brunel2' if portrait else r[4],
+                            'start': round(base + a, 2), 'seconds': round(z - a, 2)})
+                a = z
         base += DUR[i]
     return out
 

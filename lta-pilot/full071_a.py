@@ -11,6 +11,11 @@ SHOTS = {}
 AIR = TEAL
 
 
+def H(k):
+    """Fixed pseudo-random number 0..1, so that dots do not line up in stripes."""
+    return math.sin(k * 127.1) * 43758.5 % 1
+
+
 def shot(i, k, frac=0.0, kind='draw', key=None):
     """Registers a shot of section i that starts at sentence k (or a fraction of the way through it)."""
     def deco(fn):
@@ -152,8 +157,8 @@ def molecules(pen, b, box, n, seed=0, speed=1.0, r=8, col=AIR, drift=0.0):
     if w <= 4 or h <= 4:
         return
     for k in range(n):
-        x = x0 + ((k + seed * 13) * .754878 % 1 * w + b.T * drift) % w
-        y = y0 + (k + seed * 13) * .569840 % 1 * h
+        x = x0 + (((k + seed * 13) * .754878 + .05 * H(k)) % 1 * w + b.T * drift) % w
+        y = y0 + ((k + seed * 13) * .56984 + .1 * H(k + 9)) % 1 * h
         pen.circle((x + 5 * math.sin(b.T * 4 * speed + k), y + 5 * math.cos(b.T * 3.3 * speed + k * 1.7)), r, fill=col, outline=None)
 
 
@@ -172,8 +177,8 @@ def pipe_cut(pen, b, y0, y1, xp, x0=-60, x1=1980, thin=.85, n=210, open_left=Tru
     """Lengthwise cut of the pipe with the plug at xp: full air behind it, thin air ahead."""
     pen.rect((x0, y0, x1, y1), fill=WHITE, width=0, outline=None)
     for k in range(n):
-        ax = x0 + 10 + k * .754878 % 1 * (x1 - x0 - 20)
-        ay = y0 + 26 + k * .569840 % 1 * (y1 - y0 - 52)
+        ax = x0 + 10 + (k * .754878 + .05 * H(k)) % 1 * (x1 - x0 - 20)
+        ay = y0 + 26 + (k * .56984 + .1 * H(k + 9)) % 1 * (y1 - y0 - 52)
         if ax > xp - 26:
             if (k % 20) / 20 < thin:
                 continue
@@ -446,7 +451,7 @@ def f(b, im):
     em = b.at(9, .05, 2.4)
     pen.rect((-40, y + 20, 1484, y + 180), fill=WHITE, width=10)
     for k in range(170):
-        ax, ay = -20 + k * .754878 % 1 * 1480, y + 46 + k * .569840 % 1 * 108
+        ax, ay = -20 + (k * .754878 + .05 * H(k)) % 1 * 1480, y + 46 + (k * .56984 + .1 * H(k + 9)) % 1 * 108
         if (k % 20) / 20 < .8 * em:
             continue
         if em:
@@ -791,7 +796,7 @@ def f(b, im):
     pen.line(th, SEA, 58)
     pen.line(th, mix(SEA, WHITE, .4), 16)
     for k in range(60):
-        hx, hy = 1000 + k * .754878 % 1 * 540, 440 + k * .56984 % 1 * 160
+        hx, hy = 1000 + (k * .754878 + .05 * H(k)) % 1 * 540, 440 + k * .56984 % 1 * 160
         pen.rect((hx, hy, hx + 26, hy + 20), fill=mix(BRICK, BG, .5), width=2)
     pen.text((1280, 400), 'LONDON', 'serifb', 54, INK)
     pen.text((1600, 780), 'Thames', 'serif', 34, TEAL)

@@ -12,7 +12,7 @@
  "house": {
   "file": "c071/house.jpg",
   "caption": "Starcross engine house, South Devon, as it stands today",
-  "credit": "Photo: Steve Knight, 2025 | CC BY 4.0 | Wikimedia Commons"
+  "credit": "Photo: Steve Knight | CC BY 4.0 | Wikimedia Commons"
  },
  "valve": {
   "file": "c071/valve.jpg",
@@ -37,7 +37,7 @@
   "caption": "An American express train, filmed in 1896",
   "credit": "\"Black Diamond Express\", 1896 | Public domain | Internet Archive",
   "film": 1,
-  "start": 14
+  "start": 17.6
  },
  "brunel": {
   "file": "c071/brunel2.jpg",
@@ -113,14 +113,14 @@
   "caption": "Drinking through a straw, 1938",
   "credit": "\"Vacuum Control\", Jam Handy, 1938 | Public domain | Internet Archive",
   "film": 1,
-  "start": 4
+  "start": 9
  },
  "piston1938": {
   "file": "c071/piston1938.mp4",
   "caption": "Air pushes a piston in a cut-open cylinder, 1938",
   "credit": "\"Vacuum Control\", Jam Handy, 1938 | Public domain | Internet Archive",
   "film": 1,
-  "start": 18
+  "start": 19
  },
  "horses": {
   "file": "c071/horses.jpg",
@@ -134,9 +134,9 @@
   "credit": "19th century book scan | British Library / CC BY 2.0 | Flickr",
   "fit": 1,
   "bg": [
-   246,
-   236,
-   196
+   248,
+   243,
+   213
   ]
  },
  "sketch1834": {
@@ -203,5 +203,38 @@
    0.5,
    0.5
   ]
+ },
+ "tomcat": {
+  "file": "c071/tomcat.jpg",
+  "caption": "F-14s on the deck of USS Harry S. Truman",
+  "credit": "U.S. Navy photo | Public domain | Flickr"
+ },
+ "flatline": {
+  "file": "c071/dawlish1890.jpg",
+  "caption": "The line on the flat coast at Dawlish, about 1890",
+  "credit": "Photochrom, Library of Congress | No known restrictions",
+  "fit": 1
+ },
+ "jakarta": {
+  "file": "c071/jakarta.jpg",
+  "caption": "A second air train of the same make, Jakarta, 2010",
+  "credit": "Photo: Gunawan Kartapranata, 2010 | CC BY-SA 3.0 | Wikimedia Commons"
+ },
+ "pellerin": {
+  "file": "c071/pellerin.jpg",
+  "caption": "\"Le chemin de fer\", French popular print, about 1840",
+  "credit": "Pellerin, Epinal | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "seapoint": {
+  "file": "c071/seapoint.jpg",
+  "caption": "The coast line towards Kingstown, old print",
+  "credit": "19th century print | Public domain | Wikimedia Commons",
+  "fit": 1
+ },
+ "pipe3": {
+  "file": "c071/pipe3.jpg",
+  "caption": "The same pipe, set in its track at Didcot",
+  "credit": "Photo: Rosser1954, 2019 | CC BY-SA 4.0 | Wikimedia Commons"
  }
 }
