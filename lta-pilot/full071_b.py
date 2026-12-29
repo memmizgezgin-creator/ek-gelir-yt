@@ -176,7 +176,7 @@ def f(b, im):
     pen.rect((-200, 624, 2200, 776), fill=WHITE, width=4)
     pen.rect((-200, 576, 2200, 600), fill=LEATHER, width=4)
     for k in range(60):
-        v = (b.T * .5 + k * .618) % 1
+        v = (b.T * .5 + H(k)) % 1
         x = 40 + (k * .754878 % 1) * 1840
         pen.circle((x + 12 * math.sin(k + b.T * 2), lerp(420, 740, v)), 7, fill=AIR, outline=None)
     pen.line([(160, 880), (1760, 880)], INK, 6)
@@ -233,7 +233,28 @@ def f(b, im):
     pen = Pen(im)
     pen.tag((540, 300), 'YES', b.p(1.4), TEAL, 60)
     pen.tag((1380, 300), 'NO', b.p(2.4), RED, 60)
-    pen.tag((960, 560), '?', b.at(17), INK, 90)
+
+
+@shot(4, 17)
+def f(b, im):
+    """A balance that cannot decide between the air train and the locomotive."""
+    pen = Pen(im)
+    pen.rect((-20, 200, 1940, 1100), fill=mix(BG, TOOL, .2), outline=None)
+    a = math.radians(5 * math.sin(b.t * 1.7))
+    c = (960, 470)
+    pen.poly([(900, 960), (1020, 960), (972, 480), (948, 480)], fill=WOOD, width=6)
+    ends = [(c[0] + s * 520 * math.cos(a), c[1] + s * 520 * math.sin(a)) for s in (-1, 1)]
+    pen.line(ends, INK, 24)
+    pen.circle(c, 24, fill=GOLD, width=6)
+    for x, y in ends:
+        pen.line([(x, y), (x - 230, y + 330)], INK, 5)
+        pen.line([(x, y), (x + 230, y + 330)], INK, 5)
+        pen.rect((x - 260, y + 330, x + 260, y + 356), fill=METAL, width=5)
+    x, y = ends[0]
+    carriage(pen, x, y + 330, 0, .8)
+    x, y = ends[1]
+    locomotive(pen, x, y + 330, 1.05, DARK)
+    pen.tag((960, 300), 'WHICH ONE WOULD YOU TRUST?', b.p(.2), RED, 46)
 
 
 # ---------------------------------------------------------------- 5
@@ -645,8 +666,21 @@ def f(b, im):
 @shot(6, 15)
 def f(b, im):
     pen = Pen(im)
+    scenery(pen, b.sc, 700)
+    pipe_side(pen)
+    track(pen)
+    engine_house(pen, b.sc, 1430, 812)
+    x = lerp(-500, 1000, ease(b.t / 4.5))
+    for k in range(2):
+        carriage(pen, x - k * 470, 812, x, 1.0)
+    pen.tag((760, 300), 'CLUE 2: THE POWER', b.p(.2), RED, 46)
+
+
+@shot(6, 16, .3)
+def f(b, im):
+    pen = Pen(im)
     pen.rect((-20, 200, 1940, 1100), fill=mix(BG, TOOL, .15), outline=None)
-    pen.tag((960, 300), 'CLUE 2: THE POWER', b.p(.2), RED, 46)
+    pen.tag((960, 300), 'CLUE 2: THE POWER', 1, RED, 46)
     base = 900
     pen.line([(400, base), (1520, base)], INK, 7)
     for x, val, w, c, v in ((700, 300, 'SHOULD NEED', TEAL, b.at(16, .4, 1.2)), (1220, 865, 'WAS USING', RED, b.at(17, .2, 1.6))):

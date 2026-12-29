@@ -393,7 +393,7 @@ def f(b, im):
     rise = ease((b.sc.t - b.sc.at(5, .1)) / 3.5)
     pen = Pen(im, b.z(1.0, 1.1), (900, 600), (900, 600))
     straw_scene(pen, b, rise=max(0, rise), push=b.at(5, .3))
-    pen.arrow((1300, 640), (1300, 360), RED, 14, b.at(4, 0), 36) if b.at(5) < .2 else None
+    pen.arrow((1300, 640), (1300, 360), RED, 14, b.at(4, 0), 36) if b.at(4) > .3 and b.at(5) < .2 else None
     pen.cross((1300, 500), 90, b.at(4, .45), width=16) if b.at(5) < .2 else None
     pen.tag((1500, 500), 'NOT PULLED', b.at(4, .4) if b.at(5) < .2 else 0, RED, 40)
     pen.tag((1450, 330), 'THIN AIR IN HERE', b.at(5, .1), RED, 36)
@@ -470,9 +470,9 @@ def f(b, im):
     scenery(pen, b.sc, 520)
     pen.rect((420, 500, 1960, 830), fill=WHITE, width=0, outline=None)
     for k in range(80):
-        v = (b.T * .35 + k / 80) % 1
+        v = (b.T * .35 + H(k)) % 1
         x = lerp(-60, 1500, v)
-        yy = lerp(300 + (k * 71) % 560, 540 + (k * 41) % 250, min(1, v * 2.6))
+        yy = lerp(300 + H(k + 200) * 560, 530 + H(k + 90) * 280, min(1, v * 2.6))
         pen.circle((x, yy), 9, fill=AIR, outline=None)
     for ya, yb in ((478, 502), (828, 852)):
         pen.rect((420, ya, 1960, yb), fill=DARK, width=4)
@@ -607,7 +607,7 @@ def f(b, im):
     pen.tag((1420, 700), 'NOTHING BUT AIR', b.at(3), TEAL, 42)
 
 
-@shot(2, 4, kind='archive', key='valve')
+@shot(2, 4, .14, kind='archive', key='valve')
 def f(b, im):
     still(b, im, 'valve', (150, 262, 780, 890))
     pen = Pen(im)
@@ -990,4 +990,4 @@ def f(b, im):
     pen.tag((760, 330), 'SAME PUSH, LIGHT LOAD', b.p(.3), TEAL, 46)
 
 
-full(3, 18, 'express', tag='WHAT EVERY OTHER RAILWAY USED', frac=.35)
+full(3, 18, 'express', tag='WHAT EVERY OTHER RAILWAY USED', frac=.54)

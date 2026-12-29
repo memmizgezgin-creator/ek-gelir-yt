@@ -662,9 +662,13 @@ def f(b, im):
     if b.sc.t < b.sc.at(12):
         pen = Pen(im)
         d = b.t * 200
-        scenery(pen, b.sc, 760, d)
-        pen.tag((960, 420), 'A TRAIN ON AIR, TODAY?', b.p(.2), INK, 56)
-        pen.tag((960, 560), 'YES', b.at(11), TEAL, 84)
+        scenery(pen, b.sc, 700, d)
+        pipe_side(pen, shift=-d)
+        track(pen, shift=-d)
+        for k in range(2):
+            carriage(pen, 1200 - k * 470, 812, d, 1.0)
+        pen.tag((960, 340), 'A TRAIN ON AIR, TODAY?', b.p(.2), INK, 56)
+        pen.tag((960, 450), 'YES', b.at(11), TEAL, 64)
         return
 
 
