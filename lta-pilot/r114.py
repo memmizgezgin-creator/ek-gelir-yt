@@ -216,7 +216,7 @@ def s0(sc, im):
         return
     if sc.t < sc.at(2):
         E = (1000, 800)
-        pen = view(im, sc, sc.at(1), sc.at(2), 1.0, 1.25, E, (1000, 900))
+        pen = view(im, sc, sc.at(1), sc.at(2), 1.0, 1.12, E, (1000, 900))
         cutting(pen, sc, E, L=90 + 1650 * sc.u(1, .02, 4.0))
         pen.leader((1600, 480), (1190, 660), 'CUTTING TOOL', sc.u(1, .1), INK, 32)
         pen.leader((250, 560), (420, 770), 'STEEL BAR', sc.u(1, .3), TEAL, 32)
@@ -270,7 +270,7 @@ def s1(sc, im):
         pen.leader((420, 940), (870, 770), 'SQUARES IN', sc.u(2, .26), INK, 30)
         pen.leader((1500, 330), (1010, 690), 'SLANTED OUT', sc.u(2, .34), INK, 30)
         return
-    pen = view(im, sc, sc.at(2, .52), sc.at(2, .72), 2.6, 1.25, E, (1000, 900))
+    pen = view(im, sc, sc.at(2, .52), sc.at(2, .72), 2.6, 1.12, E, (1000, 900))
     cutting(pen, sc, E, L=900 + 900 * sc.u(2, .55, 3.2), grid=1)
     for k in range(3):
         o = 36 + k * 62
@@ -306,7 +306,7 @@ def lathe_tool(pen, x, y):
 def s2(sc, im):
     E = (1000, 800)
     if sc.t < sc.at(1):
-        pen = Pen(im, 1.3, E, (1000, 900))
+        pen = Pen(im, 1.18, E, (1000, 900))
         _, c = cutting(pen, sc, E, L=350 + 900 * sc.u(0, 0, 2.2))
         v = sc.u(0, .4, .8)
         if v > 0:
@@ -318,7 +318,7 @@ def s2(sc, im):
             pen.tag((330, 330), 'IT CURVES AS IT FORMS', sc.u(0, .45), RED, 36)
         return
     if sc.t < sc.at(2):
-        pen = Pen(im, 1.3, E, (1000, 900))
+        pen = Pen(im, 1.18, E, (1000, 900))
         R = 70 + 34 * math.sin((sc.t - sc.at(1)) * 1.3)
         cutting(pen, sc, E, L=1250, R=max(40, R))
         glow = sc.u(1, .12, .6)
@@ -410,7 +410,7 @@ def s3(sc, im):
                 pen.tag((1420, 780), 'CUT THROUGH', sc.u(0, .76), INK, 30)
         return
     if sc.t < sc.at(2):
-        pen = view(im, sc, sc.at(1), sc.at(2), 1.7, 2.0, (1020, 720), (930, 670))
+        pen = view(im, sc, sc.at(1), sc.at(2), 1.45, 1.65, (1020, 720), (1000, 740))
         _, c = cutting(pen, sc, E, L=60 + 700 * sc.u(1, 0, 2.4), **GK)
         v = sc.u(1, .45, 1.0)
         if v > 0:
@@ -418,8 +418,8 @@ def s3(sc, im):
             for i in range(0, int(len(g) * ease(v)) - 2, 5):
                 pen.line(g[i:i + 3], RED, 5, round_=False)
         pen.leader((1560, 420), rake_profile(E)[6], 'CHIP BREAKER', sc.u(1, .1), RED, 38)
-        pen.tag((420, 330), 'DASHED: NO GROOVE, WIDE CURL', sc.u(1, .55), RED, 28)
-        pen.tag((420, 410), 'SOLID: TIGHT CURL', sc.u(1, .72), TEAL, 28)
+        pen.tag((240, 330), 'NO GROOVE: WIDE', sc.u(1, .5), RED, 30)
+        pen.tag((240, 420), 'GROOVE: TIGHT', sc.u(1, .7), TEAL, 30)
         return
     if sc.t < sc.at(3):
         pen = Pen(im, 1.7, E, (780, 850))
@@ -643,4 +643,6 @@ def draw(i, sc, im):
 
 
 if __name__ == '__main__':
+    for a in PICKS.values():  # decode the film clips once, before the workers start
+        film_frames(str(ARCH / a['file']))
     render('114', 'THE CUTTING EDGE', HEADS, draw, HERE / 'out' / '114.mp4')

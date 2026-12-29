@@ -276,8 +276,14 @@ def card(pen, box, img, caption, credit, u=1.0, sub=None):
     d.rectangle(((x0 - 10 + 10) * s, (y0 - 10 + 12) * s, (x1 + 10 + 10) * s, (y1 + 78 + 12) * s), fill=(208, 201, 184))
     d.rectangle(((x0 - 10) * s, (y0 - 10) * s, (x1 + 10) * s, (y1 + 78) * s), fill=WHITE, outline=INK, width=2 * s)
     layer.paste(img, (int(x0 * s), int(y0 * s)))
-    d.text((x0 * s, (y1 + 16) * s), caption, font=font('bold', 24 * s), fill=INK, anchor='la')
-    d.text((x0 * s, (y1 + 48) * s), credit, font=font('sans', 19 * s), fill=MUT, anchor='la')
+    size = 24
+    while size > 14 and font('bold', size * s).getlength(caption) > (x1 - x0) * s:
+        size -= 1
+    d.text((x0 * s, (y1 + 16) * s), caption, font=font('bold', size * s), fill=INK, anchor='la')
+    size = 19
+    while size > 12 and font('sans', size * s).getlength(credit) > (x1 - x0) * s:
+        size -= 1
+    d.text((x0 * s, (y1 + 48) * s), credit, font=font('sans', size * s), fill=MUT, anchor='la')
 
 
 class Scene:

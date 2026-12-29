@@ -207,7 +207,7 @@ def engine_house(pen, sc, x, y):
 
 def s1(sc, im):
     if sc.t < sc.at(1):
-        archive(Pen(im), sc, 'house', (420, 262, 1500, 880), sc.at(0))
+        archive(Pen(im), sc, 'house', (420, 262, 1500, 880), 0, 1)
         return
     pen = Pen(im)
     x = 420.0
@@ -487,7 +487,7 @@ def s4(sc, im):
         return
     pen.tag((960, 300), 'WHAT WENT WRONG', sc.u(2, .42), INK, 36)
     for k, (word, x) in enumerate((('WEATHER', 400), ('SALT AIR', 960), ('POOR SEALING', 1520))):
-        v = sc.u(2, .46 + k * .16, .6)
+        v = sc.u(2, .42 + k * .15, .45)
         if v <= 0:
             continue
         pen.circle((x, 620), 210 * ease(v), fill=WHITE, width=5)
