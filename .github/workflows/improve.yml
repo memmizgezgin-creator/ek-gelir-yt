@@ -4,9 +4,8 @@ name: improve
 # Own stats snapshot -> Claude judges last week's changes, researches what works now on YouTube,
 # applies at most 3 changes to prompts / topics / series config -> docs/improvement-log.md.
 # Code, workflow or Studio ideas become an issue instead of being applied.
+# No schedule since 2026-12-30: the daily loop (prompts/daily-loop.md) does this job; kept for a manual run.
 on:
-  schedule:
-    - cron: "17 4 * * 2"   # Tuesday 04:17 UTC, after Monday's radar
   workflow_dispatch:
 
 permissions:

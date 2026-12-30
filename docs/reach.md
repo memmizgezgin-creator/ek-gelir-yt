@@ -7,24 +7,24 @@ From the YouTube Reporting API (impressions, CTR) and Analytics API (retention, 
 | Impr 28d | CTR 28d | Impr 7d | CTR 7d | CTR prev 7d | Avg % viewed | Avg dur s | Title |
 |---|---|---|---|---|---|---|---|
 | 3,652 | 1.97% | 241 | 0.83% | 2.29% | 43.0 | 472 | [The Overheated Steel That Tripled Cutting Speeds](https://youtu.be/XmnagpyCF0o) |
-| 3,604 | 1.75% | 3,604 | 1.75% | - | 15.2 | 118 | [To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?](https://youtu.be/HBp7TLWROVg) |
-| 3,253 | 2.24% | 278 | 2.52% | 2.22% | 35.0 | 279 | [How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?](https://youtu.be/jQ9siWMwog0) |
-| 2,899 | 1.90% | 263 | 2.28% | 1.92% | 33.2 | 419 | [He Helped Make Diamond, Then Made a Crystal That Cuts Steel Better](https://youtu.be/zjvaMLbbuac) |
+| 3,604 | 1.75% | 3,604 | 1.75% | - | 14.8 | 115 | [To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?](https://youtu.be/HBp7TLWROVg) |
+| 3,253 | 2.24% | 278 | 2.52% | 2.22% | 34.8 | 277 | [How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?](https://youtu.be/jQ9siWMwog0) |
+| 2,899 | 1.90% | 263 | 2.28% | 1.92% | 32.9 | 415 | [He Helped Make Diamond, Then Made a Crystal That Cuts Steel Better](https://youtu.be/zjvaMLbbuac) |
 | 2,633 | 2.28% | 10 | 0.00% | 1.27% | 39.9 | 429 | [Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?](https://youtu.be/8Vr3nF9TPQM) |
 | 1,308 | 1.99% | 22 | 0.00% | 2.02% | 41.5 | 344 | [Why Did a 40 mph Wind Tear a Steel Bridge Apart?](https://youtu.be/3Wz3CfY9WPo) |
 | 1,275 | 2.90% | 102 | 0.00% | 2.70% | 58.3 | 685 | [Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?](https://youtu.be/WDf2hU5lk54) |
 | 1,020 | 2.55% | 29 | 3.45% | 2.52% | 36.8 | 291 | [The Ship That Crossed the Atlantic With Two Spinning Towers](https://youtu.be/cXYQfGvkmws) |
-| 1,001 | 2.70% | 81 | 4.94% | 2.35% | 42.0 | 518 | [The History of Sheffield Grinders: The Trade Where Few Reached Thirty](https://youtu.be/c6-znLscF4w) |
-| 925 | 3.57% | 48 | 8.33% | 2.08% | 61.2 | 675 | [The German Diamond Metal That Cost More Than Gold](https://youtu.be/lkEjSrF3w40) |
-| 613 | 3.75% | 34 | 0.00% | 0.00% | 70.9 | 793 | [How Did a Steel Bar Harden Itself Without Water or Oil?](https://youtu.be/U7Ck0FI9NVw) |
-| 521 | 3.26% | 521 | 3.26% | - | 18.9 | 140 | [Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?](https://youtu.be/4Aaql9Gb_NA) |
+| 1,001 | 2.70% | 81 | 4.94% | 2.35% | 40.7 | 502 | [The History of Sheffield Grinders: The Trade Where Few Reached Thirty](https://youtu.be/c6-znLscF4w) |
+| 925 | 3.57% | 48 | 8.33% | 2.08% | 60.2 | 664 | [The German Diamond Metal That Cost More Than Gold](https://youtu.be/lkEjSrF3w40) |
+| 613 | 3.75% | 34 | 0.00% | 0.00% | 71.5 | 800 | [How Did a Steel Bar Harden Itself Without Water or Oil?](https://youtu.be/U7Ck0FI9NVw) |
+| 521 | 3.26% | 521 | 3.26% | - | 20.5 | 153 | [Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?](https://youtu.be/4Aaql9Gb_NA) |
 
 ## Shorts (reach days 2026-12-01 to 2026-12-28)
 
 | Impr 28d | CTR 28d | Impr 7d | CTR 7d | CTR prev 7d | Avg % viewed | Avg dur s | Title |
 |---|---|---|---|---|---|---|---|
 | 142 | 1.41% | 5 | 0.00% | 0.00% | 56.0 | 26 | [The country that ran out of tungsten in a war #Shorts](https://youtu.be/SapjXU_nX7Y) |
-| 116 | 1.72% | 17 | 0.00% | 0.00% | 45.8 | 15 | [The irony that killed Stellite #Shorts](https://youtu.be/N_ToE69F6pg) |
+| 116 | 1.72% | 17 | 0.00% | 0.00% | 45.4 | 15 | [The irony that killed Stellite #Shorts](https://youtu.be/N_ToE69F6pg) |
 | 99 | 2.02% | 39 | 2.56% | 1.67% | 53.8 | 31 | [Why Sheffield Grinders Died Before Thirty #Shorts](https://youtu.be/VoWT5atma2U) |
 | 76 | 1.32% | 0 | - | 0.00% | 39.3 | 21 | [Why Hotter Hardening Made Steel Cut Three Times Faster #Shorts](https://youtu.be/PlEO6DwmijA) |
 | 73 | 1.37% | 16 | 0.00% | 0.00% | 107.8 | 60 | [Why the Second Hardest Crystal Beat Diamond on Steel #Shorts](https://youtu.be/SPYmGPxfeLo) |
@@ -78,18 +78,18 @@ Use this to see a thumbnail or title change: compare the days before and after i
 
 SHORTS_CONTENT_LINKS and RELATED_VIDEO = viewers sent by a Short's related-video link or suggestions; END_SCREEN = end cards.
 
-- Why Did a 40 mph Wind Tear a Steel Bridge Apart?: RELATED_VIDEO 60, SUBSCRIBER 25, YT_SEARCH 3, YT_CHANNEL 1, NO_LINK_OTHER 0
-- Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?: SUBSCRIBER 26, RELATED_VIDEO 10, YT_SEARCH 4, YT_CHANNEL 3, YT_OTHER_PAGE 1, NO_LINK_OTHER 0
-- Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?: SUBSCRIBER 238, RELATED_VIDEO 69, YT_CHANNEL 7, YT_SEARCH 6, NO_LINK_OTHER 5
-- To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?: SUBSCRIBER 414, RELATED_VIDEO 42, YT_CHANNEL 2, NO_LINK_OTHER 1, YT_SEARCH 1
-- How Did a Steel Bar Harden Itself Without Water or Oil?: RELATED_VIDEO 143, SUBSCRIBER 18, NO_LINK_OTHER 9, YT_CHANNEL 3, YT_SEARCH 3
-- Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?: RELATED_VIDEO 156, SUBSCRIBER 87, YT_CHANNEL 7, YT_SEARCH 6, NO_LINK_OTHER 4, EXT_URL 3, END_SCREEN 2, YT_OTHER_PAGE 1, PLAYLIST 1, SHORTS_CONTENT_LINKS 1
-- The Overheated Steel That Tripled Cutting Speeds: SUBSCRIBER 197, RELATED_VIDEO 90, NO_LINK_OTHER 19, YT_CHANNEL 3, YT_SEARCH 3
-- The History of Sheffield Grinders: The Trade Where Few Reached Thirty: SUBSCRIBER 51, RELATED_VIDEO 49, NO_LINK_OTHER 3, YT_CHANNEL 1, YT_SEARCH 1, YT_OTHER_PAGE 1, END_SCREEN 1
-- The Ship That Crossed the Atlantic With Two Spinning Towers: RELATED_VIDEO 32, SUBSCRIBER 10, YT_CHANNEL 4, NO_LINK_OTHER 1, YT_SEARCH 1, YT_OTHER_PAGE 1
-- How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?: SUBSCRIBER 106, RELATED_VIDEO 75, NO_LINK_OTHER 5, YT_SEARCH 4, EXT_URL 3, PLAYLIST 1, NOTIFICATION 1
-- The German Diamond Metal That Cost More Than Gold: RELATED_VIDEO 80, SUBSCRIBER 38, YT_SEARCH 22, NO_LINK_OTHER 6, YT_CHANNEL 4, EXT_URL 1, END_SCREEN 1
-- He Helped Make Diamond, Then Made a Crystal That Cuts Steel Better: RELATED_VIDEO 81, SUBSCRIBER 60, NO_LINK_OTHER 4, YT_SEARCH 3, YT_CHANNEL 2, EXT_URL 1
+- Why Did a 40 mph Wind Tear a Steel Bridge Apart?: RELATED_VIDEO 60 (339 s), SUBSCRIBER 25 (38 s), YT_SEARCH 3 (0 s), YT_CHANNEL 1 (0 s), NO_LINK_OTHER 0 (0 s)
+- Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?: SUBSCRIBER 37 (45 s), RELATED_VIDEO 10 (36 s), YT_SEARCH 4 (0 s), YT_CHANNEL 3 (220 s), YT_OTHER_PAGE 1 (180 s), NO_LINK_OTHER 0 (0 s)
+- Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?: SUBSCRIBER 238 (37 s), RELATED_VIDEO 69 (670 s), YT_CHANNEL 7 (0 s), YT_SEARCH 6 (0 s), NO_LINK_OTHER 5 (708 s)
+- To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?: SUBSCRIBER 419 (26 s), RELATED_VIDEO 45 (159 s), YT_CHANNEL 2 (420 s), NO_LINK_OTHER 1 (0 s), YT_SEARCH 1 (0 s)
+- How Did a Steel Bar Harden Itself Without Water or Oil?: RELATED_VIDEO 147 (833 s), SUBSCRIBER 18 (67 s), NO_LINK_OTHER 9 (947 s), YT_CHANNEL 3 (0 s), YT_SEARCH 3 (240 s)
+- Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?: RELATED_VIDEO 156 (827 s), SUBSCRIBER 87 (143 s), YT_CHANNEL 7 (26 s), YT_SEARCH 7 (0 s), NO_LINK_OTHER 4 (645 s), EXT_URL 3 (400 s), END_SCREEN 2 (900 s), YT_OTHER_PAGE 1 (0 s), PLAYLIST 1 (0 s), SHORTS_CONTENT_LINKS 1 (0 s)
+- The Overheated Steel That Tripled Cutting Speeds: SUBSCRIBER 197 (58 s), RELATED_VIDEO 90 (659 s), NO_LINK_OTHER 19 (272 s), YT_CHANNEL 3 (360 s), YT_SEARCH 3 (0 s)
+- The History of Sheffield Grinders: The Trade Where Few Reached Thirty: SUBSCRIBER 51 (52 s), RELATED_VIDEO 50 (599 s), NO_LINK_OTHER 3 (400 s), YT_SEARCH 2 (0 s), YT_CHANNEL 1 (1200 s), YT_OTHER_PAGE 1 (360 s), END_SCREEN 1 (1200 s)
+- The Ship That Crossed the Atlantic With Two Spinning Towers: RELATED_VIDEO 32 (315 s), SUBSCRIBER 10 (6 s), YT_CHANNEL 4 (210 s), NO_LINK_OTHER 1 (0 s), YT_SEARCH 1 (0 s), YT_OTHER_PAGE 1 (0 s)
+- How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?: SUBSCRIBER 106 (55 s), RELATED_VIDEO 78 (383 s), NO_LINK_OTHER 5 (96 s), YT_SEARCH 5 (288 s), EXT_URL 3 (280 s), PLAYLIST 1 (720 s), NOTIFICATION 1 (60 s)
+- The German Diamond Metal That Cost More Than Gold: RELATED_VIDEO 80 (838 s), SUBSCRIBER 38 (51 s), YT_SEARCH 24 (145 s), NO_LINK_OTHER 6 (440 s), YT_CHANNEL 4 (0 s), EXT_URL 1 (120 s), END_SCREEN 1 (1080 s)
+- He Helped Make Diamond, Then Made a Crystal That Cuts Steel Better: RELATED_VIDEO 82 (421 s), SUBSCRIBER 61 (44 s), NO_LINK_OTHER 4 (825 s), YT_SEARCH 3 (0 s), YT_CHANNEL 2 (1230 s), EXT_URL 1 (120 s)
 
 
 ## Ask Studio notes (hand-written, appended by reach.py so the daily rewrite keeps them)
