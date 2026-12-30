@@ -93,3 +93,5 @@ Do these only once the video is public. Status: todo.
   "The answer is in the full story: https://youtu.be/9BMP6cu-_kw".
 - Pin the comment question (comment_question in scripts/071-atmospheric-railway.md). The API could not post it while the video was
   private: run the engage workflow (ids=071) first, or post it by hand, then pin it (three dots > Pin).
+
+- 2026-12-30: title CTR recorded; new thumbnail tests started on 001, 002, 051, 059 (current + one photo + scene.jpg) and 093 (photo-1..3). Add 093 to the compared list. 115 test ended without a winner.
