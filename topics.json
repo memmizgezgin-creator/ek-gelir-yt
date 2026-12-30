@@ -1029,7 +1029,9 @@
       "title": "How Does a Sewing Machine Tie a Knot From One Side?",
       "brief": "Lockstitch: the eye-pointed needle and the rotating hook that passes a second thread around the first; Howe, Singer and the sewing machine patent war. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. The title asks how the familiar thing does it, the film answers it by showing the mechanism; people and rivalry carry it.",
       "status": "todo",
-      "pin": 1
+      "pin": 1,
+      "hold": true,
+      "hold_reason": "2026-12-30: being made by hand with the 3D cutaway method (Three.js) after 071; the automatic pipeline must not produce it the old way"
     },
     {
       "id": "117",
