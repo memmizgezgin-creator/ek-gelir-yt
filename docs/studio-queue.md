@@ -74,7 +74,7 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 081-1 How Did Wind Twist a Steel Road Deck 45 Degrees? | 9l3gpLCyGNk | 3Wz3CfY9WPo | 081 | related DONE 2026-12-24 (pin pending) |
 | 081-2 Why Did Steel Ropes Snap on a Swaying Road Deck? | VhnHiLWFoaE | 3Wz3CfY9WPo | 081 | related DONE 2026-12-25 (pin pending) |
 | 081-3 Why Did a Slimmer Steel Deck Gallop in Mild Wind | dmDh8F96S1c | 3Wz3CfY9WPo | 081 | related DONE 2026-12-29 (pin pending) |
-| 115-1 How Can a Glowing Red Lathe Edge Keep Cutting St | 50KfYfrTYj4 | HBp7TLWROVg | 115 | todo |
+| 115-1 How Can a Glowing Red Lathe Edge Keep Cutting St | 50KfYfrTYj4 | HBp7TLWROVg | 115 | related DONE 2026-12-30 (verified after reload, pin pending) |
 <!-- /shorts-links -->
 - 2026-12-25 run: 081-2 related video -> 081 (pinned comment still to do). 093 end screen added (1 video, 1 abone, last 20 s, video element -> 077 long "A Drum Spun at 50 MPH"). 093 thumbnail A/B test: noted here as started, but Studio showed no test on 29 Dec (corrected 30 Dec). 115 end screen confirmed present.
 - 2026-12-24 run: 081-1 and 077-3 related video set (pinned comment still to do). 115 end screen set -> 001 (Steel Tools Go Soft When Red Hot). 093 Test & Compare not started: Studio shows an error on the planned video, retry after its 25 Dec publish. 115 thumbnail test state not verified this run.
@@ -97,3 +97,4 @@ Do these only once the video is public. Status: todo.
   private: run the engage workflow (ids=071) first, or post it by hand, then pin it (three dots > Pin).
 
 - 2026-12-30: title CTR recorded; new thumbnail tests started on 001, 002, 051, 059 (current + one photo + scene.jpg) and 093 (photo-1..3). Add 093 to the compared list. 115 test ended without a winner.
+- 2026-12-30 run: LTA account was switched in Chrome by Murat. 115-1 related video -> 115 (HBp7TLWROVg) set and verified after reload. Pinned comment for 115-1 still pending.
