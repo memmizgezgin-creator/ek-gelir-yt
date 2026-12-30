@@ -69,12 +69,12 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 | 055-3 The Oil Pressure That Threw a Machine Apart | DkVVp1-NgZ4 | jQ9siWMwog0 | 055 | DONE 2026-12-21 (related + pinned) |
 | 077-1 The Ship Pulled Along by a Spinning Drum | cGUhkfneq3E | cXYQfGvkmws | 077 | DONE 2026-12-21 (related + pinned) |
 | 077-2 A Drum Spun at 50 MPH to Move a Ship  cXYQfGvkmws | 077 | todo |
-| 077-2 A Drum Spun at 50 MPH to Move a Ship | XDyLApAnnoA | cXYQfGvkmws | 077 | related DONE 2026-12-29 (verified in Studio; pin pending) |
-| 077-3 Why Six More Rotor Ships Were Never Built | blzpgMLpH6k | cXYQfGvkmws | 077 | related DONE 2026-12-24 (pin pending) |
-| 081-1 How Did Wind Twist a Steel Road Deck 45 Degrees? | 9l3gpLCyGNk | 3Wz3CfY9WPo | 081 | related DONE 2026-12-24 (pin pending) |
-| 081-2 Why Did Steel Ropes Snap on a Swaying Road Deck? | VhnHiLWFoaE | 3Wz3CfY9WPo | 081 | related DONE 2026-12-25 (pin pending) |
-| 081-3 Why Did a Slimmer Steel Deck Gallop in Mild Wind | dmDh8F96S1c | 3Wz3CfY9WPo | 081 | related DONE 2026-12-29 (pin pending) |
-| 115-1 How Can a Glowing Red Lathe Edge Keep Cutting St | 50KfYfrTYj4 | HBp7TLWROVg | 115 | related DONE 2026-12-30 (verified after reload, pin pending) |
+| 077-2 A Drum Spun at 50 MPH to Move a Ship | XDyLApAnnoA | cXYQfGvkmws | 077 | DONE 2026-12-29 (related + pinned 2026-12-30) |
+| 077-3 Why Six More Rotor Ships Were Never Built | blzpgMLpH6k | cXYQfGvkmws | 077 | DONE 2026-12-24 (related + pinned 2026-12-30) |
+| 081-1 How Did Wind Twist a Steel Road Deck 45 Degrees? | 9l3gpLCyGNk | 3Wz3CfY9WPo | 081 | DONE 2026-12-24 (related + pinned 2026-12-30) |
+| 081-2 Why Did Steel Ropes Snap on a Swaying Road Deck? | VhnHiLWFoaE | 3Wz3CfY9WPo | 081 | DONE 2026-12-25 (related + pinned 2026-12-30) |
+| 081-3 Why Did a Slimmer Steel Deck Gallop in Mild Wind | dmDh8F96S1c | 3Wz3CfY9WPo | 081 | DONE 2026-12-29 (related + pinned 2026-12-30) |
+| 115-1 How Can a Glowing Red Lathe Edge Keep Cutting St | 50KfYfrTYj4 | HBp7TLWROVg | 115 | DONE 2026-12-30 (related + pinned, verified after reload) |
 <!-- /shorts-links -->
 - 2026-12-25 run: 081-2 related video -> 081 (pinned comment still to do). 093 end screen added (1 video, 1 abone, last 20 s, video element -> 077 long "A Drum Spun at 50 MPH"). 093 thumbnail A/B test: noted here as started, but Studio showed no test on 29 Dec (corrected 30 Dec). 115 end screen confirmed present.
 - 2026-12-24 run: 081-1 and 077-3 related video set (pinned comment still to do). 115 end screen set -> 001 (Steel Tools Go Soft When Red Hot). 093 Test & Compare not started: Studio shows an error on the planned video, retry after its 25 Dec publish. 115 thumbnail test state not verified this run.
@@ -98,3 +98,4 @@ Do these only once the video is public. Status: todo.
 
 - 2026-12-30: title CTR recorded; new thumbnail tests started on 001, 002, 051, 059 (current + one photo + scene.jpg) and 093 (photo-1..3). Add 093 to the compared list. 115 test ended without a winner.
 - 2026-12-30 run: LTA account was switched in Chrome by Murat. 115-1 related video -> 115 (HBp7TLWROVg) set and verified after reload. Pinned comment for 115-1 still pending.
+- 2026-12-30 run (coordinator): pinned comments set on 077-2, 077-3, 081-1, 081-2, 081-3, 115-1 via /video/<id>/comments (remove the Yanıtlanmayan filter first, then menu > Sabitle > Sabitle). Account: Lost Tool Archive was made active in Chrome by Murat; the earlier 'not listed' check happened before that switch.
