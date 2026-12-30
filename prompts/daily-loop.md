@@ -27,6 +27,10 @@ on growing channels of our kind (riddle titles, thumbnails, topics) or a YouTube
 For every open change in the log: did its check date arrive and is there enough data (at least 500 impressions for a
 CTR verdict, 100 views for a retention verdict)? Keep it, undo it, or leave it open. Do not undo on one video.
 
+One-off check (PR 114): when video 116 has been produced, look at it once and log whether the painted-scene cover
+with the title on top (pipeline/thumb_photo.py) and the roughly 30 s moving cutaway opening (prompts/shots-gen.md
+rule 11) both came out; fix what did not. Delete this paragraph afterwards.
+
 ## 5. One piece of work, every day
 The channel must move forward every day (Murat, 2026-12-30). Waiting for a measurement only blocks changing the
 same rule or the same published video again; it never blocks the day. Pick the most valuable work the evidence
