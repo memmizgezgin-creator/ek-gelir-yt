@@ -7,8 +7,8 @@ thumbnails read as cheap). Free: Cloudflare Workers AI FLUX makes the picture
 Variants come from config/thumbs-photo.json (id -> {"pick": 1, "variants": [{"text", "prompt", "patent"}...]}) or,
 for new videos, from the script front matter (thumb_text/thumb_prompt, _2, and thumb_scene for variant 3).
 
-Variant 1 from a script's front matter (2026-12-30, docs/competitors.md): the bright picture over the whole frame
-with the big words on it. Variant 2 and config/thumbs-photo.json variants: a cream paper panel on the left with 2 to 4
+With thumb_scene in the script front matter, variant 1 (live) is the painted scene with a headline across the top
+(2026-12-30, docs/competitors.md), variant 2 a bright full-frame photo. The last variant and config/thumbs-photo.json variants: a cream paper panel on the left with 2 to 4
 big dark words (the last word in the accent colour), the picture on the right in a warm sepia grade.
 
 Variant 3 is the other look (2026-12-22, research: the patent drawing was unreadable on a phone and the winning
@@ -44,11 +44,11 @@ STYLE = ("Bright sharp photorealistic picture, clear daylight, vivid natural col
          "simple area on the left, no text, no letters, no numbers, no logos, not a cartoon, not an illustration")
 
 
-SCENE_STYLE = ("Richly painted editorial illustration in the style of a mid-century technical magazine cover, visible "
-               "brush strokes, warm furnace orange against deep teal shadows, strong clear light on the machine, workers "
-               "in caps and aprons at work around it, the machine very large and filling the right two thirds of the "
-               "frame, calm darker area with little detail in the upper left, wide 16:9 composition, "
-               "no text, no letters, no numbers, no logos, no frame, no border")
+SCENE_STYLE = ("Richly detailed hand-painted engraving-style illustration, warm cream, amber and copper colours, bright "
+               "and light, one huge machine part in the centre with the impossible feature lit brightest and cut open so "
+               "it can be seen (orange glow only for real heat), two workers in caps and aprons at the left and right edges staring at it with surprised "
+               "faces, plain light workshop behind, the top quarter of the picture empty light sky or wall, wide 16:9 "
+               "composition, no text, no letters, no numbers, no logos, no frame, no border")
 TITLE_FONT = str(ROOT / "pipeline" / "fonts" / "Anton-Regular.ttf")   # OFL, pipeline/fonts/OFL.txt
 TITLE_ORANGE = (255, 138, 0)
 
@@ -217,6 +217,37 @@ def compose_scene(img: Image.Image, words: str) -> Image.Image:
     return base
 
 
+def compose_headline(img: Image.Image, words: str) -> Image.Image:
+    """Full-frame picture with one big headline across the top, dark ink and the last word orange (2026-12-30: the
+    cover of the new channels that broke out, Factory Riddles, Sepia and Copperplate Engineering)."""
+    base = img if img.size == (TW, TH) else (frame(img) if img.width == img.height else ImageOps.fit(img, (TW, TH), Image.LANCZOS))
+    base = base.crop((24, 14, TW - 24, TH - 14)).resize((TW, TH), Image.LANCZOS)
+    text = words.replace("|", " ").upper().split()
+    d = ImageDraw.Draw(base)
+    size, lines = 170, [" ".join(text)]
+    while size > 110 and d.textlength(lines[0], font=ImageFont.truetype(TITLE_FONT, size)) > TW - 60:
+        size -= 4
+    if d.textlength(lines[0], font=ImageFont.truetype(TITLE_FONT, size)) > TW - 60:
+        size, lines = 150, lines_for(words)
+        while size > 70 and max(d.textlength(l, font=ImageFont.truetype(TITLE_FONT, size)) for l in lines) > TW - 60:
+            size -= 4
+    f = ImageFont.truetype(TITLE_FONT, size)
+    step = int(size * 1.12)
+    band = step * len(lines) + 40
+    fade = Image.new("L", (TW, TH), 0)
+    ImageDraw.Draw(fade).rectangle((-60, -60, TW + 60, band), fill=235)
+    base = Image.composite(Image.new("RGB", (TW, TH), (250, 240, 216)), base, fade.filter(ImageFilter.GaussianBlur(22)))
+    d = ImageDraw.Draw(base)
+    for i, l in enumerate(lines):
+        ws = l.split()
+        x = (TW - d.textlength(l, font=f)) / 2
+        for j, w in enumerate(ws):
+            last = i == len(lines) - 1 and j == len(ws) - 1
+            d.text((x, 8 + i * step), w, font=f, fill=(196, 72, 14) if last else (24, 18, 14))
+            x += d.textlength(w + " ", font=f)
+    return base
+
+
 def patent_image(src: str) -> Image.Image:
     """A patent drawing from Commons ("File:...") or Google Patents (https URL on an allowed host)."""
     if src.startswith("File:"):
@@ -254,14 +285,13 @@ def variants_for(vid: str) -> tuple[list[dict], int]:
     for suf in ("", "_2", "_3"):
         t, p = meta.get(f"thumb_text{suf}"), meta.get(f"thumb_prompt{suf}")
         if t and p:
-            # the first (live) cover is full frame and bright (2026-12-30: the breakout channels show one large
-            # recognisable object; our paper-panel covers ran at about 2 percent CTR); the second keeps the panel
+            # one bright full-frame photo and one paper panel stay as the Test & Compare alternatives
             v = {"text": t.replace("|", " "), "prompt": p, "full": not suf}
             out.append(v)
     if meta.get("thumb_scene"):
-        # the full-frame look takes the third slot, with the words of variant 1 so the test compares the pictures
+        # the painted scene with a headline is the live cover (2026-12-30); the two others follow it
         words = meta.get("thumb_scene_text") or meta.get("thumb_text") or ""
-        out[2:] = [{"text": words.replace("|", " "), "prompt": meta["thumb_scene"], "scene": True}]
+        out = [{"text": words.replace("|", " "), "prompt": meta["thumb_scene"], "scene": True}] + out[:2]
     if not out:
         fail(f"{vid}: no thumbnail variants in config/thumbs-photo.json or the script")
     return out, 1
@@ -288,7 +318,7 @@ def main() -> None:
             fail(f"{a.vid}: Cloudflare budget spent for today")
         dst = OUT / a.vid / "thumb-engines"
         dst.mkdir(parents=True, exist_ok=True)
-        compose_scene(pic, words).save(dst / f"scene-{a.engine}-1.jpg", quality=92)
+        compose_headline(pic, words).save(dst / f"scene-{a.engine}-1.jpg", quality=92)
         log(f"{a.vid}: full-frame scene saved")
         return
     vars_, pick = variants_for(a.vid)
@@ -300,7 +330,8 @@ def main() -> None:
     # the last variant that is not a patent drawing; without the Commons reference, which did not hold the object.
     mix = os.environ.get("THUMB_MIX_ENGINE", "klein4b")
     plain = [i for i, v in enumerate(vars_[:3], 1) if not v.get("patent")]
-    mix_idx = plain[-1] if (mix in ENGINES and mix != a.engine and not a.compare and len(plain) > 1) else None
+    scene_at = [i for i, v in enumerate(vars_[:3], 1) if v.get("scene")]
+    mix_idx = (scene_at or plain)[0 if scene_at else -1] if (mix in ENGINES and mix != a.engine and not a.compare and len(plain) > 1) else None
     for i, v in enumerate(vars_[:3], 1):
         th = None
         eng, ref = (mix, None) if i == mix_idx else (a.engine, v.get("ref"))
@@ -326,7 +357,7 @@ def main() -> None:
                     fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
                 log(f"{a.vid}: variant {i} uses an archive photo (Cloudflare free share spent today)")
                 pic = archive_base(a.vid, i)
-            th = (compose_scene if v.get("scene") or v.get("full") else compose)(pic, v["text"])
+            th = (compose_headline if v.get("scene") else compose_scene if v.get("full") else compose)(pic, v["text"])
         p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)
