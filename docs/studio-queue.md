@@ -89,7 +89,9 @@ only Shorts; Studio asks for the long video link at the end, in the description 
 Do these only once the video is public. Status: todo.
 
 - End screen (last 20 s): video element -> 077 long (cXYQfGvkmws, "A Drum Spun at 50 MPH"), plus subscribe.
-- Test & Compare (thumbnail): out/071/thumb-variants/photo-1.jpg, photo-2.jpg, photo-3.jpg. Then add 071 to the compared list in section 2.
+- Test & Compare (thumbnail): the live cover is the painted scene "WHAT PUSHES IT?" (set 2026-12-30). Race it against the old cover:
+  out/071/thumb-variants/previous-live.jpg ("PUSHED BY AIR"), third slot photo-3.jpg. To revert without a test, copy previous-live.jpg
+  to out/071/thumbnail.jpg and dispatch thumbnail-preview with id=071, upload_only=true. Then add 071 to the compared list in section 2.
 - Shorts 071-1..3 (queued 29 Dec, shorts-post uploads them one a day only after the long video is public; rows appear in
   the section 3 table by themselves): for each, set Related video -> 071 (9BMP6cu-_kw) and pin our own comment
   "The answer is in the full story: https://youtu.be/9BMP6cu-_kw".
