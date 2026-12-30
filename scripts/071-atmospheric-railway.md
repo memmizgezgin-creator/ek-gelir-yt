@@ -12,9 +12,9 @@ thumb_key: pipe
 thumb_text: PUSHED BY|AIR
 thumb_prompt: A wide-gauge 1840s railway track seen low from the side, a thick black cast iron pipe with an open slot along its top lying between the two rails, a single wooden passenger carriage standing over the pipe with a flat iron bar reaching from its floor down into the slot, bright overcast daylight, no locomotive anywhere.
 thumb_text_2: JUST THIS|PIPE
-thumb_scene_text: JUST|AIR
+thumb_scene_text: WHAT PUSHES IT?
 thumb_prompt_2: A short section of a thick black cast iron pipe seen from its open end, a wide open slot running along the whole top, resting on wooden blocks, daylight, sharp detail.
-thumb_scene: South Devon, England, 1847, a wooden broad gauge passenger train with no locomotive rushing along a sea wall over a thick iron pipe between the rails, the slot with the lifting leather flap under the first carriage the brightest spot, three railway workers in period clothes beside the track, a tall stone engine house with a tower chimney behind
+thumb_scene: A wooden 1840s railway carriage with no locomotive standing on the track, and under it a giant cast iron pipe between the rails cut open along its side, a round piston inside the pipe joined to the carriage floor by an iron bar through a slot, the inside of the pipe glowing orange behind the piston, two railway workers in caps kneeling and staring into the pipe
 comment_question: Brunel had a cure on paper, but it meant paying for a new valve. Would you have paid for one more try with air, or gone back to locomotives?
 comment_options: One more try | Back to locomotives
 skeleton: investigation
