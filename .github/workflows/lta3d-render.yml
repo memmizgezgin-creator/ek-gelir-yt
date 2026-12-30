@@ -46,7 +46,7 @@ jobs:
         run: |
           pip install -q pillow
           python lta3d/overlay.py frames
-          n=$(ls frames/o/*.jpg | wc -l); echo "$n frames"; test "$n" -eq 1519
+          n=$(ls frames/o/*.jpg | wc -l); echo "$n frames"; test "$n" -eq "$(python -c 'import json;print(int(json.load(open("lta3d/warp.json"))[-1][0]*24))')"
           ffmpeg -v error -framerate 24 -i frames/o/f%05d.jpg -i lta3d/narr.m4a -c:v libx264 -crf 19 -preset slow -pix_fmt yuv420p -c:a copy -shortest -movflags +faststart 116-ilk-60sn-blender.mp4
           gh release view lta3d-116 >/dev/null 2>&1 || gh release create lta3d-116 --prerelease --title "116 render drafts" --notes "Work files, not a release."
           gh release upload lta3d-116 116-ilk-60sn-blender.mp4 --clobber

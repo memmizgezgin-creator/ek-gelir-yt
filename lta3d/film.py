@@ -2,7 +2,15 @@
 import sys, os, json, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 exec(open(os.path.join(HERE, 'scene.py')).read())
-FPS = 24; END = 63.3; N = int(END * FPS)
+FPS = 24
+# The scenes below are written against the first narration; warp.json maps the current narration's clock onto it
+# (pairs of [new time, scene time] at every sentence start and end).
+WARP = json.load(open(os.path.join(HERE, 'warp.json')))
+N = int(WARP[-1][0] * FPS)
+def scene_time(t):
+    for (a, x), (b, y) in zip(WARP, WARP[1:]):
+        if t <= b: return x + (y - x) * (t - a) / max(b - a, 1e-6)
+    return WARP[-1][1]
 # hand needle next to machine needle, on their own bench far to the side
 csteel = mat('csteel', (.78, .79, .81), 1, .36)
 CMP = empty('cmp', None, (60, 0, 0))
@@ -116,7 +124,7 @@ if __name__ == '__main__':
     else:
         todo = [int(float(x) * FPS) for x in sys.argv[2:]]
     for f in todo:
-        a = time.time(); frame(f / FPS)
+        a = time.time(); frame(scene_time(f / FPS))
         S.render.image_settings.file_format = 'JPEG'; S.render.image_settings.quality = 94
         S.render.filepath = os.path.join(out, 'f%05d.jpg' % f); bpy.ops.render.render(write_still=True)
         json.dump(LAB, open(os.path.join(out, 'f%05d.json' % f), 'w'))

@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import subprocess
+import zlib
 
 import numpy as np
 import soundfile as sf
@@ -19,12 +20,13 @@ SR = 24000
 NARRATOR = "am_michael"
 LANG = "en-us"
 BASE_SPEED = 0.95
-# Delivery pace for every video (Murat, 2026-12-29): each sentence is time-stretched by this factor (ffmpeg atempo),
-# same pitch, pauses keep their length. Not Kokoro's own speed setting, which is not linear (1.25 gave 1.18).
+# Delivery pace for every video (Murat, 2026-12-29): sentences are time-stretched around this factor (ffmpeg atempo),
+# same pitch. Pace and pauses vary per sentence (2026-12-30) so the reading is not flat or templated. Not Kokoro's own speed setting, which is not linear (1.25 gave 1.18).
 TEMPO = 1.25
 PAUSE_SENT = 0.25           # normal sentence break
-PAUSE_BEFORE_PUNCH = 0.55   # before a short line (8 words or fewer), so it lands
-PAUSE_QUESTION = 0.7
+PAUSE_BEFORE_PUNCH = 0.6    # before a short line (7 words or fewer), so it lands
+PAUSE_QUESTION = 0.75
+PAUSE_AFTER_PUNCH = 0.42
 PAUSE_PAR = 0.55
 MASTER = ("highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=1.5,"
           "deesser=i=0.3,acompressor=threshold=-20dB:ratio=2.5:attack=15:release=200:makeup=2")
@@ -54,24 +56,46 @@ def wrap_caption(text: str, width: int = 42) -> list[str]:
     return ["\n".join(lines[i:i + 2]) for i in range(0, len(lines), 2)]
 
 
-def stretch(audio: np.ndarray) -> np.ndarray:
-    """TEMPO times faster at the same pitch."""
+def stretch(audio: np.ndarray, tempo: float = TEMPO) -> np.ndarray:
+    """`tempo` times faster at the same pitch."""
     p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
-                        "-af", f"atempo={TEMPO}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
+                        "-af", f"atempo={tempo:.3f}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"],
                        input=audio.astype(np.float32).tobytes(), capture_output=True, check=True)
     return np.frombuffer(p.stdout, dtype=np.float32)
 
 
-def sentence_speed(sent: str) -> float:
-    """Short punch lines a bit slower, long ones a bit quicker."""
+def vary(sent: str) -> float:
+    """A repeatable number in [-1, 1] from the sentence itself, so a re-run sounds the same."""
+    return zlib.crc32(sent.encode()) / 0xFFFFFFFF * 2 - 1
+
+
+def is_punch(sent: str) -> bool:
+    return len(sent.split()) <= 7
+
+
+def sentence_tempo(sent: str) -> float:
+    """One voice, but not one pace: the average stays near TEMPO, short lines and questions are
+    slower so they carry weight, long explanations move on, and no two neighbours match exactly."""
     n = len(sent.split())
-    return BASE_SPEED * (0.94 if n <= 8 else 1.02 if n >= 18 else 1.0)
+    f = 0.91 if is_punch(sent) else 0.94 if sent.endswith("?") else 1.05 if n >= 17 else 1.01
+    return TEMPO * (f + 0.035 * vary(sent))
+
+
+def sentence_speed(sent: str) -> float:
+    """Kokoro's own speed: a touch slower on short lines, which also changes their melody."""
+    n = len(sent.split())
+    return BASE_SPEED * (0.95 if n <= 7 else 1.02 if n >= 18 else 1.0)
 
 
 def pause_after(sent: str, nxt: str) -> float:
+    """A breath before a line that has to land and after a question; short, uneven gaps elsewhere."""
     if sent.endswith("?"):
-        return PAUSE_QUESTION
-    return PAUSE_BEFORE_PUNCH if nxt and len(nxt.split()) <= 8 else PAUSE_SENT
+        return PAUSE_QUESTION + 0.15 * max(0.0, vary(sent))
+    if nxt and is_punch(nxt):
+        return PAUSE_BEFORE_PUNCH + 0.12 * max(0.0, vary(nxt))
+    if is_punch(sent):
+        return PAUSE_AFTER_PUNCH
+    return PAUSE_SENT + 0.12 * vary(sent)
 
 
 def master(audio: np.ndarray) -> np.ndarray:
@@ -113,7 +137,7 @@ def build(vid: str) -> None:
                 audio, sr = kokoro.create(speakable(sent), voice=NARRATOR, speed=sentence_speed(sent), lang=LANG)
                 if sr != SR:
                     fail(f"unexpected sample rate {sr}")
-                audio = stretch(audio)
+                audio = stretch(audio, sentence_tempo(sent))
                 dur = len(audio) / SR
                 parts = wrap_caption(sent)
                 total_chars = sum(len(p) for p in parts)
