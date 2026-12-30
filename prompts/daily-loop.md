@@ -27,14 +27,20 @@ on growing channels of our kind (riddle titles, thumbnails, topics) or a YouTube
 For every open change in the log: did its check date arrive and is there enough data (at least 500 impressions for a
 CTR verdict, 100 views for a retention verdict)? Keep it, undo it, or leave it open. Do not undo on one video.
 
-## 5. One change
-Pick the single most valuable improvement the evidence supports and apply it. Good places, in this order:
-- a scheduled or not yet built video (title, thumbnail variants, opening, place in the queue): nothing to unlearn;
-- a published video with 500+ impressions and CTR under the median: one new title (engage.yml with ids=<id>) or
-  cover (docs/studio-queue.md, the Studio task applies it), only if no Test & Compare runs on it and it was not
-  changed in the last 14 days;
-- a writing or picking rule (prompts/*.md), only when no other change to the same rule is still open.
-No more than 3 open changes at once. If the evidence supports nothing new, change nothing and say so.
+## 5. One piece of work, every day
+The channel must move forward every day (Murat, 2026-12-30). Waiting for a measurement only blocks changing the
+same rule or the same published video again; it never blocks the day. Pick the most valuable work the evidence
+supports, for example:
+- the next video to publish or build (not yet public): a stronger topic, title and thumbnail variants;
+- its opening: compare the first 30 seconds with the openings of growing example channels and fix what is weaker;
+- a visible gap in diagram or picture quality, in the next script or its shot list;
+- a new lesson from a growing channel, worked into the next production;
+- only when its evidence is there: a new title (engage.yml with ids=<id>) or cover (docs/studio-queue.md) for a
+  published video with 500+ impressions and CTR under the median, no Test & Compare running on it and unchanged for
+  14 days; or a writing rule (prompts/*.md) with no other open change to it.
+The limit of 3 open changes counts rules and published videos awaiting a measurement, not work on videos that are
+not public yet. Do not change something only to have changed something: write "nothing to do" only when you checked
+the list above and it is really so, and say what you checked.
 
 ## Limits
 - No spending, no paid services, no new keys. Nothing runs on Murat's Mac. No em dashes.
@@ -55,14 +61,14 @@ Append to docs/improvement-log.md:
 ## YYYY-MM-DD (daily)
 - Numbers: long CTR 7d and impressions, before that, one line per new video.
 - Judged: earlier change -> kept / undone / open, metric.
-- Changed: file, what, evidence, hypothesis, metric, check date. Or "nothing", why.
+- Done: file, what, evidence, and for a change that needs measuring its metric and check date. Or "nothing", why.
 - Outside: finding with link and date, or "nothing new".
 
 ## 7. Report
 In Turkish, short (at most about 120 words), plain sentences, no em dashes:
 - where we are against the 6% goal (CTR, impressions, change since last week);
 - new findings from `checkup.py new`, with cause and fix, if any;
-- what you changed today and what you learned, or that nothing was changed;
+- what you did today and what you learned;
 - what comes next;
 - what Murat has to do, only if something.
 After posting it: `python3 pipeline/checkup.py ack`, commit radar/checkup-seen.json and push. If nothing is needed
