@@ -103,3 +103,18 @@ Studio Research, "outliers in your niche" (subs, views, multiple): Trestle "How 
 - Audience (28 days): 99.5 percent men, 25 percent over 65, TV 66 percent of watch time.
 
 Changed: full-frame bright first cover for new videos, form (d) title and familiar-object rule, topic queue pins 116, 086, 117, 102, 118, 106.
+
+### Channels Murat sent (30 Dec)
+
+| channel | opened | videos | what |
+|---|---|---|---|
+| Factory Riddles | 28 Dec | 1 | 104K views in 11 h, 202 subs, youtu.be/C3_nCUNPE-U |
+| Sepia Engeneering | 7 Dec | 3 | needle video 4.8M, youtu.be/OGVoVYqNNYE |
+| Copperplate Engineering | 26 Dec | 3 | belt video 407K at 1.1K subs, youtu.be/_N9wAFxYOQQ |
+| Story Grain | 30 Nov | 18 | 4.9M views, 3.9M of them one Chernobyl video; real photos |
+| The Universe Disagrees | - | 57 | one 1M video, most others under 3K |
+
+The first three: painted workshop cover with a huge object, two surprised workers and a 3 to 5 word question on top;
+"<impossible fact>. So why/how?" titles (ours already); first 30 s an animated cutaway of the object on cream paper,
+question at 8 to 20 s, no name or year before about 45 s. Our 055 (same subject as Factory Riddles): cover does not
+show the hole, no diagram scene at all. Changed: live cover = painted scene with headline, opening cutaway rule.
