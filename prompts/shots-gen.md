@@ -19,7 +19,7 @@ Shot types:
 - "words": {"lines": ["2 to 4", "short punchy lines"]} for a key fact or turning point, wording taken from the narration
 - "compare": {"title": "...", "left": ["LABEL", "VALUE"], "right": ["LABEL", "VALUE"]} only for a comparison the narration makes
 - "diagram" (explainer episodes, rule 9): {"title": "WIND MEETS A FLAT DECK", "sub": optional, "parts": [{"id", "shape": rect|circle|line|arrow|poly|arc|text, ...}], "steps": [{"s": <sentence index>, "show": [ids], "hide": [ids], "accent": [ids], "labels": [{"text", "at": [x%, y%], "to": [x%, y%]}], "clear": true, "quote": {"text", "by"}}]}. One drawing for a whole mechanism section: each step starts on the sentence that names its part, so the label appears while the narrator says it. Full format and a worked example: pipeline/diagram.py and docs/samples/diagram-081.json. Steps must be at least 1.2 s apart, a step may hold up to 20 s, the drawing stays inside y 14 to 82 percent. Diagrams must MOVE (Murat 2026-12-22): give parts "motion" ({"spin": deg per second, "about": [x, y]}, {"move": [dx, dy], "over": seconds, "loop": bool}, {"flow": 1}, {"vibrate": 0.4}) and use the "glow" shape for heat, so the workpiece turns, the tool feeds, the chip flows, forces and atoms move as the narrator says it. Draw the real object with enough parts that a viewer recognises it. No step may show only text on empty paper, and at least half of the diagrams must have moving parts.
-- "title": {"text": "WHAT HAPPENED TO X?", "prompt": "<background scene>"} once, at the end of the opening hook
+- "title": {"text": "WHAT HAPPENED TO X?", "prompt": "<background scene>"} at most once, never before second 40
 Optional on any still: "move": "in" | "out" | "left" | "right".
 Optional on any shot: "punch": true, a fast push-in from 1.00 to 1.15 in 0.6 s on the key line (see rule 7).
 Optional at the top level: "beats": [sentence indexes], see rule 7.
@@ -34,7 +34,9 @@ Rules:
 6. Use this style line (photoreal, decided by Murat 2026-12-04): Photorealistic documentary photograph from the early 1900s, monochrome sepia tone, natural window light, fine film grain, shallow depth of field, 35mm lens, historically accurate, sharp focus on the subject, 16:9, no text. Prompts describe a real scene a camera could have captured; no drawings, no illustration words.
 
 7. Emphasis plan (Murat 2026-12-17, the "dopamine" retention pack; time-coded so the renderer can do it): pick the key sentences of the episode: the title's question when it is asked, each re-hook question or tease, the reversal, the key number, the answer. On the shot that starts on each of them set "punch": true (about one every 45 to 90 seconds, never on two shots in a row). List the 6 to 12 strongest of them in "beats": on those the music drops out for 0.8 s as the line starts and the caption turns the accent colour (the renderer keeps them at least 40 s apart and at most one a minute on average). A words card on the key number or the answer is the on-screen highlight; keep using them within the card limit of rule 2.
-8. Result first: the first shot (s 0) is a close-up of the object in its end state, the thing sentence 1 describes (the blunted point, the twisting deck, the glowing edge), not a wide establishing view, a portrait or a map. Use an illustration if the archive has no such close-up.
+8. No "words" or "title" card starts in the first 40 seconds (2026-12-30: viewers leave on them); show the thing the sentence names, moving. The renderer drops such cards.
+
+   Result first: the first shot (s 0) is a close-up of the object in its end state, the thing sentence 1 describes (the blunted point, the twisting deck, the glowing edge), not a wide establishing view, a portrait or a map. Use an illustration if the archive has no such close-up.
 
 Write only scripts/{{ID}}.shots.json. Do not touch any other file.
 

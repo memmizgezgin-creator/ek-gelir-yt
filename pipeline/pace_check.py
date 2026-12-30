@@ -93,6 +93,16 @@ def is_loop(text: str) -> bool:
     return text.rstrip().endswith("?") or any(re.search(p, low) for p in TEASE)
 
 
+def is_roadmap(text: str) -> bool:
+    """A list of the parts to come ("Trapped carbon, a blue blade, alloy steel...") or "the answer was X, Y and Z"."""
+    low = text.lower()
+    if re.search(r"\bthe answer (is|was)\b.*(,| and )", low):
+        return True
+    parts = [p.split() for p in low.rstrip(".!").split(",")]
+    verbs = r"\b(is|are|was|were|has|have|had|can|will|would|does|do|did|[a-z]+s (the|a|it)|it|you|they)\b"
+    return len(parts) >= 3 and all(0 < len(p) <= 10 for p in parts) and not re.search(verbs, low)
+
+
 def scan(sents: list[dict], title: str) -> tuple[list[str], dict]:
     problems: list[str] = []
     if not sents:
@@ -117,6 +127,10 @@ def scan(sents: list[dict], title: str) -> tuple[list[str], dict]:
                 re.search(DRIFT, s["text"].lower()) or s["text"].startswith("And ")):
             problems.append(f"{fmt(s['start'])} opening drift: a framing line in the window where every video loses "
                             f"most (0:20-0:35); replace it with a concrete event, object or number: \"{s['text'][:100]}\"")
+    for s in sents:
+        if DRIFT_FROM <= s["start"] <= DRIFT_TO and is_roadmap(s["text"]):
+            problems.append(f"{fmt(s['start'])} roadmap line in the opening: listing the answer loses viewers (115, "
+                            f"093); delete it and show the first piece of the answer instead: \"{s['text'][:100]}\"")
     # re-hook gaps
     loops = [s["start"] for s in sents if is_loop(s["text"])]
     marks = [0.0] + loops + [end]

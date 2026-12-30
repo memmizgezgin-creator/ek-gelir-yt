@@ -24,3 +24,23 @@ videos 001, 002, 003, 051, 057, 059; each 18 to 21 minutes). Weekly rerun: .gith
 
 What to compare next: 081 and later videos (pace check, result-first opening, beats and punch-ins) against
 these six on the same marks (0:30, 1:00, 2:00, loss per minute after 2:00).
+
+## 2026-12-30: why 115 and 093 were watched only 15 and 19 percent
+
+Data: YouTube Analytics by traffic source, lifetime to 29 Dec, and the curves in docs/retention.md.
+
+1. Mostly the traffic mix. Home feed and subscription viewers (SUBSCRIBER) watch little of every video:
+   001 71 s, 055 55 s, 002 42 s, 057 44 s, 059 37 s. Suggested viewers (RELATED_VIDEO) watch far longer:
+   001 783 s, 002 695 s, 059 670 s, 055 383 s. 115 was about 90 percent and 093 about 70 percent Home, so
+   their overall averages are not comparable with the older videos.
+2. They are also weaker like for like. 115 held Home viewers 26 s (093 45 s on 37 views) and suggested viewers
+   159 s on 45 views. Share of viewers at 0:30: 115 49 percent, 093 47 percent, the other ten videos 64 to 87.
+3. The loss is in the opening. 115: 91 percent at 0:15, 49 at 0:30, on the consequence line and the list
+   "Trapped carbon, a blue blade, alloy steel...". 093: 74 to 47 between 0:15 and 0:30, on "Hit the water too
+   hard..." and "the answer was a spinning drum, two lamps and a hand-held triangle". Both had text cards there.
+   After 5:00 the curves are flat.
+4. Cause in our prompts: packaging-review.md still asked for a line listing the steps of the answer, although
+   the explainer rule (PR 76) forbade it. Fixed, plus a pace_check mark and no words/title cards before 40 s.
+5. Not shown by the data: localized titles (115 already averaged 60 s on its first day, before they were added;
+   the country split is mostly hidden), voice or narration speed. Card effect is a hypothesis (two videos).
+6. Judge new videos by seconds watched per traffic source (now in docs/reach.md), not by the overall average.
