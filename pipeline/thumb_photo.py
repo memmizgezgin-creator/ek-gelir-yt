@@ -45,8 +45,8 @@ STYLE = ("Bright sharp photorealistic picture, clear daylight, vivid natural col
 
 
 SCENE_STYLE = ("Richly detailed hand-painted engraving-style illustration, warm cream, amber and copper colours, bright "
-               "and light, one huge machine part in the centre with the impossible feature glowing orange and cut open so "
-               "it can be seen, two workers in caps and aprons at the left and right edges staring at it with surprised "
+               "and light, one huge machine part in the centre with the impossible feature lit brightest and cut open so "
+               "it can be seen (orange glow only for real heat), two workers in caps and aprons at the left and right edges staring at it with surprised "
                "faces, plain light workshop behind, the top quarter of the picture empty light sky or wall, wide 16:9 "
                "composition, no text, no letters, no numbers, no logos, no frame, no border")
 TITLE_FONT = str(ROOT / "pipeline" / "fonts" / "Anton-Regular.ttf")   # OFL, pipeline/fonts/OFL.txt

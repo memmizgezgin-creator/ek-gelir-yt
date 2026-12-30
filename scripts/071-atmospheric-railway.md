@@ -14,7 +14,7 @@ thumb_prompt: A wide-gauge 1840s railway track seen low from the side, a thick b
 thumb_text_2: JUST THIS|PIPE
 thumb_scene_text: WHAT PUSHES IT?
 thumb_prompt_2: A short section of a thick black cast iron pipe seen from its open end, a wide open slot running along the whole top, resting on wooden blocks, daylight, sharp detail.
-thumb_scene: A wooden 1840s railway carriage with no locomotive standing on the track, and under it a giant cast iron pipe between the rails cut open along its side, a round piston inside the pipe joined to the carriage floor by an iron bar through a slot, the inside of the pipe glowing orange behind the piston, two railway workers in caps kneeling and staring into the pipe
+thumb_scene: A wooden 1840s railway carriage with no locomotive standing on the track, and under it a giant cast iron pipe between the rails cut open along its side, a round brass piston inside the pipe joined to the carriage floor by an iron bar through a slot, pale blue streaks of rushing air filling the pipe behind the piston, no fire, no flames, cool colours inside the pipe, outdoors under a bright sky, two railway workers in caps kneeling and staring into the pipe
 comment_question: Brunel had a cure on paper, but it meant paying for a new valve. Would you have paid for one more try with air, or gone back to locomotives?
 comment_options: One more try | Back to locomotives
 skeleton: investigation
