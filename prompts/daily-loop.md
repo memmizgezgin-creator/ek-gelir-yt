@@ -43,6 +43,9 @@ No more than 3 open changes at once. If the evidence supports nothing new, chang
   Changing the channel concept, the format or the rhythm, deleting anything, or anything that cannot be undone:
   do not do it, ask Murat in the report.
 - Pinned topics ("pin" in topics.json) keep their place.
+- The current title and thumbnail rules are in prompts/script-gen.md (they win over older wording in
+  prompts/improve.md). Read the end of docs/competitors.md before changing titles, covers or topics; example
+  channels Murat sends are studied elsewhere, do not redo them.
 - Small text, prompt, queue or config changes: commit to main (Murat: no merge questions in this repo). Pipeline code
   or workflow changes: branch, pull request, check it runs, merge.
 
