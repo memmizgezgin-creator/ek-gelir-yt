@@ -7,9 +7,9 @@ thumbnails read as cheap). Free: Cloudflare Workers AI FLUX makes the picture
 Variants come from config/thumbs-photo.json (id -> {"pick": 1, "variants": [{"text", "prompt", "patent"}...]}) or,
 for new videos, from the script front matter (thumb_text/thumb_prompt, _2, and thumb_scene for variant 3).
 
-Template (competitor study 2026-12-14, docs/competitors.md): light, warm and the same on every video, so it stands
-out on YouTube's dark UI and on TV. A cream paper panel on the left with 2 to 4 big dark words (the last word in
-the accent colour), the picture on the right in a warm sepia grade.
+Variant 1 from a script's front matter (2026-12-30, docs/competitors.md): the bright picture over the whole frame
+with the big words on it. Variant 2 and config/thumbs-photo.json variants: a cream paper panel on the left with 2 to 4
+big dark words (the last word in the accent colour), the picture on the right in a warm sepia grade.
 
 Variant 3 is the other look (2026-12-22, research: the patent drawing was unreadable on a phone and the winning
 channel uses a full-frame painted workshop scene with a big orange title): front matter thumb_scene, painted over the
@@ -39,9 +39,9 @@ INK = (34, 24, 15)
 ACCENT = (200, 96, 18)
 PANEL = 0.46                 # share of the width taken by the paper panel
 PATENT_HOSTS = ("patentimages.storage.googleapis.com", "upload.wikimedia.org", "commons.wikimedia.org")
-STYLE = ("Photorealistic documentary photograph, 1920s archival industrial photography, Kodak Tri-X 400 film grain, "
-         "dramatic workshop lighting, high contrast, dark industrial background, the subject large on the right side of "
-         "the frame, dark empty space on the left, no text, no letters, no numbers, no logos, not a cartoon, not an illustration")
+STYLE = ("Bright sharp photorealistic picture, clear daylight, vivid natural colour, one single object everybody "
+         "recognises filling the right two thirds of the frame, seen close up, plain uncluttered background, calm "
+         "simple area on the left, no text, no letters, no numbers, no logos, not a cartoon, not an illustration")
 
 
 SCENE_STYLE = ("Richly painted editorial illustration in the style of a mid-century technical magazine cover, visible "
@@ -254,7 +254,9 @@ def variants_for(vid: str) -> tuple[list[dict], int]:
     for suf in ("", "_2", "_3"):
         t, p = meta.get(f"thumb_text{suf}"), meta.get(f"thumb_prompt{suf}")
         if t and p:
-            v = {"text": t.replace("|", " "), "prompt": p}
+            # the first (live) cover is full frame and bright (2026-12-30: the breakout channels show one large
+            # recognisable object; our paper-panel covers ran at about 2 percent CTR); the second keeps the panel
+            v = {"text": t.replace("|", " "), "prompt": p, "full": not suf}
             out.append(v)
     if meta.get("thumb_scene"):
         # the full-frame look takes the third slot, with the words of variant 1 so the test compares the pictures
@@ -324,7 +326,7 @@ def main() -> None:
                     fail(f"{a.vid}: Cloudflare budget spent for today, engine test stopped")
                 log(f"{a.vid}: variant {i} uses an archive photo (Cloudflare free share spent today)")
                 pic = archive_base(a.vid, i)
-            th = (compose_scene if v.get("scene") else compose)(pic, v["text"])
+            th = (compose_scene if v.get("scene") or v.get("full") else compose)(pic, v["text"])
         p = vdir / (f"{a.engine}-{i}.jpg" if a.compare else f"photo-{i}.jpg")
         th.save(p, quality=92)
         made.append(th)

@@ -93,3 +93,13 @@ Applied (PR, 2026-12-14): riddle title rule, phenomenon-first hook, question cha
 
 ## Inked Engineering teardown (2026-12-18)
 "You Can't Clamp a Ball. So How Did They Make It Perfectly Round?" 13:27, 680K views in one day, ~6.3K subscribers. Murat: what makes it watchable is the diagram-by-diagram analysis of how the machine works. Numbers: 2,262 words (168 wpm) vs 081 at 1,955 (143 wpm); one hard cut between 0:27 and 4:00 vs 081 at 215 shots, 3.85 s average; mechanism diagrams almost absent in 081. Rules taken over: prompts/script-gen.md (explainer bullet), prompts/shots-gen.md (rules 9 and 10, long hold is an A/B). Full notes: project files rakip-analizi/inked-ball/analiz.md.
+
+## 2026-12-30: Studio Research, Ask Studio and two breakout channels
+
+Studio Research, "outliers in your niche" (subs, views, multiple): Trestle "How Vending Machines Caught Fake Coins Without Electricity" (8.4K, 453K, 21x), Full Chrome "Why the Navy's PT Boats Needed a Luxury Carmaker's V12s" (5.7K, 584K, 59x).
+- [Trestle](https://www.youtube.com/@TrestleEngineering/videos): 3D cutaways, about 10 min, several videos at 150K to 500K. One familiar object per film. Thumbnail: that object filling the frame, bright, one or two labels on the mechanism. [Vending machine opening](https://youtu.be/tFHfRLxHoWA): "Drop a real 5-cent nickel and a solid copper disc into a 1950s vending machine", the answer mechanism at 0:13, no year, no roadmap; the object stays on screen.
+- [Full Chrome](https://youtu.be/1fgR5CADbPA): real moving archive footage from second 1, a famous name (Packard), the question at 0:30.
+- Ours: small, dark or unrecognisable object on a paper panel, long CTR 1.75 to 3.75 percent (docs/reach.md). Ask Studio: 115 lost 99 to 46 percent by 0:23 on a list of terms; 4Aaql9Gb_NA lost half by 0:22 on weights and measures. Its advice: a concrete known subject in the title, one focal object on the cover, fewer numbers and dates in the first 60 s.
+- Audience (28 days): 99.5 percent men, 25 percent over 65, TV 66 percent of watch time.
+
+Changed: full-frame bright first cover for new videos, form (d) title and familiar-object rule, topic queue pins 116, 086, 117, 102, 118, 106.
