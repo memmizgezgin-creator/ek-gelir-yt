@@ -1,0 +1,2166 @@
+{
+  "generated": "2026-12-30T21:48:43+00:00",
+  "findings": [
+    {
+      "key": "002:ctr",
+      "video": "002",
+      "kind": "ctr",
+      "text": "002 \"How Did a Steel Bar Harden Itself Without Water or Oil?\": CTR %1.44 (4723 gösterim), diğerlerinin ortancası %2.20."
+    },
+    {
+      "key": "055:hook",
+      "video": "055",
+      "kind": "hook",
+      "text": "055 \"How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?\": 0:30'da izleyicinin %64'i kaldı (diğerlerinin ortancası %76). En büyük düşüş 0:15-0:23, -13 puan, o anki cümle: \"Or it might be bending toward the side of the bar, and the first sign will be the drill breaking out through the wall.\""
+    },
+    {
+      "key": "055:source:RELATED_VIDEO",
+      "video": "055",
+      "kind": "source",
+      "text": "055 \"How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?\": RELATED_VIDEO trafiği ortalama 383 sn izliyor (diğer videolarda 670 sn, 78 izlenme)."
+    },
+    {
+      "key": "062:impressions",
+      "video": "062",
+      "kind": "impressions",
+      "text": "062 \"The History of Sheffield Grinders: The Trade Where Few Reached Thirty\": ilk 7 günde 897 gösterim (diğerlerinin ortancası 2740)."
+    },
+    {
+      "key": "115:hook",
+      "video": "115",
+      "kind": "hook",
+      "text": "115 \"To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?\": 0:30'da izleyicinin %49'i kaldı (diğerlerinin ortancası %76). En büyük düşüş 0:23-0:31, -23 puan, o anki cümle: \"Trapped carbon, a blue blade, alloy steel, a cobalt metal, stone-hard grains in a glue.\""
+    },
+    {
+      "key": "115:section2",
+      "video": "115",
+      "kind": "section",
+      "text": "115 \"To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?\": \"How hot does the cutting edge get?\" bölümü (0:38) oraya gelenlerin %44'ini kaybediyor."
+    },
+    {
+      "key": "115:source:SUBSCRIBER",
+      "video": "115",
+      "kind": "source",
+      "text": "115 \"To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?\": SUBSCRIBER trafiği ortalama 26 sn izliyor (diğer videolarda 54 sn, 419 izlenme)."
+    }
+  ],
+  "videos": {
+    "001": {
+      "title": "Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?",
+      "published": "2026-11-27",
+      "age": 32,
+      "views": 442,
+      "w30": 0.8241408163265307,
+      "drop": {
+        "t0": 23.5,
+        "t1": 35.3,
+        "drop": 0.1266,
+        "per_min": 0.6459,
+        "section": 1,
+        "text": "Push it too fast and the edge began to glow, then it softened, and within minutes it was gone."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "The tool that cut faster than steel",
+          "start": 1.0,
+          "end": 93.6,
+          "w_start": 0.984,
+          "w_end": 0.653,
+          "loss": 0.331,
+          "loss_per_min": 0.2142,
+          "rel_loss": 0.336
+        },
+        {
+          "index": 2,
+          "title": "A machinist's problem",
+          "start": 93.6,
+          "end": 177.0,
+          "w_start": 0.653,
+          "w_end": 0.583,
+          "loss": 0.07,
+          "loss_per_min": 0.0504,
+          "rel_loss": 0.107
+        },
+        {
+          "index": 3,
+          "title": "The first escape: tungsten steel",
+          "start": 177.0,
+          "end": 276.2,
+          "w_start": 0.583,
+          "w_end": 0.543,
+          "loss": 0.04,
+          "loss_per_min": 0.0243,
+          "rel_loss": 0.069
+        },
+        {
+          "index": 4,
+          "title": "Elwood Haynes of Kokomo",
+          "start": 276.2,
+          "end": 396.0,
+          "w_start": 0.543,
+          "w_end": 0.502,
+          "loss": 0.041,
+          "loss_per_min": 0.0205,
+          "rel_loss": 0.075
+        },
+        {
+          "index": 5,
+          "title": "Adding tungsten",
+          "start": 396.0,
+          "end": 506.1,
+          "w_start": 0.502,
+          "w_end": 0.494,
+          "loss": 0.008,
+          "loss_per_min": 0.0044,
+          "rel_loss": 0.016
+        },
+        {
+          "index": 6,
+          "title": "Red hardness, explained",
+          "start": 506.1,
+          "end": 590.9,
+          "w_start": 0.494,
+          "w_end": 0.478,
+          "loss": 0.016,
+          "loss_per_min": 0.0115,
+          "rel_loss": 0.033
+        },
+        {
+          "index": 7,
+          "title": "The factory and the war",
+          "start": 590.9,
+          "end": 690.0,
+          "w_start": 0.478,
+          "w_end": 0.458,
+          "loss": 0.019,
+          "loss_per_min": 0.0116,
+          "rel_loss": 0.04
+        },
+        {
+          "index": 8,
+          "title": "Hardfacing and the Atlantic crossing",
+          "start": 690.0,
+          "end": 763.7,
+          "w_start": 0.458,
+          "w_end": 0.449,
+          "loss": 0.009,
+          "loss_per_min": 0.0077,
+          "rel_loss": 0.021
+        },
+        {
+          "index": 9,
+          "title": "The material that replaced it",
+          "start": 763.7,
+          "end": 905.3,
+          "w_start": 0.449,
+          "w_end": 0.437,
+          "loss": 0.012,
+          "loss_per_min": 0.0052,
+          "rel_loss": 0.028
+        },
+        {
+          "index": 10,
+          "title": "Why Stellite lost the cutting race",
+          "start": 905.3,
+          "end": 983.1,
+          "w_start": 0.437,
+          "w_end": 0.429,
+          "loss": 0.008,
+          "loss_per_min": 0.0062,
+          "rel_loss": 0.018
+        },
+        {
+          "index": 11,
+          "title": "Where Stellite survives today",
+          "start": 983.1,
+          "end": 1086.4,
+          "w_start": 0.429,
+          "w_end": 0.42,
+          "loss": 0.008,
+          "loss_per_min": 0.0048,
+          "rel_loss": 0.019
+        },
+        {
+          "index": 12,
+          "title": "What it teaches",
+          "start": 1086.4,
+          "end": 1175.4,
+          "w_start": 0.42,
+          "w_end": 0.388,
+          "loss": 0.032,
+          "loss_per_min": 0.0216,
+          "rel_loss": 0.076
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          240,
+          71.25
+        ],
+        "RELATED_VIDEO": [
+          173,
+          783.4682080924855
+        ],
+        "YT_SEARCH": [
+          9,
+          6.666666666666667
+        ],
+        "YT_CHANNEL": [
+          7,
+          25.714285714285715
+        ],
+        "NO_LINK_OTHER": [
+          4,
+          645.0
+        ],
+        "EXT_URL": [
+          3,
+          400.0
+        ],
+        "END_SCREEN": [
+          2,
+          900.0
+        ],
+        "YT_OTHER_PAGE": [
+          1,
+          0.0
+        ],
+        "PLAYLIST": [
+          1,
+          0.0
+        ],
+        "SHORTS_CONTENT_LINKS": [
+          1,
+          0.0
+        ]
+      },
+      "impr": 2569,
+      "ctr": 2.84,
+      "week1": 1361
+    },
+    "002": {
+      "title": "How Did a Steel Bar Harden Itself Without Water or Oil?",
+      "published": "2026-11-27",
+      "age": 32,
+      "views": 303,
+      "w30": 0.8688035714285715,
+      "drop": {
+        "t0": 22.4,
+        "t1": 33.6,
+        "drop": 0.0837,
+        "per_min": 0.4484,
+        "section": 1,
+        "text": "And the steel he made still shaped how metal is cut for generations after him."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "The Steel That Was Never Patented",
+          "start": 1.0,
+          "end": 83.0,
+          "w_start": 1.009,
+          "w_end": 0.759,
+          "loss": 0.25,
+          "loss_per_min": 0.1832,
+          "rel_loss": 0.248
+        },
+        {
+          "index": 2,
+          "title": "Heat at the Cutting Edge",
+          "start": 83.0,
+          "end": 116.3,
+          "w_start": 0.759,
+          "w_end": 0.738,
+          "loss": 0.021,
+          "loss_per_min": 0.0369,
+          "rel_loss": 0.027
+        },
+        {
+          "index": 3,
+          "title": "The Limit of Carbon Steel",
+          "start": 116.3,
+          "end": 180.9,
+          "w_start": 0.738,
+          "w_end": 0.707,
+          "loss": 0.031,
+          "loss_per_min": 0.0292,
+          "rel_loss": 0.043
+        },
+        {
+          "index": 4,
+          "title": "The Ironmaster of the Forest of Dean",
+          "start": 180.9,
+          "end": 263.5,
+          "w_start": 0.707,
+          "w_end": 0.662,
+          "loss": 0.045,
+          "loss_per_min": 0.0324,
+          "rel_loss": 0.063
+        },
+        {
+          "index": 5,
+          "title": "Fixing the Bessemer Process",
+          "start": 263.5,
+          "end": 365.0,
+          "w_start": 0.662,
+          "w_end": 0.651,
+          "loss": 0.011,
+          "loss_per_min": 0.0066,
+          "rel_loss": 0.017
+        },
+        {
+          "index": 6,
+          "title": "Rails, and a Steel That Hardened Itself",
+          "start": 365.0,
+          "end": 488.1,
+          "w_start": 0.651,
+          "w_end": 0.621,
+          "loss": 0.031,
+          "loss_per_min": 0.0149,
+          "rel_loss": 0.047
+        },
+        {
+          "index": 7,
+          "title": "Why It Hardened in Air",
+          "start": 488.1,
+          "end": 572.9,
+          "w_start": 0.621,
+          "w_end": 0.605,
+          "loss": 0.016,
+          "loss_per_min": 0.0112,
+          "rel_loss": 0.026
+        },
+        {
+          "index": 8,
+          "title": "Taylor Measures the Difference",
+          "start": 572.9,
+          "end": 632.9,
+          "w_start": 0.605,
+          "w_end": 0.593,
+          "loss": 0.012,
+          "loss_per_min": 0.0118,
+          "rel_loss": 0.019
+        },
+        {
+          "index": 9,
+          "title": "Sheffield and Samuel Osborn",
+          "start": 632.9,
+          "end": 727.7,
+          "w_start": 0.593,
+          "w_end": 0.525,
+          "loss": 0.068,
+          "loss_per_min": 0.0428,
+          "rel_loss": 0.114
+        },
+        {
+          "index": 10,
+          "title": "From Mushet Steel to High-Speed Steel",
+          "start": 727.7,
+          "end": 838.5,
+          "w_start": 0.525,
+          "w_end": 0.497,
+          "loss": 0.028,
+          "loss_per_min": 0.0153,
+          "rel_loss": 0.054
+        },
+        {
+          "index": 11,
+          "title": "Why Mushet Steel Disappeared",
+          "start": 838.5,
+          "end": 917.5,
+          "w_start": 0.497,
+          "w_end": 0.502,
+          "loss": -0.004,
+          "loss_per_min": -0.0034,
+          "rel_loss": -0.009
+        },
+        {
+          "index": 12,
+          "title": "Where It Survives Today",
+          "start": 917.5,
+          "end": 1004.5,
+          "w_start": 0.502,
+          "w_end": 0.47,
+          "loss": 0.032,
+          "loss_per_min": 0.0219,
+          "rel_loss": 0.063
+        },
+        {
+          "index": 13,
+          "title": "What It Teaches",
+          "start": 1004.5,
+          "end": 1119.9,
+          "w_start": 0.47,
+          "w_end": 0.456,
+          "loss": 0.014,
+          "loss_per_min": 0.0072,
+          "rel_loss": 0.03
+        }
+      ],
+      "sources": {
+        "RELATED_VIDEO": [
+          211,
+          695.260663507109
+        ],
+        "SUBSCRIBER": [
+          75,
+          42.4
+        ],
+        "NO_LINK_OTHER": [
+          10,
+          852.0
+        ],
+        "YT_CHANNEL": [
+          3,
+          0.0
+        ],
+        "YT_SEARCH": [
+          3,
+          240.0
+        ],
+        "PLAYLIST": [
+          1,
+          1080.0
+        ]
+      },
+      "impr": 4723,
+      "ctr": 1.44,
+      "week1": 4133
+    },
+    "003": {
+      "title": "The Overheated Steel That Tripled Cutting Speeds",
+      "published": "2026-12-09",
+      "age": 20,
+      "views": 312,
+      "w30": 0.7176338797814208,
+      "drop": {
+        "t0": 22.0,
+        "t1": 32.9,
+        "drop": 0.1469,
+        "per_min": 0.8027,
+        "section": 1,
+        "text": "At stake was who owned a heat treatment."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "Both Are Invalid",
+          "start": 1.0,
+          "end": 80.7,
+          "w_start": 0.944,
+          "w_end": 0.594,
+          "loss": 0.35,
+          "loss_per_min": 0.2633,
+          "rel_loss": 0.37
+        },
+        {
+          "index": 2,
+          "title": "The Rule Nobody Broke",
+          "start": 80.7,
+          "end": 157.8,
+          "w_start": 0.594,
+          "w_end": 0.531,
+          "loss": 0.063,
+          "loss_per_min": 0.0489,
+          "rel_loss": 0.106
+        },
+        {
+          "index": 3,
+          "title": "Bethlehem, 1898",
+          "start": 157.8,
+          "end": 256.0,
+          "w_start": 0.531,
+          "w_end": 0.515,
+          "loss": 0.017,
+          "loss_per_min": 0.0101,
+          "rel_loss": 0.031
+        },
+        {
+          "index": 4,
+          "title": "What the Patent Said",
+          "start": 256.0,
+          "end": 372.8,
+          "w_start": 0.515,
+          "w_end": 0.503,
+          "loss": 0.012,
+          "loss_per_min": 0.0061,
+          "rel_loss": 0.023
+        },
+        {
+          "index": 5,
+          "title": "Paris, 1900",
+          "start": 372.8,
+          "end": 472.8,
+          "w_start": 0.503,
+          "w_end": 0.461,
+          "loss": 0.042,
+          "loss_per_min": 0.025,
+          "rel_loss": 0.083
+        },
+        {
+          "index": 6,
+          "title": "The Machines Could Not Keep Up",
+          "start": 472.8,
+          "end": 548.5,
+          "w_start": 0.461,
+          "w_end": 0.434,
+          "loss": 0.028,
+          "loss_per_min": 0.0221,
+          "rel_loss": 0.06
+        },
+        {
+          "index": 7,
+          "title": "Bethlehem Sues Niles-Bement-Pond",
+          "start": 548.5,
+          "end": 644.7,
+          "w_start": 0.434,
+          "w_end": 0.432,
+          "loss": 0.002,
+          "loss_per_min": 0.0013,
+          "rel_loss": 0.005
+        },
+        {
+          "index": 8,
+          "title": "The Man Who May Have Got There First",
+          "start": 644.7,
+          "end": 728.1,
+          "w_start": 0.432,
+          "w_end": 0.375,
+          "loss": 0.056,
+          "loss_per_min": 0.0404,
+          "rel_loss": 0.13
+        },
+        {
+          "index": 9,
+          "title": "What the Judge Found",
+          "start": 728.1,
+          "end": 829.2,
+          "w_start": 0.375,
+          "w_end": 0.357,
+          "loss": 0.019,
+          "loss_per_min": 0.0112,
+          "rel_loss": 0.05
+        },
+        {
+          "index": 10,
+          "title": "What Came After the Patent",
+          "start": 829.2,
+          "end": 927.6,
+          "w_start": 0.357,
+          "w_end": 0.363,
+          "loss": -0.007,
+          "loss_per_min": -0.0041,
+          "rel_loss": -0.019
+        },
+        {
+          "index": 11,
+          "title": "Where you see it today",
+          "start": 927.6,
+          "end": 1034.7,
+          "w_start": 0.363,
+          "w_end": 0.323,
+          "loss": 0.04,
+          "loss_per_min": 0.0224,
+          "rel_loss": 0.11
+        },
+        {
+          "index": 12,
+          "title": "Who Really Won",
+          "start": 1034.7,
+          "end": 1097.4,
+          "w_start": 0.323,
+          "w_end": 0.302,
+          "loss": 0.021,
+          "loss_per_min": 0.0205,
+          "rel_loss": 0.066
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          197,
+          58.17258883248731
+        ],
+        "RELATED_VIDEO": [
+          90,
+          658.6666666666666
+        ],
+        "NO_LINK_OTHER": [
+          19,
+          271.57894736842104
+        ],
+        "YT_CHANNEL": [
+          3,
+          360.0
+        ],
+        "YT_SEARCH": [
+          3,
+          0.0
+        ]
+      },
+      "impr": 3652,
+      "ctr": 1.97,
+      "week1": 3236
+    },
+    "051": {
+      "title": "The German Diamond Metal That Cost More Than Gold",
+      "published": "2026-11-30",
+      "age": 30,
+      "views": 202,
+      "w30": 0.7944896645512239,
+      "drop": {
+        "t0": 22.1,
+        "t1": 33.1,
+        "drop": 0.0942,
+        "per_min": 0.5124,
+        "section": 1,
+        "text": "And it was on sale to machine shops."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "Five hundred dollars a pound",
+          "start": 1.0,
+          "end": 73.6,
+          "w_start": 0.957,
+          "w_end": 0.669,
+          "loss": 0.287,
+          "loss_per_min": 0.2376,
+          "rel_loss": 0.301
+        },
+        {
+          "index": 2,
+          "title": "A tool for a light bulb",
+          "start": 73.6,
+          "end": 147.9,
+          "w_start": 0.669,
+          "w_end": 0.62,
+          "loss": 0.049,
+          "loss_per_min": 0.0394,
+          "rel_loss": 0.073
+        },
+        {
+          "index": 3,
+          "title": "The wall at the cutting edge",
+          "start": 147.9,
+          "end": 247.4,
+          "w_start": 0.62,
+          "w_end": 0.577,
+          "loss": 0.044,
+          "loss_per_min": 0.0263,
+          "rel_loss": 0.07
+        },
+        {
+          "index": 4,
+          "title": "The powder that would not hold together",
+          "start": 247.4,
+          "end": 345.2,
+          "w_start": 0.577,
+          "w_end": 0.549,
+          "loss": 0.028,
+          "loss_per_min": 0.0172,
+          "rel_loss": 0.049
+        },
+        {
+          "index": 5,
+          "title": "Why Osram sold it",
+          "start": 345.2,
+          "end": 416.7,
+          "w_start": 0.549,
+          "w_end": 0.531,
+          "loss": 0.018,
+          "loss_per_min": 0.0151,
+          "rel_loss": 0.033
+        },
+        {
+          "index": 6,
+          "title": "Leipzig, 1927",
+          "start": 416.7,
+          "end": 492.0,
+          "w_start": 0.531,
+          "w_end": 0.522,
+          "loss": 0.009,
+          "loss_per_min": 0.0071,
+          "rel_loss": 0.017
+        },
+        {
+          "index": 7,
+          "title": "The arithmetic of a tool tip",
+          "start": 492.0,
+          "end": 589.4,
+          "w_start": 0.522,
+          "w_end": 0.496,
+          "loss": 0.026,
+          "loss_per_min": 0.0159,
+          "rel_loss": 0.049
+        },
+        {
+          "index": 8,
+          "title": "Two names, one idea",
+          "start": 589.4,
+          "end": 677.7,
+          "w_start": 0.496,
+          "w_end": 0.477,
+          "loss": 0.019,
+          "loss_per_min": 0.0126,
+          "rel_loss": 0.037
+        },
+        {
+          "index": 9,
+          "title": "The Soviet answer",
+          "start": 677.7,
+          "end": 750.9,
+          "w_start": 0.477,
+          "w_end": 0.471,
+          "loss": 0.006,
+          "loss_per_min": 0.0052,
+          "rel_loss": 0.013
+        },
+        {
+          "index": 10,
+          "title": "A war that ran short of tungsten",
+          "start": 750.9,
+          "end": 834.7,
+          "w_start": 0.471,
+          "w_end": 0.449,
+          "loss": 0.022,
+          "loss_per_min": 0.0155,
+          "rel_loss": 0.046
+        },
+        {
+          "index": 11,
+          "title": "Where you see it today",
+          "start": 834.7,
+          "end": 971.4,
+          "w_start": 0.449,
+          "w_end": 0.441,
+          "loss": 0.008,
+          "loss_per_min": 0.0034,
+          "rel_loss": 0.017
+        },
+        {
+          "index": 12,
+          "title": "Who owns the name now",
+          "start": 971.4,
+          "end": 1029.4,
+          "w_start": 0.441,
+          "w_end": 0.442,
+          "loss": -0.001,
+          "loss_per_min": -0.0005,
+          "rel_loss": -0.001
+        },
+        {
+          "index": 13,
+          "title": "The answer to the first question",
+          "start": 1029.4,
+          "end": 1102.6,
+          "w_start": 0.442,
+          "w_end": 0.413,
+          "loss": 0.029,
+          "loss_per_min": 0.0238,
+          "rel_loss": 0.066
+        }
+      ],
+      "sources": {
+        "RELATED_VIDEO": [
+          103,
+          703.6893203883495
+        ],
+        "SUBSCRIBER": [
+          59,
+          62.03389830508475
+        ],
+        "YT_SEARCH": [
+          27,
+          204.44444444444446
+        ],
+        "NO_LINK_OTHER": [
+          6,
+          440.0
+        ],
+        "YT_CHANNEL": [
+          4,
+          0.0
+        ],
+        "EXT_URL": [
+          1,
+          120.0
+        ],
+        "END_SCREEN": [
+          1,
+          1080.0
+        ]
+      },
+      "impr": 1816,
+      "ctr": 2.15,
+      "week1": 1270
+    },
+    "055": {
+      "title": "How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?",
+      "published": "2026-12-15",
+      "age": 15,
+      "views": 200,
+      "w30": 0.6417233375156838,
+      "drop": {
+        "t0": 15.9,
+        "t1": 23.9,
+        "drop": 0.1297,
+        "per_min": 0.9764,
+        "section": 1,
+        "text": "Or it might be bending toward the side of the bar, and the first sign will be the drill breaking out through the wall."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "How do you drill ten feet blind?",
+          "start": 1.0,
+          "end": 69.6,
+          "w_start": 0.97,
+          "w_end": 0.485,
+          "loss": 0.485,
+          "loss_per_min": 0.4237,
+          "rel_loss": 0.5
+        },
+        {
+          "index": 2,
+          "title": "Why does a long drill wander?",
+          "start": 69.6,
+          "end": 149.6,
+          "w_start": 0.485,
+          "w_end": 0.432,
+          "loss": 0.053,
+          "loss_per_min": 0.04,
+          "rel_loss": 0.11
+        },
+        {
+          "index": 3,
+          "title": "Why did lowering the gun fail?",
+          "start": 149.6,
+          "end": 207.9,
+          "w_start": 0.432,
+          "w_end": 0.396,
+          "loss": 0.035,
+          "loss_per_min": 0.0364,
+          "rel_loss": 0.082
+        },
+        {
+          "index": 4,
+          "title": "What if the gun turns instead?",
+          "start": 207.9,
+          "end": 295.9,
+          "w_start": 0.396,
+          "w_end": 0.351,
+          "loss": 0.045,
+          "loss_per_min": 0.0308,
+          "rel_loss": 0.114
+        },
+        {
+          "index": 5,
+          "title": "Who carried it to England?",
+          "start": 295.9,
+          "end": 348.1,
+          "w_start": 0.351,
+          "w_end": 0.328,
+          "loss": 0.023,
+          "loss_per_min": 0.0263,
+          "rel_loss": 0.065
+        },
+        {
+          "index": 6,
+          "title": "Who owned the idea?",
+          "start": 348.1,
+          "end": 445.5,
+          "w_start": 0.328,
+          "w_end": 0.343,
+          "loss": -0.014,
+          "loss_per_min": -0.0089,
+          "rel_loss": -0.044
+        },
+        {
+          "index": 7,
+          "title": "How does the drill hold itself up?",
+          "start": 445.5,
+          "end": 537.5,
+          "w_start": 0.343,
+          "w_end": 0.34,
+          "loss": 0.003,
+          "loss_per_min": 0.0017,
+          "rel_loss": 0.007
+        },
+        {
+          "index": 8,
+          "title": "What about the chips?",
+          "start": 537.5,
+          "end": 603.9,
+          "w_start": 0.34,
+          "w_end": 0.318,
+          "loss": 0.022,
+          "loss_per_min": 0.0198,
+          "rel_loss": 0.064
+        },
+        {
+          "index": 9,
+          "title": "What did the war change?",
+          "start": 603.9,
+          "end": 658.5,
+          "w_start": 0.318,
+          "w_end": 0.289,
+          "loss": 0.029,
+          "loss_per_min": 0.0321,
+          "rel_loss": 0.092
+        },
+        {
+          "index": 10,
+          "title": "Where you see it today",
+          "start": 658.5,
+          "end": 760.4,
+          "w_start": 0.289,
+          "w_end": 0.234,
+          "loss": 0.056,
+          "loss_per_min": 0.0327,
+          "rel_loss": 0.192
+        },
+        {
+          "index": 11,
+          "title": "Which would you trust?",
+          "start": 760.4,
+          "end": 796.3,
+          "w_start": 0.234,
+          "w_end": 0.2,
+          "loss": 0.034,
+          "loss_per_min": 0.0563,
+          "rel_loss": 0.145
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          106,
+          55.471698113207545
+        ],
+        "RELATED_VIDEO": [
+          78,
+          383.0769230769231
+        ],
+        "NO_LINK_OTHER": [
+          5,
+          96.0
+        ],
+        "YT_SEARCH": [
+          5,
+          288.0
+        ],
+        "EXT_URL": [
+          3,
+          280.0
+        ],
+        "PLAYLIST": [
+          1,
+          720.0
+        ],
+        "NOTIFICATION": [
+          1,
+          60.0
+        ]
+      },
+      "impr": 3253,
+      "ctr": 2.24,
+      "week1": 2975
+    },
+    "057": {
+      "title": "He Helped Make Diamond, Then Made a Crystal That Cuts Steel Better",
+      "published": "2026-12-14",
+      "age": 16,
+      "views": 153,
+      "w30": 0.7328593824228029,
+      "drop": {
+        "t0": 25.3,
+        "t1": 37.9,
+        "drop": 0.0947,
+        "per_min": 0.4499,
+        "section": 1,
+        "text": "To answer that, we will follow one cutting insert, from a pinch of powder to a worn edge."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "The hardest tip, the wrong job",
+          "start": 1.0,
+          "end": 45.4,
+          "w_start": 0.979,
+          "w_end": 0.63,
+          "loss": 0.349,
+          "loss_per_min": 0.4717,
+          "rel_loss": 0.356
+        },
+        {
+          "index": 2,
+          "title": "What carbide could not promise",
+          "start": 45.4,
+          "end": 90.7,
+          "w_start": 0.63,
+          "w_end": 0.484,
+          "loss": 0.146,
+          "loss_per_min": 0.1932,
+          "rel_loss": 0.231
+        },
+        {
+          "index": 3,
+          "title": "Why the hardest thing fails",
+          "start": 90.7,
+          "end": 232.3,
+          "w_start": 0.484,
+          "w_end": 0.421,
+          "loss": 0.063,
+          "loss_per_min": 0.0267,
+          "rel_loss": 0.13
+        },
+        {
+          "index": 4,
+          "title": "A press, a bond and a hardened steel die",
+          "start": 232.3,
+          "end": 333.9,
+          "w_start": 0.421,
+          "w_end": 0.385,
+          "loss": 0.036,
+          "loss_per_min": 0.0214,
+          "rel_loss": 0.086
+        },
+        {
+          "index": 5,
+          "title": "One powder",
+          "start": 333.9,
+          "end": 381.6,
+          "w_start": 0.385,
+          "w_end": 0.379,
+          "loss": 0.006,
+          "loss_per_min": 0.0075,
+          "rel_loss": 0.016
+        },
+        {
+          "index": 6,
+          "title": "A crystal that was not diamond",
+          "start": 381.6,
+          "end": 450.7,
+          "w_start": 0.379,
+          "w_end": 0.355,
+          "loss": 0.024,
+          "loss_per_min": 0.0211,
+          "rel_loss": 0.064
+        },
+        {
+          "index": 7,
+          "title": "Why it does not dissolve",
+          "start": 450.7,
+          "end": 566.3,
+          "w_start": 0.355,
+          "w_end": 0.316,
+          "loss": 0.039,
+          "loss_per_min": 0.0201,
+          "rel_loss": 0.109
+        },
+        {
+          "index": 8,
+          "title": "The grinding wheel",
+          "start": 566.3,
+          "end": 603.2,
+          "w_start": 0.316,
+          "w_end": 0.318,
+          "loss": -0.003,
+          "loss_per_min": -0.0041,
+          "rel_loss": -0.008
+        },
+        {
+          "index": 9,
+          "title": "Making the blank",
+          "start": 603.2,
+          "end": 745.9,
+          "w_start": 0.318,
+          "w_end": 0.295,
+          "loss": 0.024,
+          "loss_per_min": 0.0099,
+          "rel_loss": 0.074
+        },
+        {
+          "index": 10,
+          "title": "The ceramic road",
+          "start": 745.9,
+          "end": 808.5,
+          "w_start": 0.295,
+          "w_end": 0.305,
+          "loss": -0.01,
+          "loss_per_min": -0.01,
+          "rel_loss": -0.036
+        },
+        {
+          "index": 11,
+          "title": "Toughening a ceramic",
+          "start": 808.5,
+          "end": 878.0,
+          "w_start": 0.305,
+          "w_end": 0.279,
+          "loss": 0.026,
+          "loss_per_min": 0.0228,
+          "rel_loss": 0.087
+        },
+        {
+          "index": 12,
+          "title": "Hard turning",
+          "start": 878.0,
+          "end": 991.2,
+          "w_start": 0.279,
+          "w_end": 0.279,
+          "loss": -0.0,
+          "loss_per_min": -0.0002,
+          "rel_loss": -0.001
+        },
+        {
+          "index": 13,
+          "title": "Where you see it today",
+          "start": 991.2,
+          "end": 1112.9,
+          "w_start": 0.279,
+          "w_end": 0.251,
+          "loss": 0.028,
+          "loss_per_min": 0.0137,
+          "rel_loss": 0.099
+        },
+        {
+          "index": 14,
+          "title": "The worn edge",
+          "start": 1112.9,
+          "end": 1262.9,
+          "w_start": 0.251,
+          "w_end": 0.19,
+          "loss": 0.062,
+          "loss_per_min": 0.0248,
+          "rel_loss": 0.246
+        }
+      ],
+      "sources": {
+        "RELATED_VIDEO": [
+          82,
+          420.7317073170732
+        ],
+        "SUBSCRIBER": [
+          61,
+          44.26229508196721
+        ],
+        "NO_LINK_OTHER": [
+          4,
+          825.0
+        ],
+        "YT_SEARCH": [
+          3,
+          0.0
+        ],
+        "YT_CHANNEL": [
+          2,
+          1230.0
+        ],
+        "EXT_URL": [
+          1,
+          120.0
+        ]
+      },
+      "impr": 2899,
+      "ctr": 1.9,
+      "week1": 2506
+    },
+    "059": {
+      "title": "Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?",
+      "published": "2026-12-04",
+      "age": 26,
+      "views": 325,
+      "w30": 0.711572912801484,
+      "drop": {
+        "t0": 21.6,
+        "t1": 32.3,
+        "drop": 0.2187,
+        "per_min": 1.2173,
+        "section": 1,
+        "text": "That moment started a long argument with one question in it."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "A glow that should have meant failure",
+          "start": 1.0,
+          "end": 67.0,
+          "w_start": 1.0,
+          "w_end": 0.526,
+          "loss": 0.474,
+          "loss_per_min": 0.4309,
+          "rel_loss": 0.474
+        },
+        {
+          "index": 2,
+          "title": "The clock inside the cut",
+          "start": 67.0,
+          "end": 154.4,
+          "w_start": 0.526,
+          "w_end": 0.461,
+          "loss": 0.065,
+          "loss_per_min": 0.0449,
+          "rel_loss": 0.124
+        },
+        {
+          "index": 3,
+          "title": "Round one: carbon steel",
+          "start": 154.4,
+          "end": 230.5,
+          "w_start": 0.461,
+          "w_end": 0.46,
+          "loss": 0.001,
+          "loss_per_min": 0.0006,
+          "rel_loss": 0.002
+        },
+        {
+          "index": 4,
+          "title": "Round two: the steel that hardened in air",
+          "start": 230.5,
+          "end": 290.3,
+          "w_start": 0.46,
+          "w_end": 0.407,
+          "loss": 0.053,
+          "loss_per_min": 0.0529,
+          "rel_loss": 0.115
+        },
+        {
+          "index": 5,
+          "title": "Round three: heat the steel too hot",
+          "start": 290.3,
+          "end": 420.5,
+          "w_start": 0.407,
+          "w_end": 0.414,
+          "loss": -0.007,
+          "loss_per_min": -0.0031,
+          "rel_loss": -0.016
+        },
+        {
+          "index": 6,
+          "title": "The clock moves to six hundred",
+          "start": 420.5,
+          "end": 507.4,
+          "w_start": 0.414,
+          "w_end": 0.407,
+          "loss": 0.007,
+          "loss_per_min": 0.005,
+          "rel_loss": 0.018
+        },
+        {
+          "index": 7,
+          "title": "Round four: twice as fast",
+          "start": 507.4,
+          "end": 579.6,
+          "w_start": 0.407,
+          "w_end": 0.392,
+          "loss": 0.014,
+          "loss_per_min": 0.0119,
+          "rel_loss": 0.035
+        },
+        {
+          "index": 8,
+          "title": "Round five: carbide takes the work",
+          "start": 579.6,
+          "end": 681.9,
+          "w_start": 0.392,
+          "w_end": 0.358,
+          "loss": 0.035,
+          "loss_per_min": 0.0205,
+          "rel_loss": 0.089
+        },
+        {
+          "index": 9,
+          "title": "Round six: the white inserts",
+          "start": 681.9,
+          "end": 815.6,
+          "w_start": 0.358,
+          "w_end": 0.339,
+          "loss": 0.019,
+          "loss_per_min": 0.0085,
+          "rel_loss": 0.053
+        },
+        {
+          "index": 10,
+          "title": "Why the chip matters most",
+          "start": 815.6,
+          "end": 885.4,
+          "w_start": 0.339,
+          "w_end": 0.328,
+          "loss": 0.011,
+          "loss_per_min": 0.009,
+          "rel_loss": 0.031
+        },
+        {
+          "index": 11,
+          "title": "Where you see it today",
+          "start": 885.4,
+          "end": 996.1,
+          "w_start": 0.328,
+          "w_end": 0.32,
+          "loss": 0.008,
+          "loss_per_min": 0.0042,
+          "rel_loss": 0.024
+        },
+        {
+          "index": 12,
+          "title": "Who really won?",
+          "start": 996.1,
+          "end": 1077.2,
+          "w_start": 0.32,
+          "w_end": 0.297,
+          "loss": 0.023,
+          "loss_per_min": 0.0169,
+          "rel_loss": 0.071
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          238,
+          37.3109243697479
+        ],
+        "RELATED_VIDEO": [
+          69,
+          670.4347826086956
+        ],
+        "YT_CHANNEL": [
+          7,
+          0.0
+        ],
+        "YT_SEARCH": [
+          6,
+          0.0
+        ],
+        "NO_LINK_OTHER": [
+          5,
+          708.0
+        ]
+      },
+      "impr": 2633,
+      "ctr": 2.28,
+      "week1": 1350
+    },
+    "062": {
+      "title": "The History of Sheffield Grinders: The Trade Where Few Reached Thirty",
+      "published": "2026-12-14",
+      "age": 16,
+      "views": 109,
+      "w30": 0.8640878444084279,
+      "drop": {
+        "t0": 24.7,
+        "t1": 37.0,
+        "drop": 0.0833,
+        "per_min": 0.405,
+        "section": 1,
+        "text": "And every morning they sat down at the same dry stone wheel again."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "Ninety-seven fork grinders",
+          "start": 1.0,
+          "end": 62.2,
+          "w_start": 0.983,
+          "w_end": 0.73,
+          "loss": 0.253,
+          "loss_per_min": 0.2484,
+          "rel_loss": 0.258
+        },
+        {
+          "index": 2,
+          "title": "A man on a horsing",
+          "start": 62.2,
+          "end": 158.6,
+          "w_start": 0.73,
+          "w_end": 0.555,
+          "loss": 0.175,
+          "loss_per_min": 0.1089,
+          "rel_loss": 0.24
+        },
+        {
+          "index": 3,
+          "title": "Why dry",
+          "start": 158.6,
+          "end": 249.0,
+          "w_start": 0.555,
+          "w_end": 0.561,
+          "loss": -0.006,
+          "loss_per_min": -0.0038,
+          "rel_loss": -0.01
+        },
+        {
+          "index": 4,
+          "title": "The doctors count",
+          "start": 249.0,
+          "end": 341.1,
+          "w_start": 0.561,
+          "w_end": 0.461,
+          "loss": 0.1,
+          "loss_per_min": 0.0652,
+          "rel_loss": 0.178
+        },
+        {
+          "index": 5,
+          "title": "One of ten",
+          "start": 341.1,
+          "end": 416.8,
+          "w_start": 0.461,
+          "w_end": 0.413,
+          "loss": 0.048,
+          "loss_per_min": 0.0378,
+          "rel_loss": 0.104
+        },
+        {
+          "index": 6,
+          "title": "The life preserver",
+          "start": 416.8,
+          "end": 523.8,
+          "w_start": 0.413,
+          "w_end": 0.374,
+          "loss": 0.039,
+          "loss_per_min": 0.0218,
+          "rel_loss": 0.094
+        },
+        {
+          "index": 7,
+          "title": "The stone that breaks",
+          "start": 523.8,
+          "end": 591.3,
+          "w_start": 0.374,
+          "w_end": 0.365,
+          "loss": 0.009,
+          "loss_per_min": 0.0079,
+          "rel_loss": 0.024
+        },
+        {
+          "index": 8,
+          "title": "Apprentices and gunpowder",
+          "start": 591.3,
+          "end": 715.9,
+          "w_start": 0.365,
+          "w_end": 0.35,
+          "loss": 0.015,
+          "loss_per_min": 0.0072,
+          "rel_loss": 0.041
+        },
+        {
+          "index": 9,
+          "title": "The man at the top",
+          "start": 715.9,
+          "end": 824.6,
+          "w_start": 0.35,
+          "w_end": 0.364,
+          "loss": -0.013,
+          "loss_per_min": -0.0074,
+          "rel_loss": -0.038
+        },
+        {
+          "index": 10,
+          "title": "Law catches up",
+          "start": 824.6,
+          "end": 955.7,
+          "w_start": 0.364,
+          "w_end": 0.35,
+          "loss": 0.014,
+          "loss_per_min": 0.0063,
+          "rel_loss": 0.038
+        },
+        {
+          "index": 11,
+          "title": "Where you see it today",
+          "start": 955.7,
+          "end": 1128.1,
+          "w_start": 0.35,
+          "w_end": 0.333,
+          "loss": 0.017,
+          "loss_per_min": 0.0058,
+          "rel_loss": 0.048
+        },
+        {
+          "index": 12,
+          "title": "What the trade made possible",
+          "start": 1128.1,
+          "end": 1233.2,
+          "w_start": 0.333,
+          "w_end": 0.252,
+          "loss": 0.081,
+          "loss_per_min": 0.0464,
+          "rel_loss": 0.244
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          51,
+          51.76470588235294
+        ],
+        "RELATED_VIDEO": [
+          50,
+          598.8
+        ],
+        "NO_LINK_OTHER": [
+          3,
+          400.0
+        ],
+        "YT_SEARCH": [
+          2,
+          0.0
+        ],
+        "YT_CHANNEL": [
+          1,
+          1200.0
+        ],
+        "YT_OTHER_PAGE": [
+          1,
+          360.0
+        ],
+        "END_SCREEN": [
+          1,
+          1200.0
+        ]
+      },
+      "impr": 1001,
+      "ctr": 2.7,
+      "week1": 897
+    },
+    "069": {
+      "title": "You Can't Take Tungsten Out of a Drill. So How Did It Lose Two Thirds?",
+      "published": "2026-12-29",
+      "age": 1,
+      "views": 8,
+      "w30": null,
+      "drop": null,
+      "sections": [],
+      "sources": {},
+      "impr": 0,
+      "ctr": null,
+      "week1": null
+    },
+    "077": {
+      "title": "The Ship That Crossed the Atlantic With Two Spinning Towers",
+      "published": "2026-12-16",
+      "age": 14,
+      "views": 50,
+      "w30": 0.7085562421185372,
+      "drop": {
+        "t0": 15.9,
+        "t1": 23.8,
+        "drop": 0.0811,
+        "per_min": 0.6136,
+        "section": 1,
+        "text": "A drum is not a sail."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "Why does a spinning drum push sideways?",
+          "start": 1.0,
+          "end": 45.4,
+          "w_start": 0.973,
+          "w_end": 0.636,
+          "loss": 0.337,
+          "loss_per_min": 0.4547,
+          "rel_loss": 0.346
+        },
+        {
+          "index": 2,
+          "title": "Who first noticed the push?",
+          "start": 45.4,
+          "end": 97.1,
+          "w_start": 0.636,
+          "w_end": 0.46,
+          "loss": 0.177,
+          "loss_per_min": 0.2053,
+          "rel_loss": 0.278
+        },
+        {
+          "index": 3,
+          "title": "How does spin become a push?",
+          "start": 97.1,
+          "end": 178.0,
+          "w_start": 0.46,
+          "w_end": 0.432,
+          "loss": 0.027,
+          "loss_per_min": 0.0201,
+          "rel_loss": 0.059
+        },
+        {
+          "index": 4,
+          "title": "Could a drum beat a sail?",
+          "start": 178.0,
+          "end": 261.2,
+          "w_start": 0.432,
+          "w_end": 0.38,
+          "loss": 0.052,
+          "loss_per_min": 0.0377,
+          "rel_loss": 0.121
+        },
+        {
+          "index": 5,
+          "title": "What did the end discs fix?",
+          "start": 261.2,
+          "end": 322.0,
+          "w_start": 0.38,
+          "w_end": 0.411,
+          "loss": -0.031,
+          "loss_per_min": -0.0306,
+          "rel_loss": -0.082
+        },
+        {
+          "index": 6,
+          "title": "Would an old schooner actually move?",
+          "start": 322.0,
+          "end": 402.9,
+          "w_start": 0.411,
+          "w_end": 0.4,
+          "loss": 0.011,
+          "loss_per_min": 0.008,
+          "rel_loss": 0.026
+        },
+        {
+          "index": 7,
+          "title": "What did the Buckau prove?",
+          "start": 402.9,
+          "end": 513.7,
+          "w_start": 0.4,
+          "w_end": 0.324,
+          "loss": 0.076,
+          "loss_per_min": 0.0412,
+          "rel_loss": 0.19
+        },
+        {
+          "index": 8,
+          "title": "Why build a bigger one?",
+          "start": 513.7,
+          "end": 583.6,
+          "w_start": 0.324,
+          "w_end": 0.324,
+          "loss": 0.0,
+          "loss_per_min": 0.0,
+          "rel_loss": 0.0
+        },
+        {
+          "index": 9,
+          "title": "What killed the spinning towers?",
+          "start": 583.6,
+          "end": 660.8,
+          "w_start": 0.324,
+          "w_end": 0.252,
+          "loss": 0.072,
+          "loss_per_min": 0.0561,
+          "rel_loss": 0.223
+        },
+        {
+          "index": 10,
+          "title": "Where you see it today",
+          "start": 660.8,
+          "end": 751.8,
+          "w_start": 0.252,
+          "w_end": 0.221,
+          "loss": 0.031,
+          "loss_per_min": 0.0202,
+          "rel_loss": 0.122
+        },
+        {
+          "index": 11,
+          "title": "What pushed the ship?",
+          "start": 751.8,
+          "end": 792.8,
+          "w_start": 0.221,
+          "w_end": 0.109,
+          "loss": 0.112,
+          "loss_per_min": 0.1642,
+          "rel_loss": 0.507
+        }
+      ],
+      "sources": {
+        "RELATED_VIDEO": [
+          32,
+          315.0
+        ],
+        "SUBSCRIBER": [
+          10,
+          6.0
+        ],
+        "YT_CHANNEL": [
+          4,
+          210.0
+        ],
+        "NO_LINK_OTHER": [
+          1,
+          0.0
+        ],
+        "YT_SEARCH": [
+          1,
+          0.0
+        ],
+        "YT_OTHER_PAGE": [
+          1,
+          0.0
+        ]
+      },
+      "impr": 1020,
+      "ctr": 2.55,
+      "week1": 1000
+    },
+    "081": {
+      "title": "Why Did a 40 mph Wind Tear a Steel Bridge Apart?",
+      "published": "2026-12-18",
+      "age": 12,
+      "views": 89,
+      "w30": 0.7914579010856453,
+      "drop": {
+        "t0": 24.9,
+        "t1": 33.2,
+        "drop": 0.0862,
+        "per_min": 0.6239,
+        "section": 1,
+        "text": "You have heard the first step yourself."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "Why did a 40 mph wind break a bridge?",
+          "start": 1.0,
+          "end": 82.4,
+          "w_start": 0.966,
+          "w_end": 0.568,
+          "loss": 0.397,
+          "loss_per_min": 0.2928,
+          "rel_loss": 0.412
+        },
+        {
+          "index": 2,
+          "title": "Why was the deck so thin?",
+          "start": 82.4,
+          "end": 191.6,
+          "w_start": 0.568,
+          "w_end": 0.448,
+          "loss": 0.12,
+          "loss_per_min": 0.0659,
+          "rel_loss": 0.211
+        },
+        {
+          "index": 3,
+          "title": "Why did the road ride like a wave?",
+          "start": 191.6,
+          "end": 276.6,
+          "w_start": 0.448,
+          "w_end": 0.431,
+          "loss": 0.017,
+          "loss_per_min": 0.0122,
+          "rel_loss": 0.039
+        },
+        {
+          "index": 4,
+          "title": "Was it just a swing being pushed?",
+          "start": 276.6,
+          "end": 344.0,
+          "w_start": 0.431,
+          "w_end": 0.448,
+          "loss": -0.017,
+          "loss_per_min": -0.0154,
+          "rel_loss": -0.04
+        },
+        {
+          "index": 5,
+          "title": "What changed on the last morning?",
+          "start": 344.0,
+          "end": 465.3,
+          "w_start": 0.448,
+          "w_end": 0.394,
+          "loss": 0.054,
+          "loss_per_min": 0.0267,
+          "rel_loss": 0.12
+        },
+        {
+          "index": 6,
+          "title": "How does a twist feed itself?",
+          "start": 465.3,
+          "end": 557.2,
+          "w_start": 0.394,
+          "w_end": 0.349,
+          "loss": 0.046,
+          "loss_per_min": 0.0299,
+          "rel_loss": 0.116
+        },
+        {
+          "index": 7,
+          "title": "What did the investigators decide?",
+          "start": 557.2,
+          "end": 623.1,
+          "w_start": 0.349,
+          "w_end": 0.353,
+          "loss": -0.005,
+          "loss_per_min": -0.0041,
+          "rel_loss": -0.013
+        },
+        {
+          "index": 8,
+          "title": "What did the next bridge do differently?",
+          "start": 623.1,
+          "end": 696.4,
+          "w_start": 0.353,
+          "w_end": 0.362,
+          "loss": -0.009,
+          "loss_per_min": -0.0074,
+          "rel_loss": -0.025
+        },
+        {
+          "index": 9,
+          "title": "Where you see it today",
+          "start": 696.4,
+          "end": 786.0,
+          "w_start": 0.362,
+          "w_end": 0.345,
+          "loss": 0.017,
+          "loss_per_min": 0.0116,
+          "rel_loss": 0.048
+        },
+        {
+          "index": 10,
+          "title": "Would you have built it thin?",
+          "start": 786.0,
+          "end": 828.1,
+          "w_start": 0.345,
+          "w_end": 0.266,
+          "loss": 0.079,
+          "loss_per_min": 0.1121,
+          "rel_loss": 0.228
+        }
+      ],
+      "sources": {
+        "RELATED_VIDEO": [
+          60,
+          339.0
+        ],
+        "SUBSCRIBER": [
+          25,
+          38.4
+        ],
+        "YT_SEARCH": [
+          3,
+          0.0
+        ],
+        "YT_CHANNEL": [
+          1,
+          0.0
+        ],
+        "NO_LINK_OTHER": [
+          0,
+          0.0
+        ]
+      },
+      "impr": 1308,
+      "ctr": 1.99,
+      "week1": 1304
+    },
+    "093": {
+      "title": "Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?",
+      "published": "2026-12-25",
+      "age": 5,
+      "views": 58,
+      "w30": 0.47482513368983953,
+      "drop": {
+        "t0": 22.4,
+        "t1": 29.9,
+        "drop": 0.1579,
+        "per_min": 1.2666,
+        "section": 1,
+        "text": "More than eighty years ago, the answer was a spinning drum, two lamps and a hand-held triangle."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "Why does a heavy bomb skip?",
+          "start": 1.0,
+          "end": 36.4,
+          "w_start": 0.947,
+          "w_end": 0.565,
+          "loss": 0.382,
+          "loss_per_min": 0.6469,
+          "rel_loss": 0.403
+        },
+        {
+          "index": 2,
+          "title": "What makes anything skip?",
+          "start": 36.4,
+          "end": 145.3,
+          "w_start": 0.565,
+          "w_end": 0.233,
+          "loss": 0.332,
+          "loss_per_min": 0.183,
+          "rel_loss": 0.588
+        },
+        {
+          "index": 3,
+          "title": "Why not just drop it on the dam?",
+          "start": 145.3,
+          "end": 234.9,
+          "w_start": 0.233,
+          "w_end": 0.158,
+          "loss": 0.075,
+          "loss_per_min": 0.0504,
+          "rel_loss": 0.323
+        },
+        {
+          "index": 4,
+          "title": "Which way must it spin?",
+          "start": 234.9,
+          "end": 361.4,
+          "w_start": 0.158,
+          "w_end": 0.211,
+          "loss": -0.053,
+          "loss_per_min": -0.0249,
+          "rel_loss": -0.333
+        },
+        {
+          "index": 5,
+          "title": "Why did the first casing break?",
+          "start": 361.4,
+          "end": 445.0,
+          "w_start": 0.211,
+          "w_end": 0.158,
+          "loss": 0.053,
+          "loss_per_min": 0.0378,
+          "rel_loss": 0.25
+        },
+        {
+          "index": 6,
+          "title": "How do you fly at exactly sixty feet?",
+          "start": 445.0,
+          "end": 543.9,
+          "w_start": 0.158,
+          "w_end": 0.173,
+          "loss": -0.015,
+          "loss_per_min": -0.0092,
+          "rel_loss": -0.096
+        },
+        {
+          "index": 7,
+          "title": "What happened at the dams?",
+          "start": 543.9,
+          "end": 638.6,
+          "w_start": 0.173,
+          "w_end": 0.158,
+          "loss": 0.015,
+          "loss_per_min": 0.0096,
+          "rel_loss": 0.088
+        },
+        {
+          "index": 8,
+          "title": "Where you see it today",
+          "start": 638.6,
+          "end": 713.1,
+          "w_start": 0.158,
+          "w_end": 0.158,
+          "loss": 0.0,
+          "loss_per_min": 0.0,
+          "rel_loss": 0.0
+        },
+        {
+          "index": 9,
+          "title": "Who would you have backed?",
+          "start": 713.1,
+          "end": 747.4,
+          "w_start": 0.158,
+          "w_end": 0.105,
+          "loss": 0.053,
+          "loss_per_min": 0.092,
+          "rel_loss": 0.333
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          37,
+          45.4054054054054
+        ],
+        "RELATED_VIDEO": [
+          10,
+          36.0
+        ],
+        "YT_SEARCH": [
+          4,
+          0.0
+        ],
+        "YT_CHANNEL": [
+          3,
+          220.0
+        ],
+        "YT_OTHER_PAGE": [
+          1,
+          180.0
+        ],
+        "NO_LINK_OTHER": [
+          0,
+          0.0
+        ]
+      },
+      "impr": 521,
+      "ctr": 3.26,
+      "week1": null
+    },
+    "115": {
+      "title": "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?",
+      "published": "2026-12-22",
+      "age": 8,
+      "views": 474,
+      "w30": 0.4946702182284981,
+      "drop": {
+        "t0": 23.4,
+        "t1": 31.2,
+        "drop": 0.2335,
+        "per_min": 1.7985,
+        "section": 1,
+        "text": "Trapped carbon, a blue blade, alloy steel, a cobalt metal, stone-hard grains in a glue."
+      },
+      "sections": [
+        {
+          "index": 1,
+          "title": "How can a red-hot tool stay hard?",
+          "start": 1.0,
+          "end": 38.2,
+          "w_start": 0.993,
+          "w_end": 0.394,
+          "loss": 0.599,
+          "loss_per_min": 0.9657,
+          "rel_loss": 0.603
+        },
+        {
+          "index": 2,
+          "title": "How hot does the cutting edge get?",
+          "start": 38.2,
+          "end": 132.5,
+          "w_start": 0.394,
+          "w_end": 0.219,
+          "loss": 0.175,
+          "loss_per_min": 0.1113,
+          "rel_loss": 0.444
+        },
+        {
+          "index": 3,
+          "title": "What makes steel hard in the first place?",
+          "start": 132.5,
+          "end": 199.5,
+          "w_start": 0.219,
+          "w_end": 0.155,
+          "loss": 0.064,
+          "loss_per_min": 0.0575,
+          "rel_loss": 0.293
+        },
+        {
+          "index": 4,
+          "title": "What does heat do to the trap?",
+          "start": 199.5,
+          "end": 274.1,
+          "w_start": 0.155,
+          "w_end": 0.123,
+          "loss": 0.032,
+          "loss_per_min": 0.0256,
+          "rel_loss": 0.206
+        },
+        {
+          "index": 5,
+          "title": "Why did the old limit break at a Paris fair?",
+          "start": 274.1,
+          "end": 335.4,
+          "w_start": 0.123,
+          "w_end": 0.109,
+          "loss": 0.013,
+          "loss_per_min": 0.013,
+          "rel_loss": 0.108
+        },
+        {
+          "index": 6,
+          "title": "How can alloy metals hold the carbon?",
+          "start": 335.4,
+          "end": 404.8,
+          "w_start": 0.109,
+          "w_end": 0.102,
+          "loss": 0.008,
+          "loss_per_min": 0.0065,
+          "rel_loss": 0.069
+        },
+        {
+          "index": 7,
+          "title": "What if there is no iron to soften?",
+          "start": 404.8,
+          "end": 492.8,
+          "w_start": 0.102,
+          "w_end": 0.095,
+          "loss": 0.007,
+          "loss_per_min": 0.0048,
+          "rel_loss": 0.069
+        },
+        {
+          "index": 8,
+          "title": "Why use stone-hard grains?",
+          "start": 492.8,
+          "end": 559.2,
+          "w_start": 0.095,
+          "w_end": 0.095,
+          "loss": 0.0,
+          "loss_per_min": 0.0,
+          "rel_loss": 0.0
+        },
+        {
+          "index": 9,
+          "title": "Does carbide really stay hard?",
+          "start": 559.2,
+          "end": 641.0,
+          "w_start": 0.095,
+          "w_end": 0.088,
+          "loss": 0.007,
+          "loss_per_min": 0.0053,
+          "rel_loss": 0.077
+        },
+        {
+          "index": 10,
+          "title": "Where you see it today",
+          "start": 641.0,
+          "end": 735.4,
+          "w_start": 0.088,
+          "w_end": 0.091,
+          "loss": -0.003,
+          "loss_per_min": -0.0019,
+          "rel_loss": -0.033
+        },
+        {
+          "index": 11,
+          "title": "So how does it stay hard?",
+          "start": 735.4,
+          "end": 778.8,
+          "w_start": 0.091,
+          "w_end": 0.059,
+          "loss": 0.032,
+          "loss_per_min": 0.0439,
+          "rel_loss": 0.352
+        }
+      ],
+      "sources": {
+        "SUBSCRIBER": [
+          419,
+          25.632458233890215
+        ],
+        "RELATED_VIDEO": [
+          45,
+          158.66666666666666
+        ],
+        "YT_CHANNEL": [
+          2,
+          420.0
+        ],
+        "NO_LINK_OTHER": [
+          1,
+          0.0
+        ],
+        "YT_SEARCH": [
+          1,
+          0.0
+        ]
+      },
+      "impr": 3604,
+      "ctr": 1.75,
+      "week1": 3604
+    }
+  }
+}
