@@ -1,4 +1,4 @@
-# Checkup 2026-12-30T21:48 UTC
+# Checkup 2026-12-30T21:51 UTC
 
 Written by pipeline/checkup.py (daily, reach.yml). Compared with the median of the other long videos. No verdict under 100 views or 3 days.
 
@@ -6,7 +6,6 @@ Goal: long video CTR above 6%. Last 7 report days (to 2026-12-28): 1.99% on 5233
 
 ## Findings
 
-- 002 "How Did a Steel Bar Harden Itself Without Water or Oil?": CTR %1.44 (4723 gösterim), diğerlerinin ortancası %2.20.
 - 055 "How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?": 0:30'da kalan izleyici %64 (diğer videoların ortancası %76). En büyük düşüş 0:15-0:23, -13 puan, o anki cümle: "Or it might be bending toward the side of the bar, and the first sign will be the drill breaking out through the wall."
 - 055 "How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?": RELATED_VIDEO trafiği ortalama 383 sn izliyor (diğer videolarda 670 sn, 78 izlenme).
 - 062 "The History of Sheffield Grinders: The Trade Where Few Reached Thirty": ilk 7 günde 897 gösterim (diğerlerinin ortancası 2740).
