@@ -105,9 +105,10 @@ def analytics(h: dict, start: str, end: str) -> tuple[dict, dict]:
 
 
 def traffic(h: dict, base: dict, vid: str) -> dict:
-    j = get(h, ANA, **base, dimensions="insightTrafficSourceType", metrics="views", filters=f"video=={vid}",
-            sort="-views")
-    return {r[0]: int(r[1]) for r in j.get("rows", [])}
+    j = get(h, ANA, **base, dimensions="insightTrafficSourceType", metrics="views,estimatedMinutesWatched",
+            filters=f"video=={vid}", sort="-views")
+    # views and average seconds watched per source: the overall average mostly follows the source mix
+    return {r[0]: f"{int(r[1])} ({60 * float(r[2]) / max(1, int(r[1])):.0f} s)" for r in j.get("rows", [])}
 
 
 def video_meta(h: dict, ids: list[str]) -> dict:

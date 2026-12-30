@@ -356,6 +356,7 @@ def clip(frame: Path, seconds: float, move: str, dst: Path) -> None:
 # 19 s static opening). No visual stays longer than these; the opening hook is cut faster still.
 MAX_SHOT_SECONDS = 6.0
 MAX_CARD_SECONDS = 8.0
+NO_CARD_SECONDS = 40.0      # no words or title card starts before this (2026-12-30, docs/retention-findings.md)
 HOOK_SECONDS = 30.0         # the first 30 s of the episode
 DIAGRAM_MAX_STEP = 20.0     # a diagram build step may hold this long (the next step adds a part and a label)
 HOOK_MAX_SHOT = 3.5         # no picture in the hook stays longer than this
@@ -364,6 +365,15 @@ HOOK_REFRAME_STEP = 3.0
 MAX_FILE_REUSE = 2
 REPORT_REUSE = 4 if (ROOT / "config" / "no-ai-images").exists() else MAX_FILE_REUSE   # zero-cost mode: photos are scarce, gate tolerates 4 uses
 SEGMENT = 15                # clips cross-dissolved per segment, segments are joined with a cut
+
+
+def drop_opening_cards(spec: dict, sents: list[dict]) -> int:
+    """Remove words and title cards that start in the opening, so the picture before them runs on (reframed)."""
+    keep = [s for i, s in enumerate(spec["shots"])
+            if i == 0 or s["type"] not in ("words", "title") or sents[int(s["s"])]["start"] >= NO_CARD_SECONDS]
+    dropped = len(spec["shots"]) - len(keep)
+    spec["shots"] = keep
+    return dropped
 
 
 def timing(spec: dict, sents: list[dict], duration: float) -> tuple[list[float], list[float]]:
@@ -643,6 +653,10 @@ def film_spec(vid: str, spec: dict, starts: list[float], ends: list[float]) -> N
 
 def build(vid: str, spec_path: Path, encode: bool, out: Path | None, height: int) -> None:
     spec = load_json(spec_path)
+    early = load_json(OUT / vid / "timeline.json").get("sentences")
+    if early and (dropped := drop_opening_cards(spec, early)):
+        save_json(spec_path, spec)   # saved, so shot numbers in the review sheets match the file
+        log(f"opening: dropped {dropped} words/title card(s) before {NO_CARD_SECONDS:.0f} s")
     if NO_AI_FLAG.exists():
         spec = no_ai_spec(vid, spec, spec_path)
     tl = load_json(OUT / vid / "timeline.json")
