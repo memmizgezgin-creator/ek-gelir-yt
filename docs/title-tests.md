@@ -18,8 +18,19 @@ Why: Ask Studio compared us with the channel that broke out (715K, 620K and 124K
 
 Compare on 2026-12-25 and 2027-01-01 using the daily CTR table in docs/reach.md: the 7 days after the title date against the 7 days before (fill in the exact change date here when engage.yml has run). Impressions are small (about 60 to 110 a day each), so read a change below 0.7 points as noise. The thumbnails stay as they are, so a CTR change belongs to the title. Fix the date of the change here:
 
-- 001 changed on: ____
-- 059 changed on: ____
+- 001 changed on: 2026-12-18
+- 059 changed on: 2026-12-18
+
+## Result (measured 2026-12-30, data through 2026-12-28)
+
+7 days before (11 to 17 Dec) against 7 days after (19 to 25 Dec), change day excluded.
+
+| Video | Before: impressions, CTR | After: impressions, CTR | Reading |
+|---|---|---|---|
+| 001 | 261, 3.1% | 109, 0.0% | inconclusive: about 3 clicks expected, 0 seen |
+| 059 | 480, 1.9% | 25, 0.0% | inconclusive: too few impressions |
+
+The drop is larger than 0.7 points on paper, but the samples are too small to judge the titles. Impressions fell sharply after the change week; this table cannot say why. The titles stay.
 
 ## Priority topics
 
