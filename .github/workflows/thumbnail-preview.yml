@@ -90,6 +90,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python pipeline/set_title.py ${{ github.event.inputs.id }}
       - name: Commit
+        if: github.event.inputs.upload_only != 'true'
         run: |
           git config --local --unset-all http.https://github.com/.extraheader || true
           git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
