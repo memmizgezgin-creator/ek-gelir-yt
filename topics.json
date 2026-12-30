@@ -727,7 +727,8 @@
       "cat": "disaster",
       "title": "The Jet Airliner That Fell Apart Because of Square Windows",
       "brief": "de Havilland Comet 1954, metal fatigue, the water tank test at Farnborough. Write for a broad technology-and-history audience: story first, engineering explained simply. Not a cutting-tool episode unless the brief says so.",
-      "status": "todo"
+      "status": "todo",
+      "pin": 2
     },
     {
       "id": "087",
@@ -880,7 +881,8 @@
       "title": "Why Doesn't Stainless Steel Rust When Steel Does?",
       "brief": "Harry Brearley 1913 Sheffield, the chromium oxide film, etching test that failed, cutlery and the patent story. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail.",
       "status": "todo",
-      "rank": 6
+      "rank": 6,
+      "pin": 4
     },
     {
       "id": "103",
@@ -922,7 +924,8 @@
       "title": "How Do You Make a Steel Ball Perfectly Round When Nothing Can Hold It?",
       "brief": "Ball bearing balls: forging, then grinding and lapping loose between grooved plates so every ball turns at random; Friedrich Fischer's ball grinding machine (Schweinfurt, 1883); tolerances today. Engineering riddle episode (prompts/script-gen.md): the title asks the riddle, the film answers it by showing how the machine or process worked, people and rivalry carry it. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. Explainer test (docs/script-structures.md, skeleton: explainer): mechanism first, diagrams carry it, people under a fifth of the runtime, end on where the same engineering is used today.",
       "status": "todo",
-      "fmt": "explainer"
+      "fmt": "explainer",
+      "pin": 6
     },
     {
       "id": "107",
@@ -1017,6 +1020,36 @@
       "status": "done",
       "date": "2026-12-19",
       "url": "https://youtu.be/HBp7TLWROVg"
+    },
+    {
+      "id": "116",
+      "slug": "sewing-machine-lockstitch",
+      "group": "N",
+      "cat": "fortune",
+      "title": "How Does a Sewing Machine Tie a Knot From One Side?",
+      "brief": "Lockstitch: the eye-pointed needle and the rotating hook that passes a second thread around the first; Howe, Singer and the sewing machine patent war. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. The title asks how the familiar thing does it, the film answers it by showing the mechanism; people and rivalry carry it.",
+      "status": "todo",
+      "pin": 1
+    },
+    {
+      "id": "117",
+      "slug": "safety-elevator-brake",
+      "group": "N",
+      "cat": "disaster",
+      "title": "How Does a Lift Stop Itself When the Cable Snaps?",
+      "brief": "The safety catch: Otis's 1854 public demonstration, spring and ratchet, today's speed governor and safety gear. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. The title asks how the familiar thing does it, the film answers it by showing the mechanism; people and rivalry carry it.",
+      "status": "todo",
+      "pin": 3
+    },
+    {
+      "id": "118",
+      "slug": "bramah-lock",
+      "group": "N",
+      "cat": "espionage",
+      "title": "How Did a Lock Stay Unpicked for Decades?",
+      "brief": "Bramah's challenge lock (displayed 1790, picked by A. C. Hobbs in 1851), the sliding notched plates, and the machine tools Henry Maudslay built to make it. Check every date. General audience curious about engineering: explain each mechanism in plain words, keep the real workshop detail. The title asks how the familiar thing does it, the film answers it by showing the mechanism; people and rivalry carry it.",
+      "status": "todo",
+      "pin": 5
     }
   ]
 }
