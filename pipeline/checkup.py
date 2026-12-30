@@ -53,10 +53,10 @@ def peers(values: dict, me: str) -> float | None:
 def first_week(days: dict, vid: str, published: date) -> int | None:
     """Impressions of the first 7 days, only when all 7 report days have arrived."""
     with_data = [d for d, r in days.items() if r["videos"]]
-    if not with_data or str(published) < min(with_data) or str(published + timedelta(days=6)) > max(days):
+    week = [str(published + timedelta(days=i)) for i in range(7)]
+    if not with_data or week[0] < min(with_data) or any(d not in days for d in week):
         return None
-    return sum(days.get(str(published + timedelta(days=i)), {}).get("videos", {}).get(vid, [0, 0])[0]
-               for i in range(7))
+    return sum(days[d]["videos"].get(vid, [0, 0])[0] for d in week)
 
 
 def judge_videos(videos: dict, days: dict, now: datetime, look_back: bool) -> list[dict]:
@@ -228,6 +228,15 @@ def collect(now: datetime) -> tuple[dict, dict, dict, list]:
                          headers={"Authorization": f"Bearer {token}"}, timeout=60)
         r.raise_for_status()
         runs = r.json()["workflow_runs"]
+        # a produce run whose video job was skipped by the "due" check still ends "success": judge the video job
+        for run in runs:
+            if run["name"] != "produce" or run["conclusion"] != "success":
+                continue
+            j = requests.get(run["jobs_url"], headers={"Authorization": f"Bearer {token}"}, timeout=60)
+            j.raise_for_status()
+            run["conclusion"] = next((x["conclusion"] for x in j.json()["jobs"] if x["name"] == "video"), "skipped")
+            if run["conclusion"] == "success":
+                break
     return videos, uploads, status, runs
 
 
