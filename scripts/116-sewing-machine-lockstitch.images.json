@@ -1,0 +1,20 @@
+{
+ "machine": ["antique sewing machine", "Singer sewing machine 1850s", "sewing machine museum"],
+ "needle": ["sewing machine needle", "sewing machine needle closeup"],
+ "tailor": ["tailor workshop 19th century engraving", "tailors at work engraving"],
+ "handsewing": ["seamstress painting 19th century", "woman hand sewing 1850s"],
+ "hunt": ["Walter Hunt inventor", "Thimonnier sewing machine"],
+ "shuttle": ["sewing machine shuttle", "lockstitch diagram"],
+ "howe": ["Elias Howe portrait", "Elias Howe sewing machine"],
+ "patent": ["Howe sewing machine patent", "sewing machine patent drawing"],
+ "bobbin": ["sewing machine bobbin case", "bobbin sewing machine"],
+ "hook": ["rotary hook sewing machine", "sewing machine mechanism"],
+ "feed": ["sewing machine feed dog", "presser foot feed dogs"],
+ "wheeler": ["Wheeler Wilson sewing machine"],
+ "singer": ["Isaac Singer portrait", "Singer sewing machine engraving"],
+ "treadle": ["treadle sewing machine", "treadle sewing machine woman"],
+ "patentwar": ["sewing machine advertisement 19th century", "Grover Baker sewing machine"],
+ "court": ["Albany New York 1850s engraving", "sewing machine factory 19th century"],
+ "modern": ["home sewing machine", "industrial sewing machine factory"],
+ "seam": ["lockstitch seam", "chain stitch seam sack"]
+}

@@ -1,0 +1,52 @@
+# Blender render of the 116 film pieces on free public runners. Runs when lta3d/ changes on a working branch.
+name: lta3d-render
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['lta3d/**', '.github/workflows/lta3d-render.yml']
+concurrency:
+  group: lta3d-render
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Install
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq libxrender1 libxi6 libxxf86vm1 libxfixes3 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          pip install -q bpy==5.3.1
+      - name: Render
+        run: python lta3d/film.py frames --shard ${{ matrix.shard }} 20
+        env: {SAMPLES: '14'}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.shard }}
+          path: frames/
+          retention-days: 7
+  assemble:
+    needs: render
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'frames-*', merge-multiple: true, path: frames}
+      - name: Labels, encode, attach to a pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install -q pillow
+          python lta3d/overlay.py frames
+          n=$(ls frames/o/*.jpg | wc -l); echo "$n frames"; test "$n" -eq 1519
+          ffmpeg -v error -framerate 24 -i frames/o/f%05d.jpg -i lta3d/narr.m4a -c:v libx264 -crf 19 -preset slow -pix_fmt yuv420p -c:a copy -shortest -movflags +faststart 116-ilk-60sn-blender.mp4
+          gh release view lta3d-116 >/dev/null 2>&1 || gh release create lta3d-116 --prerelease --title "116 render drafts" --notes "Work files, not a release."
+          gh release upload lta3d-116 116-ilk-60sn-blender.mp4 --clobber
