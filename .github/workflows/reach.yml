@@ -1,14 +1,25 @@
 name: reach
 
-# Daily thumbnail CTR (Reporting API) and retention / traffic sources (Analytics API) -> docs/reach.md.
+# Daily thumbnail CTR (Reporting API) and retention / traffic sources (Analytics API) -> docs/reach.md,
+# then the checkup of weak videos and a stuck pipeline -> docs/checkup.md (read by a daily Claude scheduled task,
+# which also dispatches this workflow because GitHub's own schedule here is late or never starts).
 # Needs YT_REFRESH_TOKEN with the yt-analytics.readonly scope (docs/setup.md). Free.
 on:
   schedule:
     - cron: "41 5 * * *"   # 05:41 UTC daily
   workflow_dispatch:
+    inputs:
+      look_back:
+        description: "Checkup also judges videos older than 21 days"
+        type: boolean
+        default: false
+  push:
+    branches: ["claude/project-thread-w73bi8"]
+    paths: ["pipeline/checkup.py", ".github/workflows/reach.yml"]
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: reach
@@ -35,5 +46,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add radar/reach.json docs/reach.md
           git commit -m "reach: daily CTR and retention" || exit 0
-          git pull --rebase --autostash -q origin main
-          git push
+          git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Checkup
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOOK_BACK: ${{ github.event.inputs.look_back == 'true' || github.event_name == 'push' }}
+        run: |
+          cd pipeline
+          if [ "$LOOK_BACK" = "true" ]; then python checkup.py all; else python checkup.py; fi
+          cd ..
+          git add radar/checkup.json docs/checkup.md
+          git commit -m "checkup: weak videos and stalls" || exit 0
+          git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
