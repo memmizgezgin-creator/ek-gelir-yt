@@ -24,6 +24,10 @@ on:
         description: "Make one genre-template thumbnail (sepia photo, 'History of' serif title) in test-compare/sepia.jpg"
         type: boolean
         default: false
+      upload_only:
+        description: "Make nothing; only set the committed out/<id>/thumbnail.jpg on YouTube"
+        type: boolean
+        default: false
       set_title:
         description: "Also update the title and description on YouTube from the script"
         type: boolean
@@ -63,6 +67,7 @@ jobs:
             --max-turns 30
             --allowedTools "Read,Write,Glob"
       - name: Thumbnail
+        if: github.event.inputs.upload_only != 'true'
         env:
           THUMB_STYLE: ${{ github.event.inputs.sepia == 'true' && 'sepia' || (github.event.inputs.style_b == 'true' && 'b' || '') }}
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
@@ -71,7 +76,7 @@ jobs:
           THUMB_AB: ${{ github.event.inputs.test_compare == 'true' && '1' || '' }}
         run: python pipeline/thumbnail.py ${{ github.event.inputs.id }}
       - name: Set on YouTube
-        if: github.event.inputs.set_on_youtube == 'true'
+        if: github.event.inputs.set_on_youtube == 'true' || github.event.inputs.upload_only == 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
