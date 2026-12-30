@@ -8,16 +8,16 @@ From the YouTube Reporting API (impressions, CTR) and Analytics API (retention, 
 |---|---|---|---|---|---|---|---|
 | 3,652 | 1.97% | 241 | 0.83% | 2.29% | 43.0 | 472 | [The Overheated Steel That Tripled Cutting Speeds](https://youtu.be/XmnagpyCF0o) |
 | 3,604 | 1.75% | 3,604 | 1.75% | - | 15.2 | 118 | [To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?](https://youtu.be/HBp7TLWROVg) |
-| 3,252 | 2.24% | 277 | 2.53% | 2.22% | 35.0 | 279 | [How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?](https://youtu.be/jQ9siWMwog0) |
+| 3,253 | 2.24% | 278 | 2.52% | 2.22% | 35.0 | 279 | [How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?](https://youtu.be/jQ9siWMwog0) |
 | 2,899 | 1.90% | 263 | 2.28% | 1.92% | 33.2 | 419 | [He Helped Make Diamond, Then Made a Crystal That Cuts Steel Better](https://youtu.be/zjvaMLbbuac) |
 | 2,633 | 2.28% | 10 | 0.00% | 1.27% | 39.9 | 429 | [Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?](https://youtu.be/8Vr3nF9TPQM) |
 | 1,308 | 1.99% | 22 | 0.00% | 2.02% | 41.5 | 344 | [Why Did a 40 mph Wind Tear a Steel Bridge Apart?](https://youtu.be/3Wz3CfY9WPo) |
 | 1,275 | 2.90% | 102 | 0.00% | 2.70% | 58.3 | 685 | [Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?](https://youtu.be/WDf2hU5lk54) |
-| 1,019 | 2.55% | 28 | 3.57% | 2.52% | 36.8 | 291 | [The Ship That Crossed the Atlantic With Two Spinning Towers](https://youtu.be/cXYQfGvkmws) |
-| 1,000 | 2.60% | 80 | 3.75% | 2.35% | 42.0 | 518 | [The History of Sheffield Grinders: The Trade Where Few Reached Thirty](https://youtu.be/c6-znLscF4w) |
+| 1,020 | 2.55% | 29 | 3.45% | 2.52% | 36.8 | 291 | [The Ship That Crossed the Atlantic With Two Spinning Towers](https://youtu.be/cXYQfGvkmws) |
+| 1,001 | 2.70% | 81 | 4.94% | 2.35% | 42.0 | 518 | [The History of Sheffield Grinders: The Trade Where Few Reached Thirty](https://youtu.be/c6-znLscF4w) |
 | 925 | 3.57% | 48 | 8.33% | 2.08% | 61.2 | 675 | [The German Diamond Metal That Cost More Than Gold](https://youtu.be/lkEjSrF3w40) |
 | 613 | 3.75% | 34 | 0.00% | 0.00% | 70.9 | 793 | [How Did a Steel Bar Harden Itself Without Water or Oil?](https://youtu.be/U7Ck0FI9NVw) |
-| 519 | 3.28% | 519 | 3.28% | - | 18.9 | 140 | [Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?](https://youtu.be/4Aaql9Gb_NA) |
+| 521 | 3.26% | 521 | 3.26% | - | 18.9 | 140 | [Why Does a 9,250-Pound Bomb Skip Across Water Like a Pebble?](https://youtu.be/4Aaql9Gb_NA) |
 
 ## Shorts (reach days 2026-12-01 to 2026-12-28)
 
@@ -37,10 +37,10 @@ From the YouTube Reporting API (impressions, CTR) and Analytics API (retention, 
 | 53 | 1.89% | 0 | - | 0.00% | 58.1 | 29 | [The cutting tool that cost twice the price of gold #Shorts](https://youtu.be/OKYmxBINKYk) |
 | 48 | 0.00% | 48 | 0.00% | - | 45.5 | 26 | [A Drum Spun at 50 MPH to Move a Ship #Shorts](https://youtu.be/XDyLApAnnoA) |
 | 47 | 4.26% | 2 | 0.00% | 0.00% | 43.3 | 23 | [Did Taylor Take Credit for Another Man's Discovery? #Shorts](https://youtu.be/E7Ty7QVZlLc) |
-| 41 | 0.00% | 13 | 0.00% | 0.00% | 95.1 | 51 | [Ten Feet Deep in Steel and Nobody Can See the Drill #Shorts](https://youtu.be/8LNxmwZXxow) |
+| 40 | 0.00% | 12 | 0.00% | 0.00% | 95.1 | 51 | [Ten Feet Deep in Steel and Nobody Can See the Drill #Shorts](https://youtu.be/8LNxmwZXxow) |
 | 38 | 2.63% | 8 | 0.00% | 0.00% | 75.8 | 30 | [The steel that hardened itself in plain air #Shorts](https://youtu.be/COO6fy2ifso) |
-| 34 | 0.00% | 23 | 0.00% | 0.00% | 9.3 | 5 | [The Oil Pressure That Threw a Machine Apart #Shorts](https://youtu.be/DkVVp1-NgZ4) |
 | 34 | 0.00% | 8 | 0.00% | 0.00% | 45.7 | 23 | [Who Blew Up Their Houses With Gunpowder? #Shorts](https://youtu.be/PmkjVO0rQZQ) |
+| 33 | 0.00% | 22 | 0.00% | 0.00% | 9.3 | 5 | [The Oil Pressure That Threw a Machine Apart #Shorts](https://youtu.be/DkVVp1-NgZ4) |
 | 33 | 0.00% | 7 | 0.00% | - | 128.4 | 73 | [The Alloy a Court Said Kept Cutting Red Hot #Shorts](https://youtu.be/b3AswkYFy9E) |
 | 32 | 0.00% | 1 | 0.00% | 0.00% | 68.1 | 27 | [How much faster than steel? A crowd saw the answer #Shorts](https://youtu.be/i3et7vSlzw4) |
 | 31 | 3.23% | 31 | 3.23% | - | 53.1 | 28 | [Why Did Steel Ropes Snap on a Swaying Road Deck? #Shorts](https://youtu.be/VhnHiLWFoaE) |
@@ -70,7 +70,7 @@ Use this to see a thumbnail or title change: compare the days before and after i
 | 2026-12-23 | 0.0% (9) | - | - | 1.8% (1065) | 0.0% (1) | 0.0% (12) | 0.0% (30) | 0.0% (11) | 0.0% (2) | 0.0% (26) | 0.0% (4) | 1.7% (58) |
 | 2026-12-24 | 0.0% (4) | - | 0.0% (2) | 1.8% (497) | 0.0% (6) | - | 0.0% (33) | 0.0% (18) | 0.0% (1) | 0.0% (11) | 0.0% (4) | 1.8% (57) |
 | 2026-12-25 | 0.0% (1) | 1.7% (292) | 0.0% (4) | 2.2% (312) | 0.0% (10) | 0.0% (15) | 5.3% (19) | 0.0% (8) | 0.0% (2) | 6.5% (31) | 11.1% (9) | 0.0% (58) |
-| 2026-12-26 | 0.0% (1) | 3.5% (144) | - | 0.0% (11) | 0.0% (5) | 0.0% (1) | 0.0% (2) | 0.0% (13) | 0.0% (8) | 1.0% (97) | 0.0% (8) | 10.0% (10) |
+| 2026-12-26 | 0.0% (1) | 3.4% (146) | - | 0.0% (11) | 0.0% (5) | 0.0% (1) | 0.0% (2) | 7.1% (14) | 0.0% (9) | 1.0% (98) | 0.0% (8) | 10.0% (10) |
 | 2026-12-27 | 0.0% (2) | 5.2% (58) | 0.0% (1) | 0.0% (17) | 0.0% (6) | 0.0% (6) | 0.0% (4) | 0.0% (6) | 0.0% (3) | 1.5% (66) | 25.0% (4) | 0.0% (22) |
 | 2026-12-28 | - | 16.0% (25) | 0.0% (2) | 8.6% (35) | 0.0% (6) | 0.0% (4) | 0.0% (2) | 25.0% (8) | 0.0% (3) | 14.3% (21) | 15.4% (13) | 0.0% (9) |
 
