@@ -13,9 +13,6 @@ on:
         description: "Checkup also judges videos older than 21 days"
         type: boolean
         default: false
-  push:
-    branches: ["claude/project-thread-w73bi8"]
-    paths: ["pipeline/checkup.py", ".github/workflows/reach.yml"]
 
 permissions:
   contents: write
@@ -51,7 +48,7 @@ jobs:
       - name: Checkup
         env:
           GH_TOKEN: ${{ github.token }}
-          LOOK_BACK: ${{ github.event.inputs.look_back == 'true' || github.event_name == 'push' }}
+          LOOK_BACK: ${{ github.event.inputs.look_back == 'true' }}
         run: |
           cd pipeline
           if [ "$LOOK_BACK" = "true" ]; then python checkup.py all; else python checkup.py; fi

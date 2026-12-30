@@ -2,14 +2,16 @@
 
 Written by pipeline/checkup.py (daily, reach.yml). Compared with the median of the other long videos. No verdict under 100 views or 3 days.
 
+Goal: long video CTR above 6%. Last 7 report days (to 2026-12-28): 1.99% on 5233 impressions; 7 days before: 2.17% on 7890.
+
 ## Findings
 
 - 002 "How Did a Steel Bar Harden Itself Without Water or Oil?": CTR %1.44 (4723 gösterim), diğerlerinin ortancası %2.20.
-- 055 "How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?": 0:30'da izleyicinin %64'i kaldı (diğerlerinin ortancası %76). En büyük düşüş 0:15-0:23, -13 puan, o anki cümle: "Or it might be bending toward the side of the bar, and the first sign will be the drill breaking out through the wall."
+- 055 "How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?": 0:30'da kalan izleyici %64 (diğer videoların ortancası %76). En büyük düşüş 0:15-0:23, -13 puan, o anki cümle: "Or it might be bending toward the side of the bar, and the first sign will be the drill breaking out through the wall."
 - 055 "How Did They Drill a Ten-Foot Hole Straight Without Seeing Inside?": RELATED_VIDEO trafiği ortalama 383 sn izliyor (diğer videolarda 670 sn, 78 izlenme).
 - 062 "The History of Sheffield Grinders: The Trade Where Few Reached Thirty": ilk 7 günde 897 gösterim (diğerlerinin ortancası 2740).
-- 115 "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?": 0:30'da izleyicinin %49'i kaldı (diğerlerinin ortancası %76). En büyük düşüş 0:23-0:31, -23 puan, o anki cümle: "Trapped carbon, a blue blade, alloy steel, a cobalt metal, stone-hard grains in a glue."
-- 115 "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?": "How hot does the cutting edge get?" bölümü (0:38) oraya gelenlerin %44'ini kaybediyor.
+- 115 "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?": 0:30'da kalan izleyici %49 (diğer videoların ortancası %76). En büyük düşüş 0:23-0:31, -23 puan, o anki cümle: "Trapped carbon, a blue blade, alloy steel, a cobalt metal, stone-hard grains in a glue."
+- 115 "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?": "How hot does the cutting edge get?" bölümünde (0:38) oraya gelen izleyicide kayıp %44.
 - 115 "To Cut Steel Fast, an Edge Must Glow Red and Stay Hard. So How?": SUBSCRIBER trafiği ortalama 26 sn izliyor (diğer videolarda 54 sn, 419 izlenme).
 
 ## Long videos

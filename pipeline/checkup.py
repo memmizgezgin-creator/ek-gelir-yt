@@ -73,7 +73,7 @@ def judge_videos(videos: dict, days: dict, now: datetime, look_back: bool) -> li
         med = peers(w30, k)
         d = v.get("drop")
         if med is not None and v["w30"] is not None and v["w30"] < med - GAP_030:
-            text = f"{head}: 0:30'da izleyicinin %{100 * v['w30']:.0f}'i kaldı (diğerlerinin ortancası %{100 * med:.0f})."
+            text = f"{head}: 0:30'da kalan izleyici %{100 * v['w30']:.0f} (diğer videoların ortancası %{100 * med:.0f})."
             if d:
                 text += (f" En büyük düşüş {fmt(d['t0'])}-{fmt(d['t1'])}, -{100 * d['drop']:.0f} puan, "
                          f"o anki cümle: \"{d['text']}\"")
@@ -81,8 +81,8 @@ def judge_videos(videos: dict, days: dict, now: datetime, look_back: bool) -> li
         for s in v.get("sections", [])[1:-1]:          # the hook is judged above, the outro always drops
             if s["rel_loss"] is not None and s["rel_loss"] >= SECTION_LOSS and s["w_start"] >= 0.15:
                 out.append({"key": f"{k}:section{s['index']}", "video": k, "kind": "section",
-                            "text": f"{head}: \"{s['title']}\" bölümü ({fmt(s['start'])}) oraya gelenlerin "
-                                    f"%{100 * s['rel_loss']:.0f}'ini kaybediyor."})
+                            "text": f"{head}: \"{s['title']}\" bölümünde ({fmt(s['start'])}) oraya gelen izleyicide "
+                                    f"kayıp %{100 * s['rel_loss']:.0f}."})
         for src, (views, sec) in v.get("sources", {}).items():
             if views < MIN_SOURCE_VIEWS:
                 continue
@@ -100,6 +100,23 @@ def judge_videos(videos: dict, days: dict, now: datetime, look_back: bool) -> li
         if v["week1"] is not None and med and v["week1"] < IMPR_RATIO * med:
             out.append({"key": f"{k}:impressions", "video": k, "kind": "impressions",
                         "text": f"{head}: ilk 7 günde {v['week1']} gösterim (diğerlerinin ortancası {med:.0f})."})
+    return out
+
+
+def target(days: dict, ids: set[str]) -> dict:
+    """The goal number (Murat 2026-12-30: long video CTR above 6%): weighted CTR and impressions, last 7 vs previous 7."""
+    if not days:
+        return {}
+    last = date.fromisoformat(max(days))
+    out = {"goal": 6.0, "last_day": str(last)}
+    for name, a in (("last7", 0), ("prev7", 7)):
+        imp = clicks = 0.0
+        for i in range(a, a + 7):
+            for vid, x in days.get(str(last - timedelta(days=i)), {}).get("videos", {}).items():
+                if vid in ids:
+                    imp += x[0]
+                    clicks += x[1]
+        out[name] = {"impressions": int(imp), "ctr": round(100 * clicks / imp, 2) if imp else None}
     return out
 
 
@@ -186,7 +203,7 @@ def collect(now: datetime) -> tuple[dict, dict, dict, list]:
         vid = u["video_id"]
         published = when(u.get("publish_at") or m["snippet"]["publishedAt"])
         v = {"title": m["snippet"]["title"], "published": str(published.date()), "age": (now - published).days,
-             "views": int(m.get("statistics", {}).get("viewCount", 0)), "w30": None, "drop": None, "sections": [],
+             "id": vid, "views": int(m.get("statistics", {}).get("viewCount", 0)), "w30": None, "drop": None, "sections": [],
              "sources": {}}
         v["impr"], v["ctr"] = ctr_of(days, vid, "0000", "9999")
         v["week1"] = first_week(days, vid, published.date()) if days else None
@@ -217,7 +234,13 @@ def collect(now: datetime) -> tuple[dict, dict, dict, list]:
 def report(data: dict) -> str:
     L = [f"# Checkup {data['generated'][:16]} UTC", "",
          "Written by pipeline/checkup.py (daily, reach.yml). Compared with the median of the other long videos. "
-         f"No verdict under {MIN_VIEWS} views or {MIN_AGE_DAYS} days.", "", "## Findings", ""]
+         f"No verdict under {MIN_VIEWS} views or {MIN_AGE_DAYS} days.", ""]
+    t = data.get("target") or {}
+    if t:
+        L += [f"Goal: long video CTR above {t['goal']:.0f}%. Last 7 report days (to {t['last_day']}): "
+              f"{t['last7']['ctr']}% on {t['last7']['impressions']} impressions; 7 days before: "
+              f"{t['prev7']['ctr']}% on {t['prev7']['impressions']}.", ""]
+    L += ["## Findings", ""]
     L += [f"- {f['text']}" for f in data["findings"]] or ["None."]
     L += ["", "## Long videos", "",
           "| Video | Published | Views | 0:30 | Biggest drop | Impr | CTR | Suggested / Home / Search avg s |",
@@ -256,7 +279,8 @@ def main() -> None:
     topics = load_json(ROOT / "topics.json", {"topics": []})["topics"]
     findings = (judge_pipeline(uploads, status, queue, topics, runs, days, now) + judge_channel(days)
                 + judge_videos(videos, days, now, cmd == "all"))
-    data = {"generated": now.isoformat(timespec="seconds"), "findings": findings, "videos": videos}
+    data = {"generated": now.isoformat(timespec="seconds"), "findings": findings, "videos": videos,
+            "target": target(days, {v["id"] for v in videos.values()})}
     save_json(STORE, data)
     REPORT.write_text(report(data))
     print(report(data))
