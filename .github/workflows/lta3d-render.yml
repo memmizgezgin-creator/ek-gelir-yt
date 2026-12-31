@@ -3,7 +3,7 @@ name: lta3d-render
 on:
   push:
     branches: ['claude/**']
-    paths: ['lta3d/**', '.github/workflows/lta3d-render.yml']
+    paths: ['lta3d/scene.py', 'lta3d/film.py', 'lta3d/warp.json', '.github/workflows/lta3d-render.yml']
 concurrency:
   group: lta3d-render
   cancel-in-progress: true
