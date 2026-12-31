@@ -13,6 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null
           pip install -q requests
           python lta3d/find_sound.py
       - name: Commit
