@@ -109,658 +109,688 @@
  },
  {
   "start": 120.205,
-  "end": 137.022,
+  "end": 136.212,
   "scene": "chain_unravel"
  },
  {
-  "start": 137.022,
-  "end": 139.888,
+  "start": 136.212,
+  "end": 140.722,
+  "scene": "bite1"
+ },
+ {
+  "start": 140.722,
+  "end": 143.588,
   "pool": "b",
   "img": "newyork-1",
   "caption": "A VIEW OF NEW YORK"
  },
  {
-  "start": 139.888,
-  "end": 142.754,
+  "start": 143.588,
+  "end": 146.454,
   "pool": "b",
   "img": "newyork-3",
   "caption": "NEW YORK, MERCHANTS' EXCHANGE"
  },
  {
-  "start": 142.754,
-  "end": 147.65,
+  "start": 146.454,
+  "end": 151.35,
   "pool": "b",
   "img": "hunt-2",
   "caption": "WALTER HUNT'S MACHINE, SKETCH"
  },
  {
-  "start": 147.65,
-  "end": 181.394,
+  "start": 151.35,
+  "end": 185.094,
   "scene": "lockstitch"
  },
  {
-  "start": 181.394,
-  "end": 186.162,
+  "start": 185.094,
+  "end": 189.718,
   "pool": "b",
   "img": "hunt-1",
   "caption": "HUNT'S PATENT MODEL, 1854"
  },
  {
-  "start": 186.162,
-  "end": 190.93,
+  "start": 189.718,
+  "end": 194.341,
   "pool": "b",
   "img": "hunt-3",
   "caption": "WALTER HUNT, PATENT 14,019: A SHIRT COLLAR"
  },
  {
-  "start": 190.93,
-  "end": 195.697,
+  "start": 194.341,
+  "end": 198.965,
   "pool": "b",
   "img": "hunt-5",
   "caption": "HUNT'S PAPER COLLAR"
  },
  {
-  "start": 195.697,
-  "end": 200.465,
+  "start": 198.965,
+  "end": 203.588,
   "pool": "b",
   "img": "hunt-6",
   "caption": "RIFLE DRAWINGS, ANOTHER OF HUNT'S FIELDS"
  },
  {
-  "start": 200.465,
-  "end": 205.233,
+  "start": 203.588,
+  "end": 208.212,
   "pool": "b",
   "img": "patent-7",
   "caption": "US PATENT 4,750, 1846"
  },
  {
-  "start": 205.233,
-  "end": 210.202,
+  "start": 208.212,
+  "end": 212.633,
+  "scene": "bite2"
+ },
+ {
+  "start": 212.633,
+  "end": 217.602,
   "pool": "a",
   "img": "howe-3",
   "caption": "ELIAS HOWE (1819-1867)  \u00b7  SCIENCE MUSEUM"
  },
  {
-  "start": 210.202,
-  "end": 215.171,
+  "start": 217.602,
+  "end": 222.571,
   "pool": "a",
   "img": "howe-4",
   "caption": "MEN OF PROGRESS, PAINTING BY C. SCHUSSELE, 1862"
  },
  {
-  "start": 215.171,
-  "end": 220.139,
+  "start": 222.571,
+  "end": 227.539,
   "pool": "a",
   "img": "howe-9",
   "caption": "HOWE'S PATENT MODEL  \u00b7  SMITHSONIAN"
  },
  {
-  "start": 220.139,
-  "end": 225.108,
+  "start": 227.539,
+  "end": 232.508,
   "pool": "b",
   "img": "patent-1",
   "caption": "HOWE SEWING MACHINE, 1846"
  },
  {
-  "start": 225.108,
-  "end": 229.881,
+  "start": 232.508,
+  "end": 237.281,
   "pool": "b",
   "img": "patent-8",
   "caption": "US PATENT 4,750: THE SHUTTLE"
  },
  {
-  "start": 229.881,
-  "end": 234.654,
+  "start": 237.281,
+  "end": 242.054,
   "pool": "b",
   "img": "patent-5",
   "caption": "HOWE MACHINE DRAWING  \u00b7  US NATIONAL ARCHIVES"
  },
  {
-  "start": 234.654,
-  "end": 239.428,
+  "start": 242.054,
+  "end": 246.827,
   "pool": "a",
   "img": "howe-10",
   "caption": "HOWE'S PATENT MODEL  \u00b7  SMITHSONIAN"
  },
  {
-  "start": 239.428,
-  "end": 244.201,
+  "start": 246.827,
+  "end": 251.601,
   "pool": "b",
   "img": "patent-8",
   "caption": "US PATENT 4,750: THE SHUTTLE"
  },
  {
-  "start": 244.201,
-  "end": 248.974,
+  "start": 251.601,
+  "end": 256.374,
   "pool": "b",
   "img": "patent-3",
   "caption": "HOWE MACHINE  \u00b7  INDIANA STATE MUSEUM"
  },
  {
-  "start": 248.974,
-  "end": 253.747,
+  "start": 256.374,
+  "end": 261.147,
   "pool": "b",
   "img": "patent-6",
   "caption": "HOWE MACHINE  \u00b7  INDIANA STATE MUSEUM"
  },
  {
-  "start": 253.747,
-  "end": 259.471,
+  "start": 261.147,
+  "end": 266.871,
   "pool": "b",
   "img": "patent-7",
   "caption": "US PATENT 4,750, 10 SEPTEMBER 1846"
  },
  {
-  "start": 259.471,
-  "end": 265.195,
+  "start": 266.871,
+  "end": 272.595,
   "pool": "a",
   "img": "tailor-2",
   "caption": "TAILORS AT WORK  \u00b7  THE MET"
  },
  {
-  "start": 265.195,
-  "end": 270.919,
+  "start": 272.595,
+  "end": 278.319,
   "pool": "a",
   "img": "tailor-5",
   "caption": "A TAILOR'S CATALOGUE, PARIS"
  },
  {
-  "start": 270.919,
-  "end": 276.643,
+  "start": 278.319,
+  "end": 284.043,
   "pool": "a",
   "img": "tailor-7",
   "caption": "THE TAMING OF THE SHREW: THE TAILOR"
  },
  {
-  "start": 276.643,
-  "end": 282.367,
+  "start": 284.043,
+  "end": 289.767,
   "pool": "a",
   "img": "tailor-15",
   "caption": "TRADES AND CRAFTS  \u00b7  RIJKSMUSEUM"
  },
  {
-  "start": 282.367,
-  "end": 287.052,
+  "start": 289.767,
+  "end": 294.452,
   "pool": "b",
   "img": "newyork-15",
   "caption": "A LONDON STREET, MID 19TH CENTURY"
  },
  {
-  "start": 287.052,
-  "end": 291.737,
+  "start": 294.452,
+  "end": 299.137,
   "pool": "a",
   "img": "handsewing-2",
   "caption": "ROBERT HERDMAN, THE YOUNG SEAMSTRESS"
  },
  {
-  "start": 291.737,
-  "end": 296.422,
+  "start": 299.137,
+  "end": 303.822,
   "pool": "b",
   "img": "boston-10",
   "caption": "A PACKET SHIP, BOSTON"
  },
  {
-  "start": 296.422,
-  "end": 301.107,
+  "start": 303.822,
+  "end": 308.507,
   "pool": "a",
   "img": "handsewing-14",
   "caption": "HARRIET BACKER, BY LAMPLIGHT"
  },
  {
-  "start": 301.107,
-  "end": 305.792,
+  "start": 308.507,
+  "end": 313.192,
   "pool": "a",
   "img": "handsewing-13",
   "caption": "FRITZ VON UHDE, AT THE WINDOW, 1890"
  },
  {
-  "start": 305.792,
-  "end": 310.791,
+  "start": 313.192,
+  "end": 318.056,
   "pool": "a",
   "img": "handsewing-9",
   "caption": "MAGAZINE ENGRAVING, 1890"
  },
  {
-  "start": 310.791,
-  "end": 315.789,
+  "start": 318.056,
+  "end": 322.919,
   "pool": "b",
   "img": "patent-9",
   "caption": "JULIUS HATCH'S SEWING MACHINE  \u00b7  NATIONAL ARCHIVES"
  },
  {
-  "start": 315.789,
-  "end": 320.788,
+  "start": 322.919,
+  "end": 327.783,
   "pool": "b",
   "img": "patent-10",
   "caption": "BENJAMIN BEAN'S SEWING MACHINE"
  },
  {
-  "start": 320.788,
-  "end": 325.787,
+  "start": 327.783,
+  "end": 332.647,
   "pool": "a",
   "img": "hook-9",
   "caption": "AN EARLY SEWING MACHINE"
  },
  {
-  "start": 325.787,
-  "end": 330.785,
+  "start": 332.647,
+  "end": 337.51,
   "pool": "a",
   "img": "howe-13",
   "caption": "HOWE MACHINE CO. FACTORY  \u00b7  LIBRARY OF CONGRESS"
  },
  {
-  "start": 330.785,
-  "end": 335.784,
+  "start": 337.51,
+  "end": 342.374,
   "pool": "b",
   "img": "patentwar-7",
   "caption": "WHEELER AND WILSON TRADE CARD"
  },
  {
-  "start": 335.784,
-  "end": 341.889,
+  "start": 342.374,
+  "end": 346.884,
+  "scene": "bite3"
+ },
+ {
+  "start": 346.884,
+  "end": 352.989,
   "pool": "a",
   "img": "hook-10",
   "caption": "AN EARLY SEWING MACHINE"
  },
  {
-  "start": 341.889,
-  "end": 347.993,
+  "start": 352.989,
+  "end": 359.093,
   "pool": "b",
   "img": "patent-14",
   "caption": "J. L. HINDS' SEWING MACHINE, DRAWING"
  },
  {
-  "start": 347.993,
-  "end": 354.097,
+  "start": 359.093,
+  "end": 365.197,
   "pool": "b",
   "img": "patent-13",
   "caption": "CARLOS STEBBINS' SEWING MACHINE"
  },
  {
-  "start": 354.097,
-  "end": 360.202,
+  "start": 365.197,
+  "end": 371.302,
   "pool": "a",
   "img": "hook-1",
   "caption": "A. B. WILSON'S ROTARY HOOK, US PATENT 9,041"
  },
  {
-  "start": 360.202,
-  "end": 397.456,
+  "start": 371.302,
+  "end": 408.556,
   "scene": "rotary_hook"
  },
  {
-  "start": 397.456,
-  "end": 425.244,
+  "start": 408.556,
+  "end": 436.344,
   "scene": "tension"
  },
  {
-  "start": 425.244,
-  "end": 470.633,
+  "start": 436.344,
+  "end": 480.993,
   "scene": "timing_needle"
  },
  {
-  "start": 470.633,
-  "end": 476.72,
+  "start": 480.993,
+  "end": 485.433,
+  "scene": "bite4"
+ },
+ {
+  "start": 485.433,
+  "end": 491.52,
   "pool": "b",
   "img": "patent-15",
   "caption": "SEWING GUIDES, PATENT DRAWING"
  },
  {
-  "start": 476.72,
-  "end": 482.807,
+  "start": 491.52,
+  "end": 497.607,
   "pool": "a",
   "img": "howe-7",
   "caption": "HOWE MACHINE, 1846: THE CLOTH ON PINS"
  },
  {
-  "start": 482.807,
-  "end": 494.726,
+  "start": 497.607,
+  "end": 509.526,
   "scene": "feed_dogs"
  },
  {
-  "start": 494.726,
-  "end": 500.302,
+  "start": 509.526,
+  "end": 515.102,
   "pool": "a",
   "img": "needle-1",
   "caption": "FEED DOGS, SINGER MODEL 27"
  },
  {
-  "start": 500.302,
-  "end": 505.878,
+  "start": 515.102,
+  "end": 520.678,
   "pool": "a",
   "img": "handsewing-12",
   "caption": "JOSEF MANES, THE SEAMSTRESS"
  },
  {
-  "start": 505.878,
-  "end": 511.454,
+  "start": 520.678,
+  "end": 526.254,
   "pool": "a",
   "img": "handsewing-15",
   "caption": "HARRIET BACKER, WOMAN SEWING"
  },
  {
-  "start": 511.454,
-  "end": 527.534,
+  "start": 526.254,
+  "end": 542.334,
   "scene": "feed_order"
  },
  {
-  "start": 527.534,
-  "end": 532.327,
+  "start": 542.334,
+  "end": 547.127,
   "pool": "b",
   "img": "patentwar-6",
   "caption": "EMPIRE SEWING MACHINE CO., LITHOGRAPH"
  },
  {
-  "start": 532.327,
-  "end": 537.12,
+  "start": 547.127,
+  "end": 551.92,
   "pool": "b",
   "img": "modern-4",
   "caption": "NEW HOME CO., NEEDLE DEPARTMENT"
  },
  {
-  "start": 537.12,
-  "end": 541.914,
+  "start": 551.92,
+  "end": 556.714,
   "pool": "a",
   "img": "modern-10",
   "caption": "FACTORY POSTCARD"
  },
  {
-  "start": 541.914,
-  "end": 546.707,
+  "start": 556.714,
+  "end": 561.507,
   "pool": "a",
   "img": "modern-12",
   "caption": "FACTORY POSTCARD"
  },
  {
-  "start": 546.707,
-  "end": 551.105,
+  "start": 561.507,
+  "end": 565.905,
   "pool": "b",
   "img": "boston-8",
   "caption": "BOSTON, 1850  \u00b7  BIRD'S EYE VIEW BY J. BACHMANN"
  },
  {
-  "start": 551.105,
-  "end": 555.504,
+  "start": 565.905,
+  "end": 570.303,
   "pool": "b",
   "img": "boston-7",
   "caption": "BOSTON, 1850"
  },
  {
-  "start": 555.504,
-  "end": 559.902,
+  "start": 570.303,
+  "end": 574.702,
   "pool": "a",
   "img": "singer-3",
   "caption": "ISAAC MERRITT SINGER"
  },
  {
-  "start": 559.902,
-  "end": 564.3,
+  "start": 574.702,
+  "end": 579.1,
   "pool": "b",
   "img": "boston-4",
   "caption": "BOSTON, 1850"
  },
  {
-  "start": 564.3,
-  "end": 570.129,
+  "start": 579.1,
+  "end": 584.839,
   "pool": "a",
   "img": "singer-5",
   "caption": "SINGER'S PATENT MODEL, 1854"
  },
  {
-  "start": 570.129,
-  "end": 575.958,
+  "start": 584.839,
+  "end": 590.578,
   "pool": "a",
   "img": "treadle-1",
   "caption": "TREADLE MACHINE, 1953"
  },
  {
-  "start": 575.958,
-  "end": 581.787,
+  "start": 590.578,
+  "end": 596.317,
   "pool": "a",
   "img": "treadle-2",
   "caption": "TREADLE MACHINE, 1953"
  },
  {
-  "start": 581.787,
-  "end": 587.616,
+  "start": 596.317,
+  "end": 602.056,
   "pool": "a",
   "img": "singer-2",
   "caption": "ISAAC SINGER, BY E. H. MAY, 1869  \u00b7  NATIONAL PORTRAIT GALLERY"
  },
  {
-  "start": 587.616,
-  "end": 593.445,
+  "start": 602.056,
+  "end": 607.795,
   "pool": "a",
   "img": "treadle-3",
   "caption": "TREADLE MACHINE, 1953"
  },
  {
-  "start": 593.445,
-  "end": 599.274,
+  "start": 607.795,
+  "end": 613.534,
   "pool": "a",
   "img": "treadle-9",
   "caption": "TREADLE MACHINE, 1953"
  },
  {
-  "start": 599.274,
-  "end": 605.103,
+  "start": 613.534,
+  "end": 619.273,
   "pool": "a",
   "img": "modern-3",
   "caption": "MACHINISTS  \u00b7  STATE LIBRARY OF QUEENSLAND"
  },
  {
-  "start": 605.103,
-  "end": 610.932,
+  "start": 619.273,
+  "end": 625.012,
   "pool": "b",
   "img": "modern-13",
   "caption": "NEW HOME SEWING MACHINE CARD"
  },
  {
-  "start": 610.932,
-  "end": 616.761,
+  "start": 625.012,
+  "end": 630.751,
   "pool": "a",
   "img": "singer-1",
   "caption": "ISAAC SINGER, BY E. H. MAY"
  },
  {
-  "start": 616.761,
-  "end": 621.853,
+  "start": 630.751,
+  "end": 635.261,
+  "scene": "bite5"
+ },
+ {
+  "start": 635.261,
+  "end": 640.353,
   "pool": "b",
   "img": "patentwar-1",
   "caption": "CROWN SEWING MACHINES, TRADE CARD"
  },
  {
-  "start": 621.853,
-  "end": 626.945,
+  "start": 640.353,
+  "end": 645.445,
   "pool": "a",
   "img": "singer-4",
   "caption": "ISAAC SINGER"
  },
  {
-  "start": 626.945,
-  "end": 632.038,
+  "start": 645.445,
+  "end": 650.538,
   "pool": "b",
   "img": "hunt-2",
   "caption": "HUNT'S MACHINE, THE EARLIER LOCKSTITCH"
  },
  {
-  "start": 632.038,
-  "end": 637.13,
+  "start": 650.538,
+  "end": 655.63,
   "pool": "b",
   "img": "patent-2",
   "caption": "HOWE'S PATENT MODEL  \u00b7  SMITHSONIAN"
  },
  {
-  "start": 637.13,
-  "end": 642.222,
+  "start": 655.63,
+  "end": 660.722,
   "pool": "b",
   "img": "boston-14",
   "caption": "LITHOGRAPH PORTRAIT, 1847"
  },
  {
-  "start": 642.222,
-  "end": 647.314,
+  "start": 660.722,
+  "end": 665.814,
   "pool": "b",
   "img": "patentwar-2",
   "caption": "'MAMA'S NEW MACHINE', AMERICAN SEWING MACHINE CO."
  },
  {
-  "start": 647.314,
-  "end": 652.406,
+  "start": 665.814,
+  "end": 670.906,
   "pool": "b",
   "img": "patentwar-3",
   "caption": "CROWN SEWING MACHINES, TRADE CARD"
  },
  {
-  "start": 652.406,
-  "end": 657.499,
+  "start": 670.906,
+  "end": 675.999,
   "pool": "b",
   "img": "patentwar-4",
   "caption": "CROWN SEWING MACHINES, TRADE CARD"
  },
  {
-  "start": 657.499,
-  "end": 662.591,
+  "start": 675.999,
+  "end": 681.091,
   "pool": "b",
   "img": "modern-7",
   "caption": "NEW HOME, TRADE CARD"
  },
  {
-  "start": 662.591,
-  "end": 667.683,
+  "start": 681.091,
+  "end": 686.183,
   "pool": "b",
   "img": "patent-3",
   "caption": "HOWE MACHINE  \u00b7  INDIANA STATE MUSEUM"
  },
  {
-  "start": 667.683,
-  "end": 672.909,
+  "start": 686.183,
+  "end": 691.275,
   "pool": "b",
   "img": "patentwar-6",
   "caption": "EMPIRE SEWING MACHINE CO."
  },
  {
-  "start": 672.909,
-  "end": 678.135,
+  "start": 691.275,
+  "end": 696.367,
   "pool": "b",
   "img": "patentwar-7",
   "caption": "WHEELER AND WILSON"
  },
  {
-  "start": 678.135,
-  "end": 683.362,
+  "start": 696.367,
+  "end": 701.458,
   "pool": "b",
   "img": "modern-5",
   "caption": "NEW HOME, TRADE CARD"
  },
  {
-  "start": 683.362,
-  "end": 688.588,
+  "start": 701.458,
+  "end": 706.55,
   "pool": "a",
   "img": "howe-4",
   "caption": "MEN OF PROGRESS, 1862"
  },
  {
-  "start": 688.588,
-  "end": 693.814,
+  "start": 706.55,
+  "end": 711.642,
   "pool": "b",
   "img": "modern-2",
   "caption": "NEW HOME SEWING MACHINE CO. OFFICE"
  },
  {
-  "start": 693.814,
-  "end": 698.89,
+  "start": 711.642,
+  "end": 716.014,
+  "scene": "bite6"
+ },
+ {
+  "start": 716.014,
+  "end": 721.09,
   "pool": "b",
   "img": "patentwar-8",
   "caption": "J. & P. COATS' THREAD, TRADE CARD"
  },
  {
-  "start": 698.89,
-  "end": 703.966,
+  "start": 721.09,
+  "end": 726.166,
   "pool": "b",
   "img": "modern-9",
   "caption": "NEW HOME, TRADE CARD"
  },
  {
-  "start": 703.966,
-  "end": 709.042,
+  "start": 726.166,
+  "end": 731.242,
   "pool": "b",
   "img": "modern-10",
   "caption": "NEW HOME ADVERTISEMENT, 1882"
  },
  {
-  "start": 709.042,
-  "end": 714.118,
+  "start": 731.242,
+  "end": 736.317,
   "pool": "b",
   "img": "patentwar-10",
   "caption": "J. & P. COATS' THREAD"
  },
  {
-  "start": 714.118,
-  "end": 719.193,
+  "start": 736.317,
+  "end": 741.393,
   "pool": "b",
   "img": "modern-11",
   "caption": "NEW HOME, TRADE CARD"
  },
  {
-  "start": 719.193,
-  "end": 724.269,
+  "start": 741.393,
+  "end": 746.469,
   "pool": "b",
   "img": "patentwar-12",
   "caption": "J. & P. COATS' THREAD"
  },
  {
-  "start": 724.269,
-  "end": 729.345,
+  "start": 746.469,
+  "end": 751.545,
   "pool": "b",
   "img": "modern-6",
   "caption": "NEW HOME, TRADE CARD"
  },
  {
-  "start": 729.345,
-  "end": 734.421,
+  "start": 751.545,
+  "end": 756.621,
   "pool": "a",
   "img": "modern-14",
   "caption": "FACTORY POSTCARD"
  },
  {
-  "start": 734.421,
-  "end": 740.058,
+  "start": 756.621,
+  "end": 762.258,
   "pool": "a",
   "img": "bobbin-10",
   "caption": "BOBBIN, MODERN MACHINE"
  },
  {
-  "start": 740.058,
-  "end": 745.695,
+  "start": 762.258,
+  "end": 767.895,
   "pool": "a",
   "img": "bobbin-5",
   "caption": "BOBBINS"
  },
  {
-  "start": 745.695,
-  "end": 751.332,
+  "start": 767.895,
+  "end": 773.532,
   "pool": "a",
   "img": "shuttle-1",
   "caption": "LOCKSTITCH  \u00b7  DIAGRAM BY A. ATKIELSKI"
  },
  {
-  "start": 751.332,
-  "end": 755.919,
+  "start": 773.532,
+  "end": 778.119,
   "pool": "a",
   "img": "modern-4",
   "caption": "A SEWING MACHINE AT WORK TODAY"
  },
  {
-  "start": 755.919,
-  "end": 760.506,
+  "start": 778.119,
+  "end": 782.706,
   "pool": "a",
   "img": "modern-7",
   "caption": "A SEWING FLOOR TODAY"
  },
  {
-  "start": 760.506,
-  "end": 788.938,
+  "start": 782.706,
+  "end": 811.138,
   "scene": "ending"
  }
 ]

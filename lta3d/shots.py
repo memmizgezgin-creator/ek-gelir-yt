@@ -53,16 +53,25 @@ def main():
     tl = json.load(open(os.path.join(HERE, '..', 'out', '116', 'timeline.json')))
     sent, end = tl['sentences'], tl['duration']
     start = lambda i: 0.0 if i == 0 else round(sent[i]['start'] - .2, 3)
+    # the scene that follows a sound break begins when the break does
     plan, uses, nxt = [], collections.Counter(), 0
+    bites = tl.get('bites', [])
     for first, last, kind, shots in PLAN:
         assert first == nxt, (first, nxt); nxt = last + 1
         t0, t1 = start(first), start(last + 1) if last + 1 < len(sent) else round(end, 3)
+        brk = next((n for n, x in enumerate(bites) if last + 1 < len(sent) and x['section'] == sent[last + 1]['section'] and x['section'] != sent[last]['section']), None)
+        if brk is not None:
+            nxt_t, t1 = t1, bites[brk]['start']
+            after = {'start': t1, 'end': nxt_t, 'scene': 'bite%d' % (brk + 1)}
         if kind == '3d':
-            plan.append({'start': t0, 'end': t1, 'scene': shots}); continue
+            plan.append({'start': t0, 'end': t1, 'scene': shots})
+            if brk is not None: plan.append(after)
+            continue
         step = (t1 - t0) / len(shots)
         for n, (pool, key, cap) in enumerate(shots):
             uses[(pool, key)] += 1
             plan.append({'start': round(t0 + n * step, 3), 'end': round(t0 + (n + 1) * step, 3), 'pool': pool, 'img': key, 'caption': cap})
+        if brk is not None: plan.append(after)
     assert nxt == len(sent), (nxt, len(sent))
     json.dump(plan, open(os.path.join(HERE, 'plan-full.json'), 'w'), indent=1)
     arc = [p['end'] - p['start'] for p in plan if 'img' in p]

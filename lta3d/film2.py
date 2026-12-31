@@ -143,9 +143,22 @@ def ending(t, d):
         for i, dd in enumerate(dash): dd.location.x = -4.3 - ((i * .22 + spin * .09) % 2.4)
         cam_at(t, [(12, (-7.0, -11.0, 3.4), (-3.2, 0, .8)), (20, (-6.5, -18.0, 6.4), (-.6, 0, 1.6)), (d, (6.0, -18.0, 6.0), (-.2, 0, 1.8))], .7, 58)
 
+def bite(t, d, n=1):
+    """a machine at work while its recording plays"""
+    off_machine(); spin = t * 13 + n; wheel.rotation_euler = (spin, 0, 0)
+    nbar.location.z = 1.75 + .22 * math.sin(spin * 2); pbar.location.z = 1.35
+    ext_thread.set([(.6, -.4, 5.7), (-1.5, -.6, 5.1), (-3.7, -.82, 3.95), (-3.95, -.8, 2.9 + .15 * math.sin(spin * 2)), (-3.75, -.7, 2.0), (-4.1, -.2, .95 + .2 * math.sin(spin * 2)), (-4.1, -.05, .2)], .1)
+    for i, dd in enumerate(dash): dd.location.x = -4.3 - ((i * .22 + spin * .09) % 2.4)
+    views = [((-6.4, -6.2, 1.9), (-4.1, 0, .6)), ((-2.0, -13.0, 5.0), (-1.5, 0, 1.5)), ((-9.0, -8.0, 4.5), (-3.6, 0, 1.6)),
+             ((-4.4, -7.0, .9), (-4.1, 0, .5)), ((1.0, -15.0, 8.0), (-.4, 0, 1.4)), ((-7.5, -7.5, 1.2), (-3.9, 0, 1.2))]
+    loc, tgt = views[(n - 1) % 6]
+    cam_at(t, [(0, loc, tgt), (d, tuple(a + (b - a) * .12 for a, b in zip(loc, tgt)), tgt)], .6, 62)
+    lab('SOUND: A REAL SEWING MACHINE', t, .2, d - .1, (.05, .88))
+
 def draw(name, t):
     p = PLAN[name]; reset()
-    globals()['scene_tension' if name == 'tension' else name](t, p['end'] - p['start'])
+    if name.startswith('bite'): bite(t, p['end'] - p['start'], int(name[4:]))
+    else: globals()['scene_tension' if name == 'tension' else name](t, p['end'] - p['start'])
     fill.hide_render = not (M.children and not needle.hide_render) and name not in ('feed_dogs',)
 def render(out, f):
     S.render.image_settings.file_format = 'JPEG'; S.render.image_settings.quality = 94
