@@ -13,3 +13,4 @@ server/.env
 logs/
 products/*/out/
 .cache/
+out/*/narration-dry.wav
