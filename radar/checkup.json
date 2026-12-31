@@ -1,6 +1,11 @@
 {
-  "generated": "2026-12-30T21:53:28+00:00",
+  "generated": "2026-12-31T13:27:25+00:00",
   "findings": [
+    {
+      "key": "channel:impressions:2026-53",
+      "kind": "channel",
+      "text": "Kanal gösterimi düştü: son 7 günde 3862, önceki 7 günde 8121."
+    },
     {
       "key": "055:hook",
       "video": "055",
@@ -42,9 +47,9 @@
     "001": {
       "title": "Steel Tools Go Soft When Red Hot. So How Did One Keep Cutting?",
       "published": "2026-11-27",
-      "age": 32,
+      "age": 33,
       "id": "WDf2hU5lk54",
-      "views": 442,
+      "views": 444,
       "w30": 0.8241408163265307,
       "drop": {
         "t0": 23.5,
@@ -230,16 +235,16 @@
           0.0
         ]
       },
-      "impr": 2569,
+      "impr": 2571,
       "ctr": 2.84,
       "week1": 1361
     },
     "002": {
       "title": "How Did a Steel Bar Harden Itself Without Water or Oil?",
       "published": "2026-11-27",
-      "age": 32,
+      "age": 33,
       "id": "U7Ck0FI9NVw",
-      "views": 303,
+      "views": 304,
       "w30": 0.8688035714285715,
       "drop": {
         "t0": 22.4,
@@ -396,16 +401,16 @@
       ],
       "sources": {
         "RELATED_VIDEO": [
-          211,
-          695.260663507109
+          210,
+          693.4285714285714
         ],
         "SUBSCRIBER": [
           75,
           42.4
         ],
         "NO_LINK_OTHER": [
-          10,
-          852.0
+          11,
+          878.1818181818181
         ],
         "YT_CHANNEL": [
           3,
@@ -420,14 +425,14 @@
           1080.0
         ]
       },
-      "impr": 4723,
+      "impr": 4727,
       "ctr": 1.44,
       "week1": 4133
     },
     "003": {
       "title": "The Overheated Steel That Tripled Cutting Speeds",
       "published": "2026-12-09",
-      "age": 20,
+      "age": 21,
       "id": "XmnagpyCF0o",
       "views": 312,
       "w30": 0.7176338797814208,
@@ -595,7 +600,7 @@
           0.0
         ]
       },
-      "impr": 3652,
+      "impr": 3653,
       "ctr": 1.97,
       "week1": 3236
     },
@@ -789,8 +794,8 @@
           1080.0
         ]
       },
-      "impr": 1816,
-      "ctr": 2.15,
+      "impr": 1824,
+      "ctr": 2.14,
       "week1": 1270
     },
     "055": {
@@ -961,7 +966,7 @@
           60.0
         ]
       },
-      "impr": 3253,
+      "impr": 3257,
       "ctr": 2.24,
       "week1": 2975
     },
@@ -1162,16 +1167,16 @@
           120.0
         ]
       },
-      "impr": 2899,
-      "ctr": 1.9,
+      "impr": 2904,
+      "ctr": 1.89,
       "week1": 2506
     },
     "059": {
       "title": "Red-Hot Steel Is Soft. So How Can a Red-Hot Edge Cut Steel?",
       "published": "2026-12-04",
-      "age": 26,
+      "age": 27,
       "id": "8Vr3nF9TPQM",
-      "views": 325,
+      "views": 326,
       "w30": 0.711572912801484,
       "drop": {
         "t0": 21.6,
@@ -1346,7 +1351,7 @@
       "published": "2026-12-14",
       "age": 16,
       "id": "c6-znLscF4w",
-      "views": 109,
+      "views": 110,
       "w30": 0.8640878444084279,
       "drop": {
         "t0": 24.7,
@@ -1520,8 +1525,8 @@
           1200.0
         ]
       },
-      "impr": 1001,
-      "ctr": 2.7,
+      "impr": 1007,
+      "ctr": 2.68,
       "week1": 897
     },
     "069": {
@@ -1534,8 +1539,8 @@
       "drop": null,
       "sections": [],
       "sources": {},
-      "impr": 0,
-      "ctr": null,
+      "impr": 250,
+      "ctr": 0.4,
       "week1": null
     },
     "077": {
@@ -1702,7 +1707,7 @@
           0.0
         ]
       },
-      "impr": 1020,
+      "impr": 1021,
       "ctr": 2.55,
       "week1": 1000
     },
@@ -1711,7 +1716,7 @@
       "published": "2026-12-18",
       "age": 12,
       "id": "3Wz3CfY9WPo",
-      "views": 89,
+      "views": 90,
       "w30": 0.7914579010856453,
       "drop": {
         "t0": 24.9,
@@ -2165,21 +2170,21 @@
           0.0
         ]
       },
-      "impr": 3604,
-      "ctr": 1.75,
-      "week1": 3604
+      "impr": 3620,
+      "ctr": 1.77,
+      "week1": 3603
     }
   },
   "target": {
     "goal": 6.0,
-    "last_day": "2026-12-28",
+    "last_day": "2026-12-29",
     "last7": {
-      "impressions": 5233,
-      "ctr": 1.99
+      "impressions": 3537,
+      "ctr": 2.12
     },
     "prev7": {
-      "impressions": 7890,
-      "ctr": 2.17
+      "impressions": 7731,
+      "ctr": 2.07
     }
   }
 }
