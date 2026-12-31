@@ -495,15 +495,15 @@
   "start": 551.92,
   "end": 556.714,
   "pool": "a",
-  "img": "modern-10",
-  "caption": "FACTORY POSTCARD"
+  "img": "modern-1",
+  "caption": "FACTORY SEWING MACHINES  \u00b7  LEEDS INDUSTRIAL MUSEUM"
  },
  {
   "start": 556.714,
   "end": 561.507,
   "pool": "a",
-  "img": "modern-12",
-  "caption": "FACTORY POSTCARD"
+  "img": "modern-2",
+  "caption": "FACTORY SEWING MACHINES  \u00b7  LEEDS INDUSTRIAL MUSEUM"
  },
  {
   "start": 561.507,
@@ -593,8 +593,8 @@
   "start": 625.012,
   "end": 630.751,
   "pool": "a",
-  "img": "modern-9",
-  "caption": "FACTORY POSTCARD"
+  "img": "treadle-4",
+  "caption": "SINGER 66K TREADLE MACHINE"
  },
  {
   "start": 630.751,
@@ -763,9 +763,9 @@
  {
   "start": 751.545,
   "end": 756.621,
-  "pool": "a",
-  "img": "modern-14",
-  "caption": "FACTORY POSTCARD"
+  "pool": "b",
+  "img": "modern-12",
+  "caption": "NEW HOME, TRADE CARD"
  },
  {
   "start": 756.621,
