@@ -42,7 +42,7 @@ So the first inventors stopped copying the hand. One of them was a French tailor
 
 He patented it in 1830. By 1841, eighty of his machines were stitching army clothing in a Paris shop. Eighty machines, and they worked. Think about what that meant to the men who sewed uniforms by hand for a living.
 
-A mob of tailors broke in and destroyed them. Thimonnier fled Paris with nothing.
+A mob of tailors broke in and destroyed them. Thimonnier left Paris with almost nothing.
 
 But the chain stitch had a problem that no riot caused. Pull the loose end, and the whole row can unravel. You may have seen it on a bag of feed or rice. One pull, and the seam opens from end to end. For a seam that has to survive work, washing and wear, that is not enough. A better stitch needed a second thread.
 
@@ -112,7 +112,7 @@ Because the teeth let go and return underneath, the cloth can be any length. It 
 
 Notice the order of events in one stitch. The needle goes down. The hook takes the loop. The thread is pulled tight. Only then, with the needle out of the way, do the teeth move the cloth. If they moved early, the needle would bend or break.
 
-Wilson's designs went into the machines of Wheeler and Wilson. The firm made about eight hundred in 1853. In 1876 it made nearly a hundred and nine thousand.
+Wilson's designs went into the machines of Wheeler and Wilson. Licence records count about eight hundred of them in 1853. In 1876 they count nearly a hundred and nine thousand.
 
 But the name most people remember is not Wheeler, and it is not Wilson. Why?
 
@@ -145,7 +145,7 @@ images: modern, seam
 
 One problem was left. A sewing machine was still costly for a family. Singer's partner Edward Clark offered a plan: take the machine home now and pay a little each week. It became known as hire purchase, one of the first large installment plans in America.
 
-Canvassers came round to collect the weekly payments, which also gave them a reason to step inside the house. Singer's advertising did the rest, with showrooms and demonstrations at county and state fairs. Buyers were even encouraged to trade an old machine for a newer model. If that sounds like something you have heard about a telephone, you are not wrong. In 1876 alone, the Singer company made more than two hundred and sixty thousand machines.
+The company built a network of local agencies, each with a salesman, someone to demonstrate the machine and a mechanic to repair it. Demonstrators even sewed in the shop window on Broadway. By 1856, an old, worn out machine could be traded against a new one. If that sounds like something you have heard about a telephone, you are not wrong. In 1876 alone, licence records count more than two hundred and sixty thousand Singer machines.
 
 Today the parts are faster and often driven by a motor, but the trick has not changed. Open the plate under a home machine and you will find a bobbin and a hook waiting for a loop. Look at a straight seam on a hem or a curtain. If it shows a neat line of thread on both faces, two threads are locked somewhere between them. The chain stitch did not vanish either. Clothing factories still use it, often together with an edge stitch, and it is why some seams unzip with one pull.
 
