@@ -175,8 +175,8 @@
   "start": 203.588,
   "end": 208.212,
   "pool": "b",
-  "img": "patent-7",
-  "caption": "US PATENT 4,750, 1846"
+  "img": "patent-6",
+  "caption": "HOWE MACHINE  \u00b7  INDIANA STATE MUSEUM"
  },
  {
   "start": 208.212,
@@ -372,31 +372,38 @@
  },
  {
   "start": 346.884,
-  "end": 352.989,
+  "end": 351.768,
   "pool": "a",
   "img": "hook-10",
   "caption": "AN EARLY SEWING MACHINE"
  },
  {
-  "start": 352.989,
-  "end": 359.093,
+  "start": 351.768,
+  "end": 356.651,
   "pool": "b",
   "img": "patent-14",
   "caption": "J. L. HINDS' SEWING MACHINE, DRAWING"
  },
  {
-  "start": 359.093,
-  "end": 365.197,
+  "start": 356.651,
+  "end": 361.535,
   "pool": "b",
   "img": "patent-13",
   "caption": "CARLOS STEBBINS' SEWING MACHINE"
  },
  {
-  "start": 365.197,
-  "end": 371.302,
+  "start": 361.535,
+  "end": 366.418,
   "pool": "a",
   "img": "hook-1",
   "caption": "A. B. WILSON'S ROTARY HOOK, US PATENT 9,041"
+ },
+ {
+  "start": 366.418,
+  "end": 371.302,
+  "pool": "a",
+  "img": "hook-11",
+  "caption": "AN EARLY SEWING MACHINE"
  },
  {
   "start": 371.302,
@@ -420,17 +427,24 @@
  },
  {
   "start": 485.433,
-  "end": 491.52,
+  "end": 489.491,
   "pool": "b",
   "img": "patent-15",
   "caption": "SEWING GUIDES, PATENT DRAWING"
  },
  {
-  "start": 491.52,
-  "end": 497.607,
+  "start": 489.491,
+  "end": 493.549,
   "pool": "a",
   "img": "howe-7",
   "caption": "HOWE MACHINE, 1846: THE CLOTH ON PINS"
+ },
+ {
+  "start": 493.549,
+  "end": 497.607,
+  "pool": "a",
+  "img": "hook-12",
+  "caption": "AN EARLY SEWING MACHINE"
  },
  {
   "start": 497.607,
@@ -579,8 +593,8 @@
   "start": 625.012,
   "end": 630.751,
   "pool": "a",
-  "img": "singer-1",
-  "caption": "ISAAC SINGER, BY E. H. MAY"
+  "img": "modern-9",
+  "caption": "FACTORY POSTCARD"
  },
  {
   "start": 630.751,
@@ -598,8 +612,8 @@
   "start": 640.353,
   "end": 645.445,
   "pool": "a",
-  "img": "singer-4",
-  "caption": "ISAAC SINGER"
+  "img": "singer-5",
+  "caption": "SINGER'S PATENT MODEL, 1854"
  },
  {
   "start": 645.445,
