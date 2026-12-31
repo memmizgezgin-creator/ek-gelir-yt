@@ -69,8 +69,8 @@
   "start": 102.183,
   "end": 105.111,
   "pool": "a",
-  "img": "tailor-1",
-  "caption": "TAILORS' WORKSHOP"
+  "img": "tailor-12",
+  "caption": "A TAILORS' SHOPFRONT  \u00b7  STATE LIBRARY OF QUEENSLAND"
  },
  {
   "start": 105.111,
@@ -226,8 +226,8 @@
   "start": 239.428,
   "end": 244.201,
   "pool": "b",
-  "img": "patent-4",
-  "caption": "HOWE'S PATENT MODEL  \u00b7  SMITHSONIAN"
+  "img": "patent-8",
+  "caption": "US PATENT 4,750: THE SHUTTLE"
  },
  {
   "start": 244.201,
@@ -297,7 +297,7 @@
   "end": 296.422,
   "pool": "b",
   "img": "boston-10",
-  "caption": "A PACKET SHIP OFF BOSTON"
+  "caption": "A PACKET SHIP, BOSTON"
  },
  {
   "start": 296.422,
@@ -337,9 +337,9 @@
  {
   "start": 320.788,
   "end": 325.787,
-  "pool": "b",
-  "img": "patent-12",
-  "caption": "CARLOS STEBBINS' SEWING MACHINE"
+  "pool": "a",
+  "img": "hook-9",
+  "caption": "AN EARLY SEWING MACHINE"
  },
  {
   "start": 325.787,
@@ -358,9 +358,9 @@
  {
   "start": 335.784,
   "end": 341.889,
-  "pool": "b",
-  "img": "patent-11",
-  "caption": "J. L. HINDS' SEWING MACHINE, DRAWING"
+  "pool": "a",
+  "img": "hook-10",
+  "caption": "AN EARLY SEWING MACHINE"
  },
  {
   "start": 341.889,
@@ -749,14 +749,14 @@
   "end": 755.919,
   "pool": "a",
   "img": "modern-4",
-  "caption": "A MODERN SEWING FLOOR"
+  "caption": "A SEWING MACHINE AT WORK TODAY"
  },
  {
   "start": 755.919,
   "end": 760.506,
   "pool": "a",
   "img": "modern-7",
-  "caption": "TEXTILE FACTORY"
+  "caption": "A SEWING FLOOR TODAY"
  },
  {
   "start": 760.506,
