@@ -1,0 +1,1450 @@
+{
+ "sections": [
+  {
+   "index": 1,
+   "title": "How does it sew from one side?",
+   "images": [
+    "machine",
+    "needle"
+   ],
+   "start": 1.0,
+   "end": 64.838
+  },
+  {
+   "index": 2,
+   "title": "Why not just copy the human hand?",
+   "images": [
+    "tailor",
+    "handsewing"
+   ],
+   "start": 64.838,
+   "end": 140.922
+  },
+  {
+   "index": 3,
+   "title": "Who locked two threads first?",
+   "images": [
+    "hunt",
+    "shuttle"
+   ],
+   "start": 140.922,
+   "end": 212.833
+  },
+  {
+   "index": 4,
+   "title": "What did Howe actually build?",
+   "images": [
+    "howe",
+    "patent"
+   ],
+   "start": 212.833,
+   "end": 347.084
+  },
+  {
+   "index": 5,
+   "title": "How do you catch a loop every time?",
+   "images": [
+    "bobbin",
+    "hook"
+   ],
+   "start": 347.084,
+   "end": 485.633
+  },
+  {
+   "index": 6,
+   "title": "How does the cloth move itself?",
+   "images": [
+    "feed",
+    "wheeler"
+   ],
+   "start": 485.633,
+   "end": 561.707
+  },
+  {
+   "index": 7,
+   "title": "What did Singer change?",
+   "images": [
+    "singer",
+    "treadle"
+   ],
+   "start": 561.707,
+   "end": 635.461
+  },
+  {
+   "index": 8,
+   "title": "Who owned the stitch?",
+   "images": [
+    "patentwar",
+    "court"
+   ],
+   "start": 635.461,
+   "end": 716.214
+  },
+  {
+   "index": 9,
+   "title": "Where you see it today",
+   "images": [
+    "modern",
+    "seam"
+   ],
+   "start": 716.214,
+   "end": 811.138
+  }
+ ],
+ "sentences": [
+  {
+   "section": 1,
+   "start": 1.0,
+   "end": 4.369,
+   "text": "This needle pushes a thread into the cloth, then backs straight out."
+  },
+  {
+   "section": 1,
+   "start": 5.078,
+   "end": 6.874,
+   "text": "It never goes all the way through."
+  },
+  {
+   "section": 1,
+   "start": 7.294,
+   "end": 10.427,
+   "text": "Sew like that by hand, and one tug pulls out every stitch."
+  },
+  {
+   "section": 1,
+   "start": 10.658,
+   "end": 13.764,
+   "text": "Yet a sewing machine locks each one, working only from above."
+  },
+  {
+   "section": 1,
+   "start": 14.451,
+   "end": 15.409,
+   "text": "So how?"
+  },
+  {
+   "section": 1,
+   "start": 16.818,
+   "end": 19.739,
+   "text": "Miss one tiny loop, and no stitch forms at all."
+  },
+  {
+   "section": 1,
+   "start": 20.339,
+   "end": 22.528,
+   "text": "The first clue is the needle itself."
+  },
+  {
+   "section": 1,
+   "start": 23.17,
+   "end": 24.99,
+   "text": "Its eye is not at the top."
+  },
+  {
+   "section": 1,
+   "start": 25.59,
+   "end": 27.231,
+   "text": "It is down at the point."
+  },
+  {
+   "section": 1,
+   "start": 27.651,
+   "end": 31.06,
+   "text": "So the thread gets under the cloth while most of the needle stays above."
+  },
+  {
+   "section": 1,
+   "start": 31.833,
+   "end": 34.686,
+   "text": "Now watch what happens when the needle starts back up."
+  },
+  {
+   "section": 1,
+   "start": 34.92,
+   "end": 38.506,
+   "text": "The cloth holds the thread, and the slack bulges into a tiny loop."
+  },
+  {
+   "section": 1,
+   "start": 38.713,
+   "end": 40.832,
+   "text": "Down there, a hook is already coming round."
+  },
+  {
+   "section": 1,
+   "start": 41.048,
+   "end": 43.55,
+   "text": "It catches the loop and drags it wide open."
+  },
+  {
+   "section": 1,
+   "start": 43.722,
+   "end": 46.797,
+   "text": "So wide that a whole second spool of thread passes through it."
+  },
+  {
+   "section": 1,
+   "start": 46.974,
+   "end": 49.451,
+   "text": "That spool is the bobbin, hidden under the plate."
+  },
+  {
+   "section": 1,
+   "start": 49.661,
+   "end": 53.833,
+   "text": "Then an arm above yanks the slack back up, and the two threads lock inside the cloth."
+  },
+  {
+   "section": 1,
+   "start": 54.656,
+   "end": 60.387,
+   "text": "In 1846, Elias Howe patented a machine that sewed with an eye-pointed needle and two threads."
+  },
+  {
+   "section": 1,
+   "start": 60.741,
+   "end": 63.026,
+   "text": "But getting it into people's homes started a war."
+  },
+  {
+   "section": 2,
+   "start": 64.838,
+   "end": 68.643,
+   "text": "A tailor pushes the whole needle through, turns it around, and pushes it back."
+  },
+  {
+   "section": 2,
+   "start": 68.838,
+   "end": 70.784,
+   "text": "The hand can let go and catch again."
+  },
+  {
+   "section": 2,
+   "start": 70.943,
+   "end": 73.023,
+   "text": "A machine holds its needle from one end."
+  },
+  {
+   "section": 2,
+   "start": 73.283,
+   "end": 77.116,
+   "text": "If it lets go under the cloth, it has to find it again every single time."
+  },
+  {
+   "section": 2,
+   "start": 77.985,
+   "end": 80.226,
+   "text": "So the first inventors stopped copying the hand."
+  },
+  {
+   "section": 2,
+   "start": 80.456,
+   "end": 83.668,
+   "text": "One of them was a French tailor named Barth\u00e9lemy Thimonnier."
+  },
+  {
+   "section": 2,
+   "start": 83.811,
+   "end": 86.996,
+   "text": "His machine used a single thread and a needle with a barb."
+  },
+  {
+   "section": 2,
+   "start": 87.17,
+   "end": 90.719,
+   "text": "It pulled a loop up through the cloth, then caught that loop with the next one."
+  },
+  {
+   "section": 2,
+   "start": 91.341,
+   "end": 93.273,
+   "text": "Each loop held the one before it."
+  },
+  {
+   "section": 2,
+   "start": 93.873,
+   "end": 95.556,
+   "text": "This is called a chain stitch."
+  },
+  {
+   "section": 2,
+   "start": 96.526,
+   "end": 98.619,
+   "text": "He patented it in 1830."
+  },
+  {
+   "section": 2,
+   "start": 99.039,
+   "end": 103.643,
+   "text": "By 1841, eighty of his machines were stitching army clothing in a Paris shop."
+  },
+  {
+   "section": 2,
+   "start": 104.243,
+   "end": 106.118,
+   "text": "Eighty machines, and they worked."
+  },
+  {
+   "section": 2,
+   "start": 106.538,
+   "end": 110.383,
+   "text": "Think about what that meant to the men who sewed uniforms by hand for a living."
+  },
+  {
+   "section": 2,
+   "start": 111.168,
+   "end": 113.341,
+   "text": "A mob of tailors broke in and destroyed them."
+  },
+  {
+   "section": 2,
+   "start": 113.941,
+   "end": 116.263,
+   "text": "Thimonnier left Paris with almost nothing."
+  },
+  {
+   "section": 2,
+   "start": 117.233,
+   "end": 120.182,
+   "text": "But the chain stitch had a problem that no riot caused."
+  },
+  {
+   "section": 2,
+   "start": 120.405,
+   "end": 123.014,
+   "text": "Pull the loose end, and the whole row can unravel."
+  },
+  {
+   "section": 2,
+   "start": 123.285,
+   "end": 125.488,
+   "text": "You may have seen it on a bag of feed or rice."
+  },
+  {
+   "section": 2,
+   "start": 125.814,
+   "end": 128.203,
+   "text": "One pull, and the seam opens from end to end."
+  },
+  {
+   "section": 2,
+   "start": 128.532,
+   "end": 132.337,
+   "text": "For a seam that has to survive work, washing and wear, that is not enough."
+  },
+  {
+   "section": 2,
+   "start": 132.937,
+   "end": 135.202,
+   "text": "A better stitch needed a second thread."
+  },
+  {
+   "section": 3,
+   "start": 140.922,
+   "end": 146.333,
+   "text": "Around 1832, in New York, a mechanic named Walter Hunt built a machine that did exactly that."
+  },
+  {
+   "section": 3,
+   "start": 146.654,
+   "end": 148.656,
+   "text": "It had a needle with the eye near the point."
+  },
+  {
+   "section": 3,
+   "start": 148.961,
+   "end": 151.237,
+   "text": "It had a little shuttle carrying a second thread."
+  },
+  {
+   "section": 3,
+   "start": 151.55,
+   "end": 155.979,
+   "text": "The needle pushed a loop through the cloth, the shuttle slipped through the loop, and the two threads locked."
+  },
+  {
+   "section": 3,
+   "start": 156.853,
+   "end": 158.3,
+   "text": "That is a lockstitch."
+  },
+  {
+   "section": 3,
+   "start": 158.72,
+   "end": 162.224,
+   "text": "It is the same idea that is inside most home machines now."
+  },
+  {
+   "section": 3,
+   "start": 162.944,
+   "end": 164.71,
+   "text": "Picture what each thread does."
+  },
+  {
+   "section": 3,
+   "start": 165.13,
+   "end": 168.161,
+   "text": "The top thread comes down from a spool, through the eye, and back."
+  },
+  {
+   "section": 3,
+   "start": 168.502,
+   "end": 170.506,
+   "text": "It never leaves the upper side for good."
+  },
+  {
+   "section": 3,
+   "start": 170.765,
+   "end": 173.265,
+   "text": "The bottom thread lies under the cloth and waits."
+  },
+  {
+   "section": 3,
+   "start": 173.548,
+   "end": 175.951,
+   "text": "Neither one has to travel the whole way round."
+  },
+  {
+   "section": 3,
+   "start": 176.164,
+   "end": 178.635,
+   "text": "They only have to cross, once, at every hole."
+  },
+  {
+   "section": 3,
+   "start": 178.769,
+   "end": 181.619,
+   "text": "That is why this stitch does not run away when you pull one end."
+  },
+  {
+   "section": 3,
+   "start": 182.331,
+   "end": 184.324,
+   "text": "Each hole is its own small lock."
+  },
+  {
+   "section": 3,
+   "start": 185.294,
+   "end": 187.356,
+   "text": "So why is Hunt not famous for it?"
+  },
+  {
+   "section": 3,
+   "start": 188.136,
+   "end": 189.686,
+   "text": "Because he did not patent it."
+  },
+  {
+   "section": 3,
+   "start": 190.106,
+   "end": 194.659,
+   "text": "He did not think the sewing machine was any more promising than several of his other inventions."
+  },
+  {
+   "section": 3,
+   "start": 194.89,
+   "end": 197.471,
+   "text": "He sold his interest for a small sum and moved on."
+  },
+  {
+   "section": 3,
+   "start": 198.361,
+   "end": 200.637,
+   "text": "That choice sat quietly for about twenty years."
+  },
+  {
+   "section": 3,
+   "start": 200.858,
+   "end": 207.292,
+   "text": "Then it came back and caused real trouble, because another man had patented nearly the same idea, and he intended to be paid for it."
+  },
+  {
+   "section": 4,
+   "start": 212.833,
+   "end": 216.792,
+   "text": "Elias Howe was born in 1819 in Spencer, Massachusetts."
+  },
+  {
+   "section": 4,
+   "start": 217.001,
+   "end": 220.098,
+   "text": "He learned the machinist's trade in Lowell and then in Cambridge."
+  },
+  {
+   "section": 4,
+   "start": 220.39,
+   "end": 224.901,
+   "text": "In 1845, in his spare hours, he had a machine that could sew a seam."
+  },
+  {
+   "section": 4,
+   "start": 225.06,
+   "end": 228.914,
+   "text": "By April of that year he had used it to sew all the seams of two woollen suits."
+  },
+  {
+   "section": 4,
+   "start": 229.752,
+   "end": 232.025,
+   "text": "His machine did not look like yours."
+  },
+  {
+   "section": 4,
+   "start": 232.708,
+   "end": 234.815,
+   "text": "The needle was curved and moved sideways."
+  },
+  {
+   "section": 4,
+   "start": 235.235,
+   "end": 238.746,
+   "text": "The cloth stood on its edge, hung on a row of pins on a metal strip."
+  },
+  {
+   "section": 4,
+   "start": 239.424,
+   "end": 241.779,
+   "text": "The strip moved along, stitch by stitch."
+  },
+  {
+   "section": 4,
+   "start": 242.199,
+   "end": 246.002,
+   "text": "When the pins reached the end, the sewing stopped, and the cloth had to be hung again."
+  },
+  {
+   "section": 4,
+   "start": 246.334,
+   "end": 249.574,
+   "text": "It could only sew a straight line, and only as long as the strip."
+  },
+  {
+   "section": 4,
+   "start": 250.43,
+   "end": 252.11,
+   "text": "But the heart of it was right."
+  },
+  {
+   "section": 4,
+   "start": 252.53,
+   "end": 255.415,
+   "text": "An eye-pointed needle went through the cloth and made a loop."
+  },
+  {
+   "section": 4,
+   "start": 255.584,
+   "end": 258.284,
+   "text": "A small shuttle carrying a bobbin shot through the loop."
+  },
+  {
+   "section": 4,
+   "start": 258.884,
+   "end": 260.377,
+   "text": "The two threads locked."
+  },
+  {
+   "section": 4,
+   "start": 261.347,
+   "end": 267.271,
+   "text": "On September 10, 1846, he received US patent number 4,750."
+  },
+  {
+   "section": 4,
+   "start": 268.12,
+   "end": 270.369,
+   "text": "And almost nobody bought the machine."
+  },
+  {
+   "section": 4,
+   "start": 270.789,
+   "end": 273.836,
+   "text": "It was expensive, it was strange, and tailors did not want it."
+  },
+  {
+   "section": 4,
+   "start": 274.647,
+   "end": 276.297,
+   "text": "Think about his position."
+  },
+  {
+   "section": 4,
+   "start": 276.717,
+   "end": 279.652,
+   "text": "He had a working machine, a fresh patent and no customers."
+  },
+  {
+   "section": 4,
+   "start": 280.002,
+   "end": 285.933,
+   "text": "A tailor who bought it would still need hands to hang the cloth on the pins, to turn corners and to finish the edges."
+  },
+  {
+   "section": 4,
+   "start": 286.113,
+   "end": 289.367,
+   "text": "It saved time on long straight seams and on very little else."
+  },
+  {
+   "section": 4,
+   "start": 289.967,
+   "end": 291.882,
+   "text": "So the family looked to England."
+  },
+  {
+   "section": 4,
+   "start": 292.302,
+   "end": 298.944,
+   "text": "Howe's brother took a machine to London and sold the British rights to a corset maker named William Thomas for two hundred and fifty pounds."
+  },
+  {
+   "section": 4,
+   "start": 299.275,
+   "end": 302.331,
+   "text": "Elias followed and worked for Thomas, adapting the machine."
+  },
+  {
+   "section": 4,
+   "start": 303.04,
+   "end": 304.75,
+   "text": "The arrangement fell apart."
+  },
+  {
+   "section": 4,
+   "start": 305.72,
+   "end": 308.779,
+   "text": "In 1849 he came home with almost no money."
+  },
+  {
+   "section": 4,
+   "start": 309.133,
+   "end": 312.5,
+   "text": "His wife Elizabeth died in Cambridge shortly after his return."
+  },
+  {
+   "section": 4,
+   "start": 313.392,
+   "end": 317.463,
+   "text": "And while he had been away, sewing machines had started to appear in American shops."
+  },
+  {
+   "section": 4,
+   "start": 317.642,
+   "end": 319.96,
+   "text": "Machines that used his needle and his stitch."
+  },
+  {
+   "section": 4,
+   "start": 320.6,
+   "end": 322.526,
+   "text": "Who had given anyone permission?"
+  },
+  {
+   "section": 4,
+   "start": 323.876,
+   "end": 326.02,
+   "text": "Howe had no money for a long court fight."
+  },
+  {
+   "section": 4,
+   "start": 326.34,
+   "end": 333.249,
+   "text": "In November 1852 he sold a half interest in his patent to a man named George Bliss, and with that backing he pressed on."
+  },
+  {
+   "section": 4,
+   "start": 333.548,
+   "end": 338.913,
+   "text": "In May 1853 the firm that became Wheeler and Wilson took his first royalty license."
+  },
+  {
+   "section": 4,
+   "start": 339.604,
+   "end": 341.364,
+   "text": "The patent had started to pay."
+  },
+  {
+   "section": 5,
+   "start": 347.084,
+   "end": 350.601,
+   "text": "While Howe went to court, other builders attacked the weak part of the design."
+  },
+  {
+   "section": 5,
+   "start": 351.253,
+   "end": 352.153,
+   "text": "The shuttle."
+  },
+  {
+   "section": 5,
+   "start": 352.573,
+   "end": 356.085,
+   "text": "It had to fly through the loop, stop, and fly back, every single stitch."
+  },
+  {
+   "section": 5,
+   "start": 356.286,
+   "end": 359.704,
+   "text": "Each stop wasted time, shook the machine and limited the speed."
+  },
+  {
+   "section": 5,
+   "start": 360.392,
+   "end": 362.109,
+   "text": "What if nothing had to go back?"
+  },
+  {
+   "section": 5,
+   "start": 362.954,
+   "end": 365.079,
+   "text": "A young cabinetmaker named Allan B."
+  },
+  {
+   "section": 5,
+   "start": 365.741,
+   "end": 367.132,
+   "text": "Wilson had that thought."
+  },
+  {
+   "section": 5,
+   "start": 367.552,
+   "end": 371.235,
+   "text": "In August 1851 he received a patent for a rotating hook."
+  },
+  {
+   "section": 5,
+   "start": 371.502,
+   "end": 376.205,
+   "text": "Instead of a shuttle that travels through the loop, a hook turns around the bobbin and carries the loop over it."
+  },
+  {
+   "section": 5,
+   "start": 377.106,
+   "end": 378.376,
+   "text": "Watch it slowly."
+  },
+  {
+   "section": 5,
+   "start": 378.976,
+   "end": 380.931,
+   "text": "The needle goes down with the thread."
+  },
+  {
+   "section": 5,
+   "start": 381.351,
+   "end": 385.617,
+   "text": "As it starts back up, the cloth grips the thread and a small loop opens on one side."
+  },
+  {
+   "section": 5,
+   "start": 386.217,
+   "end": 387.963,
+   "text": "The hook arrives exactly there."
+  },
+  {
+   "section": 5,
+   "start": 388.614,
+   "end": 390.351,
+   "text": "Its point slips into the loop."
+  },
+  {
+   "section": 5,
+   "start": 390.771,
+   "end": 396.922,
+   "text": "As it keeps turning, it stretches the loop, passes one side in front of the bobbin and the other behind, and then lets it go."
+  },
+  {
+   "section": 5,
+   "start": 397.649,
+   "end": 400.194,
+   "text": "Now the loop is on the far side of the bobbin thread."
+  },
+  {
+   "section": 5,
+   "start": 400.491,
+   "end": 405.936,
+   "text": "When the arm above pulls the slack up, the loop closes around that second thread and drags it up into the cloth."
+  },
+  {
+   "section": 5,
+   "start": 406.599,
+   "end": 407.786,
+   "text": "That is the lock."
+  },
+  {
+   "section": 5,
+   "start": 408.756,
+   "end": 410.629,
+   "text": "Before you read on, take a guess."
+  },
+  {
+   "section": 5,
+   "start": 411.049,
+   "end": 415.675,
+   "text": "Where should the lock end up: on top of the cloth, underneath, or somewhere in between?"
+  },
+  {
+   "section": 5,
+   "start": 416.975,
+   "end": 418.675,
+   "text": "The answer is in the middle."
+  },
+  {
+   "section": 5,
+   "start": 419.095,
+   "end": 422.485,
+   "text": "Two tension devices, one on each thread, pull against each other."
+  },
+  {
+   "section": 5,
+   "start": 422.751,
+   "end": 426.408,
+   "text": "Too much tension on top, and the bobbin thread shows on the upper face."
+  },
+  {
+   "section": 5,
+   "start": 427.041,
+   "end": 428.962,
+   "text": "Too little, and loops hang underneath."
+  },
+  {
+   "section": 5,
+   "start": 429.382,
+   "end": 433.382,
+   "text": "If you have ever seen a tangled nest under a seam, you have seen this balance fail."
+  },
+  {
+   "section": 5,
+   "start": 434.11,
+   "end": 436.124,
+   "text": "And everything depends on timing."
+  },
+  {
+   "section": 5,
+   "start": 436.544,
+   "end": 439.276,
+   "text": "The hook has to reach the needle while the loop is open."
+  },
+  {
+   "section": 5,
+   "start": 439.435,
+   "end": 441.483,
+   "text": "A moment early and there is no loop yet."
+  },
+  {
+   "section": 5,
+   "start": 442.167,
+   "end": 444.024,
+   "text": "A moment late and it has closed."
+  },
+  {
+   "section": 5,
+   "start": 444.694,
+   "end": 446.889,
+   "text": "One skipped loop means one skipped stitch."
+  },
+  {
+   "section": 5,
+   "start": 447.859,
+   "end": 449.551,
+   "text": "So the needle helps the hook."
+  },
+  {
+   "section": 5,
+   "start": 449.971,
+   "end": 453.438,
+   "text": "Look closely at a modern needle and you will find two shapes cut into it."
+  },
+  {
+   "section": 5,
+   "start": 453.689,
+   "end": 458.657,
+   "text": "A groove runs down toward the eye and cradles the thread, so the thread is not scraped against the cloth."
+  },
+  {
+   "section": 5,
+   "start": 458.95,
+   "end": 462.179,
+   "text": "And just above the eye there is a small hollow, called the scarf."
+  },
+  {
+   "section": 5,
+   "start": 462.314,
+   "end": 465.655,
+   "text": "That hollow gives the point of the hook room to slip in behind the thread."
+  },
+  {
+   "section": 5,
+   "start": 466.255,
+   "end": 468.054,
+   "text": "A long scarf is forgiving."
+  },
+  {
+   "section": 5,
+   "start": 468.474,
+   "end": 471.158,
+   "text": "A short one needs a machine that is timed very well."
+  },
+  {
+   "section": 5,
+   "start": 471.849,
+   "end": 475.38,
+   "text": "This is why a needle put in the wrong way round sews nothing at all."
+  },
+  {
+   "section": 5,
+   "start": 475.644,
+   "end": 480.052,
+   "text": "The hollow faces away from the hook, the hook meets solid steel, and the loop is never caught."
+  },
+  {
+   "section": 6,
+   "start": 485.633,
+   "end": 488.989,
+   "text": "A perfect knot is useless if every stitch lands in the same hole."
+  },
+  {
+   "section": 6,
+   "start": 489.333,
+   "end": 494.147,
+   "text": "Someone has to move the cloth, and on Howe's machine the answer was a strip of pins with a fixed length."
+  },
+  {
+   "section": 6,
+   "start": 495.029,
+   "end": 497.501,
+   "text": "Wilson's answer sits under your presser foot today."
+  },
+  {
+   "section": 6,
+   "start": 497.807,
+   "end": 500.662,
+   "text": "It is a row of small metal teeth, called feed dogs."
+  },
+  {
+   "section": 6,
+   "start": 501.025,
+   "end": 507.062,
+   "text": "They rise through slots in the plate, grip the cloth, push it one step, drop down out of sight, and travel back empty."
+  },
+  {
+   "section": 6,
+   "start": 507.683,
+   "end": 509.306,
+   "text": "Up, forward, down, back."
+  },
+  {
+   "section": 6,
+   "start": 509.726,
+   "end": 513.609,
+   "text": "Wilson patented this four-motion feed in December 1854."
+  },
+  {
+   "section": 6,
+   "start": 514.387,
+   "end": 518.151,
+   "text": "Because the teeth let go and return underneath, the cloth can be any length."
+  },
+  {
+   "section": 6,
+   "start": 518.336,
+   "end": 522.518,
+   "text": "It can also be turned while you sew, around a collar or along a curved seam."
+  },
+  {
+   "section": 6,
+   "start": 522.708,
+   "end": 525.645,
+   "text": "The presser foot holds it down from above so the teeth can bite."
+  },
+  {
+   "section": 6,
+   "start": 526.454,
+   "end": 528.554,
+   "text": "Notice the order of events in one stitch."
+  },
+  {
+   "section": 6,
+   "start": 529.253,
+   "end": 530.748,
+   "text": "The needle goes down."
+  },
+  {
+   "section": 6,
+   "start": 531.348,
+   "end": 532.721,
+   "text": "The hook takes the loop."
+  },
+  {
+   "section": 6,
+   "start": 533.321,
+   "end": 534.876,
+   "text": "The thread is pulled tight."
+  },
+  {
+   "section": 6,
+   "start": 535.296,
+   "end": 538.655,
+   "text": "Only then, with the needle out of the way, do the teeth move the cloth."
+  },
+  {
+   "section": 6,
+   "start": 538.981,
+   "end": 541.777,
+   "text": "If they moved early, the needle would bend or break."
+  },
+  {
+   "section": 6,
+   "start": 542.534,
+   "end": 545.625,
+   "text": "Wilson's designs went into the machines of Wheeler and Wilson."
+  },
+  {
+   "section": 6,
+   "start": 545.907,
+   "end": 549.511,
+   "text": "Licence records count about eight hundred of them in 1853."
+  },
+  {
+   "section": 6,
+   "start": 549.828,
+   "end": 553.576,
+   "text": "In 1876 they count nearly a hundred and nine thousand."
+  },
+  {
+   "section": 6,
+   "start": 554.327,
+   "end": 558.068,
+   "text": "But the name most people remember is not Wheeler, and it is not Wilson."
+  },
+  {
+   "section": 6,
+   "start": 558.668,
+   "end": 559.357,
+   "text": "Why?"
+  },
+  {
+   "section": 7,
+   "start": 561.707,
+   "end": 566.964,
+   "text": "In 1850, Isaac Singer was in Boston, trying to sell a machine for carving printing type."
+  },
+  {
+   "section": 7,
+   "start": 567.239,
+   "end": 569.951,
+   "text": "In the same shop, sewing machines were being repaired."
+  },
+  {
+   "section": 7,
+   "start": 570.103,
+   "end": 572.327,
+   "text": "He looked at one and thought he could do better."
+  },
+  {
+   "section": 7,
+   "start": 572.498,
+   "end": 575.713,
+   "text": "A backer named Zieber offered forty dollars to build a model."
+  },
+  {
+   "section": 7,
+   "start": 576.313,
+   "end": 578.33,
+   "text": "It was finished in eleven days."
+  },
+  {
+   "section": 7,
+   "start": 579.3,
+   "end": 581.334,
+   "text": "Singer's changes were practical."
+  },
+  {
+   "section": 7,
+   "start": 581.754,
+   "end": 585.088,
+   "text": "The needle went straight up and down instead of curving from the side."
+  },
+  {
+   "section": 7,
+   "start": 585.688,
+   "end": 587.582,
+   "text": "The cloth lay flat on a table."
+  },
+  {
+   "section": 7,
+   "start": 588.002,
+   "end": 590.924,
+   "text": "A spring-loaded foot held it in place but could be lifted."
+  },
+  {
+   "section": 7,
+   "start": 591.146,
+   "end": 595.41,
+   "text": "And a foot treadle drove the machine, so both hands stayed free to guide the work."
+  },
+  {
+   "section": 7,
+   "start": 596.106,
+   "end": 598.62,
+   "text": "Those details matter more than they sound."
+  },
+  {
+   "section": 7,
+   "start": 599.04,
+   "end": 602.332,
+   "text": "A straight vertical needle can go through thick seams without bending."
+  },
+  {
+   "section": 7,
+   "start": 602.539,
+   "end": 605.053,
+   "text": "A flat table means the cloth can be any size."
+  },
+  {
+   "section": 7,
+   "start": 605.39,
+   "end": 608.756,
+   "text": "A foot that lifts means you can turn a corner and drop it again."
+  },
+  {
+   "section": 7,
+   "start": 608.92,
+   "end": 611.016,
+   "text": "Each one removes a reason to say no."
+  },
+  {
+   "section": 7,
+   "start": 611.373,
+   "end": 617.045,
+   "text": "A shirt has a collar, cuffs, side seams and hems, and now one person could follow all of them around."
+  },
+  {
+   "section": 7,
+   "start": 617.786,
+   "end": 620.902,
+   "text": "He received his patent in August 1851."
+  },
+  {
+   "section": 7,
+   "start": 621.502,
+   "end": 623.28,
+   "text": "None of this was a new stitch."
+  },
+  {
+   "section": 7,
+   "start": 623.7,
+   "end": 627.36,
+   "text": "The eye-pointed needle and the second thread were older than his machine."
+  },
+  {
+   "section": 7,
+   "start": 628.071,
+   "end": 629.741,
+   "text": "That was going to be expensive."
+  },
+  {
+   "section": 8,
+   "start": 635.461,
+   "end": 640.147,
+   "text": "Howe demanded twenty five thousand dollars from the Singer business for using his invention."
+  },
+  {
+   "section": 8,
+   "start": 640.778,
+   "end": 642.012,
+   "text": "Singer refused."
+  },
+  {
+   "section": 8,
+   "start": 642.432,
+   "end": 644.747,
+   "text": "The fight spread to other makers and other courts."
+  },
+  {
+   "section": 8,
+   "start": 645.611,
+   "end": 647.516,
+   "text": "Singer's side had a good card to play."
+  },
+  {
+   "section": 8,
+   "start": 648.177,
+   "end": 649.235,
+   "text": "Walter Hunt."
+  },
+  {
+   "section": 8,
+   "start": 649.655,
+   "end": 653.663,
+   "text": "If Hunt had built a lockstitch machine first, how could Howe's patent stand?"
+  },
+  {
+   "section": 8,
+   "start": 654.465,
+   "end": 657.948,
+   "text": "Hunt even filed for a patent of his own, about twenty years late."
+  },
+  {
+   "section": 8,
+   "start": 658.592,
+   "end": 660.054,
+   "text": "It did not save them."
+  },
+  {
+   "section": 8,
+   "start": 660.654,
+   "end": 662.962,
+   "text": "In 1854 Howe won."
+  },
+  {
+   "section": 8,
+   "start": 663.932,
+   "end": 669.916,
+   "text": "On the first of July 1854, Singer and his partner paid Howe fifteen thousand dollars and took a license."
+  },
+  {
+   "section": 8,
+   "start": 670.218,
+   "end": 673.446,
+   "text": "Other makers paid him up to twenty five dollars on every machine."
+  },
+  {
+   "section": 8,
+   "start": 674.183,
+   "end": 676.448,
+   "text": "But Howe's patent was not the only one."
+  },
+  {
+   "section": 8,
+   "start": 676.633,
+   "end": 682.253,
+   "text": "Wilson's feed, the vertical needle, the flat table: different firms held different parts, and each could sue the others."
+  },
+  {
+   "section": 8,
+   "start": 682.512,
+   "end": 685.473,
+   "text": "No one could build a good machine without stepping on somebody."
+  },
+  {
+   "section": 8,
+   "start": 686.383,
+   "end": 690.194,
+   "text": "So in October 1856, at Albany, they did something new."
+  },
+  {
+   "section": 8,
+   "start": 690.407,
+   "end": 695.247,
+   "text": "Howe, Singer, Wheeler and Wilson, and Grover and Baker put their key patents into one pool."
+  },
+  {
+   "section": 8,
+   "start": 695.564,
+   "end": 697.936,
+   "text": "It was the first patent pool in the United States."
+  },
+  {
+   "section": 8,
+   "start": 698.282,
+   "end": 701.013,
+   "text": "Other makers bought one license for the whole package."
+  },
+  {
+   "section": 8,
+   "start": 701.153,
+   "end": 706.621,
+   "text": "Howe's share fell to five dollars a machine sold at home and one dollar abroad, and he still became rich."
+  },
+  {
+   "section": 8,
+   "start": 706.762,
+   "end": 710.771,
+   "text": "The pool lasted until the last patent ran out in 1877."
+  },
+  {
+   "section": 9,
+   "start": 716.214,
+   "end": 717.685,
+   "text": "One problem was left."
+  },
+  {
+   "section": 9,
+   "start": 718.105,
+   "end": 720.405,
+   "text": "A sewing machine was still costly for a family."
+  },
+  {
+   "section": 9,
+   "start": 720.696,
+   "end": 725.553,
+   "text": "Singer's partner Edward Clark offered a plan: take the machine home now and pay a little each week."
+  },
+  {
+   "section": 9,
+   "start": 725.774,
+   "end": 730.585,
+   "text": "It became known as hire purchase, one of the first large installment plans in America."
+  },
+  {
+   "section": 9,
+   "start": 731.328,
+   "end": 738.044,
+   "text": "The company built a network of local agencies, each with a salesman, someone to demonstrate the machine and a mechanic to repair it."
+  },
+  {
+   "section": 9,
+   "start": 738.361,
+   "end": 741.429,
+   "text": "Demonstrators even sewed in the shop window on Broadway."
+  },
+  {
+   "section": 9,
+   "start": 741.623,
+   "end": 746.257,
+   "text": "By 1856, an old, worn out machine could be traded against a new one."
+  },
+  {
+   "section": 9,
+   "start": 746.409,
+   "end": 750.061,
+   "text": "If that sounds like something you have heard about a telephone, you are not wrong."
+  },
+  {
+   "section": 9,
+   "start": 750.292,
+   "end": 756.026,
+   "text": "In 1876 alone, licence records count more than two hundred and sixty thousand Singer machines."
+  },
+  {
+   "section": 9,
+   "start": 756.821,
+   "end": 761.212,
+   "text": "Today the parts are faster and often driven by a motor, but the trick has not changed."
+  },
+  {
+   "section": 9,
+   "start": 761.412,
+   "end": 765.627,
+   "text": "Open the plate under a home machine and you will find a bobbin and a hook waiting for a loop."
+  },
+  {
+   "section": 9,
+   "start": 765.975,
+   "end": 768.24,
+   "text": "Look at a straight seam on a hem or a curtain."
+  },
+  {
+   "section": 9,
+   "start": 768.554,
+   "end": 773.108,
+   "text": "If it shows a neat line of thread on both faces, two threads are locked somewhere between them."
+  },
+  {
+   "section": 9,
+   "start": 773.732,
+   "end": 776.046,
+   "text": "The chain stitch did not vanish either."
+  },
+  {
+   "section": 9,
+   "start": 776.466,
+   "end": 782.005,
+   "text": "Clothing factories still use it, often together with an edge stitch, and it is why some seams unzip with one pull."
+  },
+  {
+   "section": 9,
+   "start": 782.906,
+   "end": 784.778,
+   "text": "So the needle never goes through."
+  },
+  {
+   "section": 9,
+   "start": 785.198,
+   "end": 789.362,
+   "text": "It only has to carry the thread far enough to open a loop, and a hook does the rest."
+  },
+  {
+   "section": 9,
+   "start": 790.125,
+   "end": 792.495,
+   "text": "Walter Hunt built the stitch first and walked away."
+  },
+  {
+   "section": 9,
+   "start": 793.095,
+   "end": 795.111,
+   "text": "Howe patented it and fought for it."
+  },
+  {
+   "section": 9,
+   "start": 795.531,
+   "end": 798.764,
+   "text": "Who deserves the credit, the first builder or the one who fought?"
+  },
+  {
+   "section": 9,
+   "start": 799.551,
+   "end": 800.991,
+   "text": "Tell me in the comments."
+  },
+  {
+   "section": 9,
+   "start": 801.411,
+   "end": 806.645,
+   "text": "If this surprised you, the video on screen now shows another machine solving an impossible problem."
+  },
+  {
+   "section": 9,
+   "start": 807.245,
+   "end": 809.118,
+   "text": "Watch it next, and subscribe."
+  }
+ ],
+ "sample_rate": 24000,
+ "duration": 811.138,
+ "bites": [
+  {
+   "at": 136.212,
+   "start": 136.212,
+   "end": 139.912,
+   "section": 3,
+   "sound": "05"
+  },
+  {
+   "at": 204.5125,
+   "start": 208.212,
+   "end": 211.912,
+   "section": 4,
+   "sound": "03"
+  },
+  {
+   "at": 334.974,
+   "start": 342.374,
+   "end": 346.074,
+   "section": 5,
+   "sound": "06"
+  },
+  {
+   "at": 469.89250000000004,
+   "start": 480.993,
+   "end": 484.693,
+   "section": 6,
+   "sound": "04"
+  },
+  {
+   "at": 615.951,
+   "start": 630.751,
+   "end": 634.451,
+   "section": 8,
+   "sound": "05"
+  },
+  {
+   "at": 693.1424999999999,
+   "start": 711.642,
+   "end": 715.342,
+   "section": 9,
+   "sound": "03"
+  }
+ ]
+}

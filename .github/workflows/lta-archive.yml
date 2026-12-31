@@ -1,0 +1,27 @@
+# Fetch licensed archive images for a video on a working branch and commit the contact sheet and credits.
+name: lta-archive
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['scripts/116-*.images.json', '.github/workflows/lta-archive.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update -q && sudo apt-get install -y -qq fonts-dejavu-core >/dev/null && pip install -q pillow requests
+      - run: python pipeline/images.py 116 && python pipeline/preview_assets.py 116
+      - uses: actions/upload-artifact@v4
+        with: {name: assets-116, path: assets/116/, retention-days: 14}
+      - name: Commit
+        run: |
+          git config user.name "ek-gelir-yt bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out/116/assets-preview.jpg out/116/credits.txt out/116/credits.json
+          git commit -m "116 archive images preview" || exit 0
+          git pull --rebase --autostash -q origin "$GITHUB_REF_NAME" && git push

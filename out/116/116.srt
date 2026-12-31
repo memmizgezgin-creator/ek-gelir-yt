@@ -1,0 +1,1158 @@
+1
+00:00:01,000 --> 00:00:04,369
+This needle pushes a thread into the
+cloth, then backs straight out.
+
+2
+00:00:05,078 --> 00:00:06,874
+It never goes all the way through.
+
+3
+00:00:07,294 --> 00:00:10,427
+Sew like that by hand, and one tug pulls
+out every stitch.
+
+4
+00:00:10,658 --> 00:00:13,764
+Yet a sewing machine locks each one,
+working only from above.
+
+5
+00:00:14,451 --> 00:00:15,410
+So how?
+
+6
+00:00:16,818 --> 00:00:19,739
+Miss one tiny loop, and no stitch forms at
+all.
+
+7
+00:00:20,339 --> 00:00:22,528
+The first clue is the needle itself.
+
+8
+00:00:23,170 --> 00:00:24,990
+Its eye is not at the top.
+
+9
+00:00:25,590 --> 00:00:27,231
+It is down at the point.
+
+10
+00:00:27,651 --> 00:00:31,060
+So the thread gets under the cloth while
+most of the needle stays above.
+
+11
+00:00:31,833 --> 00:00:34,686
+Now watch what happens when the needle
+starts back up.
+
+12
+00:00:34,920 --> 00:00:38,506
+The cloth holds the thread, and the slack
+bulges into a tiny loop.
+
+13
+00:00:38,713 --> 00:00:40,832
+Down there, a hook is already coming
+round.
+
+14
+00:00:41,048 --> 00:00:43,550
+It catches the loop and drags it wide
+open.
+
+15
+00:00:43,722 --> 00:00:46,797
+So wide that a whole second spool of
+thread passes through it.
+
+16
+00:00:46,974 --> 00:00:49,451
+That spool is the bobbin, hidden under the
+plate.
+
+17
+00:00:49,661 --> 00:00:53,833
+Then an arm above yanks the slack back up,
+and the two threads lock inside the cloth.
+
+18
+00:00:54,656 --> 00:00:59,639
+In 1846, Elias Howe patented a machine
+that sewed with an eye-pointed needle and
+
+19
+00:00:59,639 --> 00:01:00,387
+two threads.
+
+20
+00:01:00,741 --> 00:01:03,026
+But getting it into people's homes started
+a war.
+
+21
+00:01:04,838 --> 00:01:08,643
+A tailor pushes the whole needle through,
+turns it around, and pushes it back.
+
+22
+00:01:08,838 --> 00:01:10,784
+The hand can let go and catch again.
+
+23
+00:01:10,943 --> 00:01:13,023
+A machine holds its needle from one end.
+
+24
+00:01:13,283 --> 00:01:17,116
+If it lets go under the cloth, it has to
+find it again every single time.
+
+25
+00:01:17,985 --> 00:01:20,226
+So the first inventors stopped copying the
+hand.
+
+26
+00:01:20,456 --> 00:01:23,668
+One of them was a French tailor named
+Barthélemy Thimonnier.
+
+27
+00:01:23,811 --> 00:01:26,996
+His machine used a single thread and a
+needle with a barb.
+
+28
+00:01:27,170 --> 00:01:30,719
+It pulled a loop up through the cloth,
+then caught that loop with the next one.
+
+29
+00:01:31,341 --> 00:01:33,273
+Each loop held the one before it.
+
+30
+00:01:33,873 --> 00:01:35,556
+This is called a chain stitch.
+
+31
+00:01:36,526 --> 00:01:38,619
+He patented it in 1830.
+
+32
+00:01:39,039 --> 00:01:43,643
+By 1841, eighty of his machines were
+stitching army clothing in a Paris shop.
+
+33
+00:01:44,243 --> 00:01:46,118
+Eighty machines, and they worked.
+
+34
+00:01:46,538 --> 00:01:50,383
+Think about what that meant to the men who
+sewed uniforms by hand for a living.
+
+35
+00:01:51,168 --> 00:01:53,341
+A mob of tailors broke in and destroyed
+them.
+
+36
+00:01:53,941 --> 00:01:56,263
+Thimonnier left Paris with almost nothing.
+
+37
+00:01:57,233 --> 00:02:00,182
+But the chain stitch had a problem that no
+riot caused.
+
+38
+00:02:00,405 --> 00:02:03,014
+Pull the loose end, and the whole row can
+unravel.
+
+39
+00:02:03,285 --> 00:02:05,488
+You may have seen it on a bag of feed or
+rice.
+
+40
+00:02:05,814 --> 00:02:08,203
+One pull, and the seam opens from end to
+end.
+
+41
+00:02:08,532 --> 00:02:12,337
+For a seam that has to survive work,
+washing and wear, that is not enough.
+
+42
+00:02:12,937 --> 00:02:15,202
+A better stitch needed a second thread.
+
+43
+00:02:20,922 --> 00:02:25,568
+Around 1832, in New York, a mechanic named
+Walter Hunt built a machine that did
+
+44
+00:02:25,568 --> 00:02:26,333
+exactly that.
+
+45
+00:02:26,654 --> 00:02:28,656
+It had a needle with the eye near the
+point.
+
+46
+00:02:28,961 --> 00:02:31,237
+It had a little shuttle carrying a second
+thread.
+
+47
+00:02:31,550 --> 00:02:34,626
+The needle pushed a loop through the
+cloth, the shuttle slipped through the
+
+48
+00:02:34,626 --> 00:02:35,979
+loop, and the two threads locked.
+
+49
+00:02:36,853 --> 00:02:38,300
+That is a lockstitch.
+
+50
+00:02:38,720 --> 00:02:42,224
+It is the same idea that is inside most
+home machines now.
+
+51
+00:02:42,944 --> 00:02:44,710
+Picture what each thread does.
+
+52
+00:02:45,130 --> 00:02:48,161
+The top thread comes down from a spool,
+through the eye, and back.
+
+53
+00:02:48,502 --> 00:02:50,506
+It never leaves the upper side for good.
+
+54
+00:02:50,765 --> 00:02:53,265
+The bottom thread lies under the cloth and
+waits.
+
+55
+00:02:53,548 --> 00:02:55,951
+Neither one has to travel the whole way
+round.
+
+56
+00:02:56,164 --> 00:02:58,635
+They only have to cross, once, at every
+hole.
+
+57
+00:02:58,769 --> 00:03:01,619
+That is why this stitch does not run away
+when you pull one end.
+
+58
+00:03:02,331 --> 00:03:04,324
+Each hole is its own small lock.
+
+59
+00:03:05,294 --> 00:03:07,356
+So why is Hunt not famous for it?
+
+60
+00:03:08,136 --> 00:03:09,686
+Because he did not patent it.
+
+61
+00:03:10,106 --> 00:03:13,844
+He did not think the sewing machine was
+any more promising than several of his
+
+62
+00:03:13,844 --> 00:03:14,659
+other inventions.
+
+63
+00:03:14,890 --> 00:03:17,471
+He sold his interest for a small sum and
+moved on.
+
+64
+00:03:18,361 --> 00:03:20,637
+That choice sat quietly for about twenty
+years.
+
+65
+00:03:20,858 --> 00:03:24,885
+Then it came back and caused real trouble,
+because another man had patented nearly
+
+66
+00:03:24,885 --> 00:03:27,292
+the same idea, and he intended to be paid
+for it.
+
+67
+00:03:32,833 --> 00:03:36,792
+Elias Howe was born in 1819 in Spencer,
+Massachusetts.
+
+68
+00:03:37,001 --> 00:03:40,098
+He learned the machinist's trade in Lowell
+and then in Cambridge.
+
+69
+00:03:40,390 --> 00:03:44,901
+In 1845, in his spare hours, he had a
+machine that could sew a seam.
+
+70
+00:03:45,060 --> 00:03:48,914
+By April of that year he had used it to
+sew all the seams of two woollen suits.
+
+71
+00:03:49,752 --> 00:03:52,025
+His machine did not look like yours.
+
+72
+00:03:52,708 --> 00:03:54,815
+The needle was curved and moved sideways.
+
+73
+00:03:55,235 --> 00:03:58,746
+The cloth stood on its edge, hung on a row
+of pins on a metal strip.
+
+74
+00:03:59,424 --> 00:04:01,779
+The strip moved along, stitch by stitch.
+
+75
+00:04:02,199 --> 00:04:05,734
+When the pins reached the end, the sewing
+stopped, and the cloth had to be hung
+
+76
+00:04:05,734 --> 00:04:06,002
+again.
+
+77
+00:04:06,334 --> 00:04:09,574
+It could only sew a straight line, and
+only as long as the strip.
+
+78
+00:04:10,430 --> 00:04:12,110
+But the heart of it was right.
+
+79
+00:04:12,530 --> 00:04:15,415
+An eye-pointed needle went through the
+cloth and made a loop.
+
+80
+00:04:15,584 --> 00:04:18,284
+A small shuttle carrying a bobbin shot
+through the loop.
+
+81
+00:04:18,884 --> 00:04:20,377
+The two threads locked.
+
+82
+00:04:21,347 --> 00:04:27,271
+On September 10, 1846, he received US
+patent number 4,750.
+
+83
+00:04:28,120 --> 00:04:30,369
+And almost nobody bought the machine.
+
+84
+00:04:30,789 --> 00:04:33,836
+It was expensive, it was strange, and
+tailors did not want it.
+
+85
+00:04:34,647 --> 00:04:36,297
+Think about his position.
+
+86
+00:04:36,717 --> 00:04:39,652
+He had a working machine, a fresh patent
+and no customers.
+
+87
+00:04:40,002 --> 00:04:44,041
+A tailor who bought it would still need
+hands to hang the cloth on the pins, to
+
+88
+00:04:44,041 --> 00:04:45,933
+turn corners and to finish the edges.
+
+89
+00:04:46,113 --> 00:04:49,367
+It saved time on long straight seams and
+on very little else.
+
+90
+00:04:49,967 --> 00:04:51,882
+So the family looked to England.
+
+91
+00:04:52,302 --> 00:04:56,077
+Howe's brother took a machine to London
+and sold the British rights to a corset
+
+92
+00:04:56,077 --> 00:04:58,944
+maker named William Thomas for two hundred
+and fifty pounds.
+
+93
+00:04:59,275 --> 00:05:02,331
+Elias followed and worked for Thomas,
+adapting the machine.
+
+94
+00:05:03,040 --> 00:05:04,750
+The arrangement fell apart.
+
+95
+00:05:05,720 --> 00:05:08,779
+In 1849 he came home with almost no money.
+
+96
+00:05:09,133 --> 00:05:12,500
+His wife Elizabeth died in Cambridge
+shortly after his return.
+
+97
+00:05:13,392 --> 00:05:17,169
+And while he had been away, sewing
+machines had started to appear in American
+
+98
+00:05:17,169 --> 00:05:17,463
+shops.
+
+99
+00:05:17,642 --> 00:05:19,960
+Machines that used his needle and his
+stitch.
+
+100
+00:05:20,600 --> 00:05:22,526
+Who had given anyone permission?
+
+101
+00:05:23,876 --> 00:05:26,020
+Howe had no money for a long court fight.
+
+102
+00:05:26,340 --> 00:05:31,159
+In November 1852 he sold a half interest
+in his patent to a man named George Bliss,
+
+103
+00:05:31,159 --> 00:05:33,249
+and with that backing he pressed on.
+
+104
+00:05:33,548 --> 00:05:38,913
+In May 1853 the firm that became Wheeler
+and Wilson took his first royalty license.
+
+105
+00:05:39,604 --> 00:05:41,364
+The patent had started to pay.
+
+106
+00:05:47,084 --> 00:05:50,601
+While Howe went to court, other builders
+attacked the weak part of the design.
+
+107
+00:05:51,253 --> 00:05:52,153
+The shuttle.
+
+108
+00:05:52,573 --> 00:05:56,085
+It had to fly through the loop, stop, and
+fly back, every single stitch.
+
+109
+00:05:56,286 --> 00:05:59,704
+Each stop wasted time, shook the machine
+and limited the speed.
+
+110
+00:06:00,392 --> 00:06:02,109
+What if nothing had to go back?
+
+111
+00:06:02,954 --> 00:06:05,079
+A young cabinetmaker named Allan B.
+
+112
+00:06:05,741 --> 00:06:07,132
+Wilson had that thought.
+
+113
+00:06:07,552 --> 00:06:11,235
+In August 1851 he received a patent for a
+rotating hook.
+
+114
+00:06:11,502 --> 00:06:14,976
+Instead of a shuttle that travels through
+the loop, a hook turns around the bobbin
+
+115
+00:06:14,976 --> 00:06:16,205
+and carries the loop over it.
+
+116
+00:06:17,106 --> 00:06:18,376
+Watch it slowly.
+
+117
+00:06:18,976 --> 00:06:20,931
+The needle goes down with the thread.
+
+118
+00:06:21,351 --> 00:06:25,617
+As it starts back up, the cloth grips the
+thread and a small loop opens on one side.
+
+119
+00:06:26,217 --> 00:06:27,963
+The hook arrives exactly there.
+
+120
+00:06:28,614 --> 00:06:30,351
+Its point slips into the loop.
+
+121
+00:06:30,771 --> 00:06:34,491
+As it keeps turning, it stretches the
+loop, passes one side in front of the
+
+122
+00:06:34,491 --> 00:06:36,922
+bobbin and the other behind, and then lets
+it go.
+
+123
+00:06:37,649 --> 00:06:40,194
+Now the loop is on the far side of the
+bobbin thread.
+
+124
+00:06:40,491 --> 00:06:44,611
+When the arm above pulls the slack up, the
+loop closes around that second thread and
+
+125
+00:06:44,611 --> 00:06:45,936
+drags it up into the cloth.
+
+126
+00:06:46,599 --> 00:06:47,786
+That is the lock.
+
+127
+00:06:48,756 --> 00:06:50,629
+Before you read on, take a guess.
+
+128
+00:06:51,049 --> 00:06:55,244
+Where should the lock end up: on top of
+the cloth, underneath, or somewhere in
+
+129
+00:06:55,244 --> 00:06:55,675
+between?
+
+130
+00:06:56,975 --> 00:06:58,675
+The answer is in the middle.
+
+131
+00:06:59,095 --> 00:07:02,485
+Two tension devices, one on each thread,
+pull against each other.
+
+132
+00:07:02,751 --> 00:07:06,408
+Too much tension on top, and the bobbin
+thread shows on the upper face.
+
+133
+00:07:07,041 --> 00:07:08,962
+Too little, and loops hang underneath.
+
+134
+00:07:09,382 --> 00:07:13,382
+If you have ever seen a tangled nest under
+a seam, you have seen this balance fail.
+
+135
+00:07:14,110 --> 00:07:16,124
+And everything depends on timing.
+
+136
+00:07:16,544 --> 00:07:19,276
+The hook has to reach the needle while the
+loop is open.
+
+137
+00:07:19,435 --> 00:07:21,483
+A moment early and there is no loop yet.
+
+138
+00:07:22,167 --> 00:07:24,024
+A moment late and it has closed.
+
+139
+00:07:24,694 --> 00:07:26,889
+One skipped loop means one skipped stitch.
+
+140
+00:07:27,859 --> 00:07:29,551
+So the needle helps the hook.
+
+141
+00:07:29,971 --> 00:07:33,438
+Look closely at a modern needle and you
+will find two shapes cut into it.
+
+142
+00:07:33,689 --> 00:07:37,415
+A groove runs down toward the eye and
+cradles the thread, so the thread is not
+
+143
+00:07:37,415 --> 00:07:38,657
+scraped against the cloth.
+
+144
+00:07:38,950 --> 00:07:42,179
+And just above the eye there is a small
+hollow, called the scarf.
+
+145
+00:07:42,314 --> 00:07:45,655
+That hollow gives the point of the hook
+room to slip in behind the thread.
+
+146
+00:07:46,255 --> 00:07:48,054
+A long scarf is forgiving.
+
+147
+00:07:48,474 --> 00:07:51,158
+A short one needs a machine that is timed
+very well.
+
+148
+00:07:51,849 --> 00:07:55,380
+This is why a needle put in the wrong way
+round sews nothing at all.
+
+149
+00:07:55,644 --> 00:07:59,436
+The hollow faces away from the hook, the
+hook meets solid steel, and the loop is
+
+150
+00:07:59,436 --> 00:08:00,052
+never caught.
+
+151
+00:08:05,633 --> 00:08:08,989
+A perfect knot is useless if every stitch
+lands in the same hole.
+
+152
+00:08:09,333 --> 00:08:12,978
+Someone has to move the cloth, and on
+Howe's machine the answer was a strip of
+
+153
+00:08:12,978 --> 00:08:14,147
+pins with a fixed length.
+
+154
+00:08:15,029 --> 00:08:17,501
+Wilson's answer sits under your presser
+foot today.
+
+155
+00:08:17,807 --> 00:08:20,662
+It is a row of small metal teeth, called
+feed dogs.
+
+156
+00:08:21,025 --> 00:08:25,411
+They rise through slots in the plate, grip
+the cloth, push it one step, drop down out
+
+157
+00:08:25,411 --> 00:08:27,062
+of sight, and travel back empty.
+
+158
+00:08:27,683 --> 00:08:29,306
+Up, forward, down, back.
+
+159
+00:08:29,726 --> 00:08:33,609
+Wilson patented this four-motion feed in
+December 1854.
+
+160
+00:08:34,387 --> 00:08:38,151
+Because the teeth let go and return
+underneath, the cloth can be any length.
+
+161
+00:08:38,336 --> 00:08:42,518
+It can also be turned while you sew,
+around a collar or along a curved seam.
+
+162
+00:08:42,708 --> 00:08:45,645
+The presser foot holds it down from above
+so the teeth can bite.
+
+163
+00:08:46,454 --> 00:08:48,554
+Notice the order of events in one stitch.
+
+164
+00:08:49,253 --> 00:08:50,748
+The needle goes down.
+
+165
+00:08:51,348 --> 00:08:52,721
+The hook takes the loop.
+
+166
+00:08:53,321 --> 00:08:54,876
+The thread is pulled tight.
+
+167
+00:08:55,296 --> 00:08:58,655
+Only then, with the needle out of the way,
+do the teeth move the cloth.
+
+168
+00:08:58,981 --> 00:09:01,777
+If they moved early, the needle would bend
+or break.
+
+169
+00:09:02,534 --> 00:09:05,625
+Wilson's designs went into the machines of
+Wheeler and Wilson.
+
+170
+00:09:05,907 --> 00:09:09,511
+Licence records count about eight hundred
+of them in 1853.
+
+171
+00:09:09,828 --> 00:09:13,576
+In 1876 they count nearly a hundred and
+nine thousand.
+
+172
+00:09:14,327 --> 00:09:18,068
+But the name most people remember is not
+Wheeler, and it is not Wilson.
+
+173
+00:09:18,668 --> 00:09:19,357
+Why?
+
+174
+00:09:21,707 --> 00:09:26,118
+In 1850, Isaac Singer was in Boston,
+trying to sell a machine for carving
+
+175
+00:09:26,118 --> 00:09:26,964
+printing type.
+
+176
+00:09:27,239 --> 00:09:29,951
+In the same shop, sewing machines were
+being repaired.
+
+177
+00:09:30,103 --> 00:09:32,327
+He looked at one and thought he could do
+better.
+
+178
+00:09:32,498 --> 00:09:35,713
+A backer named Zieber offered forty
+dollars to build a model.
+
+179
+00:09:36,313 --> 00:09:38,330
+It was finished in eleven days.
+
+180
+00:09:39,300 --> 00:09:41,334
+Singer's changes were practical.
+
+181
+00:09:41,754 --> 00:09:45,088
+The needle went straight up and down
+instead of curving from the side.
+
+182
+00:09:45,688 --> 00:09:47,582
+The cloth lay flat on a table.
+
+183
+00:09:48,002 --> 00:09:50,924
+A spring-loaded foot held it in place but
+could be lifted.
+
+184
+00:09:51,146 --> 00:09:55,410
+And a foot treadle drove the machine, so
+both hands stayed free to guide the work.
+
+185
+00:09:56,106 --> 00:09:58,620
+Those details matter more than they sound.
+
+186
+00:09:59,040 --> 00:10:02,332
+A straight vertical needle can go through
+thick seams without bending.
+
+187
+00:10:02,539 --> 00:10:05,053
+A flat table means the cloth can be any
+size.
+
+188
+00:10:05,390 --> 00:10:08,756
+A foot that lifts means you can turn a
+corner and drop it again.
+
+189
+00:10:08,920 --> 00:10:11,016
+Each one removes a reason to say no.
+
+190
+00:10:11,373 --> 00:10:15,967
+A shirt has a collar, cuffs, side seams
+and hems, and now one person could follow
+
+191
+00:10:15,967 --> 00:10:17,045
+all of them around.
+
+192
+00:10:17,786 --> 00:10:20,902
+He received his patent in August 1851.
+
+193
+00:10:21,502 --> 00:10:23,280
+None of this was a new stitch.
+
+194
+00:10:23,700 --> 00:10:27,360
+The eye-pointed needle and the second
+thread were older than his machine.
+
+195
+00:10:28,071 --> 00:10:29,741
+That was going to be expensive.
+
+196
+00:10:35,461 --> 00:10:39,632
+Howe demanded twenty five thousand dollars
+from the Singer business for using his
+
+197
+00:10:39,632 --> 00:10:40,147
+invention.
+
+198
+00:10:40,778 --> 00:10:42,012
+Singer refused.
+
+199
+00:10:42,432 --> 00:10:44,747
+The fight spread to other makers and other
+courts.
+
+200
+00:10:45,611 --> 00:10:47,516
+Singer's side had a good card to play.
+
+201
+00:10:48,177 --> 00:10:49,235
+Walter Hunt.
+
+202
+00:10:49,655 --> 00:10:53,663
+If Hunt had built a lockstitch machine
+first, how could Howe's patent stand?
+
+203
+00:10:54,465 --> 00:10:57,948
+Hunt even filed for a patent of his own,
+about twenty years late.
+
+204
+00:10:58,592 --> 00:11:00,054
+It did not save them.
+
+205
+00:11:00,654 --> 00:11:02,962
+In 1854 Howe won.
+
+206
+00:11:03,932 --> 00:11:08,812
+On the first of July 1854, Singer and his
+partner paid Howe fifteen thousand dollars
+
+207
+00:11:08,812 --> 00:11:09,916
+and took a license.
+
+208
+00:11:10,218 --> 00:11:13,446
+Other makers paid him up to twenty five
+dollars on every machine.
+
+209
+00:11:14,183 --> 00:11:16,448
+But Howe's patent was not the only one.
+
+210
+00:11:16,633 --> 00:11:20,505
+Wilson's feed, the vertical needle, the
+flat table: different firms held different
+
+211
+00:11:20,505 --> 00:11:22,253
+parts, and each could sue the others.
+
+212
+00:11:22,512 --> 00:11:25,473
+No one could build a good machine without
+stepping on somebody.
+
+213
+00:11:26,383 --> 00:11:30,194
+So in October 1856, at Albany, they did
+something new.
+
+214
+00:11:30,407 --> 00:11:34,494
+Howe, Singer, Wheeler and Wilson, and
+Grover and Baker put their key patents
+
+215
+00:11:34,494 --> 00:11:35,247
+into one pool.
+
+216
+00:11:35,564 --> 00:11:37,936
+It was the first patent pool in the United
+States.
+
+217
+00:11:38,282 --> 00:11:41,013
+Other makers bought one license for the
+whole package.
+
+218
+00:11:41,153 --> 00:11:44,886
+Howe's share fell to five dollars a
+machine sold at home and one dollar
+
+219
+00:11:44,886 --> 00:11:46,621
+abroad, and he still became rich.
+
+220
+00:11:46,762 --> 00:11:50,771
+The pool lasted until the last patent ran
+out in 1877.
+
+221
+00:11:56,214 --> 00:11:57,685
+One problem was left.
+
+222
+00:11:58,105 --> 00:12:00,405
+A sewing machine was still costly for a
+family.
+
+223
+00:12:00,696 --> 00:12:04,711
+Singer's partner Edward Clark offered a
+plan: take the machine home now and pay a
+
+224
+00:12:04,711 --> 00:12:05,553
+little each week.
+
+225
+00:12:05,774 --> 00:12:10,132
+It became known as hire purchase, one of
+the first large installment plans in
+
+226
+00:12:10,132 --> 00:12:10,585
+America.
+
+227
+00:12:11,328 --> 00:12:15,378
+The company built a network of local
+agencies, each with a salesman, someone to
+
+228
+00:12:15,378 --> 00:12:18,044
+demonstrate the machine and a mechanic to
+repair it.
+
+229
+00:12:18,361 --> 00:12:21,429
+Demonstrators even sewed in the shop
+window on Broadway.
+
+230
+00:12:21,623 --> 00:12:26,257
+By 1856, an old, worn out machine could be
+traded against a new one.
+
+231
+00:12:26,409 --> 00:12:29,790
+If that sounds like something you have
+heard about a telephone, you are not
+
+232
+00:12:29,790 --> 00:12:30,061
+wrong.
+
+233
+00:12:30,292 --> 00:12:35,471
+In 1876 alone, licence records count more
+than two hundred and sixty thousand Singer
+
+234
+00:12:35,471 --> 00:12:36,026
+machines.
+
+235
+00:12:36,821 --> 00:12:40,798
+Today the parts are faster and often
+driven by a motor, but the trick has not
+
+236
+00:12:40,798 --> 00:12:41,212
+changed.
+
+237
+00:12:41,412 --> 00:12:45,123
+Open the plate under a home machine and
+you will find a bobbin and a hook waiting
+
+238
+00:12:45,123 --> 00:12:45,627
+for a loop.
+
+239
+00:12:45,975 --> 00:12:48,240
+Look at a straight seam on a hem or a
+curtain.
+
+240
+00:12:48,554 --> 00:12:52,478
+If it shows a neat line of thread on both
+faces, two threads are locked somewhere
+
+241
+00:12:52,478 --> 00:12:53,108
+between them.
+
+242
+00:12:53,732 --> 00:12:56,046
+The chain stitch did not vanish either.
+
+243
+00:12:56,466 --> 00:13:00,289
+Clothing factories still use it, often
+together with an edge stitch, and it is
+
+244
+00:13:00,289 --> 00:13:02,005
+why some seams unzip with one pull.
+
+245
+00:13:02,906 --> 00:13:04,778
+So the needle never goes through.
+
+246
+00:13:05,198 --> 00:13:09,362
+It only has to carry the thread far enough
+to open a loop, and a hook does the rest.
+
+247
+00:13:10,125 --> 00:13:12,495
+Walter Hunt built the stitch first and
+walked away.
+
+248
+00:13:13,095 --> 00:13:15,111
+Howe patented it and fought for it.
+
+249
+00:13:15,531 --> 00:13:18,764
+Who deserves the credit, the first builder
+or the one who fought?
+
+250
+00:13:19,551 --> 00:13:20,991
+Tell me in the comments.
+
+251
+00:13:21,411 --> 00:13:25,631
+If this surprised you, the video on screen
+now shows another machine solving an
+
+252
+00:13:25,631 --> 00:13:26,645
+impossible problem.
+
+253
+00:13:27,245 --> 00:13:29,118
+Watch it next, and subscribe.
+

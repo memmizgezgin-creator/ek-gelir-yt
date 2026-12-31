@@ -1,0 +1,12 @@
+{
+ "shots": 188,
+ "average_seconds": 4.31,
+ "longest_seconds": 5.74,
+ "too_long": [],
+ "reused_too_often": {},
+ "types": {
+  "diagram": 82,
+  "archive": 106
+ },
+ "card_share": 0.0
+}
