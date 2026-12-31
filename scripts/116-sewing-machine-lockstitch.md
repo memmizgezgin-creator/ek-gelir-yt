@@ -12,7 +12,7 @@ thumb_key: machine
 thumb_text: ONE SIDE|ONLY
 thumb_prompt: A black and gold antique sewing machine seen close up in bright daylight on a wooden table, the needle and presser foot large on the right, plain background.
 thumb_scene_text: HOW DOES IT|CATCH THE THREAD?
-thumb_scene: An 1850s workshop, a huge sewing machine needle and rotating hook under a cut open steel plate, a red thread loop glowing as the hook catches it, two machinists in waistcoats staring closely
+thumb_scene: An 1850s workshop seen from a distance, the whole top half of the picture is a plain empty plaster wall, in the bottom half one giant steel sewing machine needle pointing down with its eye at the sharp tip, a bright red thread loop caught by a curved steel hook, two small machinists in waistcoats with astonished faces, one on each side
 thumb_text_2: NEVER GOES|THROUGH
 thumb_prompt_2: A huge close up of a sewing machine needle with its eye near the point piercing folded cloth, one red thread, bright daylight, plain background.
 comment_question: Walter Hunt had a lockstitch machine years before Howe and never patented it. Should the credit go to the first builder, or to the one who fought for the patent?
