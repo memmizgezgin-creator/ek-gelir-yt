@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: run
-        run: echo "rest=$(cat lta3d/film.run)" >> "$GITHUB_OUTPUT"
+        run: echo "rest=$(head -1 lta3d/film.run)" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         with: {pattern: 'frames-*', merge-multiple: true, path: first, run-id: '52856379245', github-token: '${{ github.token }}'}
       - uses: actions/download-artifact@v4

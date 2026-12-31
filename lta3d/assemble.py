@@ -11,7 +11,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 FPS, W, H, ZOOM = 24, 1920, 1080, 1.4
 # cuts that the first-minute render already has, on its own scene clock (film.py)
-FIRST_CUTS = [0, 6.7, 10.1, 15.9, 19.4, 26.0, 30.2, 37.45, 46.0, 53.7, 60.1]
+FIRST_CUTS = [0, 6.7, 10.1, 15.9, 19.4, 26.0, 30.2, 37.45, 46.0, 60.1]
 
 
 def limit(t):
@@ -41,7 +41,7 @@ def main(first, rest, assets, out):
         for p in patent:                                  # the patent stills cover part of the first minute
             if a < p['start'] < b: b = p['start']
             if p['start'] <= a < p['end']: a = p['end']
-        if b - a > .5: takes.append((a, b))
+        if b > a: takes.append((a, b))
     takes += [(p['start'], p['end']) for p in plan if 'scene' in p and p['scene'] != 'opening']
 
     stage = out + '-stage'
