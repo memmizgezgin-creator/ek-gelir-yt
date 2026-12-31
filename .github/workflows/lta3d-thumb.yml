@@ -1,0 +1,32 @@
+# Cover variants for 116 (free Cloudflare share, cf_budget.py). Push lta3d/thumb.run to run.
+name: lta3d-thumb
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['lta3d/thumb.run']
+permissions:
+  contents: write
+jobs:
+  thumb:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache/restore@v4
+        with: {path: .cache/cf-neurons.json, key: 'cf-ledger-${{ github.run_id }}', restore-keys: cf-ledger-}
+      - run: sudo apt-get install -y -qq fonts-dejavu-core
+      - run: pip install pillow requests numpy
+      - run: cd pipeline && python thumb_photo.py 116
+      - uses: actions/cache/save@v4
+        if: always()
+        with: {path: .cache/cf-neurons.json, key: 'cf-ledger-${{ github.run_id }}-${{ github.run_attempt }}'}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tar czf thumbs-116.tar.gz -C out/116 $(cd out/116 && ls -d thumbnail.jpg thumb-variants thumb-compare.jpg 2>/dev/null)
+          gh release upload lta3d-116 thumbs-116.tar.gz --clobber
