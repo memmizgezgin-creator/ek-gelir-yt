@@ -1,0 +1,1024 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.351,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 2.351,
+  "end": 4.703,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 4.703,
+  "end": 7.054,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 7.054,
+  "end": 8.789,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 8.789,
+  "end": 10.524,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 10.524,
+  "end": 13.546,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 13.546,
+  "end": 16.568,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 16.568,
+  "end": 18.376,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 18.376,
+  "end": 20.184,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 20.184,
+  "end": 22.667,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 22.667,
+  "end": 25.15,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 25.15,
+  "end": 27.633,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 27.633,
+  "end": 29.716,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 29.716,
+  "end": 31.8,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 31.8,
+  "end": 35.248,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 35.248,
+  "end": 38.695,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 38.695,
+  "end": 42.832,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 42.832,
+  "end": 46.968,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 46.968,
+  "end": 50.814,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 50.814,
+  "end": 54.66,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 54.66,
+  "end": 57.7,
+  "img": "a/howe-11"
+ },
+ {
+  "start": 57.7,
+  "end": 60.74,
+  "img": "a/howe-8"
+ },
+ {
+  "start": 60.74,
+  "end": 64.638,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 64.638,
+  "end": 67.925,
+  "img": "a/tailor-6"
+ },
+ {
+  "start": 67.925,
+  "end": 71.212,
+  "img": "a/handsewing-1"
+ },
+ {
+  "start": 71.212,
+  "end": 74.498,
+  "img": "a/handsewing-8"
+ },
+ {
+  "start": 74.498,
+  "end": 77.785,
+  "img": "a/handsewing-7"
+ },
+ {
+  "start": 77.785,
+  "end": 80.698,
+  "img": "a/tailor-14"
+ },
+ {
+  "start": 80.698,
+  "end": 83.611,
+  "img": "b/thimonnier-2"
+ },
+ {
+  "start": 83.611,
+  "end": 87.849,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 87.849,
+  "end": 92.088,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 92.088,
+  "end": 96.326,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 96.326,
+  "end": 99.254,
+  "img": "b/newyork-10"
+ },
+ {
+  "start": 99.254,
+  "end": 102.183,
+  "img": "b/newyork-11"
+ },
+ {
+  "start": 102.183,
+  "end": 105.111,
+  "img": "a/tailor-12"
+ },
+ {
+  "start": 105.111,
+  "end": 108.04,
+  "img": "a/tailor-4"
+ },
+ {
+  "start": 108.04,
+  "end": 110.968,
+  "img": "a/tailor-8"
+ },
+ {
+  "start": 110.968,
+  "end": 114.047,
+  "img": "b/newyork-7"
+ },
+ {
+  "start": 114.047,
+  "end": 117.126,
+  "img": "a/handsewing-6"
+ },
+ {
+  "start": 117.126,
+  "end": 120.205,
+  "img": "b/thimonnier-14"
+ },
+ {
+  "start": 120.205,
+  "end": 124.207,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 124.207,
+  "end": 128.208,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 128.208,
+  "end": 132.21,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 132.21,
+  "end": 136.212,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 136.212,
+  "end": 140.722,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 140.722,
+  "end": 143.588,
+  "img": "b/newyork-1"
+ },
+ {
+  "start": 143.588,
+  "end": 146.454,
+  "img": "b/newyork-3"
+ },
+ {
+  "start": 146.454,
+  "end": 151.35,
+  "img": "b/hunt-2"
+ },
+ {
+  "start": 151.35,
+  "end": 155.568,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 155.568,
+  "end": 159.786,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 159.786,
+  "end": 164.004,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 164.004,
+  "end": 168.222,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 168.222,
+  "end": 172.44,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 172.44,
+  "end": 176.658,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 176.658,
+  "end": 180.876,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 180.876,
+  "end": 185.094,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 185.094,
+  "end": 189.718,
+  "img": "b/hunt-1"
+ },
+ {
+  "start": 189.718,
+  "end": 194.341,
+  "img": "b/hunt-3"
+ },
+ {
+  "start": 194.341,
+  "end": 198.965,
+  "img": "b/hunt-5"
+ },
+ {
+  "start": 198.965,
+  "end": 203.588,
+  "img": "b/hunt-6"
+ },
+ {
+  "start": 203.588,
+  "end": 208.212,
+  "img": "b/patent-6"
+ },
+ {
+  "start": 208.212,
+  "end": 212.633,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 212.633,
+  "end": 217.602,
+  "img": "a/howe-3"
+ },
+ {
+  "start": 217.602,
+  "end": 222.571,
+  "img": "a/howe-4"
+ },
+ {
+  "start": 222.571,
+  "end": 227.539,
+  "img": "a/howe-9"
+ },
+ {
+  "start": 227.539,
+  "end": 232.508,
+  "img": "b/patent-1"
+ },
+ {
+  "start": 232.508,
+  "end": 237.281,
+  "img": "b/patent-8"
+ },
+ {
+  "start": 237.281,
+  "end": 242.054,
+  "img": "b/patent-5"
+ },
+ {
+  "start": 242.054,
+  "end": 246.827,
+  "img": "a/howe-10"
+ },
+ {
+  "start": 246.827,
+  "end": 251.601,
+  "img": "b/patent-8"
+ },
+ {
+  "start": 251.601,
+  "end": 256.374,
+  "img": "b/patent-3"
+ },
+ {
+  "start": 256.374,
+  "end": 261.147,
+  "img": "b/patent-6"
+ },
+ {
+  "start": 261.147,
+  "end": 266.871,
+  "img": "b/patent-7"
+ },
+ {
+  "start": 266.871,
+  "end": 272.595,
+  "img": "a/tailor-2"
+ },
+ {
+  "start": 272.595,
+  "end": 278.319,
+  "img": "a/tailor-5"
+ },
+ {
+  "start": 278.319,
+  "end": 284.043,
+  "img": "a/tailor-7"
+ },
+ {
+  "start": 284.043,
+  "end": 289.767,
+  "img": "a/tailor-15"
+ },
+ {
+  "start": 289.767,
+  "end": 294.452,
+  "img": "b/newyork-15"
+ },
+ {
+  "start": 294.452,
+  "end": 299.137,
+  "img": "a/handsewing-2"
+ },
+ {
+  "start": 299.137,
+  "end": 303.822,
+  "img": "b/boston-10"
+ },
+ {
+  "start": 303.822,
+  "end": 308.507,
+  "img": "a/handsewing-14"
+ },
+ {
+  "start": 308.507,
+  "end": 313.192,
+  "img": "a/handsewing-13"
+ },
+ {
+  "start": 313.192,
+  "end": 318.056,
+  "img": "a/handsewing-9"
+ },
+ {
+  "start": 318.056,
+  "end": 322.919,
+  "img": "b/patent-9"
+ },
+ {
+  "start": 322.919,
+  "end": 327.783,
+  "img": "b/patent-10"
+ },
+ {
+  "start": 327.783,
+  "end": 332.647,
+  "img": "a/hook-9"
+ },
+ {
+  "start": 332.647,
+  "end": 337.51,
+  "img": "a/howe-13"
+ },
+ {
+  "start": 337.51,
+  "end": 342.374,
+  "img": "b/patentwar-7"
+ },
+ {
+  "start": 342.374,
+  "end": 346.884,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 346.884,
+  "end": 351.768,
+  "img": "a/hook-10"
+ },
+ {
+  "start": 351.768,
+  "end": 356.651,
+  "img": "b/patent-14"
+ },
+ {
+  "start": 356.651,
+  "end": 361.535,
+  "img": "b/patent-13"
+ },
+ {
+  "start": 361.535,
+  "end": 366.418,
+  "img": "a/hook-1"
+ },
+ {
+  "start": 366.418,
+  "end": 371.302,
+  "img": "a/hook-11"
+ },
+ {
+  "start": 371.302,
+  "end": 375.441,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 375.441,
+  "end": 379.581,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 379.581,
+  "end": 383.72,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 383.72,
+  "end": 387.859,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 387.859,
+  "end": 391.999,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 391.999,
+  "end": 396.138,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 396.138,
+  "end": 400.277,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 400.277,
+  "end": 404.417,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 404.417,
+  "end": 408.556,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 408.556,
+  "end": 412.526,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 412.526,
+  "end": 416.495,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 416.495,
+  "end": 420.465,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 420.465,
+  "end": 424.435,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 424.435,
+  "end": 428.405,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 428.405,
+  "end": 432.374,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 432.374,
+  "end": 436.344,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 436.344,
+  "end": 440.809,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 440.809,
+  "end": 445.274,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 445.274,
+  "end": 449.739,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 449.739,
+  "end": 454.204,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 454.204,
+  "end": 458.668,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 458.668,
+  "end": 463.133,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 463.133,
+  "end": 467.598,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 467.598,
+  "end": 472.063,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 472.063,
+  "end": 476.528,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 476.528,
+  "end": 480.993,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 480.993,
+  "end": 485.433,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 485.433,
+  "end": 489.491,
+  "img": "b/patent-15"
+ },
+ {
+  "start": 489.491,
+  "end": 493.549,
+  "img": "a/howe-7"
+ },
+ {
+  "start": 493.549,
+  "end": 497.607,
+  "img": "a/hook-12"
+ },
+ {
+  "start": 497.607,
+  "end": 501.58,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 501.58,
+  "end": 505.553,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 505.553,
+  "end": 509.526,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 509.526,
+  "end": 515.102,
+  "img": "a/needle-1"
+ },
+ {
+  "start": 515.102,
+  "end": 520.678,
+  "img": "a/handsewing-12"
+ },
+ {
+  "start": 520.678,
+  "end": 526.254,
+  "img": "a/handsewing-15"
+ },
+ {
+  "start": 526.254,
+  "end": 530.274,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 530.274,
+  "end": 534.294,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 534.294,
+  "end": 538.314,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 538.314,
+  "end": 542.334,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 542.334,
+  "end": 547.127,
+  "img": "b/patentwar-6"
+ },
+ {
+  "start": 547.127,
+  "end": 551.92,
+  "img": "b/modern-4"
+ },
+ {
+  "start": 551.92,
+  "end": 556.714,
+  "img": "a/modern-1"
+ },
+ {
+  "start": 556.714,
+  "end": 561.507,
+  "img": "a/modern-2"
+ },
+ {
+  "start": 561.507,
+  "end": 565.905,
+  "img": "b/boston-8"
+ },
+ {
+  "start": 565.905,
+  "end": 570.303,
+  "img": "b/boston-7"
+ },
+ {
+  "start": 570.303,
+  "end": 574.702,
+  "img": "a/singer-3"
+ },
+ {
+  "start": 574.702,
+  "end": 579.1,
+  "img": "b/boston-4"
+ },
+ {
+  "start": 579.1,
+  "end": 584.839,
+  "img": "a/singer-5"
+ },
+ {
+  "start": 584.839,
+  "end": 590.578,
+  "img": "a/treadle-1"
+ },
+ {
+  "start": 590.578,
+  "end": 596.317,
+  "img": "a/treadle-2"
+ },
+ {
+  "start": 596.317,
+  "end": 602.056,
+  "img": "a/singer-2"
+ },
+ {
+  "start": 602.056,
+  "end": 607.795,
+  "img": "a/treadle-3"
+ },
+ {
+  "start": 607.795,
+  "end": 613.534,
+  "img": "a/treadle-9"
+ },
+ {
+  "start": 613.534,
+  "end": 619.273,
+  "img": "a/modern-3"
+ },
+ {
+  "start": 619.273,
+  "end": 625.012,
+  "img": "b/modern-13"
+ },
+ {
+  "start": 625.012,
+  "end": 630.751,
+  "img": "a/treadle-4"
+ },
+ {
+  "start": 630.751,
+  "end": 635.261,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 635.261,
+  "end": 640.353,
+  "img": "b/patentwar-1"
+ },
+ {
+  "start": 640.353,
+  "end": 645.445,
+  "img": "a/singer-5"
+ },
+ {
+  "start": 645.445,
+  "end": 650.538,
+  "img": "b/hunt-2"
+ },
+ {
+  "start": 650.538,
+  "end": 655.63,
+  "img": "b/patent-2"
+ },
+ {
+  "start": 655.63,
+  "end": 660.722,
+  "img": "b/boston-14"
+ },
+ {
+  "start": 660.722,
+  "end": 665.814,
+  "img": "b/patentwar-2"
+ },
+ {
+  "start": 665.814,
+  "end": 670.906,
+  "img": "b/patentwar-3"
+ },
+ {
+  "start": 670.906,
+  "end": 675.999,
+  "img": "b/patentwar-4"
+ },
+ {
+  "start": 675.999,
+  "end": 681.091,
+  "img": "b/modern-7"
+ },
+ {
+  "start": 681.091,
+  "end": 686.183,
+  "img": "b/patent-3"
+ },
+ {
+  "start": 686.183,
+  "end": 691.275,
+  "img": "b/patentwar-6"
+ },
+ {
+  "start": 691.275,
+  "end": 696.367,
+  "img": "b/patentwar-7"
+ },
+ {
+  "start": 696.367,
+  "end": 701.458,
+  "img": "b/modern-5"
+ },
+ {
+  "start": 701.458,
+  "end": 706.55,
+  "img": "a/howe-4"
+ },
+ {
+  "start": 706.55,
+  "end": 711.642,
+  "img": "b/modern-2"
+ },
+ {
+  "start": 711.642,
+  "end": 716.014,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 716.014,
+  "end": 721.09,
+  "img": "b/patentwar-8"
+ },
+ {
+  "start": 721.09,
+  "end": 726.166,
+  "img": "b/modern-9"
+ },
+ {
+  "start": 726.166,
+  "end": 731.242,
+  "img": "b/modern-10"
+ },
+ {
+  "start": 731.242,
+  "end": 736.317,
+  "img": "b/patentwar-10"
+ },
+ {
+  "start": 736.317,
+  "end": 741.393,
+  "img": "b/modern-11"
+ },
+ {
+  "start": 741.393,
+  "end": 746.469,
+  "img": "b/patentwar-12"
+ },
+ {
+  "start": 746.469,
+  "end": 751.545,
+  "img": "b/modern-6"
+ },
+ {
+  "start": 751.545,
+  "end": 756.621,
+  "img": "b/modern-12"
+ },
+ {
+  "start": 756.621,
+  "end": 762.258,
+  "img": "a/bobbin-10"
+ },
+ {
+  "start": 762.258,
+  "end": 767.895,
+  "img": "a/bobbin-5"
+ },
+ {
+  "start": 767.895,
+  "end": 773.532,
+  "img": "a/shuttle-1"
+ },
+ {
+  "start": 773.532,
+  "end": 778.119,
+  "img": "a/modern-4"
+ },
+ {
+  "start": 778.119,
+  "end": 782.706,
+  "img": "a/modern-7"
+ },
+ {
+  "start": 782.706,
+  "end": 786.768,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 786.768,
+  "end": 790.829,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 790.829,
+  "end": 794.891,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 794.891,
+  "end": 798.953,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 798.953,
+  "end": 803.015,
+  "3d": true,
+  "punched": false
+ },
+ {
+  "start": 803.015,
+  "end": 807.076,
+  "3d": true,
+  "punched": true
+ },
+ {
+  "start": 807.076,
+  "end": 811.138,
+  "3d": true,
+  "punched": false
+ }
+]

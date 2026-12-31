@@ -1,1842 +1,982 @@
 [
-  {
-    "key": "machine",
-    "file": "machine-1.jpg",
-    "title": "File:Sewing machine antigo.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "CNEcija12345",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Sewing_machine_antigo.jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-2.jpg",
-    "title": "File:Frankfurt, Germany - Antique sewing machines in thrift store.jpg",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Alexis Jazz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Germany_-_Antique_sewing_machines_in_thrift_store.jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-3.jpg",
-    "title": "File:Antique sewing machine (Unsplash).jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Annie Spratt anniespratt",
-    "credit": "http://unsplash.com/photos/hzdgFPz1V24\nImage at the Wayback Machine\n\nGallery at the Wayback Machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-4.jpg",
-    "title": "File:Avon Sewing Machine..jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Panjigally",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Avon_Sewing_Machine..jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-5.jpg",
-    "title": "File:Antique sewing machine (22288137081).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(22288137081).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-6.jpg",
-    "title": "File:Antique sewing machine (44197403254).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(44197403254).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-7.jpg",
-    "title": "File:Tiny Singer sewing machine box.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "Joe Mabel",
-    "credit": "Photo by Joe Mabel",
-    "source": "https://commons.wikimedia.org/wiki/File:Tiny_Singer_sewing_machine_box.jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-8.jpg",
-    "title": "File:Tiny Singer sewing machine - raw.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "Joe Mabel",
-    "credit": "Photo by Joe Mabel",
-    "source": "https://commons.wikimedia.org/wiki/File:Tiny_Singer_sewing_machine_-_raw.jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-9.jpg",
-    "title": "File:Tiny Singer sewing machine box - raw.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "Joe Mabel",
-    "credit": "Photo by Joe Mabel",
-    "source": "https://commons.wikimedia.org/wiki/File:Tiny_Singer_sewing_machine_box_-_raw.jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-10.jpg",
-    "title": "File:A Vesta Fiddlebase from the Warren Collection of Antique Sewing Machines.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Panjigally",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:A_Vesta_Fiddlebase_from_the_Warren_Collection_of_Antique_Sewing_Machines.jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-11.jpg",
-    "title": "File:Antique Husqvarna sewing machine (44201160084).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique Husqvarna sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_Husqvarna_sewing_machine_(44201160084).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-12.jpg",
-    "title": "File:Antique leather sewing machine (42383795960).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique leather sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_leather_sewing_machine_(42383795960).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-13.jpg",
-    "title": "File:Antique leatherworker's sewing machine (49828606631).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique leatherworker's sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_leatherworker%27s_sewing_machine_(49828606631).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-14.jpg",
-    "title": "File:Antique electrical sewing machine (28605356195).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique electrical sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_electrical_sewing_machine_(28605356195).jpg"
-  },
-  {
-    "key": "machine",
-    "file": "machine-15.jpg",
-    "title": "File:Antique Singer sewing machine (31063440508).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Thomas Quine",
-    "credit": "Antique Singer sewing machine",
-    "source": "https://commons.wikimedia.org/wiki/File:Antique_Singer_sewing_machine_(31063440508).jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-1.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 09.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_09.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-2.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 08.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_08.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-3.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 14.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_14.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-4.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 05.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_05.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-5.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 06.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_06.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-6.jpg",
-    "title": "File:Sewing-machine-needles-types.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "http://ep.yimg.com/ty/cdn/sewingwarehouse/master-needle-picture.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sewing-machine-needles-types.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-7.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 03.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_03.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-8.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 15.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_15.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-9.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 11.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_11.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-10.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 10.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_10.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-11.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 02.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_02.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-12.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 07.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_07.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-13.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 13.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_13.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-14.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 12.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_12.jpg"
-  },
-  {
-    "key": "needle",
-    "file": "needle-15.jpg",
-    "title": "File:Woman sewing a face mask with a Singer machine 04.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Tadeáš Bednarz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Woman_sewing_a_face_mask_with_a_Singer_machine_04.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-1.jpg",
-    "title": "File:The seamstress (1875), by Francesco Gioli.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Francesco Gioli",
-    "credit": "arttrav.com",
-    "source": "https://commons.wikimedia.org/wiki/File:The_seamstress_(1875),_by_Francesco_Gioli.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-2.jpg",
-    "title": "File:The young seamstress (c.1850s-c.1860s) - Robert Herdman.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Robert Herdman",
-    "credit": "lyonandturnbull.com - Fine Paintings, 03/12/2008, Lot 52",
-    "source": "https://commons.wikimedia.org/wiki/File:The_young_seamstress_(c.1850s-c.1860s)_-_Robert_Herdman.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-3.jpg",
-    "title": "File:Budapest, Hungarian National Gallery, Albert Neuhuys, seamstress.jpg",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Dguendel",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Hungarian_National_Gallery,_Albert_Neuhuys,_seamstress.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-4.jpg",
-    "title": "File:Jozef Israëls - The young seamstress - Google Art Project.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Jozef Israëls",
-    "credit": "Google Arts & Culture  — XgHM278WmxZ1hg",
-    "source": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_The_young_seamstress_-_Google_Art_Project.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-5.jpg",
-    "title": "File:Alexei Harlamov - The Little Seamstress.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Alexei Harlamov",
-    "credit": "https://www.flickr.com/photos/sofi01/6211605969 and https://www.bonhams.com/auctions/14219/lot/27/",
-    "source": "https://commons.wikimedia.org/wiki/File:Alexei_Harlamov_-_The_Little_Seamstress.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-6.jpg",
-    "title": "File:Krohg-SeamstressChristmasEve.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Christian Krohg",
-    "credit": "Own work Themightyquill",
-    "source": "https://commons.wikimedia.org/wiki/File:Krohg-SeamstressChristmasEve.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-7.jpg",
-    "title": "File:'Het naaistertje', SK-A-2616.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Jozef Israëls",
-    "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.7876",
-    "source": "https://commons.wikimedia.org/wiki/File:%27Het_naaistertje%27,_SK-A-2616.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-8.jpg",
-    "title": "File:Richard Redgrave - The Sempstress.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Richard Redgrave",
-    "credit": "Art Gallery of New South Wales",
-    "source": "https://commons.wikimedia.org/wiki/File:Richard_Redgrave_-_The_Sempstress.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-9.jpg",
-    "title": "File:Живописное обозрение 1890, № 01-26 (1 янв. - 24 июня); № 27-52 (1 июля - 23 дек.) Page 0384.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Журнал «Живописное обозрѣнiе странъ свѣта» (1872—1900,1902—1905) / Живописное обозрение стран света [Zhivopisnoye obozre",
-    "credit": "Никита Иванович Зуев (1823—1890), Николай Иванович Шульгин (1832 — 1882), Пётр Николаевич Полевой (1839—1902), Сергей Емельянович Добродеев (1846—1910), Пётр Васильевич Быков (1844—1930), Александр Константинович Шеллер (А. Шеллер-Михайлов; 1838—1900), Казимир Станиславович Баранцевич (1851—1927)",
-    "source": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_1890,_%E2%84%96_01-26_(1_%D1%8F%D0%BD%D0%B2._-_24_%D0%B8%D1%8E%D0%BD%D1%8F);_%E2%84%96_27-52_(1_%D0%B8%D1%8E%D0%BB%D1%8F_-_23_%D0%B4%D0%B5%D0%BA.)_Page_0384.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-10.jpg",
-    "title": "File:Jeuneouvriere W-A Bouguereau.JPG",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "William-Adolphe Bouguereau",
-    "credit": "Bartoli, Damien & Ross, Frederick C. (2010) William Bouguereau: His Life and Works p. 359",
-    "source": "https://commons.wikimedia.org/wiki/File:Jeuneouvriere_W-A_Bouguereau.JPG"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-11.jpg",
-    "title": "File:2017-02 Eugen von Blaas - The Italian seamstress.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Eugene de Blaas",
-    "credit": "Bonhams gallery - uploaded by 0x010C",
-    "source": "https://commons.wikimedia.org/wiki/File:2017-02_Eugen_von_Blaas_-_The_Italian_seamstress.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-12.png",
-    "title": "File:ManesSvadlenka.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Josef Mánes",
-    "credit": "National Gallery in Prague",
-    "source": "https://commons.wikimedia.org/wiki/File:ManesSvadlenka.png"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-13.jpg",
-    "title": "File:1890 Uhde Am Fenster anagoria.JPG",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Fritz von Uhde",
-    "credit": "Own work, user:Anagoria, Taken in 15 May 2013",
-    "source": "https://commons.wikimedia.org/wiki/File:1890_Uhde_Am_Fenster_anagoria.JPG"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-14.jpg",
-    "title": "File:Harriet Backer - By Lamp Light - Google Art Project.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Harriet Backer",
-    "credit": "OgEFw8dGHdBwQw at Google Cultural Institute, zoom level maximum",
-    "source": "https://commons.wikimedia.org/wiki/File:Harriet_Backer_-_By_Lamp_Light_-_Google_Art_Project.jpg"
-  },
-  {
-    "key": "handsewing",
-    "file": "handsewing-15.jpg",
-    "title": "File:Harriet Backer-Kone som syr.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Harriet Backer",
-    "credit": "Unknown sourceUnknown source",
-    "source": "https://commons.wikimedia.org/wiki/File:Harriet_Backer-Kone_som_syr.jpg"
-  },
-  {
-    "key": "hunt",
-    "file": "hunt-1.jpg",
-    "title": "File:Walter Hunt's 1854 sewing machine patent model.tif",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "staff at National Museum of American History",
-    "credit": "1854 - Walter Hunt's Patent Model of a Sewing Machine marked as CC0  = \"This media is in the public domain (free of copyright restrictions). You can copy, modify, and distribute this work without contacting the Smithsonian. For more information, visit the Smithsonian's Terms of Use page.\"",
-    "source": "https://commons.wikimedia.org/wiki/File:Walter_Hunt%27s_1854_sewing_machine_patent_model.tif"
-  },
-  {
-    "key": "hunt",
-    "file": "hunt-2.jpg",
-    "title": "File:Hunt sewing machine sketch.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "unknown",
-    "credit": ". Bulletin - United States National Museum. Science. Figure 9",
-    "source": "https://commons.wikimedia.org/wiki/File:Hunt_sewing_machine_sketch.jpg"
-  },
-  {
-    "key": "hunt",
-    "file": "hunt-3.jpg",
-    "title": "File:Shirt collar patent no 14,019.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "United States government",
-    "credit": "United States Patent Office\nShirt-collar\n\nLetters Patent No. 14,019",
-    "source": "https://commons.wikimedia.org/wiki/File:Shirt_collar_patent_no_14,019.jpg"
-  },
-  {
-    "key": "hunt",
-    "file": "hunt-4.jpg",
-    "title": "File:1849 Safety Pin model representation.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Doug Coldwell",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:1849_Safety_Pin_model_representation.jpg"
-  },
-  {
-    "key": "hunt",
-    "file": "hunt-5.jpg",
-    "title": "File:Paper collar.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "United States government staff employee.",
-    "credit": "United States Patent Office\nImprovement in shirt-collars\nPatent No. 11,376 dated July 25, 1854\nReissued No.1,927 dated April 4, 1865\n\nReissued No.2,307 dated July 10, 1866",
-    "source": "https://commons.wikimedia.org/wiki/File:Paper_collar.jpg"
-  },
-  {
-    "key": "hunt",
-    "file": "hunt-6.jpg",
-    "title": "File:Jennings and Volcanic rifles.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "Images take from Firearms in American History By Charles Winthrop Sawyer Published by The author, 1920, Page 64",
-    "source": "https://commons.wikimedia.org/wiki/File:Jennings_and_Volcanic_rifles.jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-1.jpg",
-    "title": "File:Wilson Sewing Machine Company. World renowned Wilson oscillating shuttle sewing machine. Sample embroidery, without an attachment. (front) (8903037758).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "Wilson Sewing Machine Company. World renowned Wilson oscillating shuttle sewing machine. Sample embroidery, without an attachment. (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:Wilson_Sewing_Machine_Company._World_renowned_Wilson_oscillating_shuttle_sewing_machine._Sample_embroidery,_without_an_attachment._(front)_(8903037758).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-2.jpg",
-    "title": "File:Wilson Sewing Machine Company. World renowned Wilson oscillating shuttle sewing machine. Sample embroidery, without an attachment. (back) (8903037920).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "Wilson Sewing Machine Company. World renowned Wilson oscillating shuttle sewing machine. Sample embroidery, without an attachment. (back)",
-    "source": "https://commons.wikimedia.org/wiki/File:Wilson_Sewing_Machine_Company._World_renowned_Wilson_oscillating_shuttle_sewing_machine._Sample_embroidery,_without_an_attachment._(back)_(8903037920).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-3.jpg",
-    "title": "File:The Standard rotary shuttle sewing machine - the nation's pride. Old style 30 stitches per minute. On the Standard 2000 stitches per minute. (front) (8902392223).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "The Standard rotary shuttle sewing machine - the nation's pride. Old style 30 stitches per minute. On the Standard 2000 stitches per minute. (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Standard_rotary_shuttle_sewing_machine_-_the_nation%27s_pride._Old_style_30_stitches_per_minute._On_the_Standard_2000_stitches_per_minute._(front)_(8902392223).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-4.jpg",
-    "title": "File:The 'Standard' the nation's pride. 2500 turns in a minute, clear the track! The standard rotary shuttle sewing machine. The lightest, quietest, swiftest running machine in the world. (front) (8902970384).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "The 'Standard' the nation's pride. 2500 turns in a minute, clear the track! The standard rotary shuttle sewing machine. The lightest, quietest, swiftest running machine in the world. (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_%27Standard%27_the_nation%27s_pride._2500_turns_in_a_minute,_clear_the_track!_The_standard_rotary_shuttle_sewing_machine._The_lightest,_quietest,_swiftest_running_machine_in_the_world._(front)_(8902970384).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-5.jpg",
-    "title": "File:Wilson Sewing Machine Company. World renowned Wilson oscillating shuttle sewing machine. Sample embroidery, without an attachment. - DPLA - 54b8d0727b848d193a44437c4d451cf3 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: 54b8d0727b848d193a44437c4d451cf3\nBoston Public Library identifier: Local accession: 10_03_001582",
-    "source": "https://commons.wikimedia.org/wiki/File:Wilson_Sewing_Machine_Company._World_renowned_Wilson_oscillating_shuttle_sewing_machine._Sample_embroidery,_without_an_attachment._-_DPLA_-_54b8d0727b848d193a44437c4d451cf3_(page_1).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-6.jpg",
-    "title": "File:Wilson Sewing Machine Company. World renowned Wilson oscillating shuttle sewing machine. Sample embroidery, without an attachment. - DPLA - 54b8d0727b848d193a44437c4d451cf3 (page 2).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: 54b8d0727b848d193a44437c4d451cf3\nBoston Public Library identifier: Local accession: 10_03_001582",
-    "source": "https://commons.wikimedia.org/wiki/File:Wilson_Sewing_Machine_Company._World_renowned_Wilson_oscillating_shuttle_sewing_machine._Sample_embroidery,_without_an_attachment._-_DPLA_-_54b8d0727b848d193a44437c4d451cf3_(page_2).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-7.jpg",
-    "title": "File:C. E. Billings Shuttle for Sewing Machine - DPLA - d646da32fc9f7aa792a49d71dda8c4c2 (page 2).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: d646da32fc9f7aa792a49d71dda8c4c2\nNational Archives Identifier: 260952349",
-    "source": "https://commons.wikimedia.org/wiki/File:C._E._Billings_Shuttle_for_Sewing_Machine_-_DPLA_-_d646da32fc9f7aa792a49d71dda8c4c2_(page_2).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-8.jpg",
-    "title": "File:C. E. Billings Shuttle for Sewing Machine - DPLA - d646da32fc9f7aa792a49d71dda8c4c2 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: d646da32fc9f7aa792a49d71dda8c4c2\nNational Archives Identifier: 260952349",
-    "source": "https://commons.wikimedia.org/wiki/File:C._E._Billings_Shuttle_for_Sewing_Machine_-_DPLA_-_d646da32fc9f7aa792a49d71dda8c4c2_(page_1).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-9.jpg",
-    "title": "File:The \"Standard\" the nation's pride. 2500 turns in a minute, clear the track! standard rotary shuttle sewing machine. lightest, quietest, swiftest running machine in the world. - DPLA - fb7d8917bd8738d710ef63a06e461a56.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: fb7d8917bd8738d710ef63a06e461a56\nBoston Public Library identifier: Local accession: 10_03_001435",
-    "source": "https://commons.wikimedia.org/wiki/File:The_%22Standard%22_the_nation%27s_pride._2500_turns_in_a_minute,_clear_the_track!_standard_rotary_shuttle_sewing_machine._lightest,_quietest,_swiftest_running_machine_in_the_world._-_DPLA_-_fb7d8917bd8738d710ef63a06e461a56.jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-10.jpg",
-    "title": "File:The Standard rotary shuttle sewing machine - the nation's pride. Old style 30 stitches per minute. On the Standard 2000 stitches per minute. - DPLA - a4d37dba618401c8b25f04a8a04f5dbb.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: a4d37dba618401c8b25f04a8a04f5dbb\nBoston Public Library identifier: Local accession: 10_03_001519",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Standard_rotary_shuttle_sewing_machine_-_the_nation%27s_pride._Old_style_30_stitches_per_minute._On_the_Standard_2000_stitches_per_minute._-_DPLA_-_a4d37dba618401c8b25f04a8a04f5dbb.jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-11.jpg",
-    "title": "File:Thomas Reeve Improvement in Bobbin for Sewing -Machine Shuttles - DPLA - dcd7594d2c4496ca14997096fee68a9d (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: dcd7594d2c4496ca14997096fee68a9d\nNational Archives Identifier: 177388822",
-    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Reeve_Improvement_in_Bobbin_for_Sewing_-Machine_Shuttles_-_DPLA_-_dcd7594d2c4496ca14997096fee68a9d_(page_1).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-12.jpg",
-    "title": "File:Thomas Reeve Improvement in Bobbin for Sewing -Machine Shuttles - DPLA - dcd7594d2c4496ca14997096fee68a9d (page 2).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: dcd7594d2c4496ca14997096fee68a9d\nNational Archives Identifier: 177388822",
-    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Reeve_Improvement_in_Bobbin_for_Sewing_-Machine_Shuttles_-_DPLA_-_dcd7594d2c4496ca14997096fee68a9d_(page_2).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-13.jpg",
-    "title": "File:Sewing Machine - DPLA - 34bf99e864940599805f400e07d4ae49 (page 3).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "McAllister, Lewis C",
-    "credit": "This file was contributed to Wikimedia Commons by University of North Texas Libraries as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: 34bf99e864940599805f400e07d4ae49\nUniversity of North Texas Libraries identifier: https://texashistory.unt.edu/ark:/67531/metapth170554/; 00278809; https://texashistory.unt.edu/ark:/67531/metapth170554/small/; ark:/67531/metapth170554; https://texashistory.unt.edu/ark:/67531/metapth170554/manifest/",
-    "source": "https://commons.wikimedia.org/wiki/File:Sewing_Machine_-_DPLA_-_34bf99e864940599805f400e07d4ae49_(page_3).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-14.jpg",
-    "title": "File:Sewing Machine - DPLA - 34bf99e864940599805f400e07d4ae49 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "McAllister, Lewis C",
-    "credit": "This file was contributed to Wikimedia Commons by University of North Texas Libraries as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: 34bf99e864940599805f400e07d4ae49\nUniversity of North Texas Libraries identifier: https://texashistory.unt.edu/ark:/67531/metapth170554/; 00278809; https://texashistory.unt.edu/ark:/67531/metapth170554/small/; ark:/67531/metapth170554; https://texashistory.unt.edu/ark:/67531/metapth170554/manifest/",
-    "source": "https://commons.wikimedia.org/wiki/File:Sewing_Machine_-_DPLA_-_34bf99e864940599805f400e07d4ae49_(page_1).jpg"
-  },
-  {
-    "key": "shuttle",
-    "file": "shuttle-15.jpg",
-    "title": "File:Sewing Machine - DPLA - 34bf99e864940599805f400e07d4ae49 (page 4).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "McAllister, Lewis C",
-    "credit": "This file was contributed to Wikimedia Commons by University of North Texas Libraries as part of a cooperation project. The donation was facilitated by the Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: 34bf99e864940599805f400e07d4ae49\nUniversity of North Texas Libraries identifier: https://texashistory.unt.edu/ark:/67531/metapth170554/; 00278809; https://texashistory.unt.edu/ark:/67531/metapth170554/small/; ark:/67531/metapth170554; https://texashistory.unt.edu/ark:/67531/metapth170554/manifest/",
-    "source": "https://commons.wikimedia.org/wiki/File:Sewing_Machine_-_DPLA_-_34bf99e864940599805f400e07d4ae49_(page_4).jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-1.jpg",
-    "title": "File:Elias Howe Sewing Machine 1846.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown. The signature in the corner, Sci. Am. NY, probably indicates that the picture was taken by a staff photographer",
-    "credit": "Scientific American magazine, Vol. 75, No. 4, July 25, 1896, Munn and Co., New York, p. 72 copied on Machine History website",
-    "source": "https://commons.wikimedia.org/wiki/File:Elias_Howe_Sewing_Machine_1846.jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-2.jpg",
-    "title": "File:1846 - Elias Howe Jr.'s Sewing Machine Patent Model, from the National Museum of American History - NMAH-DOR2010-0923-000001.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "Smithsonian Institution:  https://www.si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model:nmah_630930",
-    "source": "https://commons.wikimedia.org/wiki/File:1846_-_Elias_Howe_Jr.%27s_Sewing_Machine_Patent_Model,_from_the_National_Museum_of_American_History_-_NMAH-DOR2010-0923-000001.jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-3.jpg",
-    "title": "File:Howe sewing machine - Indiana State Museum - DSC00429.JPG",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Daderot",
-    "credit": "Self-photographed",
-    "source": "https://commons.wikimedia.org/wiki/File:Howe_sewing_machine_-_Indiana_State_Museum_-_DSC00429.JPG"
-  },
-  {
-    "key": "patent",
-    "file": "patent-4.jpg",
-    "title": "File:1846 - Elias Howe Jr.'s Sewing Machine Patent Model, from the National Museum of American History - NMAH-DOR2010-0934-000001 (1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "Smithsonian Institution:  https://www.si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model:nmah_630930",
-    "source": "https://commons.wikimedia.org/wiki/File:1846_-_Elias_Howe_Jr.%27s_Sewing_Machine_Patent_Model,_from_the_National_Museum_of_American_History_-_NMAH-DOR2010-0934-000001_(1).jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-5.jpg",
-    "title": "File:Elias Howe Jr. Sewing Machine - NARA - 102278482.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author or not provided",
-    "credit": "U.S. National Archives and Records Administration",
-    "source": "https://commons.wikimedia.org/wiki/File:Elias_Howe_Jr._Sewing_Machine_-_NARA_-_102278482.jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-6.jpg",
-    "title": "File:Howe sewing machine - Indiana State Museum - DSC00430.JPG",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Daderot",
-    "credit": "Self-photographed",
-    "source": "https://commons.wikimedia.org/wiki/File:Howe_sewing_machine_-_Indiana_State_Museum_-_DSC00430.JPG"
-  },
-  {
-    "key": "patent",
-    "file": "patent-7.png",
-    "title": "File:US4750A Sewing Machine.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Elias Howe",
-    "credit": "https://patents.google.com/patent/US4750A/en",
-    "source": "https://commons.wikimedia.org/wiki/File:US4750A_Sewing_Machine.png"
-  },
-  {
-    "key": "patent",
-    "file": "patent-8.jpg",
-    "title": "File:USPatent4750.Howe.TransverseShuttle.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USPTO and Elias Howe",
-    "credit": "USPTO",
-    "source": "https://commons.wikimedia.org/wiki/File:USPatent4750.Howe.TransverseShuttle.jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-9.jpg",
-    "title": "File:Julius Hatch's Sewing Machine - NARA - 102278495.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author or not provided",
-    "credit": "U.S. National Archives and Records Administration",
-    "source": "https://commons.wikimedia.org/wiki/File:Julius_Hatch%27s_Sewing_Machine_-_NARA_-_102278495.jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-10.jpg",
-    "title": "File:Benjamin W. Bean's Sewing Machine - DPLA - f086f3a518d24281727ac1f06a0724d4.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: f086f3a518d24281727ac1f06a0724d4\nNational Archives Identifier: 266847247",
-    "source": "https://commons.wikimedia.org/wiki/File:Benjamin_W._Bean%27s_Sewing_Machine_-_DPLA_-_f086f3a518d24281727ac1f06a0724d4.jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-11.jpg",
-    "title": "File:J.L. Hinds Sewing-Machine - DPLA - e59ea8f1e57c85d0c845566053e3a3fb (page 2).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: e59ea8f1e57c85d0c845566053e3a3fb\nNational Archives Identifier: 178964025",
-    "source": "https://commons.wikimedia.org/wiki/File:J.L._Hinds_Sewing-Machine_-_DPLA_-_e59ea8f1e57c85d0c845566053e3a3fb_(page_2).jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-12.jpg",
-    "title": "File:Carlos Stebbins Sewing Machine - DPLA - c4e6e5afafb4e0fd11e10d3d481cabb4 (page 2).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: c4e6e5afafb4e0fd11e10d3d481cabb4\nNational Archives Identifier: 176532572",
-    "source": "https://commons.wikimedia.org/wiki/File:Carlos_Stebbins_Sewing_Machine_-_DPLA_-_c4e6e5afafb4e0fd11e10d3d481cabb4_(page_2).jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-13.jpg",
-    "title": "File:Carlos Stebbins Sewing Machine - DPLA - c4e6e5afafb4e0fd11e10d3d481cabb4 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: c4e6e5afafb4e0fd11e10d3d481cabb4\nNational Archives Identifier: 176532572",
-    "source": "https://commons.wikimedia.org/wiki/File:Carlos_Stebbins_Sewing_Machine_-_DPLA_-_c4e6e5afafb4e0fd11e10d3d481cabb4_(page_1).jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-14.jpg",
-    "title": "File:J.L. Hinds Sewing-Machine - DPLA - e59ea8f1e57c85d0c845566053e3a3fb (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: e59ea8f1e57c85d0c845566053e3a3fb\nNational Archives Identifier: 178964025",
-    "source": "https://commons.wikimedia.org/wiki/File:J.L._Hinds_Sewing-Machine_-_DPLA_-_e59ea8f1e57c85d0c845566053e3a3fb_(page_1).jpg"
-  },
-  {
-    "key": "patent",
-    "file": "patent-15.jpg",
-    "title": "File:W. A. Springer Guides for Sewing - Machines - DPLA - d104580dcb033e16680fd1691813a7e8 (page 1).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
-    "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: d104580dcb033e16680fd1691813a7e8\nNational Archives Identifier: 196000524",
-    "source": "https://commons.wikimedia.org/wiki/File:W._A._Springer_Guides_for_Sewing_-_Machines_-_DPLA_-_d104580dcb033e16680fd1691813a7e8_(page_1).jpg"
-  },
-  {
-    "key": "bobbin",
-    "file": "bobbin-1.jpg",
-    "title": "File:Singer Promise 1409 sewing machine, bobbin case.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "W.carter",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Singer_Promise_1409_sewing_machine,_bobbin_case.jpg"
-  },
-  {
-    "key": "bobbin",
-    "file": "bobbin-2.jpg",
-    "title": "File:Sewing machine bobbin case.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Dvortygirl",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Sewing_machine_bobbin_case.jpg"
-  },
-  {
-    "key": "bobbin",
-    "file": "bobbin-3.jpg",
-    "title": "File:Fur sewing machine.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "--Kürschner (talk) 14:12, 1 August 2009 (UTC)",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Fur_sewing_machine.jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-1.jpg",
-    "title": "File:USPatent9041.Wilson.RotaryHook.figures1to6.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USPTO and Allen B. Wilson, inventor",
-    "credit": "United States Patent and Trademark Office",
-    "source": "https://commons.wikimedia.org/wiki/File:USPatent9041.Wilson.RotaryHook.figures1to6.jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-2.jpg",
-    "title": "File:Wheeler & Wilson Sewing Machines, W. F. Lederer, circa 1890s - Valparaiso, Indiana (52742123984).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Steve Shook from Moscow, Idaho, USA",
-    "credit": "Wheeler & Wilson Sewing Machines, W. F. Lederer, circa 1890s - Valparaiso, Indiana",
-    "source": "https://commons.wikimedia.org/wiki/File:Wheeler_%26_Wilson_Sewing_Machines,_W._F._Lederer,_circa_1890s_-_Valparaiso,_Indiana_(52742123984).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-3.jpg",
-    "title": "File:Gritzner Sewing Machine \"R\", metal pedal mechanism.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "David Krotz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Gritzner_Sewing_Machine_%22R%22,_metal_pedal_mechanism.jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-4.jpg",
-    "title": "File:Machine, sewing (AM 1965.133-1).jpg",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Willcox & Gibbs",
-    "credit": "API data\nCatalogue record\n\nPhoto",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(AM_1965.133-1).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-5.jpg",
-    "title": "File:Gritzner Sewing Machine \"R\", front right view.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "David Krotz",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Gritzner_Sewing_Machine_%22R%22,_front_right_view.jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-6.jpg",
-    "title": "File:Machine, sewing (51360362358).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360362358).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-7.jpg",
-    "title": "File:Machine, sewing (51359387747).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51359387747).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-8.jpg",
-    "title": "File:Machine, sewing (51359384827).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51359384827).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-9.jpg",
-    "title": "File:Machine, sewing (51360107071).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360107071).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-10.jpg",
-    "title": "File:Machine, sewing (51359351067).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51359351067).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-11.jpg",
-    "title": "File:Machine, sewing (51360867854).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360867854).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-12.jpg",
-    "title": "File:Machine, sewing (51360834319).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360834319).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-13.jpg",
-    "title": "File:Machine, sewing (51359384092).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51359384092).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-14.jpg",
-    "title": "File:Machine, sewing (51361155480).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51361155480).jpg"
-  },
-  {
-    "key": "hook",
-    "file": "hook-15.jpg",
-    "title": "File:Machine, sewing (51360363193).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
-    "credit": "Machine, sewing",
-    "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360363193).jpg"
-  },
-  {
-    "key": "treadle",
-    "file": "treadle-1.jpg",
-    "title": "File:A sewing machine with a treadle 1953 (JOKAUAS2 2056-1).tif",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "U. A. Saarinen",
-    "credit": "https://finna.fi/Record/museovirasto.68839E2B-67CA-44CA-9661-F025C72F7367",
-    "source": "https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-1).tif"
-  },
-  {
-    "key": "treadle",
-    "file": "treadle-2.jpg",
-    "title": "File:A sewing machine with a treadle 1953 (JOKAUAS2 2056-2).tif",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "U. A. Saarinen",
-    "credit": "https://finna.fi/Record/museovirasto.CBB14451-C176-4590-A690-96D05F36DC8A",
-    "source": "https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-2).tif"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-1.jpg",
-    "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. See a Crown sewing machine before buying any other. (back).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/8961048643/",
-    "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._See_a_Crown_sewing_machine_before_buying_any_other._(back).jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-2.jpg",
-    "title": "File:\"'Mama's New Machine.' The Perfect No. 7. The American Sewing Machine Co.\".jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Compton Litho Company",
-    "credit": "Missouri History MuseumURL: http://images.mohistory.org/image/BB1BB7B3-C014-A568-91B0-543505724C4D/original.jpgGallery: http://collections.mohistory.org/resource/153419",
-    "source": "https://commons.wikimedia.org/wiki/File:%22%27Mama%27s_New_Machine.%27_The_Perfect_No._7._The_American_Sewing_Machine_Co.%22.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-3.jpg",
-    "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. Crown sewing machines are the best in the world. (front) - 8961047995.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/8961047995/",
-    "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._Crown_sewing_machines_are_the_best_in_the_world._(front)_-_8961047995.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-4.jpg",
-    "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. See a Crown sewing machine before buying any other. (front).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/8961048453/",
-    "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._See_a_Crown_sewing_machine_before_buying_any_other._(front).jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-5.jpg",
-    "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. (front).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/8962244052/",
-    "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._(front).jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-6.jpg",
-    "title": "File:Empire Sewing Machine Co., New York - Henry Seibert & Bros., general lithographers and power press printers, N.Y. LCCN99402421.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Henry Seibert & Bros.",
-    "credit": "Library of Congress\n\nCatalog: http://lccn.loc.gov/99402421\nImage download: http://cdn.loc.gov/service/pnp/pga/02700/02736v.jpg\nOriginal url: https://www.loc.gov/pictures/item/99402421/",
-    "source": "https://commons.wikimedia.org/wiki/File:Empire_Sewing_Machine_Co.,_New_York_-_Henry_Seibert_%26_Bros.,_general_lithographers_and_power_press_printers,_N.Y._LCCN99402421.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-7.jpg",
-    "title": "File:Advertising card for the Wheeler and Wilson New No. 9 Sewing Machine.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "H.A. Thomas and Wylie",
-    "credit": "Missouri History MuseumURL: http://images.mohistory.org/image/909D0610-51D4-6F55-33E2-F39A06B0B8FA/original.jpgGallery: http://collections.mohistory.org/resource/153417",
-    "source": "https://commons.wikimedia.org/wiki/File:Advertising_card_for_the_Wheeler_and_Wilson_New_No._9_Sewing_Machine.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-8.jpg",
-    "title": "File:J. & P. Coats' spool cotton for hand and machine sewing, best six cord. Poor thread - What shall I do? Try Coats'. Coat's Thread - It works like a charm and never breaks. (front) - 9547335741.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9547335741/",
-    "source": "https://commons.wikimedia.org/wiki/File:J._%26_P._Coats%27_spool_cotton_for_hand_and_machine_sewing,_best_six_cord._Poor_thread_-_What_shall_I_do%3F_Try_Coats%27._Coat%27s_Thread_-_It_works_like_a_charm_and_never_breaks._(front)_-_9547335741.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-9.jpg",
-    "title": "File:Kerr & Co's extra six cord on new machines. Kerr's black is fast dye. Kerr's new spool is specifically adapted for all sewing machines. (back).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9561442719/",
-    "source": "https://commons.wikimedia.org/wiki/File:Kerr_%26_Co%27s_extra_six_cord_on_new_machines._Kerr%27s_black_is_fast_dye._Kerr%27s_new_spool_is_specifically_adapted_for_all_sewing_machines._(back).jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-10.jpg",
-    "title": "File:J & P. Coats' thread, best six cord cotton for sewing machines (front) - 9547336019.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9547336019/",
-    "source": "https://commons.wikimedia.org/wiki/File:J_%26_P._Coats%27_thread,_best_six_cord_cotton_for_sewing_machines_(front)_-_9547336019.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-11.jpg",
-    "title": "File:J & P. Coats' thread, best six cord cotton for sewing machines (front) - 9550123578.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9550123578/",
-    "source": "https://commons.wikimedia.org/wiki/File:J_%26_P._Coats%27_thread,_best_six_cord_cotton_for_sewing_machines_(front)_-_9550123578.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-12.jpg",
-    "title": "File:J. & P. Coats' best six cord spool cotton, strong and reliable my love shall be. As that thread ever is to thee. For hand and machine, white, black & colors. (back) - 9550125236.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9550125236/",
-    "source": "https://commons.wikimedia.org/wiki/File:J._%26_P._Coats%27_best_six_cord_spool_cotton,_strong_and_reliable_my_love_shall_be._As_that_thread_ever_is_to_thee._For_hand_and_machine,_white,_black_%26_colors._(back)_-_9550125236.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-13.jpg",
-    "title": "File:J. & P. Coats' best six cord spool cotton, white, black & colors. (back) - 9550117550.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9550117550/",
-    "source": "https://commons.wikimedia.org/wiki/File:J._%26_P._Coats%27_best_six_cord_spool_cotton,_white,_black_%26_colors._(back)_-_9550117550.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-14.jpg",
-    "title": "File:J. & P. Coats' spool cotton for hand and machine sewing, best six cord. Poor thread - What shall I do? Try Coats'. Coat's Thread - It works like a charm and never breaks. (back) - 9550124138.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9550124138/",
-    "source": "https://commons.wikimedia.org/wiki/File:J._%26_P._Coats%27_spool_cotton_for_hand_and_machine_sewing,_best_six_cord._Poor_thread_-_What_shall_I_do%3F_Try_Coats%27._Coat%27s_Thread_-_It_works_like_a_charm_and_never_breaks._(back)_-_9550124138.jpg"
-  },
-  {
-    "key": "patentwar",
-    "file": "patentwar-15.jpg",
-    "title": "File:J & P. Coats Best Six Cord, 200 yds, 50. White, black and colors for hand & machine. (front) - 9547344167.jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "https://www.flickr.com/photos/24029425@N06/9547344167/",
-    "source": "https://commons.wikimedia.org/wiki/File:J_%26_P._Coats_Best_Six_Cord,_200_yds,_50._White,_black_and_colors_for_hand_%26_machine._(front)_-_9547344167.jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-1.jpg",
-    "title": "File:Home sewing table with Brother brand sewing machine B.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Infrogmation of New Orleans",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Home_sewing_table_with_Brother_brand_sewing_machine_B.jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-2.png",
-    "title": "File:New Home Sewing Machine Co Office.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Image from General Views of Orange [Plate 34], Published by Geo. F. Bacon, 1900",
-    "credit": "https://ark.digitalcommonwealth.org/ark:/50959/fb494h72t",
-    "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co_Office.png"
-  },
-  {
-    "key": "modern",
-    "file": "modern-3.jpg",
-    "title": "File:Home sewing table with Brother brand sewing machine.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Infrogmation of New Orleans",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Home_sewing_table_with_Brother_brand_sewing_machine.jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-4.png",
-    "title": "File:Main Office and Needle Department, New Home Sewing Machine Company Postcard.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Published in Germany for G.H. Carter",
-    "credit": "https://ark.digitalcommonwealth.org/ark:/50959/fb494h52b",
-    "source": "https://commons.wikimedia.org/wiki/File:Main_Office_and_Needle_Department,_New_Home_Sewing_Machine_Company_Postcard.png"
-  },
-  {
-    "key": "modern",
-    "file": "modern-5.jpg",
-    "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (front) (8902975998).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(front)_(8902975998).jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-6.jpg",
-    "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back) (8902353367).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(back)_(8902353367).jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-7.jpg",
-    "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back) (8902976556).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(back)_(8902976556).jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-8.jpg",
-    "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (front) (8902352771).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(front)_(8902352771).jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-9.jpg",
-    "title": "File:New Home Sewing Machine Co. Our clothes are made on the New Home sewing machine (front) (8902976754).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "New Home Sewing Machine Co. Our clothes are made on the New Home sewing machine (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co._Our_clothes_are_made_on_the_New_Home_sewing_machine_(front)_(8902976754).jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-10.jpg",
-    "title": "File:New Home Sewing Machine Co. ad 1882.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "New Home Sewing Machine Co. (Advertisement)",
-    "credit": "\"Frank Leslie's Popular Monthly Magazine\" Vol. XIII, No. 4, April, 1882, p. 513.  New York: Frank Leslie (Publisher)\n\"The Cooper Collections \" (uploader's private collection)\n\nDigitized by Centpacrr",
-    "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co._ad_1882.jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-11.jpg",
-    "title": "File:New Home Sewing Machine Co. Departing for a new home.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "Digital Commonwealth",
-    "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co._Departing_for_a_new_home.jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-12.jpg",
-    "title": "File:Compliments of the New Home Sewing Machine Co., the most popular sewing machine, finest wood work, try the new home (front) (8902966262).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "Compliments of the New Home Sewing Machine Co., the most popular sewing machine, finest wood work, try the new home (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:Compliments_of_the_New_Home_Sewing_Machine_Co.,_the_most_popular_sewing_machine,_finest_wood_work,_try_the_new_home_(front)_(8902966262).jpg"
-  },
-  {
-    "key": "modern",
-    "file": "modern-13.jpg",
-    "title": "File:New Home Sewing Machine, Orange, Mass. (front) (8902362137).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Boston Public Library",
-    "credit": "New Home Sewing Machine, Orange, Mass. (front)",
-    "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine,_Orange,_Mass._(front)_(8902362137).jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-1.jpg",
-    "title": "File:Acte de naissance de Barthélemy Thimonnier.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "L'Arbresle",
-    "credit": "ADMRL",
-    "source": "https://commons.wikimedia.org/wiki/File:Acte_de_naissance_de_Barth%C3%A9lemy_Thimonnier.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-2.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Buste de B. Thimonnier.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Buste_de_B._Thimonnier.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-3.jpg",
-    "title": "File:Amplepuis - Musée Barthélémy Thimonnier - fév 2018.JPG",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Sebleouf",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9l%C3%A9my_Thimonnier_-_f%C3%A9v_2018.JPG"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-4.jpg",
-    "title": "File:Thimonnier Publication.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "J. Granger",
-    "credit": "Publication de 1943",
-    "source": "https://commons.wikimedia.org/wiki/File:Thimonnier_Publication.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-5.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Portrait d'Étienne Thimonnier.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Portrait_d%27%C3%89tienne_Thimonnier.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-6.jpg",
-    "title": "File:Cimetière d'Amplepuis - Tombe Barthélemy Thimonnier 1 (mars 2019).jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Sebleouf",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_d%27Amplepuis_-_Tombe_Barth%C3%A9lemy_Thimonnier_1_(mars_2019).jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-7.jpg",
-    "title": "File:Cimetière d'Amplepuis - Tombe Barthélemy Thimonnier 2 (mars 2019).jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Sebleouf",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_d%27Amplepuis_-_Tombe_Barth%C3%A9lemy_Thimonnier_2_(mars_2019).jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-8.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Véhicules pour enfants.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_V%C3%A9hicules_pour_enfants.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-9.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Vieux tabouret.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Vieux_tabouret.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-10.jpg",
-    "title": "File:Amplepuis Musée Thimonnier étage 1.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Pierre Tribhou",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_Mus%C3%A9e_Thimonnier_%C3%A9tage_1.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-11.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Cyclorameur.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Cyclorameur.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-12.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Salle au rez-de-chaussée.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Salle_au_rez-de-chauss%C3%A9e.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-13.jpg",
-    "title": "File:Amplepuis - Portail musée Barthélémy Thimonnier (déc 2022).jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Sebleouf",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Portail_mus%C3%A9e_Barth%C3%A9l%C3%A9my_Thimonnier_(d%C3%A9c_2022).jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-14.jpg",
-    "title": "File:Amplepuis - Musée Barthélemy Thimonnier - Petite salle avec affiche Hurtu.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Romainbehar",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Petite_salle_avec_affiche_Hurtu.jpg"
-  },
-  {
-    "key": "thimonnier",
-    "file": "thimonnier-15.jpg",
-    "title": "File:Amplepuis - Musée Barthélémy Thimonnier (2) - fév 2018.JPG",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Sebleouf",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9l%C3%A9my_Thimonnier_(2)_-_f%C3%A9v_2018.JPG"
-  },
-  {
-    "key": "riot",
-    "file": "riot-1.jpg",
-    "title": "File:Zorn - Parisiska, studie.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Anders Zorn",
-    "credit": "Self-photographed Photo by Szilas in Zornmuseet, Mora, 2017-08-01",
-    "source": "https://commons.wikimedia.org/wiki/File:Zorn_-_Parisiska,_studie.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-2.jpg",
-    "title": "File:JAMMES Jean-Vital Birth Certificate 1825.JPG",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Jean Joseph Cyprien Roubres, mayor of Le Passage d'Agen",
-    "credit": "Archives départementales de Lot-et-Garonne\n\nphotograph: Jean GUERIN 2",
-    "source": "https://commons.wikimedia.org/wiki/File:JAMMES_Jean-Vital_Birth_Certificate_1825.JPG"
-  },
-  {
-    "key": "riot",
-    "file": "riot-3.jpg",
-    "title": "File:Lille — Le Grand-Garde. vº-rº.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Unknown author",
-    "credit": "Collection personnelle",
-    "source": "https://commons.wikimedia.org/wiki/File:Lille_%E2%80%94_Le_Grand-Garde._v%C2%BA-r%C2%BA.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-4.jpg",
-    "title": "File:Court presentation ensemble MET CTX OA Edward Litchfield in court suit 50.72.34a-h print bw SL1.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Auguste Dusautoy",
-    "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
-    "source": "https://commons.wikimedia.org/wiki/File:Court_presentation_ensemble_MET_CTX_OA_Edward_Litchfield_in_court_suit_50.72.34a-h_print_bw_SL1.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-5.jpg",
-    "title": "File:Lille — Le Grand-Garde.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Unknown author",
-    "credit": "Collection personnelle",
-    "source": "https://commons.wikimedia.org/wiki/File:Lille_%E2%80%94_Le_Grand-Garde.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-6.jpg",
-    "title": "File:Bonnet MET 42.221.13 CP3.jpg",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "Redfern",
-    "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
-    "source": "https://commons.wikimedia.org/wiki/File:Bonnet_MET_42.221.13_CP3.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-7.jpg",
-    "title": "File:Bicycling; The Ladies of the Wheel, 1896.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "François Courboin",
-    "credit": "This image is available from the Brown University Library under the digital ID 1150468773590652.",
-    "source": "https://commons.wikimedia.org/wiki/File:Bicycling;_The_Ladies_of_the_Wheel,_1896.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-8.jpg",
-    "title": "File:Thomas Butler Gunn Diaries- Volume 11, page 153, November 22-29, 1859.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Gunn, Thomas Butler, 1826-1903",
-    "credit": "Missouri History MuseumURL: http://images.mohistory.org/image/99F12034-32BD-2CE9-4ADD-C160A650FA94/original.jpgGallery: http://collections.mohistory.org/resource/182644",
-    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Butler_Gunn_Diaries-_Volume_11,_page_153,_November_22-29,_1859.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-9.jpg",
-    "title": "File:Paul Gavarni - Sailor - Walters 371438.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Paul Gavarni",
-    "credit": "Walters Art Museum:  Home page  Info about artwork",
-    "source": "https://commons.wikimedia.org/wiki/File:Paul_Gavarni_-_Sailor_-_Walters_371438.jpg"
-  },
-  {
-    "key": "riot",
-    "file": "riot-10.jpg",
-    "title": "File:Café Man Ray (1968) - Man Ray (1890 - 1976) (23464981861).jpg",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Pedro Ribeiro Simões from Lisboa, Portugal",
-    "credit": "Café Man Ray (1968) - Man Ray (1890 - 1976)",
-    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Man_Ray_(1968)_-_Man_Ray_(1890_-_1976)_(23464981861).jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-1.jpg",
-    "title": "File:A description of a view of New York, now exhibiting at the Panorama, Leicester Square LCCN2003666326.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Popular Graphic Arts",
-    "credit": "Library of Congress\n\nCatalog: http://lccn.loc.gov/2003666326\nImage download: https://cdn.loc.gov/service/pnp/pga/04500/04569v.jpg\nOriginal url: http://hdl.loc.gov/loc.pnp/pga.04569",
-    "source": "https://commons.wikimedia.org/wiki/File:A_description_of_a_view_of_New_York,_now_exhibiting_at_the_Panorama,_Leicester_Square_LCCN2003666326.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-2.jpg",
-    "title": "File:Pont Neuf engraving by William Miller after Turner.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "William Miller",
-    "credit": "engraving",
-    "source": "https://commons.wikimedia.org/wiki/File:Pont_Neuf_engraving_by_William_Miller_after_Turner.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-3.jpg",
-    "title": "File:Lunatic asylum (Manhattanville); Merchants Room, Exchange (Wall Street) (NYPL Hades-119489-54120).tif",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Peabody & Co.",
-    "credit": "https://digitalcollections.nypl.org/items/510d47d9-7f38-a3d9-e040-e00a18064a99",
-    "source": "https://commons.wikimedia.org/wiki/File:Lunatic_asylum_(Manhattanville);_Merchants_Room,_Exchange_(Wall_Street)_(NYPL_Hades-119489-54120).tif"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-4.jpg",
-    "title": "File:Currier's View in King Street (looking eastward), City of Toronto, Upper Canada.JPG",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Thomas Young, (d. 1860). Lithograph on stone by J. H. Bufford, printed on India paper by N. Currier, New York.",
-    "credit": "This image is available from the Toronto Public Library under the reference number TRL, J. Ross Robertson Collection, JRR 262",
-    "source": "https://commons.wikimedia.org/wiki/File:Currier%27s_View_in_King_Street_(looking_eastward),_City_of_Toronto,_Upper_Canada.JPG"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-5.jpg",
-    "title": "File:Slave market of America LCCN2008661294.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Dorr, William S.; American Anti-Slavery Society.",
-    "credit": "Library of Congress\n\nCatalog: https://lccn.loc.gov/2008661294\nImage download: https://cdn.loc.gov/service/pnp/ppmsca/19700/19705v.jpg\nOriginal url: https://www.loc.gov/pictures/item/2008661294/",
-    "source": "https://commons.wikimedia.org/wiki/File:Slave_market_of_America_LCCN2008661294.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-6.jpg",
-    "title": "File:TampaFranklinStreetNorth.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "",
-    "source": "https://commons.wikimedia.org/wiki/File:TampaFranklinStreetNorth.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-7.jpg",
-    "title": "File:Révolution de 1830 - Combat de la rue de Rohan - 29.07.1830.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/combat-de-la-rue-de-rohan-le-29-juillet-1830",
-    "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_de_la_rue_de_Rohan_-_29.07.1830.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-8.jpg",
-    "title": "File:Révolution de 1830 - Combat de la Porte Saint-Denis - 28.07.1830.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/combat-de-la-porte-saint-denis-28-juillet-1830",
-    "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_de_la_Porte_Saint-Denis_-_28.07.1830.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-9.jpg",
-    "title": "File:Vernet - 31 juillet 1830 - Louis-Philippe quitte le Palais-Royal.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Horace Vernet",
-    "credit": "L’Histoire par l’image [2], digital version produced by Agence photographique de la Réunion des musées nationaux [3]",
-    "source": "https://commons.wikimedia.org/wiki/File:Vernet_-_31_juillet_1830_-_Louis-Philippe_quitte_le_Palais-Royal.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-10.jpg",
-    "title": "File:Révolution de 1830 - Combat devant l'hôtel de ville - 28.07.1830.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/combat-devant-l-hotel-de-ville-le-28-juillet-1830",
-    "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_devant_l%27h%C3%B4tel_de_ville_-_28.07.1830.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-11.jpg",
-    "title": "File:Révolution de 1830 - Attaque du Louvre - 29.07.1830.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/l-attaque-du-louvre-le-29-juillet-1830-vue-du-pont-neuf",
-    "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Attaque_du_Louvre_-_29.07.1830.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-12.jpg",
-    "title": "File:Jean Béraud La Rue de la Paix.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Jean Béraud",
-    "credit": "Own work",
-    "source": "https://commons.wikimedia.org/wiki/File:Jean_B%C3%A9raud_La_Rue_de_la_Paix.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-13.jpg",
-    "title": "File:Jean Béraud Le Boulevard St. Denis, Paris.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Jean Béraud",
-    "credit": "https://www.paintingmania.com/le-boulevard-st-denis-paris-220_33407.html",
-    "source": "https://commons.wikimedia.org/wiki/File:Jean_B%C3%A9raud_Le_Boulevard_St._Denis,_Paris.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-14.jpg",
-    "title": "File:Jean Béraud La Modiste Sur Les Champs Elysees.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Jean Béraud",
-    "credit": "Unknown sourceUnknown source",
-    "source": "https://commons.wikimedia.org/wiki/File:Jean_B%C3%A9raud_La_Modiste_Sur_Les_Champs_Elysees.jpg"
-  },
-  {
-    "key": "newyork",
-    "file": "newyork-15.jpg",
-    "title": "File:A London street scene, mid-19th century, with a tobacconist' Wellcome V0019132.jpg",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Unknown author",
-    "credit": "https://wellcomeimages.org/indexplus/obf_images/1e/cc/5b9033e0f69b90d6b10d9a702a0b.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/V0019132.html\nWellcome Collection gallery (2018-03-22): https://wellcomecollection.org/works/bpq3w2ce CC-BY-4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:A_London_street_scene,_mid-19th_century,_with_a_tobacconist%27_Wellcome_V0019132.jpg"
-  },
-  {
-    "key": "boston",
-    "file": "boston-1.jpg",
-    "title": "File:Haverhill station lithograph, 1850.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Pfau, Gustavus, b. ca. 1800 - ArtistTappan & Bradford - Printer of plates",
-    "credit": "The Boston and Maine Railroad; a history of the main road, with its tributary lines",
-    "source": "https://commons.wikimedia.org/wiki/File:Haverhill_station_lithograph,_1850.jpg"
-  },
-  {
-    "key": "boston",
-    "file": "boston-2.jpg",
-    "title": "File:Merrimack River bridges on 1850 lithograph of Haverhill, Massachusetts.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Pfau, Gustavus, b. ca. 1800 - ArtistTappan & Bradford - Printer of plates",
-    "credit": "View of Haverhill, Mass, from Silver Hill, Nov. 1850.",
-    "source": "https://commons.wikimedia.org/wiki/File:Merrimack_River_bridges_on_1850_lithograph_of_Haverhill,_Massachusetts.jpg"
-  },
-  {
-    "key": "boston",
-    "file": "boston-3.png",
-    "title": "File:1850 Wharves BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_Wharves_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-4.png",
-    "title": "File:1850 NorthEnd BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_NorthEnd_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-5.png",
-    "title": "File:1850 ParkSquare BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_ParkSquare_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-6.png",
-    "title": "File:1850 PublicGarden BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_PublicGarden_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-7.png",
-    "title": "File:1850 BeaconHill BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org/details_10414",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_BeaconHill_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-8.png",
-    "title": "File:1850 FinancialDistrict BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org/details_10414",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_FinancialDistrict_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-9.png",
-    "title": "File:1850 KneelandSt area BirdsEyeView Boston byJohnBachmann.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Bachmann",
-    "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org",
-    "source": "https://commons.wikimedia.org/wiki/File:1850_KneelandSt_area_BirdsEyeView_Boston_byJohnBachmann.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-10.jpg",
-    "title": "File:Clement Drew (after) - Missionary packet Morning Star passing Boston Light - lithograph by John Henry Bufford.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Henry Bufford / After Clement Drew",
-    "credit": "This image  is available from the United States Library of Congress's Prints and Photographs division under the digital ID pga.04550.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
-    "source": "https://commons.wikimedia.org/wiki/File:Clement_Drew_(after)_-_Missionary_packet_Morning_Star_passing_Boston_Light_-_lithograph_by_John_Henry_Bufford.jpg"
-  },
-  {
-    "key": "boston",
-    "file": "boston-11.png",
-    "title": "File:Lithograph of Fitchburg Railroad terminal.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "Boston Athenaeum",
-    "source": "https://commons.wikimedia.org/wiki/File:Lithograph_of_Fitchburg_Railroad_terminal.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-12.jpg",
-    "title": "File:(fitz henry lane ships in boston harbor045349).jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Fitz Henry Lane",
-    "credit": "https://www.christies.com/en/lot/lot-6356293",
-    "source": "https://commons.wikimedia.org/wiki/File:(fitz_henry_lane_ships_in_boston_harbor045349).jpg"
-  },
-  {
-    "key": "boston",
-    "file": "boston-13.png",
-    "title": "File:Lithograph of Porter's station, circa 1860s.png",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Unknown author",
-    "credit": "Boston Athenaeum",
-    "source": "https://commons.wikimedia.org/wiki/File:Lithograph_of_Porter%27s_station,_circa_1860s.png"
-  },
-  {
-    "key": "boston",
-    "file": "boston-14.jpg",
-    "title": "File:John Binns by John Plumbe, Jr., 1847, lithograph on paper, from the National Portrait Gallery - NPG-NPG 78 84 VBinns-000001.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "John Plumbe",
-    "credit": "National Portrait Gallery",
-    "source": "https://commons.wikimedia.org/wiki/File:John_Binns_by_John_Plumbe,_Jr.,_1847,_lithograph_on_paper,_from_the_National_Portrait_Gallery_-_NPG-NPG_78_84_VBinns-000001.jpg"
-  },
-  {
-    "key": "boston",
-    "file": "boston-15.jpg",
-    "title": "File:Destruction of tea at Boston Harbor LCCN91795889.jpg",
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "N. Currier (Firm)",
-    "credit": "Library of Congress\n\nCatalog: http://lccn.loc.gov/91795889\nImage download: http://cdn.loc.gov/service/pnp/pga/08500/08593v.jpg\nOriginal url: https://www.loc.gov/pictures/item/91795889/",
-    "source": "https://commons.wikimedia.org/wiki/File:Destruction_of_tea_at_Boston_Harbor_LCCN91795889.jpg"
-  }
+ {
+  "key": "howe",
+  "file": "a_howe-11.png",
+  "title": "File:US4750A Sewing Machine.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Elias Howe",
+  "credit": "https://patents.google.com/patent/US4750A/en",
+  "source": "https://commons.wikimedia.org/wiki/File:US4750A_Sewing_Machine.png"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-8.jpg",
+  "title": "File:Elias Howe Jr. Sewing Machine - NARA - 102278482.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author or not provided",
+  "credit": "U.S. National Archives and Records Administration",
+  "source": "https://commons.wikimedia.org/wiki/File:Elias_Howe_Jr._Sewing_Machine_-_NARA_-_102278482.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-6.jpg",
+  "title": "File:St. Bonifacius and St. Homobonus, Patron Saints of Tailors MET DP836102.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Pieter de Jode II",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Bonifacius_and_St._Homobonus,_Patron_Saints_of_Tailors_MET_DP836102.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-1.jpg",
+  "title": "File:The seamstress (1875), by Francesco Gioli.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Francesco Gioli",
+  "credit": "arttrav.com",
+  "source": "https://commons.wikimedia.org/wiki/File:The_seamstress_(1875),_by_Francesco_Gioli.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-8.jpg",
+  "title": "File:Richard Redgrave - The Sempstress.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Richard Redgrave",
+  "credit": "Art Gallery of New South Wales",
+  "source": "https://commons.wikimedia.org/wiki/File:Richard_Redgrave_-_The_Sempstress.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-7.jpg",
+  "title": "File:'Het naaistertje', SK-A-2616.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Jozef Isra\u00ebls",
+  "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.7876",
+  "source": "https://commons.wikimedia.org/wiki/File:%27Het_naaistertje%27,_SK-A-2616.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-14.jpg",
+  "title": "File:Ambachten en beroepen, RP-P-OB-204.672.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Rijksmuseum",
+  "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.551172",
+  "source": "https://commons.wikimedia.org/wiki/File:Ambachten_en_beroepen,_RP-P-OB-204.672.jpg"
+ },
+ {
+  "key": "thimonnier",
+  "file": "b_thimonnier-2.jpg",
+  "title": "File:Amplepuis - Mus\u00e9e Barth\u00e9lemy Thimonnier - Buste de B. Thimonnier.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Romainbehar",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Buste_de_B._Thimonnier.jpg"
+ },
+ {
+  "key": "newyork",
+  "file": "b_newyork-10.jpg",
+  "title": "File:R\u00e9volution de 1830 - Combat devant l'h\u00f4tel de ville - 28.07.1830.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/combat-devant-l-hotel-de-ville-le-28-juillet-1830",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_devant_l%27h%C3%B4tel_de_ville_-_28.07.1830.jpg"
+ },
+ {
+  "key": "newyork",
+  "file": "b_newyork-11.jpg",
+  "title": "File:R\u00e9volution de 1830 - Attaque du Louvre - 29.07.1830.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/l-attaque-du-louvre-le-29-juillet-1830-vue-du-pont-neuf",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Attaque_du_Louvre_-_29.07.1830.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-12.jpg",
+  "title": "File:StateLibQld 1 88104 Shopfront of George Ryder Ltd., tailors, Toowoomba, 1906.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Contributor(s): Queenslander (Brisbane, Qld.\u00a0: 1866-1939)",
+  "credit": "Copied and digitised from an image appearing in The Queenslander, 13 October 1906, p. 31 and p. 35.",
+  "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_88104_Shopfront_of_George_Ryder_Ltd.,_tailors,_Toowoomba,_1906.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-4.jpg",
+  "title": "File:StateLibQld 2 293323 Prisoners making uniforms in the tailors' workshop on St Helena Island, 1911.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Item is held by John Oxley Library, State Library of Queensland",
+  "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_293323_Prisoners_making_uniforms_in_the_tailors%27_workshop_on_St_Helena_Island,_1911.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-8.jpg",
+  "title": "File:Fremantle Prison 1909 The tailors' workroom.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Beste and Jaggs, Fremantle",
+  "credit": "http://nla.gov.au/nla.news-page3450285",
+  "source": "https://commons.wikimedia.org/wiki/File:Fremantle_Prison_1909_The_tailors%27_workroom.jpg"
+ },
+ {
+  "key": "newyork",
+  "file": "b_newyork-7.jpg",
+  "title": "File:R\u00e9volution de 1830 - Combat de la rue de Rohan - 29.07.1830.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/combat-de-la-rue-de-rohan-le-29-juillet-1830",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_de_la_rue_de_Rohan_-_29.07.1830.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-6.jpg",
+  "title": "File:Krohg-SeamstressChristmasEve.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Christian Krohg",
+  "credit": "Own work Themightyquill",
+  "source": "https://commons.wikimedia.org/wiki/File:Krohg-SeamstressChristmasEve.jpg"
+ },
+ {
+  "key": "thimonnier",
+  "file": "b_thimonnier-14.jpg",
+  "title": "File:Amplepuis - Mus\u00e9e Barth\u00e9lemy Thimonnier - Petite salle avec affiche Hurtu.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Romainbehar",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Amplepuis_-_Mus%C3%A9e_Barth%C3%A9lemy_Thimonnier_-_Petite_salle_avec_affiche_Hurtu.jpg"
+ },
+ {
+  "key": "newyork",
+  "file": "b_newyork-1.jpg",
+  "title": "File:A description of a view of New York, now exhibiting at the Panorama, Leicester Square LCCN2003666326.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Popular Graphic Arts",
+  "credit": "Library of Congress\n\nCatalog: http://lccn.loc.gov/2003666326\nImage download: https://cdn.loc.gov/service/pnp/pga/04500/04569v.jpg\nOriginal url: http://hdl.loc.gov/loc.pnp/pga.04569",
+  "source": "https://commons.wikimedia.org/wiki/File:A_description_of_a_view_of_New_York,_now_exhibiting_at_the_Panorama,_Leicester_Square_LCCN2003666326.jpg"
+ },
+ {
+  "key": "newyork",
+  "file": "b_newyork-3.jpg",
+  "title": "File:Lunatic asylum (Manhattanville); Merchants Room, Exchange (Wall Street) (NYPL Hades-119489-54120).tif",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Peabody & Co.",
+  "credit": "https://digitalcollections.nypl.org/items/510d47d9-7f38-a3d9-e040-e00a18064a99",
+  "source": "https://commons.wikimedia.org/wiki/File:Lunatic_asylum_(Manhattanville);_Merchants_Room,_Exchange_(Wall_Street)_(NYPL_Hades-119489-54120).tif"
+ },
+ {
+  "key": "hunt",
+  "file": "b_hunt-2.jpg",
+  "title": "File:Hunt sewing machine sketch.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "unknown",
+  "credit": ". Bulletin - United States National Museum. Science. Figure 9",
+  "source": "https://commons.wikimedia.org/wiki/File:Hunt_sewing_machine_sketch.jpg"
+ },
+ {
+  "key": "hunt",
+  "file": "b_hunt-1.jpg",
+  "title": "File:Walter Hunt's 1854 sewing machine patent model.tif",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "staff at National Museum of American History",
+  "credit": "1854 - Walter Hunt's Patent Model of a Sewing Machine marked as CC0  = \"This media is in the public domain (free of copyright restrictions). You can copy, modify, and distribute this work without contacting the Smithsonian. For more information, visit the Smithsonian's Terms of Use page.\"",
+  "source": "https://commons.wikimedia.org/wiki/File:Walter_Hunt%27s_1854_sewing_machine_patent_model.tif"
+ },
+ {
+  "key": "hunt",
+  "file": "b_hunt-3.jpg",
+  "title": "File:Shirt collar patent no 14,019.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "United States government",
+  "credit": "United States Patent Office\nShirt-collar\n\nLetters Patent No. 14,019",
+  "source": "https://commons.wikimedia.org/wiki/File:Shirt_collar_patent_no_14,019.jpg"
+ },
+ {
+  "key": "hunt",
+  "file": "b_hunt-5.jpg",
+  "title": "File:Paper collar.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "United States government staff employee.",
+  "credit": "United States Patent Office\nImprovement in shirt-collars\nPatent No. 11,376 dated July 25, 1854\nReissued No.1,927 dated April 4, 1865\n\nReissued No.2,307 dated July 10, 1866",
+  "source": "https://commons.wikimedia.org/wiki/File:Paper_collar.jpg"
+ },
+ {
+  "key": "hunt",
+  "file": "b_hunt-6.jpg",
+  "title": "File:Jennings and Volcanic rifles.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Images take from Firearms in American History By Charles Winthrop Sawyer Published by The author, 1920, Page 64",
+  "source": "https://commons.wikimedia.org/wiki/File:Jennings_and_Volcanic_rifles.jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-6.jpg",
+  "title": "File:Howe sewing machine - Indiana State Museum - DSC00430.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Daderot",
+  "credit": "Self-photographed",
+  "source": "https://commons.wikimedia.org/wiki/File:Howe_sewing_machine_-_Indiana_State_Museum_-_DSC00430.JPG"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-3.jpg",
+  "title": "File:Charles Loring Elliott (1812-1868) (by or after) - Elias Howe (1819\u20131867) - 1921-1089 - Science Museum.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Charles Loring Elliott",
+  "credit": "Art UK",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Loring_Elliott_(1812-1868)_(by_or_after)_-_Elias_Howe_(1819%E2%80%931867)_-_1921-1089_-_Science_Museum.jpg"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-4.jpg",
+  "title": "File:Christian Schussele - Men of Progress - Google Art Project.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Christian Schussele",
+  "credit": "RgEfRXyGyDY8EQ at Google Cultural Institute maximum zoom level",
+  "source": "https://commons.wikimedia.org/wiki/File:Christian_Schussele_-_Men_of_Progress_-_Google_Art_Project.jpg"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-9.jpg",
+  "title": "File:1846 - Elias Howe Jr.'s Sewing Machine Patent Model, from the National Museum of American History - NMAH-DOR2010-0923-000001.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Smithsonian Institution:  https://www.si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model:nmah_630930",
+  "source": "https://commons.wikimedia.org/wiki/File:1846_-_Elias_Howe_Jr.%27s_Sewing_Machine_Patent_Model,_from_the_National_Museum_of_American_History_-_NMAH-DOR2010-0923-000001.jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-1.jpg",
+  "title": "File:Elias Howe Sewing Machine 1846.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown. The signature in the corner, Sci. Am. NY, probably indicates that the picture was taken by a staff photographer",
+  "credit": "Scientific American magazine, Vol. 75, No. 4, July 25, 1896, Munn and Co., New York, p. 72 copied on Machine History website",
+  "source": "https://commons.wikimedia.org/wiki/File:Elias_Howe_Sewing_Machine_1846.jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-8.jpg",
+  "title": "File:USPatent4750.Howe.TransverseShuttle.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "USPTO and Elias Howe",
+  "credit": "USPTO",
+  "source": "https://commons.wikimedia.org/wiki/File:USPatent4750.Howe.TransverseShuttle.jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-5.jpg",
+  "title": "File:Elias Howe Jr. Sewing Machine - NARA - 102278482.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author or not provided",
+  "credit": "U.S. National Archives and Records Administration",
+  "source": "https://commons.wikimedia.org/wiki/File:Elias_Howe_Jr._Sewing_Machine_-_NARA_-_102278482.jpg"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-10.jpg",
+  "title": "File:1846 - Elias Howe Jr.'s Sewing Machine Patent Model, from the National Museum of American History - NMAH-DOR2010-0934-000001 (1).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Smithsonian Institution:  https://www.si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model:nmah_630930",
+  "source": "https://commons.wikimedia.org/wiki/File:1846_-_Elias_Howe_Jr.%27s_Sewing_Machine_Patent_Model,_from_the_National_Museum_of_American_History_-_NMAH-DOR2010-0934-000001_(1).jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-3.jpg",
+  "title": "File:Howe sewing machine - Indiana State Museum - DSC00429.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Daderot",
+  "credit": "Self-photographed",
+  "source": "https://commons.wikimedia.org/wiki/File:Howe_sewing_machine_-_Indiana_State_Museum_-_DSC00429.JPG"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-7.png",
+  "title": "File:US4750A Sewing Machine.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Elias Howe",
+  "credit": "https://patents.google.com/patent/US4750A/en",
+  "source": "https://commons.wikimedia.org/wiki/File:US4750A_Sewing_Machine.png"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-2.jpg",
+  "title": "File:Scene with tailors and beggars MET DP883229.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Pellegrino del Colle",
+  "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+  "source": "https://commons.wikimedia.org/wiki/File:Scene_with_tailors_and_beggars_MET_DP883229.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-5.jpg",
+  "title": "File:Modes masculines 1928 Cook & Co Tailors & Outfitters 23, rue Auber Paris, Paris Mus\u00e9es 20231027131316.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Anonyme, illustrateur",
+  "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/modes-masculines-1928-cook-co-tailors-outfitters-23-rue-auber-paris#infos-principales",
+  "source": "https://commons.wikimedia.org/wiki/File:Modes_masculines_1928_Cook_%26_Co_Tailors_%26_Outfitters_23,_rue_Auber_Paris,_Paris_Mus%C3%A9es_20231027131316.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-7.jpg",
+  "title": "File:Taming of the Shrew.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "William Luson Thomas / After Charles Robert Leslie",
+  "credit": "The Illustrated London News, Nov. 3, 1866 - p. 429",
+  "source": "https://commons.wikimedia.org/wiki/File:Taming_of_the_Shrew.jpg"
+ },
+ {
+  "key": "tailor",
+  "file": "a_tailor-15.jpg",
+  "title": "File:Ambachten en beroepen, RP-P-OB-204.674.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Rijksmuseum",
+  "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.551174",
+  "source": "https://commons.wikimedia.org/wiki/File:Ambachten_en_beroepen,_RP-P-OB-204.674.jpg"
+ },
+ {
+  "key": "newyork",
+  "file": "b_newyork-15.jpg",
+  "title": "File:A London street scene, mid-19th century, with a tobacconist' Wellcome V0019132.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Unknown author",
+  "credit": "https://wellcomeimages.org/indexplus/obf_images/1e/cc/5b9033e0f69b90d6b10d9a702a0b.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/V0019132.html\nWellcome Collection gallery (2018-03-22): https://wellcomecollection.org/works/bpq3w2ce CC-BY-4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_London_street_scene,_mid-19th_century,_with_a_tobacconist%27_Wellcome_V0019132.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-2.jpg",
+  "title": "File:The young seamstress (c.1850s-c.1860s) - Robert Herdman.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Robert Herdman",
+  "credit": "lyonandturnbull.com - Fine Paintings, 03/12/2008, Lot 52",
+  "source": "https://commons.wikimedia.org/wiki/File:The_young_seamstress_(c.1850s-c.1860s)_-_Robert_Herdman.jpg"
+ },
+ {
+  "key": "boston",
+  "file": "b_boston-10.jpg",
+  "title": "File:Clement Drew (after) - Missionary packet Morning Star passing Boston Light - lithograph by John Henry Bufford.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "John Henry Bufford / After Clement Drew",
+  "credit": "This image  is available from the United States Library of Congress's Prints and Photographs division under the digital ID pga.04550.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "source": "https://commons.wikimedia.org/wiki/File:Clement_Drew_(after)_-_Missionary_packet_Morning_Star_passing_Boston_Light_-_lithograph_by_John_Henry_Bufford.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-14.jpg",
+  "title": "File:Harriet Backer - By Lamp Light - Google Art Project.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Harriet Backer",
+  "credit": "OgEFw8dGHdBwQw at Google Cultural Institute, zoom level maximum",
+  "source": "https://commons.wikimedia.org/wiki/File:Harriet_Backer_-_By_Lamp_Light_-_Google_Art_Project.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-13.jpg",
+  "title": "File:1890 Uhde Am Fenster anagoria.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Fritz von Uhde",
+  "credit": "Own work, user:Anagoria, Taken in\u00a015 May 2013",
+  "source": "https://commons.wikimedia.org/wiki/File:1890_Uhde_Am_Fenster_anagoria.JPG"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-9.jpg",
+  "title": "File:\u0416\u0438\u0432\u043e\u043f\u0438\u0441\u043d\u043e\u0435 \u043e\u0431\u043e\u0437\u0440\u0435\u043d\u0438\u0435 1890, \u2116 01-26 (1 \u044f\u043d\u0432. - 24 \u0438\u044e\u043d\u044f); \u2116 27-52 (1 \u0438\u044e\u043b\u044f - 23 \u0434\u0435\u043a.) Page 0384.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "\u0416\u0443\u0440\u043d\u0430\u043b \u00ab\u0416\u0438\u0432\u043e\u043f\u0438\u0441\u043d\u043e\u0435 \u043e\u0431\u043e\u0437\u0440\u0463\u043di\u0435 \u0441\u0442\u0440\u0430\u043d\u044a \u0441\u0432\u0463\u0442\u0430\u00bb (1872\u20141900,1902\u20141905) / \u0416\u0438\u0432\u043e\u043f\u0438\u0441\u043d\u043e\u0435 \u043e\u0431\u043e\u0437\u0440\u0435\u043d\u0438\u0435 \u0441\u0442\u0440\u0430\u043d \u0441\u0432\u0435\u0442\u0430 [Zhivopisnoye obozre",
+  "credit": "\u041d\u0438\u043a\u0438\u0442\u0430 \u0418\u0432\u0430\u043d\u043e\u0432\u0438\u0447 \u0417\u0443\u0435\u0432 (1823\u20141890), \u041d\u0438\u043a\u043e\u043b\u0430\u0439 \u0418\u0432\u0430\u043d\u043e\u0432\u0438\u0447 \u0428\u0443\u043b\u044c\u0433\u0438\u043d (1832 \u2014 1882), \u041f\u0451\u0442\u0440 \u041d\u0438\u043a\u043e\u043b\u0430\u0435\u0432\u0438\u0447 \u041f\u043e\u043b\u0435\u0432\u043e\u0439 (1839\u20141902), \u0421\u0435\u0440\u0433\u0435\u0439 \u0415\u043c\u0435\u043b\u044c\u044f\u043d\u043e\u0432\u0438\u0447 \u0414\u043e\u0431\u0440\u043e\u0434\u0435\u0435\u0432 (1846\u20141910), \u041f\u0451\u0442\u0440 \u0412\u0430\u0441\u0438\u043b\u044c\u0435\u0432\u0438\u0447 \u0411\u044b\u043a\u043e\u0432 (1844\u20141930), \u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u041a\u043e\u043d\u0441\u0442\u0430\u043d\u0442\u0438\u043d\u043e\u0432\u0438\u0447 \u0428\u0435\u043b\u043b\u0435\u0440 (\u0410. \u0428\u0435\u043b\u043b\u0435\u0440-\u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432; 1838\u20141900), \u041a\u0430\u0437\u0438\u043c\u0438\u0440 \u0421\u0442\u0430\u043d\u0438\u0441\u043b\u0430\u0432\u043e\u0432\u0438\u0447 \u0411\u0430\u0440\u0430\u043d\u0446\u0435\u0432\u0438\u0447 (1851\u20141927)",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_1890,_%E2%84%96_01-26_(1_%D1%8F%D0%BD%D0%B2._-_24_%D0%B8%D1%8E%D0%BD%D1%8F);_%E2%84%96_27-52_(1_%D0%B8%D1%8E%D0%BB%D1%8F_-_23_%D0%B4%D0%B5%D0%BA.)_Page_0384.jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-9.jpg",
+  "title": "File:Julius Hatch's Sewing Machine - NARA - 102278495.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author or not provided",
+  "credit": "U.S. National Archives and Records Administration",
+  "source": "https://commons.wikimedia.org/wiki/File:Julius_Hatch%27s_Sewing_Machine_-_NARA_-_102278495.jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-10.jpg",
+  "title": "File:Benjamin W. Bean's Sewing Machine - DPLA - f086f3a518d24281727ac1f06a0724d4.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
+  "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: f086f3a518d24281727ac1f06a0724d4\nNational Archives Identifier: 266847247",
+  "source": "https://commons.wikimedia.org/wiki/File:Benjamin_W._Bean%27s_Sewing_Machine_-_DPLA_-_f086f3a518d24281727ac1f06a0724d4.jpg"
+ },
+ {
+  "key": "hook",
+  "file": "a_hook-9.jpg",
+  "title": "File:Machine, sewing (51360107071).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
+  "credit": "Machine, sewing",
+  "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360107071).jpg"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-13.jpg",
+  "title": "File:The Howe machine co's factory, Bridgeport, Co LCCN2004667235.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Popular Graphic Arts",
+  "credit": "Library of Congress\n\nCatalog: http://lccn.loc.gov/2004667235\nImage download: https://cdn.loc.gov/service/pnp/cph/3b10000/3b19000/3b19400/3b19454r.jpg\nOriginal url: https://hdl.loc.gov/loc.pnp/pga.07043",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Howe_machine_co%27s_factory,_Bridgeport,_Co_LCCN2004667235.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-7.jpg",
+  "title": "File:Advertising card for the Wheeler and Wilson New No. 9 Sewing Machine.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "H.A. Thomas and Wylie",
+  "credit": "Missouri History MuseumURL: http://images.mohistory.org/image/909D0610-51D4-6F55-33E2-F39A06B0B8FA/original.jpgGallery: http://collections.mohistory.org/resource/153417",
+  "source": "https://commons.wikimedia.org/wiki/File:Advertising_card_for_the_Wheeler_and_Wilson_New_No._9_Sewing_Machine.jpg"
+ },
+ {
+  "key": "hook",
+  "file": "a_hook-10.jpg",
+  "title": "File:Machine, sewing (51359351067).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
+  "credit": "Machine, sewing",
+  "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51359351067).jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-14.jpg",
+  "title": "File:J.L. Hinds Sewing-Machine - DPLA - e59ea8f1e57c85d0c845566053e3a3fb (page 1).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
+  "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: e59ea8f1e57c85d0c845566053e3a3fb\nNational Archives Identifier: 178964025",
+  "source": "https://commons.wikimedia.org/wiki/File:J.L._Hinds_Sewing-Machine_-_DPLA_-_e59ea8f1e57c85d0c845566053e3a3fb_(page_1).jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-13.jpg",
+  "title": "File:Carlos Stebbins Sewing Machine - DPLA - c4e6e5afafb4e0fd11e10d3d481cabb4 (page 1).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
+  "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: c4e6e5afafb4e0fd11e10d3d481cabb4\nNational Archives Identifier: 176532572",
+  "source": "https://commons.wikimedia.org/wiki/File:Carlos_Stebbins_Sewing_Machine_-_DPLA_-_c4e6e5afafb4e0fd11e10d3d481cabb4_(page_1).jpg"
+ },
+ {
+  "key": "hook",
+  "file": "a_hook-1.jpg",
+  "title": "File:USPatent9041.Wilson.RotaryHook.figures1to6.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "USPTO and Allen B. Wilson, inventor",
+  "credit": "United States Patent and Trademark Office",
+  "source": "https://commons.wikimedia.org/wiki/File:USPatent9041.Wilson.RotaryHook.figures1to6.jpg"
+ },
+ {
+  "key": "hook",
+  "file": "a_hook-11.jpg",
+  "title": "File:Machine, sewing (51360867854).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
+  "credit": "Machine, sewing",
+  "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360867854).jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-15.jpg",
+  "title": "File:W. A. Springer Guides for Sewing - Machines - DPLA - d104580dcb033e16680fd1691813a7e8 (page 1).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Department of the Interior. Patent Office. (1849 - 1925)",
+  "credit": "This file was contributed to Wikimedia Commons by National Archives and Records Administration as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America.\nRecord in source catalog\nDPLA identifier: d104580dcb033e16680fd1691813a7e8\nNational Archives Identifier: 196000524",
+  "source": "https://commons.wikimedia.org/wiki/File:W._A._Springer_Guides_for_Sewing_-_Machines_-_DPLA_-_d104580dcb033e16680fd1691813a7e8_(page_1).jpg"
+ },
+ {
+  "key": "howe",
+  "file": "a_howe-7.jpg",
+  "title": "File:Elias Howe Sewing Machine 1846.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown. The signature in the corner, Sci. Am. NY, probably indicates that the picture was taken by a staff photographer",
+  "credit": "Scientific American magazine, Vol. 75, No. 4, July 25, 1896, Munn and Co., New York, p. 72 copied on Machine History website",
+  "source": "https://commons.wikimedia.org/wiki/File:Elias_Howe_Sewing_Machine_1846.jpg"
+ },
+ {
+  "key": "hook",
+  "file": "a_hook-12.jpg",
+  "title": "File:Machine, sewing (51360834319).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
+  "credit": "Machine, sewing",
+  "source": "https://commons.wikimedia.org/wiki/File:Machine,_sewing_(51360834319).jpg"
+ },
+ {
+  "key": "needle",
+  "file": "a_needle-1.jpg",
+  "title": "File:SingerModel27.FeedDogs.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Txinviolet",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:SingerModel27.FeedDogs.jpg"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-12.png",
+  "title": "File:ManesSvadlenka.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Josef M\u00e1nes",
+  "credit": "National Gallery in Prague",
+  "source": "https://commons.wikimedia.org/wiki/File:ManesSvadlenka.png"
+ },
+ {
+  "key": "handsewing",
+  "file": "a_handsewing-15.jpg",
+  "title": "File:Harriet Backer-Kone som syr.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Harriet Backer",
+  "credit": "Unknown sourceUnknown source",
+  "source": "https://commons.wikimedia.org/wiki/File:Harriet_Backer-Kone_som_syr.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-6.jpg",
+  "title": "File:Empire Sewing Machine Co., New York - Henry Seibert & Bros., general lithographers and power press printers, N.Y. LCCN99402421.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Henry Seibert & Bros.",
+  "credit": "Library of Congress\n\nCatalog: http://lccn.loc.gov/99402421\nImage download: http://cdn.loc.gov/service/pnp/pga/02700/02736v.jpg\nOriginal url: https://www.loc.gov/pictures/item/99402421/",
+  "source": "https://commons.wikimedia.org/wiki/File:Empire_Sewing_Machine_Co.,_New_York_-_Henry_Seibert_%26_Bros.,_general_lithographers_and_power_press_printers,_N.Y._LCCN99402421.jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-4.png",
+  "title": "File:Main Office and Needle Department, New Home Sewing Machine Company Postcard.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Published in Germany for G.H. Carter",
+  "credit": "https://ark.digitalcommonwealth.org/ark:/50959/fb494h52b",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_Office_and_Needle_Department,_New_Home_Sewing_Machine_Company_Postcard.png"
+ },
+ {
+  "key": "modern",
+  "file": "a_modern-1.jpg",
+  "title": "File:Leeds Industrial Museum factory sewing machine 7106.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Photograph by Clem Rutter, Rochester, Kent. (www.clemrutter.net).",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Leeds_Industrial_Museum_factory_sewing_machine_7106.JPG"
+ },
+ {
+  "key": "modern",
+  "file": "a_modern-2.jpg",
+  "title": "File:Leeds Industrial Museum factory sewing machines 7105.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Photograph by Clem Rutter, Rochester, Kent. (www.clemrutter.net).",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Leeds_Industrial_Museum_factory_sewing_machines_7105.JPG"
+ },
+ {
+  "key": "boston",
+  "file": "b_boston-8.png",
+  "title": "File:1850 FinancialDistrict BirdsEyeView Boston byJohnBachmann.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "John Bachmann",
+  "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org/details_10414",
+  "source": "https://commons.wikimedia.org/wiki/File:1850_FinancialDistrict_BirdsEyeView_Boston_byJohnBachmann.png"
+ },
+ {
+  "key": "boston",
+  "file": "b_boston-7.png",
+  "title": "File:1850 BeaconHill BirdsEyeView Boston byJohnBachmann.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "John Bachmann",
+  "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org/details_10414",
+  "source": "https://commons.wikimedia.org/wiki/File:1850_BeaconHill_BirdsEyeView_Boston_byJohnBachmann.png"
+ },
+ {
+  "key": "singer",
+  "file": "a_singer-3.jpg",
+  "title": "File:Isaac Merrit Singer.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Painter: Edward Harrison May, (1824 - 1887)[1]Photographer: cliff1066",
+  "credit": "Flickr\nSmithonian National Portrait Gallery",
+  "source": "https://commons.wikimedia.org/wiki/File:Isaac_Merrit_Singer.jpg"
+ },
+ {
+  "key": "boston",
+  "file": "b_boston-4.png",
+  "title": "File:1850 NorthEnd BirdsEyeView Boston byJohnBachmann.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "John Bachmann",
+  "credit": "Boston Public Library, Norman B. Leventhal Map Center. http://maps.bpl.org",
+  "source": "https://commons.wikimedia.org/wiki/File:1850_NorthEnd_BirdsEyeView_Boston_byJohnBachmann.png"
+ },
+ {
+  "key": "singer",
+  "file": "a_singer-5.jpg",
+  "title": "File:Isaac Singer's 1854 Patent Model For Improvements To His Sewing Machine At The National Portrait Gallery (Washington, DC).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "takomabibelot",
+  "credit": "originally posted to Flickr as Isaac Singer's 1854 Patent Model For Improvements To His Sewing Machine At The National Portrait Gallery (Washington, DC)",
+  "source": "https://commons.wikimedia.org/wiki/File:Isaac_Singer%27s_1854_Patent_Model_For_Improvements_To_His_Sewing_Machine_At_The_National_Portrait_Gallery_(Washington,_DC).jpg"
+ },
+ {
+  "key": "treadle",
+  "file": "a_treadle-1.jpg",
+  "title": "File:A sewing machine with a treadle 1953 (JOKAUAS2 2056-3).tif",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "U. A. Saarinen",
+  "credit": "https://finna.fi/Record/museovirasto.C84AFD61-DAB1-4967-9065-F9EB077B3267",
+  "source": "https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-3).tif"
+ },
+ {
+  "key": "treadle",
+  "file": "a_treadle-2.jpg",
+  "title": "File:A sewing machine with a treadle 1953 (JOKAUAS2 2056-4).tif",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "U. A. Saarinen",
+  "credit": "https://finna.fi/Record/museovirasto.53D392CA-6066-47E0-9F95-EE60549090A0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-4).tif"
+ },
+ {
+  "key": "singer",
+  "file": "a_singer-2.jpg",
+  "title": "File:Isaac Merrit Singer by Edward Harrison May, 1869, oil on canvas, from the National Portrait Gallery - NPG-NPG 75 37Singer d1.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Edward Harrison May",
+  "credit": "National Portrait Gallery",
+  "source": "https://commons.wikimedia.org/wiki/File:Isaac_Merrit_Singer_by_Edward_Harrison_May,_1869,_oil_on_canvas,_from_the_National_Portrait_Gallery_-_NPG-NPG_75_37Singer_d1.jpg"
+ },
+ {
+  "key": "treadle",
+  "file": "a_treadle-3.jpg",
+  "title": "File:A sewing machine with a treadle 1953 (JOKAUAS2 2056-1).tif",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "U. A. Saarinen",
+  "credit": "https://finna.fi/Record/museovirasto.68839E2B-67CA-44CA-9661-F025C72F7367",
+  "source": "https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-1).tif"
+ },
+ {
+  "key": "treadle",
+  "file": "a_treadle-9.jpg",
+  "title": "File:A sewing machine with a treadle 1953 (JOKAUAS2 2056-2).tif",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "U. A. Saarinen",
+  "credit": "https://finna.fi/Record/museovirasto.CBB14451-C176-4590-A690-96D05F36DC8A",
+  "source": "https://commons.wikimedia.org/wiki/File:A_sewing_machine_with_a_treadle_1953_(JOKAUAS2_2056-2).tif"
+ },
+ {
+  "key": "modern",
+  "file": "a_modern-3.jpg",
+  "title": "File:StateLibQld 1 51548 Machinists seated at industrial sewing machines at a Brisbane factory, ca. 1943.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Item is held by John Oxley Library, State Library of Queensland.",
+  "source": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_51548_Machinists_seated_at_industrial_sewing_machines_at_a_Brisbane_factory,_ca._1943.jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-13.jpg",
+  "title": "File:New Home Sewing Machine, Orange, Mass. (front) (8902362137).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "New Home Sewing Machine, Orange, Mass. (front)",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine,_Orange,_Mass._(front)_(8902362137).jpg"
+ },
+ {
+  "key": "treadle",
+  "file": "a_treadle-4.png",
+  "title": "File:Singer 66K Treadle Sewing Machine (49632257126).png",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Dennis van Zuijlekom from Ermelo, The Netherlands",
+  "credit": "Singer 66K Treadle Sewing Machine",
+  "source": "https://commons.wikimedia.org/wiki/File:Singer_66K_Treadle_Sewing_Machine_(49632257126).png"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-1.jpg",
+  "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. See a Crown sewing machine before buying any other. (back).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "https://www.flickr.com/photos/24029425@N06/8961048643/",
+  "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._See_a_Crown_sewing_machine_before_buying_any_other._(back).jpg"
+ },
+ {
+  "key": "patent",
+  "file": "b_patent-2.jpg",
+  "title": "File:1846 - Elias Howe Jr.'s Sewing Machine Patent Model, from the National Museum of American History - NMAH-DOR2010-0923-000001.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Smithsonian Institution:  https://www.si.edu/object/1846-elias-howe-jrs-sewing-machine-patent-model:nmah_630930",
+  "source": "https://commons.wikimedia.org/wiki/File:1846_-_Elias_Howe_Jr.%27s_Sewing_Machine_Patent_Model,_from_the_National_Museum_of_American_History_-_NMAH-DOR2010-0923-000001.jpg"
+ },
+ {
+  "key": "boston",
+  "file": "b_boston-14.jpg",
+  "title": "File:John Binns by John Plumbe, Jr., 1847, lithograph on paper, from the National Portrait Gallery - NPG-NPG 78 84 VBinns-000001.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "John Plumbe",
+  "credit": "National Portrait Gallery",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Binns_by_John_Plumbe,_Jr.,_1847,_lithograph_on_paper,_from_the_National_Portrait_Gallery_-_NPG-NPG_78_84_VBinns-000001.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-2.jpg",
+  "title": "File:\"'Mama's New Machine.' The Perfect No. 7. The American Sewing Machine Co.\".jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Compton Litho Company",
+  "credit": "Missouri History MuseumURL: http://images.mohistory.org/image/BB1BB7B3-C014-A568-91B0-543505724C4D/original.jpgGallery: http://collections.mohistory.org/resource/153419",
+  "source": "https://commons.wikimedia.org/wiki/File:%22%27Mama%27s_New_Machine.%27_The_Perfect_No._7._The_American_Sewing_Machine_Co.%22.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-3.jpg",
+  "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. Crown sewing machines are the best in the world. (front) - 8961047995.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "https://www.flickr.com/photos/24029425@N06/8961047995/",
+  "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._Crown_sewing_machines_are_the_best_in_the_world._(front)_-_8961047995.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-4.jpg",
+  "title": "File:\"Crown\" sewing machines, Florence oil stoves are manufactured by the Florence Machine Co. See a Crown sewing machine before buying any other. (front).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "https://www.flickr.com/photos/24029425@N06/8961048453/",
+  "source": "https://commons.wikimedia.org/wiki/File:%22Crown%22_sewing_machines,_Florence_oil_stoves_are_manufactured_by_the_Florence_Machine_Co._See_a_Crown_sewing_machine_before_buying_any_other._(front).jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-7.jpg",
+  "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back) (8902976556).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back)",
+  "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(back)_(8902976556).jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-5.jpg",
+  "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (front) (8902975998).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (front)",
+  "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(front)_(8902975998).jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-2.png",
+  "title": "File:New Home Sewing Machine Co Office.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Image from General Views of Orange [Plate 34], Published by Geo. F. Bacon, 1900",
+  "credit": "https://ark.digitalcommonwealth.org/ark:/50959/fb494h72t",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co_Office.png"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-8.jpg",
+  "title": "File:J. & P. Coats' spool cotton for hand and machine sewing, best six cord. Poor thread - What shall I do? Try Coats'. Coat's Thread - It works like a charm and never breaks. (front) - 9547335741.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "https://www.flickr.com/photos/24029425@N06/9547335741/",
+  "source": "https://commons.wikimedia.org/wiki/File:J._%26_P._Coats%27_spool_cotton_for_hand_and_machine_sewing,_best_six_cord._Poor_thread_-_What_shall_I_do%3F_Try_Coats%27._Coat%27s_Thread_-_It_works_like_a_charm_and_never_breaks._(front)_-_9547335741.jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-9.jpg",
+  "title": "File:New Home Sewing Machine Co. Our clothes are made on the New Home sewing machine (front) (8902976754).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "New Home Sewing Machine Co. Our clothes are made on the New Home sewing machine (front)",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co._Our_clothes_are_made_on_the_New_Home_sewing_machine_(front)_(8902976754).jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-10.jpg",
+  "title": "File:New Home Sewing Machine Co. ad 1882.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "New Home Sewing Machine Co. (Advertisement)",
+  "credit": "\"Frank Leslie's Popular Monthly Magazine\" Vol. XIII, No. 4, April, 1882, p. 513.  New York: Frank Leslie (Publisher)\n\"The Cooper Collections \" (uploader's private collection)\n\nDigitized by Centpacrr",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co._ad_1882.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-10.jpg",
+  "title": "File:J & P. Coats' thread, best six cord cotton for sewing machines (front) - 9547336019.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "https://www.flickr.com/photos/24029425@N06/9547336019/",
+  "source": "https://commons.wikimedia.org/wiki/File:J_%26_P._Coats%27_thread,_best_six_cord_cotton_for_sewing_machines_(front)_-_9547336019.jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-11.jpg",
+  "title": "File:New Home Sewing Machine Co. Departing for a new home.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown author",
+  "credit": "Digital Commonwealth",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Home_Sewing_Machine_Co._Departing_for_a_new_home.jpg"
+ },
+ {
+  "key": "patentwar",
+  "file": "b_patentwar-12.jpg",
+  "title": "File:J. & P. Coats' best six cord spool cotton, strong and reliable my love shall be. As that thread ever is to thee. For hand and machine, white, black & colors. (back) - 9550125236.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "https://www.flickr.com/photos/24029425@N06/9550125236/",
+  "source": "https://commons.wikimedia.org/wiki/File:J._%26_P._Coats%27_best_six_cord_spool_cotton,_strong_and_reliable_my_love_shall_be._As_that_thread_ever_is_to_thee._For_hand_and_machine,_white,_black_%26_colors._(back)_-_9550125236.jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-6.jpg",
+  "title": "File:The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back) (8902353367).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "The New Home sewing machine is the best - The easygoing, accurate and light running New Home sewing machine. (back)",
+  "source": "https://commons.wikimedia.org/wiki/File:The_New_Home_sewing_machine_is_the_best_-_The_easygoing,_accurate_and_light_running_New_Home_sewing_machine._(back)_(8902353367).jpg"
+ },
+ {
+  "key": "modern",
+  "file": "b_modern-12.jpg",
+  "title": "File:Compliments of the New Home Sewing Machine Co., the most popular sewing machine, finest wood work, try the new home (front) (8902966262).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Boston Public Library",
+  "credit": "Compliments of the New Home Sewing Machine Co., the most popular sewing machine, finest wood work, try the new home (front)",
+  "source": "https://commons.wikimedia.org/wiki/File:Compliments_of_the_New_Home_Sewing_Machine_Co.,_the_most_popular_sewing_machine,_finest_wood_work,_try_the_new_home_(front)_(8902966262).jpg"
+ },
+ {
+  "key": "bobbin",
+  "file": "a_bobbin-10.jpg",
+  "title": "File:Sewing machine bobbin with thread inserted.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Most Craft",
+  "credit": "https://www.flickr.com/photos/184923948@N06/49357014187/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sewing_machine_bobbin_with_thread_inserted.jpg"
+ },
+ {
+  "key": "bobbin",
+  "file": "a_bobbin-5.jpg",
+  "title": "File:Sewing machine bobbins.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Alorin",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Sewing_machine_bobbins.jpg"
+ },
+ {
+  "key": "shuttle",
+  "file": "a_shuttle-1.png",
+  "title": "File:Lockstitch - Anthony Atkielski.png",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Agateller (Anthony Atkielski)",
+  "credit": "Transferred from en.wikipedia to Commons.",
+  "source": "https://commons.wikimedia.org/wiki/File:Lockstitch_-_Anthony_Atkielski.png"
+ },
+ {
+  "key": "modern",
+  "file": "a_modern-4.jpg",
+  "title": "File:Sewing teddy bear clothing at the Vermont Teddy Bear factory.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Tessa Bury",
+  "credit": "Own work",
+  "source": "https://commons.wikimedia.org/wiki/File:Sewing_teddy_bear_clothing_at_the_Vermont_Teddy_Bear_factory.jpg"
+ },
+ {
+  "key": "modern",
+  "file": "a_modern-7.jpg",
+  "title": "File:Big Textile Factory (14643481453).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "darkday from Brisbane, Australia",
+  "credit": "Milf Sweat Shop",
+  "source": "https://commons.wikimedia.org/wiki/File:Big_Textile_Factory_(14643481453).jpg"
+ }
 ]
