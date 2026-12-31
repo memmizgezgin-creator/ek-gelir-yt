@@ -55,14 +55,29 @@ def shot(path, caption, n):
 def main(plan, assets, out):
     os.makedirs(out, exist_ok=True)
     for p in json.load(open(plan)):
+        if 'img' not in p: continue                      # 3D scene, rendered elsewhere
         a, b = int(round(p['start'] * FPS)), int(round(p['end'] * FPS))
-        hits = glob.glob(os.path.join(assets, p['img'] + '.*'))
-        if not hits: sys.exit(f"no picture {p['img']} in {assets}")
+        hits = glob.glob(os.path.join(assets, p.get('pool', ''), p['img'] + '.*'))
+        if not hits: sys.exit(f"no picture {p.get('pool', '')}/{p['img']} in {assets}")
         path = hits[0]
         for i, fr in enumerate(shot(path, p.get('caption'), b - a)):
             fr.save(os.path.join(out, f'f{a + i:05d}.jpg'), quality=93)
         print(p['img'], a, b, flush=True)
 
 
+def sheet(plan, assets, out):
+    """One middle frame per still, to check crops and captions."""
+    stills = [p for p in json.load(open(plan)) if 'img' in p]
+    page = Image.new('RGB', (6 * 320, ((len(stills) + 5) // 6) * 180), 'black')
+    for n, p in enumerate(stills):
+        hits = glob.glob(os.path.join(assets, p.get('pool', ''), p['img'] + '.*'))
+        if not hits: print('MISSING', p.get('pool'), p['img']); continue
+        fr = list(shot(hits[0], p.get('caption'), 3))[1].resize((320, 180), Image.LANCZOS)
+        ImageDraw.Draw(fr).text((4, 2), f"{n} {p['img']}", fill=(255, 210, 0))
+        page.paste(fr, ((n % 6) * 320, (n // 6) * 180))
+    page.save(out, quality=88)
+
+
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    if sys.argv[1] == '--sheet': sheet(*sys.argv[2:5])
+    else: main(*sys.argv[1:4])
