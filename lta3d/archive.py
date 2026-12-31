@@ -4,7 +4,7 @@
 
 plan.json: [{"start": s, "end": s, "img": "howe-11", "caption": "US PATENT 4,750"}, ...]
 """
-import json, os, sys
+import glob, json, os, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 W, H, FPS = 1920, 1080, 24
@@ -56,7 +56,9 @@ def main(plan, assets, out):
     os.makedirs(out, exist_ok=True)
     for p in json.load(open(plan)):
         a, b = int(round(p['start'] * FPS)), int(round(p['end'] * FPS))
-        path = os.path.join(assets, p['img'] + '.jpg')
+        hits = glob.glob(os.path.join(assets, p['img'] + '.*'))
+        if not hits: sys.exit(f"no picture {p['img']} in {assets}")
+        path = hits[0]
         for i, fr in enumerate(shot(path, p.get('caption'), b - a)):
             fr.save(os.path.join(out, f'f{a + i:05d}.jpg'), quality=93)
         print(p['img'], a, b, flush=True)
