@@ -1,26 +1,5 @@
 [
  {
-  "file": "sounds/00.mp3",
-  "title": "Mabel Ross, the Sewing Girl",
-  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-  "artist": "Unknown",
-  "source": "https://archive.org/details/mabelross_1905_librivox"
- },
- {
-  "file": "sounds/01.mp3",
-  "title": "N/A Voice Of America",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-  "artist": "N/A",
-  "source": "https://archive.org/details/na-voice-of-america"
- },
- {
-  "file": "sounds/02.mp3",
-  "title": "Song of the Sewing-Machine",
-  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-  "artist": "George Pope Morris",
-  "source": "https://archive.org/details/song_of_the_sewing-machine_1608.poem_librivox"
- },
- {
   "file": "sounds/03.mp3",
   "title": "Sewing Machine",
   "license": "http://creativecommons.org/licenses/publicdomain/",
@@ -43,16 +22,9 @@
  },
  {
   "file": "sounds/06.mp3",
-  "title": "GUANG-CAI embroidering house\u5149\u5f69\u7e61\u838a - Operating the old sewing machine",
+  "title": "GUANG-CAI embroidering house光彩繡莊 - Operating the old sewing machine",
   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
   "artist": "justending8@gma...",
   "source": "https://archive.org/details/aporee_26756_30863"
- },
- {
-  "file": "sounds/07.mp3",
-  "title": "Marvels of Machinery in Space (Ed Reads Short Sci-fi, vol. X)",
-  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-  "artist": "Various",
-  "source": "https://archive.org/details/marvels_machinery_space_2506_librivox"
  }
 ]
