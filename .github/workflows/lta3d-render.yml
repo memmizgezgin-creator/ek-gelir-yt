@@ -44,6 +44,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg >/dev/null
           pip install -q pillow
           python lta3d/overlay.py frames
           n=$(ls frames/o/*.jpg | wc -l); echo "$n frames"; test "$n" -eq "$(python -c 'import json;print(int(json.load(open("lta3d/warp.json"))[-1][0]*24))')"
